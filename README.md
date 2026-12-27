@@ -1,4 +1,4 @@
-# Elektrikli Araç Şarj İstasyonu Karar Destek Sistemi
+# Şarj Pusulası
 
 Türkiye’de elektrikli araç sürücülerinin şarj istasyonu seçmesine ve yatırımcıların yeni kurulum bölgelerini önceliklendirmesine yardımcı olan bir ders projesi.
 
@@ -10,8 +10,8 @@ Türkiye’de elektrikli araç sürücülerinin şarj istasyonu seçmesine ve ya
 Git ile klonlayın veya GitHub’da **Code → Download ZIP** seçeneğiyle indirip arşivi çıkarın.
 
 ```bash
-git clone https://github.com/aynurorucoglu/kds-elektrikli-araba-sarj-istasyonu.git
-cd kds-elektrikli-araba-sarj-istasyonu
+git clone https://github.com/aynurorucoglu/sarj-pusulasi.git
+cd sarj-pusulasi
 ```
 
 Node.js 24 ve güncel bir tarayıcı kullanın. Uygulama paket kurulumu gerektirmez. Proje klasöründe şu komutu çalıştırın ve tarayıcıda [sürücü ekranını](http://127.0.0.1:8765/) açın. Harita ve isteğe bağlı rota hesabı için internet bağlantısı gerekir.
