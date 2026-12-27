@@ -1,0 +1,473 @@
+{
+  "kaynak": "EPDK şarj ağı işletmeci kayıtları",
+  "guncellendi": "2026-12-07",
+  "lisans": "Kaynak gösterilerek alıntılanabilir: eŞarjRadar (esarjradar.com)",
+  "il": "Erzincan",
+  "sayfa": "https://esarjradar.com/erzincan-sarj-istasyonlari/",
+  "toplam": 22,
+  "istasyonlar": [
+    {
+      "epdkNo": "ŞRJ/20708",
+      "ad": "ASTORŞARJ ERZİNCAN HİLTON GARDEN INN",
+      "operator": "ASTOR",
+      "adres": "Karadiğin Mahallesi Merkez / ERZİNCAN",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.740854,
+      "boylam": 39.51574,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14609",
+      "ad": "Akkar Erzincan - Volkswagen",
+      "operator": "D-Charge",
+      "adres": "Cengiz Topel Mahallesi  Erzurum Karayolu 3.km Merkez / ERZİNCAN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 39.728,
+      "boylam": 39.5496,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6957",
+      "ad": "GRAND SİMAY OTEL",
+      "operator": "EN YAKIT",
+      "adres": "Halitpaşa Mahallesi Halitpaşa Caddesi  No:53/A Merkez / ERZİNCAN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.747,
+      "boylam": 39.482,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7213",
+      "ad": "Erzincan Neon Hastanesi",
+      "operator": "Trugo",
+      "adres": "Ergenekon Mahallesi 104 Sokağı Merkez / ERZİNCAN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.748889,
+      "boylam": 39.469048,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7216",
+      "ad": "Shell Erzincan Girişi",
+      "operator": "Trugo",
+      "adres": "Mimar Sinan Mahallesi Halitpaşa Caddesi Merkez / ERZİNCAN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.7476,
+      "boylam": 39.4685,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12034",
+      "ad": "Tercan Di-Kubik Tesisleri",
+      "operator": "Trugo",
+      "adres": "Ahmet Yesevi Mahallesi Yavuzlar Sokağı  No:74 Tercan / ERZİNCAN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.7725,
+      "boylam": 40.4035,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12497",
+      "ad": "Shell Esadaş Dinlenme Tesisleri",
+      "operator": "Trugo",
+      "adres": "Yenidoğan Mahallesi  Amasya Erzurum Yolu Refahiye / ERZİNCAN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 8,
+      "enlem": 39.9103,
+      "boylam": 38.7703,
+      "yesilEnerji": true,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14682",
+      "ad": "Ergan AVM",
+      "operator": "Trugo",
+      "adres": "Mimar Sinan Mahallesi Halitpaşa Caddesi  No:133 Merkez / ERZİNCAN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 39.7477,
+      "boylam": 39.4685,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20935",
+      "ad": "Meydan 24 Avm Erzincan",
+      "operator": "Qopuz Energy proton neutron",
+      "adres": "Karaağaç Mahallesi 13 Şubat Caddesi  No:9 Merkez / ERZİNCAN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.745244,
+      "boylam": 39.491086,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.76,
+        "dc": 11.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9771",
+      "ad": "MEVA OTEL",
+      "operator": "Rst ChargePoint",
+      "adres": "Halitpaşa Mahallesi 1271 Sokağı Merkez / ERZİNCAN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.7472,
+      "boylam": 39.4778,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 5.9,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9772",
+      "ad": "SEYRİDEM PARK",
+      "operator": "Rst ChargePoint",
+      "adres": "Kavakyolu Cumhuriyet Mahallesi Merkez / ERZİNCAN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.751,
+      "boylam": 39.4597,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 5.9,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20878",
+      "ad": "ERZİNCAN KARAGÜL OTEL",
+      "operator": "Rst ChargePoint",
+      "adres": "Akşemsettin Mahallesi  No:132  E-80 Karayolu  Mercan Tercan / ERZİNCAN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.7415,
+      "boylam": 40.2682,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 5.9,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18880",
+      "ad": "Grand Emir Otel",
+      "operator": "Trugo",
+      "adres": "Gölcük Mahallesi Recep Tayyip Erdoğan Caddesi  No:14 Merkez / ERZİNCAN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.7544,
+      "boylam": 39.4523,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12657",
+      "ad": "Sunpet Sazbeyi",
+      "operator": "wat mobilite",
+      "adres": "Yalnızbağ/mimar Sinan Mahallesi  Yukarı Kuşkonm Merkez / ERZİNCAN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.793217,
+      "boylam": 39.389307,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12658",
+      "ad": "Sunpet Saztepe",
+      "operator": "wat mobilite",
+      "adres": "Erzincan-erzurum Karayolu 11. Km. Mahallesi  Saztepe Merkez / ERZİNCAN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.7018,
+      "boylam": 39.6131,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12862",
+      "ad": "ERZİNCAN REFAHİYE ÇİFTÇİOĞLU PETROL",
+      "operator": "wat mobilite",
+      "adres": "E-80 Karayolu Üzeri Mahallesi  Alaçatlı Refahiye / ERZİNCAN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.901998,
+      "boylam": 38.896309,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20601",
+      "ad": "Türk Telekom Erzincan Ofisi",
+      "operator": "E4 ŞARJ",
+      "adres": "Atatürk Mahallesi Ali Kemal Caddesi  No:17 Merkez / ERZİNCAN",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.749,
+      "boylam": 39.495,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4326",
+      "ad": "Petrol Ofisi - Mercan Beldesi Akşemsettin",
+      "operator": "e-POwer",
+      "adres": "Akşemsettın Mahallesi E-80 Karayolu Caddesi  No:15/A Tercan / ERZİNCAN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.741853,
+      "boylam": 40.26832,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 8.49,
+        "dc": 10.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21872",
+      "ad": "Kemaliye Belediyesi Otoparkı",
+      "operator": "oncharge",
+      "adres": "Dörtyolağızı Mahallesi Cumhuriyet Caddesi  No:44 Kemaliye / ERZİNCAN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.262056,
+      "boylam": 38.495611,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/777",
+      "ad": "Büyük Erzincan Oteli",
+      "operator": "zes",
+      "adres": "Erzurum Karayolu Mahallesi  Erzurum Karayolu Üzeri Tedaş Karşısı Merkez / ERZİNCAN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.740836,
+      "boylam": 39.518131,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11021",
+      "ad": "GRAND EMİR HOTEL",
+      "operator": "VOLTRUN",
+      "adres": "Gölçük Mahallesi Recep Tayyip Erdoğan Caddesi  No:14 Merkez / ERZİNCAN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.7539,
+      "boylam": 39.4533,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13369",
+      "ad": "ERZİNCAN PARK AVM",
+      "operator": "wat mobilite",
+      "adres": "Mimar Sinan Mahallesi Halit Paşa Caddesi  No:151 Merkez / ERZİNCAN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.747875,
+      "boylam": 39.466709,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    }
+  ]
+}

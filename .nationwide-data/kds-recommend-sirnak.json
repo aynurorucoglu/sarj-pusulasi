@@ -1,0 +1,411 @@
+{
+  "kaynak": "EPDK şarj ağı işletmeci kayıtları",
+  "guncellendi": "2026-12-07",
+  "lisans": "Kaynak gösterilerek alıntılanabilir: eŞarjRadar (esarjradar.com)",
+  "il": "Şırnak",
+  "sayfa": "https://esarjradar.com/sirnak-sarj-istasyonlari/",
+  "toplam": 19,
+  "istasyonlar": [
+    {
+      "epdkNo": "ŞRJ/2816",
+      "ad": "CİZRE PARK AVM",
+      "operator": "EN YAKIT",
+      "adres": "Silopi Mahallesi Konak Silopi Caddesi  No:57 Cizre / ŞIRNAK",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.327861,
+      "boylam": 42.21431,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5785",
+      "ad": "Şırnak İl Özel İdare",
+      "operator": "Trugo",
+      "adres": "Yoğurtçular Mahallesi Merkez / ŞIRNAK",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.50596,
+      "boylam": 42.48229,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6470",
+      "ad": "Şırnak Doğusan Opet",
+      "operator": "Trugo",
+      "adres": "Toptepe Mahallesi  Mardin Şırnak Yolu Merkez / ŞIRNAK",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.50358,
+      "boylam": 42.41888,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6481",
+      "ad": "Cizre Özemin Petrol",
+      "operator": "Trugo",
+      "adres": "Katran Köyü Mahallesi Cizre / ŞIRNAK",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.2545,
+      "boylam": 42.1101,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6621",
+      "ad": "Cizre Dedeman Otel",
+      "operator": "Trugo",
+      "adres": "Konak Mahallesi 1687 Sokağı  No:12 Cizre / ŞIRNAK",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.321275,
+      "boylam": 42.218631,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13911",
+      "ad": "Mecitoğulları Total Energies",
+      "operator": "Trugo",
+      "adres": "Bozalan Mahallesi  No:3  Yeni Cizre Şırnak Yolu Cizre / ŞIRNAK",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.36112,
+      "boylam": 42.232179,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9803",
+      "ad": "Baru Dinlenme Tesisleri",
+      "operator": "CheckPoint",
+      "adres": "İkizce Mahallesi  Deştamira Merkez / ŞIRNAK",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.46692,
+      "boylam": 42.346008,
+      "yesilEnerji": false,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 6.49,
+        "dc": 8.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10840",
+      "ad": "Akyatırım Petrol",
+      "operator": "CheckPoint",
+      "adres": "Atatürk Mahallesi Ali Gaffar Okan Caddesi  No:2 /2 Merkez / ŞIRNAK",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.520023,
+      "boylam": 42.453623,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 6.49,
+        "dc": 8.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10841",
+      "ad": "Barış Petrol Sadolar",
+      "operator": "CheckPoint",
+      "adres": "Yenişehir Mahallesi İpekyolu Caddesi Silopi / ŞIRNAK",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.248291,
+      "boylam": 42.448116,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 6.49,
+        "dc": 8.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21662",
+      "ad": "Şırnak İl Özel İdaresi",
+      "operator": "Trugo",
+      "adres": "Bahçelievler Mahallesi  Mardin Şırnak Yolu Merkez / ŞIRNAK",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.4994,
+      "boylam": 42.4125,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11610",
+      "ad": "HAZNEDAR OTEL",
+      "operator": "KRNENERJİ ŞARJ İSTASYONLARI",
+      "adres": "Turgut Özal Mahallesi  No:8 İdil / ŞIRNAK",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.3323,
+      "boylam": 41.8756,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.98,
+        "dc": 12.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10018",
+      "ad": "Burger King Silopi",
+      "operator": "POWERŞARJ",
+      "adres": "Ofis Mh Mahallesi  No:No:8/B Silopi / ŞIRNAK",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.2426,
+      "boylam": 42.47655,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14640",
+      "ad": "Cizre Dedeman Otel",
+      "operator": "CheckPoint",
+      "adres": "Konak Mahallesi 1367 Sokağı  No:4 /1 Cizre / ŞIRNAK",
+      "ilce": null,
+      "gucKw": 90,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.32132,
+      "boylam": 42.218859,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 6.49,
+        "dc": 8.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22416",
+      "ad": "ŞEHR-İ NUH OTEL",
+      "operator": "ovolt",
+      "adres": "Bahçelievler Mahallesi  No:214/1 /1 Merkez / ŞIRNAK",
+      "ilce": null,
+      "gucKw": 80,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 37.5131,
+      "boylam": 42.4399,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15434",
+      "ad": "ŞIRNAK OTOGAR",
+      "operator": "akmcharge",
+      "adres": "Yeni Mahallesi  No:273 Merkez / ŞIRNAK",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.502327,
+      "boylam": 42.417882,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5630",
+      "ad": "TÜVTÜRK Araç Muayene İstasyonu-Cizre/ŞIRNAK",
+      "operator": "TÜVTURK",
+      "adres": "Sur Mahallesi  No:56A Cizre / ŞIRNAK",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.29697,
+      "boylam": 42.16106,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7510",
+      "ad": "Grand Beyt Hotel Dedeman",
+      "operator": "zes",
+      "adres": "Aliçavuş Mahallesi 1 Caddesi  No:76 Beytüşşebap / ŞIRNAK",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.569316,
+      "boylam": 43.158431,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8844",
+      "ad": "TP Haydaroğulları Petrol Şırnak",
+      "operator": "zes",
+      "adres": "Konak Mahallesi  No:230 Cizre / ŞIRNAK",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.330692,
+      "boylam": 42.20581,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15354",
+      "ad": "AKM Charge Şırnak/Merkez 22kW - 3AC",
+      "operator": "akmcharge",
+      "adres": "Yeni Mahallesi  No:273  Otagar Merkez / ŞIRNAK",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.50216,
+      "boylam": 42.41793,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    }
+  ]
+}

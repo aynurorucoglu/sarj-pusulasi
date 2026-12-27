@@ -1,0 +1,4246 @@
+{
+  "kaynak": "EPDK şarj ağı işletmeci kayıtları",
+  "guncellendi": "2026-12-07",
+  "lisans": "Kaynak gösterilerek alıntılanabilir: eŞarjRadar (esarjradar.com)",
+  "il": "Adana",
+  "sayfa": "https://esarjradar.com/adana-sarj-istasyonlari/",
+  "toplam": 201,
+  "istasyonlar": [
+    {
+      "epdkNo": "ŞRJ/23971",
+      "ad": "Mercedes-Benz Charging Hub Adana",
+      "operator": "EN YAKIT",
+      "adres": "Gürselpaşa Mahallesi 75326 Sokağı Seyhan / ADANA",
+      "ilce": "Seyhan",
+      "gucKw": 720,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 8,
+      "enlem": 37.024787,
+      "boylam": 35.25446,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2613",
+      "ad": "ADANA YENİ HAL",
+      "operator": "EN YAKIT",
+      "adres": "Yeşiloba Mahallesi  No:455 /1 Seyhan / ADANA",
+      "ilce": "Seyhan",
+      "gucKw": 360,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.996833,
+      "boylam": 35.246469,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20423",
+      "ad": "Shell Kireçocağı-2",
+      "operator": "Trugo",
+      "adres": "Bahçeşehir Mahallesi Dr. Sadık Ahmet Sokağı  No:82/1 Seyhan / ADANA",
+      "ilce": "Seyhan",
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.030214,
+      "boylam": 35.254225,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20424",
+      "ad": "Shell Girne Bulvarı",
+      "operator": "Trugo",
+      "adres": "Özgür Mahallesi  No:103/1 Yüreğir / ADANA",
+      "ilce": "Yüreğir",
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.987717,
+      "boylam": 35.352845,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23538",
+      "ad": "Özbaltu Akaryakıt İstasyonu",
+      "operator": "Trugo",
+      "adres": "Gürselpaşa Mahallesi Öğretmenler Sokağı  No:10/A Seyhan / ADANA",
+      "ilce": "Seyhan",
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.02153,
+      "boylam": 35.253715,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24212",
+      "ad": "OPET MERYEM YEŞİL",
+      "operator": "ovolt",
+      "adres": "Yurt Mahallesi Alparslan Türkeş Sokağı  No:316/B Çukurova / ADANA",
+      "ilce": "Çukurova",
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.046894,
+      "boylam": 35.282379,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22796",
+      "ad": "Adana - Seyhan - Özbaltu Shell Akaryakıt İstasyonu",
+      "operator": "VOLTGO",
+      "adres": "Gürselpaşa Mahallesi Öğretmenler Sokağı  No:10/A /  Bucak Merkez Seyhan / ADANA",
+      "ilce": "Seyhan",
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.02153,
+      "boylam": 35.25371,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.4,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21939",
+      "ad": "Adana - Seyhan - Bulutlar Kuruyemiş Otoparkı",
+      "operator": "VOLTGO",
+      "adres": "Mekan Mahallesi Turhan Kemal Beriker Sokağı  No:722 / 1 Seyhan / ADANA",
+      "ilce": "Seyhan",
+      "gucKw": 200,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.993045,
+      "boylam": 35.185901,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.4,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23315",
+      "ad": "Shell Misis",
+      "operator": "SHELL",
+      "adres": "Acıdere Osb Mahallesi  No:5 Sarıçam / ADANA",
+      "ilce": "Sarıçam",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.97047,
+      "boylam": 35.59243,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/24443",
+      "ad": "Shell Adana Havaalanı Yolu",
+      "operator": "SHELL",
+      "adres": "Mekan Mahallesi Turhan Cemal Beriker Sokağı  No:716/A Seyhan / ADANA",
+      "ilce": "Seyhan",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.993262,
+      "boylam": 35.190309,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/3328",
+      "ad": "MISTIK USTA (KUZEY) - ADANA YÖNÜ",
+      "operator": "EN YAKIT",
+      "adres": "Çiftlikler Mahallesi 1 Sokağı  Şanlıurfa Adana Otoyolu  Merkez Ceyhan / ADANA",
+      "ilce": "Ceyhan",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.983734,
+      "boylam": 35.861231,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3334",
+      "ad": "MISTIK USTA (GÜNEY) - GAZİANTEP YÖNÜ",
+      "operator": "EN YAKIT",
+      "adres": "Çiftlikler Mahallesi 1 Sokağı  Adana Şanlıurfa  Otoyolu  Merkez Ceyhan / ADANA",
+      "ilce": "Ceyhan",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.982083,
+      "boylam": 35.85979,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5320",
+      "ad": "İPEKYOLU MOLA TESİSLERİ - KUZEY ( MERSİN YÖNÜ )",
+      "operator": "EN YAKIT",
+      "adres": "Şambayadı Mahallesi Tarsus-adana-g.ant Otoyolu Üzr 5. Km Caddesi Çukurova / ADANA",
+      "ilce": "Çukurova",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.030474,
+      "boylam": 35.206147,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5336",
+      "ad": "İPEKYOLU MOLA TESİSLERİ - GÜNEY ( ADANA YÖNÜ )",
+      "operator": "EN YAKIT",
+      "adres": "Bahçeşehir Mahallesi Adana-mersin Oto Yolu Batı Baglantısı Caddesi Seyhan / ADANA",
+      "ilce": "Seyhan",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.029055,
+      "boylam": 35.202449,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7924",
+      "ad": "DOUBLE TREE BY HİLTON ZİYAPAŞA",
+      "operator": "EN YAKIT",
+      "adres": "Kurtuluş Mahallesi Mithat Saraçoğlu Sokağı  No:3 /3 Seyhan / ADANA",
+      "ilce": "Seyhan",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.000638,
+      "boylam": 35.322296,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13937",
+      "ad": "ERKAN KOLEJİ ÇUKUROVA KAMPÜSÜ",
+      "operator": "EN YAKIT",
+      "adres": "Huzurevleri Mahallesi 77123 Sokağı  No:7 Çukurova / ADANA",
+      "ilce": "Çukurova",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.037805,
+      "boylam": 35.274083,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14895",
+      "ad": "DEDEMAN ADANA OTEL",
+      "operator": "EN YAKIT",
+      "adres": "Reşatbey Mahallesi 5 Ocak Sokağı  No:52/A Seyhan / ADANA",
+      "ilce": "Seyhan",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.99692,
+      "boylam": 35.329562,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23401",
+      "ad": "Taşpınar Dİnlenme Tesisi Pozantı",
+      "operator": "EN YAKIT",
+      "adres": "Kurtuluş Mahallesi D 750 Sokağı  No:169 / A Pozantı / ADANA",
+      "ilce": "Pozantı",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.433057,
+      "boylam": 34.876297,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17135",
+      "ad": "Bozkurtlar Yapı Market, Çukurova-DC",
+      "operator": "Otopriz",
+      "adres": "Huzurevleri Mahallesi  No:82/A Çukurova / ADANA",
+      "ilce": "Çukurova",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.047485,
+      "boylam": 35.271873,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17601",
+      "ad": "01 OTO AVM, Sarıçam - DC",
+      "operator": "Otopriz",
+      "adres": "Yeni Mahallesi  No:35/C Sarıçam / ADANA",
+      "ilce": "Sarıçam",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.982938,
+      "boylam": 35.425338,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16684",
+      "ad": "Hamay Tarım, Karataş - DC",
+      "operator": "Otopriz",
+      "adres": "Cumhuriyet Mahallesi Karataş Sokağı  No:1197/Z01 Yüreğir / ADANA",
+      "ilce": "Yüreğir",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.832726,
+      "boylam": 35.337656,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21205",
+      "ad": "Erkan Koleji, Çukurova - DC",
+      "operator": "Otopriz",
+      "adres": "Huzurevleri Mahallesi 77123  Sokak 7/ Sokağı Çukurova / ADANA",
+      "ilce": "Çukurova",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.03749,
+      "boylam": 35.273838,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8679",
+      "ad": "Shell Kozan Çevreyolu",
+      "operator": "Trugo",
+      "adres": "Cumuriyet Mahallesi Develi Sokağı Kozan / ADANA",
+      "ilce": "Kozan",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.463823,
+      "boylam": 35.80911,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11970",
+      "ad": "Adana Ticaret Borsası",
+      "operator": "Trugo",
+      "adres": "Cumhuriyet Mahallesi İncirlik Sokağı  No:110/1 Yüreğir / ADANA",
+      "ilce": "Yüreğir",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.975347,
+      "boylam": 35.417171,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12022",
+      "ad": "Shell Kireçocağı",
+      "operator": "Trugo",
+      "adres": "Bahçeşehir Mahallesi Dr.sadık Ahmet Sokağı  No:33/1 Seyhan / ADANA",
+      "ilce": "Seyhan",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.030182,
+      "boylam": 35.254223,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5795",
+      "ad": "İpekyolu Tesisleri Adana Yönü",
+      "operator": "Trugo",
+      "adres": "Bahçeşehir Mahallesi  İpekyolu Dinlenme Tesisleri Pozantı / ADANA",
+      "ilce": "Pozantı",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.02931,
+      "boylam": 35.202723,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5796",
+      "ad": "İpekyolu Tesisleri Mersin Yönü",
+      "operator": "Trugo",
+      "adres": "Şambayadı Mahallesi  İpekyolu Dinlenme Tesisleri Çukurova / ADANA",
+      "ilce": "Çukurova",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.030616,
+      "boylam": 35.203188,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14419",
+      "ad": "Shell Yüreğir",
+      "operator": "Trugo",
+      "adres": "Cumhuriyet Mahallesi İlbey Güneş Sokağı  No:17 Yüreğir / ADANA",
+      "ilce": "Yüreğir",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 36.987523,
+      "boylam": 35.348688,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15097",
+      "ad": "Togg Store Adana",
+      "operator": "Trugo",
+      "adres": "Levent Mahallesi Levent Sokağı  No:270 Yüreğir / ADANA",
+      "ilce": "Yüreğir",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 36.983082,
+      "boylam": 35.38355,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15380",
+      "ad": "Shell Küçükdikili",
+      "operator": "Trugo",
+      "adres": "Sarıhamzalı Mahallesi Turhan Cemil Beriker Sokağı  No:541 Seyhan / ADANA",
+      "ilce": "Seyhan",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.994188,
+      "boylam": 35.212708,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17720",
+      "ad": "Shell Barkal",
+      "operator": "Trugo",
+      "adres": "Şakirpaşa Mahallesi Seyhan / ADANA",
+      "ilce": "Seyhan",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.994239,
+      "boylam": 35.282396,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18246",
+      "ad": "Shell Pozantı",
+      "operator": "Trugo",
+      "adres": "Kurtuluş Mahallesi D 750 Sokağı  No:169/1 Pozantı / ADANA",
+      "ilce": "Pozantı",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.433039,
+      "boylam": 34.876255,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18786",
+      "ad": "Pelit Akaryakıt İstasyonu",
+      "operator": "Trugo",
+      "adres": "Belediye Evleri Mahallesi Dr. Sadık Ahmet Sokağı  No:44/A Çukurova / ADANA",
+      "ilce": "Çukurova",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.044659,
+      "boylam": 35.255503,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15379",
+      "ad": "Shell Çamlıbel",
+      "operator": "Trugo",
+      "adres": "Çamlıbel Mahallesi 2922 Sokağı  No:11 Yüreğir / ADANA",
+      "ilce": "Yüreğir",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.995824,
+      "boylam": 35.386391,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10939",
+      "ad": "Aytemiz, Serhat Zirai, Adana",
+      "operator": "eşarj",
+      "adres": "Büyükkırım Mahallesi Ceyhan / ADANA",
+      "ilce": "Ceyhan",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.017022,
+      "boylam": 35.798669,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12666",
+      "ad": "Taşpınar Petrol, Adana",
+      "operator": "eşarj",
+      "adres": "Kurtuluş Mahallesi D750 Caddesi  No:169/1 Pozantı / ADANA",
+      "ilce": "Pozantı",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 37.433611,
+      "boylam": 34.876639,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6884",
+      "ad": "Sheraton Grand Hotel Adana",
+      "operator": "zes",
+      "adres": "Sinanpasa Mahallesi  No:7 Yüreğir / ADANA",
+      "ilce": "Yüreğir",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.994674,
+      "boylam": 35.340576,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15671",
+      "ad": "Taşpınar Tesisleri Pozantı",
+      "operator": "zes",
+      "adres": "Kurtuluş Mahallesi D 750 Sokağı  No:169 Pozantı / ADANA",
+      "ilce": "Pozantı",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.29545,
+      "boylam": 34.746403,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17469",
+      "ad": "Kaburgacı Yaşar Usta",
+      "operator": "zes",
+      "adres": "Yavuzlar Mahallesi 4070 Sokağı  No:27 Yüreğir / ADANA",
+      "ilce": "Yüreğir",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 37.002792,
+      "boylam": 35.345253,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20208",
+      "ad": "M1 Adana AVM",
+      "operator": "zes",
+      "adres": "Yeni Mahallesi Öğretmenler Sokağı  No:90 Seyhan / ADANA",
+      "ilce": "Seyhan",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 37.016857,
+      "boylam": 35.245064,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23060",
+      "ad": "Aytemiz Sabuncu Petrol",
+      "operator": "zes",
+      "adres": "Yenidoğan Mahallesi Girne Sokağı  No:279 Yüreğir / ADANA",
+      "ilce": "Yüreğir",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 36.983636,
+      "boylam": 35.391483,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10161",
+      "ad": "Mıstık Usta Dinlenme Tesisi",
+      "operator": "zes",
+      "adres": "Altıkara Mahallesi Otoyol Caddesi  No:1  Altıkara Köyü Mevki Ceyhan / ADANA",
+      "ilce": "Ceyhan",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 12,
+      "enlem": 37.003069,
+      "boylam": 35.70279,
+      "yesilEnerji": true,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24085",
+      "ad": "Çetinkaya Akaryakıt",
+      "operator": "zes",
+      "adres": "Zeytinli Mahallesi Turhan Cemal Beriker Caddesi  No:589 Seyhan / ADANA",
+      "ilce": "Seyhan",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.991295,
+      "boylam": 35.172437,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17537",
+      "ad": "PO Sarıçam - Marcem",
+      "operator": "5 şarj",
+      "adres": "Bucak Mahallesi İncirlik Caddesi  No:19/1 Sarıçam / ADANA",
+      "ilce": "Sarıçam",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.982954,
+      "boylam": 35.418194,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16909",
+      "ad": "PO Çukurova Ödül",
+      "operator": "5 şarj",
+      "adres": "100.yıl Mahallesi  No:105 Seyhan / ADANA",
+      "ilce": "Seyhan",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.052014,
+      "boylam": 35.252925,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10609",
+      "ad": "GÜNEŞ MOTORLU ARAÇLAR Otoparkı",
+      "operator": "VOLTGO",
+      "adres": "Zeytinli Mahallesi Turhan Cemal Beriker Sokağı  No:673 Seyhan / ADANA",
+      "ilce": "Seyhan",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.986494,
+      "boylam": 35.134379,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.4,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24002",
+      "ad": "Aksu Piliç DC",
+      "operator": "otoWATT",
+      "adres": "Zeytinli Mahallesi  No:830/A Seyhan / ADANA",
+      "ilce": "Seyhan",
+      "gucKw": 160,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 36.985732,
+      "boylam": 35.124904,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18888",
+      "ad": "Adana İl Sağlık Müdürlüğü",
+      "operator": "Trugo",
+      "adres": "Köprülü Mahallesi Mustafa Kemal Paşa Sokağı Yüreğir / ADANA",
+      "ilce": "Yüreğir",
+      "gucKw": 160,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.008855,
+      "boylam": 35.339136,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18889",
+      "ad": "Karşıyaka Devlet Hastanesi",
+      "operator": "Trugo",
+      "adres": "Seyhan Mahallesi Karataş Sokağı Yüreğir / ADANA",
+      "ilce": "Yüreğir",
+      "gucKw": 160,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 36.984013,
+      "boylam": 35.336981,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19301",
+      "ad": "Çukurova Devlet Hastanesi",
+      "operator": "Trugo",
+      "adres": "Kurttepe Mahallesi 83025 Sokağı Çukurova / ADANA",
+      "ilce": "Çukurova",
+      "gucKw": 160,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.060425,
+      "boylam": 35.278988,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19304",
+      "ad": "5 Ocak Devlet Hastanesi",
+      "operator": "Trugo",
+      "adres": "Yeşiloba Mahallesi Turhan Cemal Beriker Sokağı  No:489 Seyhan / ADANA",
+      "ilce": "Seyhan",
+      "gucKw": 160,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 36.996175,
+      "boylam": 35.237954,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19695",
+      "ad": "Ceyhan Devlet Hastanesi",
+      "operator": "Trugo",
+      "adres": "Cumhuriyet Mahallesi Prf. Dr. Kemal Dal Sokağı  No:87 Ceyhan / ADANA",
+      "ilce": "Ceyhan",
+      "gucKw": 160,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.01865,
+      "boylam": 35.835568,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20540",
+      "ad": "Yüreğir Devlet Hastanesi",
+      "operator": "Trugo",
+      "adres": "Serinevler Mahallesi Kazım Barışık Sokağı  No:236 Yüreğir / ADANA",
+      "ilce": "Yüreğir",
+      "gucKw": 160,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.010229,
+      "boylam": 35.354016,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23539",
+      "ad": "Real M1 AVM",
+      "operator": "Trugo",
+      "adres": "Yeni Mahallesi  No:174/02  Zincirlibağlar Seyhan / ADANA",
+      "ilce": "Seyhan",
+      "gucKw": 160,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.017942,
+      "boylam": 35.24243,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24059",
+      "ad": "OtoCadde AVM Adana",
+      "operator": "Trugo",
+      "adres": "Yeşiloba Mahallesi 46006 Sokağı  No:26/A Seyhan / ADANA",
+      "ilce": "Seyhan",
+      "gucKw": 160,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.003832,
+      "boylam": 35.253353,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23492",
+      "ad": "Özel Algomed Hastanesi",
+      "operator": "zes",
+      "adres": "Sarıçam Mahallesi Kozan Sokağı  No:124 Yüreğir / ADANA",
+      "ilce": "Yüreğir",
+      "gucKw": 160,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.989847,
+      "boylam": 35.344539,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15435",
+      "ad": "Adana-Çukurova-Holiday Otel Otoparkı",
+      "operator": "VOLTGO",
+      "adres": "Beyazevler Mahallesi Devlet Bahçeli Sokağı  No:40 Çukurova / ADANA",
+      "ilce": "Çukurova",
+      "gucKw": 160,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.033387,
+      "boylam": 35.319066,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.4,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18165",
+      "ad": "Adana-Seyhan-BYD Mıçı Otoparkı",
+      "operator": "VOLTGO",
+      "adres": "Kavaklı Mahallesi Turhan Cemal Beriker Caddesi  No:700 Seyhan / ADANA",
+      "ilce": "Seyhan",
+      "gucKw": 160,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.993879,
+      "boylam": 35.195966,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.4,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24314",
+      "ad": "Adana - Seyhan - Oto Cadde AVM",
+      "operator": "VOLTGO",
+      "adres": "Yeşiloba Mahallesi 46006 Sokağı  No:26/A/ Seyhan / ADANA",
+      "ilce": "Seyhan",
+      "gucKw": 160,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.003832,
+      "boylam": 35.253353,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.4,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24220",
+      "ad": "TUVTÜRK ARAÇ MUAYENE İSTASYONU-BÜYÜKDİKİLİ/ADANA",
+      "operator": "TÜVTURK",
+      "adres": "Büyükdikili Mahallesi  No:772 Seyhan / ADANA",
+      "ilce": "Seyhan",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 36.9913,
+      "boylam": 35.1548,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10369",
+      "ad": "Aykan Adana - Audi",
+      "operator": "D-Charge",
+      "adres": "Fevzipaşa Mahallesi Turhan Cemal Caddesi  No:386a Seyhan / ADANA",
+      "ilce": "Seyhan",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 36.995592,
+      "boylam": 35.272183,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20508",
+      "ad": "Mercimekler PO Petrol",
+      "operator": "EN YAKIT",
+      "adres": "Serinevler Mahallesi Mustafa Kemal Paşa Caddesi 1 Sokağı  No:333 Yüreğir / ADANA",
+      "ilce": "Yüreğir",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.009122,
+      "boylam": 35.35755,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13129",
+      "ad": "FM İnşaat, Seyhan - DC",
+      "operator": "Otopriz",
+      "adres": "Gürselpaşa Mahallesi 75326 Sokağı  No:1/A Seyhan / ADANA",
+      "ilce": "Seyhan",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.02423,
+      "boylam": 35.25478,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13477",
+      "ad": "Akün, Pozantı - DC",
+      "operator": "Otopriz",
+      "adres": "Gökbez Mahallesi Gökbez Merkez Küme Evleri Sokağı Pozantı / ADANA",
+      "ilce": "Pozantı",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.43827,
+      "boylam": 34.87631,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14149",
+      "ad": "Hasan Usta, Çukurova - DC",
+      "operator": "Otopriz",
+      "adres": "Yurt Mahallesi Mahallesi Kurttepe Sokak Sokağı  Bucak Merkez Köyü Çukurova / ADANA",
+      "ilce": "Çukurova",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.049338,
+      "boylam": 35.28079,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14999",
+      "ad": "Akkaya, Pozantı - DC",
+      "operator": "Otopriz",
+      "adres": "Kurtuluş Mahallesi D 750 Sokağı Pozantı / ADANA",
+      "ilce": "Pozantı",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.42866,
+      "boylam": 34.87607,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16574",
+      "ad": "Girne Bulvarı, Yüreğir - DC",
+      "operator": "Otopriz",
+      "adres": "Yenidoğan Mahallesi Girne Sokağı  No:247/1 Yüreğir / ADANA",
+      "ilce": "Yüreğir",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.983919,
+      "boylam": 35.384461,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10797",
+      "ad": "Taşpınar, Pozantı - DC 1, DC 2, AC 1",
+      "operator": "Otopriz",
+      "adres": "Kurtuluş Mahallesi  No:169/A  Bucak Merkez Pozantı / ADANA",
+      "ilce": "Pozantı",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 37.433726,
+      "boylam": 34.876346,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13827",
+      "ad": "Kiza, Seyhan - DC 2, AC 2",
+      "operator": "Otopriz",
+      "adres": "Onur Mah Mahallesi Seyhan / ADANA",
+      "ilce": "Seyhan",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 36.9958,
+      "boylam": 35.25637,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13828",
+      "ad": "Kiza, Seyhan - DC 1, AC 1",
+      "operator": "Otopriz",
+      "adres": "Onur Mahallesi Mahallesi Seyhan / ADANA",
+      "ilce": "Seyhan",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 36.995568,
+      "boylam": 35.258638,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16152",
+      "ad": "Acıbadem Adana Hastanesi, Seyhan - DC",
+      "operator": "Otopriz",
+      "adres": "Döşeme Mahallesi Cumhuriyet Sokağı  No:66 Seyhan / ADANA",
+      "ilce": "Seyhan",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.995339,
+      "boylam": 35.315257,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14998",
+      "ad": "Eroğlu Petrol, Pozantı - DC",
+      "operator": "Otopriz",
+      "adres": "İstiklal Mahallesi Pozantı / ADANA",
+      "ilce": "Pozantı",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.41956,
+      "boylam": 34.873783,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16789",
+      "ad": "Mesa Elektrik, Seyhan - DC",
+      "operator": "Otopriz",
+      "adres": "Huzurevleri Mahallesi 77046. Sokağı  No:60/62 Çukurova / ADANA",
+      "ilce": "Çukurova",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.032964,
+      "boylam": 35.287449,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14154",
+      "ad": "Yıldız, Sarıçam - DC",
+      "operator": "Otopriz",
+      "adres": "Yıldırım Bayezıd Mahallesi Mahallesi Kozan Cad Caddesi Sarıçam / ADANA",
+      "ilce": "Sarıçam",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.025587,
+      "boylam": 35.399515,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21289",
+      "ad": "Hasan Usta, Sarıçam - DC",
+      "operator": "Otopriz",
+      "adres": "Gültepe Mahallesi Elif Su Uludağ Caddesi  No:176/C Sarıçam / ADANA",
+      "ilce": "Sarıçam",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.0451,
+      "boylam": 35.3937,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21639",
+      "ad": "Şirin Park Otel, Seyhan - DC",
+      "operator": "Otopriz",
+      "adres": "Kayalıbağ Mahallesi Turhan Cemal Beriker Sokağı  No:17A Seyhan / ADANA",
+      "ilce": "Seyhan",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.9914,
+      "boylam": 35.3276,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22189",
+      "ad": "Şenbayrak Plaza, Çukurova - DC",
+      "operator": "Otopriz",
+      "adres": "Yüzüncüyıl Mahallesi Dr.sadık Ahmet Sokağı  No:23/A Çukurova / ADANA",
+      "ilce": "Çukurova",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.0341,
+      "boylam": 35.2556,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10172",
+      "ad": "01 BURDA AVM",
+      "operator": "VOLTRUN",
+      "adres": "Ahmet Remzi Yüreğir Mahallesi Erdal Ecat Sokağı  No:1 Seyhan / ADANA",
+      "ilce": "Seyhan",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.993575,
+      "boylam": 35.307931,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12953",
+      "ad": "Adana İncirlik Mertay",
+      "operator": "Trugo",
+      "adres": "Yeni Mahallesi  No:15/B2 Sarıçam / ADANA",
+      "ilce": "Sarıçam",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.984053,
+      "boylam": 35.435149,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19128",
+      "ad": "Shell Türkmenbaşı",
+      "operator": "Trugo",
+      "adres": "Gürselpaşa Mahallesi Ali Bozdoğanoğlu Sokağı  No:119/A Seyhan / ADANA",
+      "ilce": "Seyhan",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.024059,
+      "boylam": 35.278033,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20674",
+      "ad": "Adana Arkeoloji Müzesi",
+      "operator": "Trugo",
+      "adres": "Döşeme Mahallesi Ahmet Cevdet Yağ Sokağı  No:5/1 Seyhan / ADANA",
+      "ilce": "Seyhan",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 36.995426,
+      "boylam": 35.311942,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/494",
+      "ad": "Mengerler, Adana",
+      "operator": "eşarj",
+      "adres": "Levent Mahallesi  No:240/A Yüreğir / ADANA",
+      "ilce": "Yüreğir",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 36.983539,
+      "boylam": 35.375675,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2496",
+      "ad": "Öztek Motorlu Araçlar, Adana",
+      "operator": "eşarj",
+      "adres": "Özgür Mahallesi  No:167/Z01 Yüreğir / ADANA",
+      "ilce": "Yüreğir",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 36.986322,
+      "boylam": 35.362475,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2648",
+      "ad": "Hilton, Adana",
+      "operator": "eşarj",
+      "adres": "Sinanpaşa Mahallesi  No:1 Yüreğir / ADANA",
+      "ilce": "Yüreğir",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.988071,
+      "boylam": 35.336831,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2781",
+      "ad": "Divan Otel, Adana",
+      "operator": "eşarj",
+      "adres": "Çınarlı Mahallesi  No:33 Seyhan / ADANA",
+      "ilce": "Seyhan",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.991739,
+      "boylam": 35.324233,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2782",
+      "ad": "Okar Otomotiv, Adana",
+      "operator": "eşarj",
+      "adres": "Gökçeler Mahallesi Adana - Mersin Caddesi  No:1 Seyhan / ADANA",
+      "ilce": "Seyhan",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.983139,
+      "boylam": 35.109133,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2783",
+      "ad": "Özel Medline Hastanesi, Adana",
+      "operator": "eşarj",
+      "adres": "Belediye Evleri Mahallesi  No:234 Çukurova / ADANA",
+      "ilce": "Çukurova",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.053519,
+      "boylam": 35.254792,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2784",
+      "ad": "Özel Batıkent Hastanesi, Adana",
+      "operator": "eşarj",
+      "adres": "Yıldırım Beyazıt Mahallesi Kozan Caddesi  No:755 Sarıçam / ADANA",
+      "ilce": "Sarıçam",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.027617,
+      "boylam": 35.401422,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2785",
+      "ad": "Onatça Otomotiv, Adana",
+      "operator": "eşarj",
+      "adres": "Yenidoğan Mahallesi  No:245 Yüreğir / ADANA",
+      "ilce": "Yüreğir",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.983814,
+      "boylam": 35.382906,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5997",
+      "ad": "Özel EPC Hastanesi, Adana",
+      "operator": "eşarj",
+      "adres": "100. Yıl Mahallesi 85019. Sokağı  No:8  Carrefoursa Avm Yanı Çukurova / ADANA",
+      "ilce": "Çukurova",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.047678,
+      "boylam": 35.249792,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7306",
+      "ad": "Adana Zirai Üretim İşletmesi Tarımsal Yayım ve Hizmetiçi Eğitim Merkezi Müd.",
+      "operator": "eşarj",
+      "adres": "Köprülü Mahallesi Yüreğir / ADANA",
+      "ilce": "Yüreğir",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.011133,
+      "boylam": 35.338872,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8622",
+      "ad": "Enerjisa (Toroslar) Kozan, Adana",
+      "operator": "eşarj",
+      "adres": "Cumhuriyet Mahallesi Şehit Hakan Koçak Sokağı  No:4 Kozan / ADANA",
+      "ilce": "Kozan",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.449675,
+      "boylam": 35.809189,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10151",
+      "ad": "Çukurova Teknoloji Geliştirme Bölgesi, Adana",
+      "operator": "eşarj",
+      "adres": "Balcalı Mahallesi Sarıçam / ADANA",
+      "ilce": "Sarıçam",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.04245,
+      "boylam": 35.361156,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10401",
+      "ad": "Enerjisa Toroslar GM, Adana",
+      "operator": "eşarj",
+      "adres": "Cemalpaşa Mahallesi Cevat Yurdakul Caddesi  No:4 A Seyhan / ADANA",
+      "ilce": "Seyhan",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.005864,
+      "boylam": 35.331878,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10586",
+      "ad": "Enerjisa, Yüreğir, Adana",
+      "operator": "eşarj",
+      "adres": "Yenidoğan Mahallesi Yaşar Doğu Caddesi  No:203 Yüreğir / ADANA",
+      "ilce": "Yüreğir",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 36.99075,
+      "boylam": 35.377806,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10620",
+      "ad": "Otel Seyhan, Adana",
+      "operator": "eşarj",
+      "adres": "Seyhan Mahallesi  No:20/A Seyhan / ADANA",
+      "ilce": "Seyhan",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.991792,
+      "boylam": 35.328658,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15888",
+      "ad": "Hyundai Ertuğrul Plaza, Adana",
+      "operator": "eşarj",
+      "adres": "Yeşiloba Mahallesi  No:610 Seyhan / ADANA",
+      "ilce": "Seyhan",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.996611,
+      "boylam": 35.232861,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13147",
+      "ad": "Çetinkaya Mavibulvar, Adana",
+      "operator": "eşarj",
+      "adres": "Toros Mahallesi 78024 Sokağı  No:15 Çukurova / ADANA",
+      "ilce": "Çukurova",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 37.034425,
+      "boylam": 35.299394,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19232",
+      "ad": "Kadoil, Geylaniler, Adana",
+      "operator": "eşarj",
+      "adres": "Acıdere Osb Mahallesi  No:Akaryakıt Sarıçam / ADANA",
+      "ilce": "Sarıçam",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.965756,
+      "boylam": 35.609242,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14170",
+      "ad": "Bridgestone, Doğan-Gü, Adana",
+      "operator": "eşarj",
+      "adres": "Güzel Cumhuriyet Mahallesi İncirlik Sokağı  No:131 Yüreğir / ADANA",
+      "ilce": "Yüreğir",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 36.979253,
+      "boylam": 35.460444,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18863",
+      "ad": "YA-PET PETROL OPET",
+      "operator": "ovolt",
+      "adres": "Yassıçalı Mahallesi Yassıçalı Merkez Sokağı  No:82 Kozan / ADANA",
+      "ilce": "Kozan",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.378768,
+      "boylam": 35.828218,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18231",
+      "ad": "ENERJİSA ÜRETİM SENFONİ SOSYAL TESİS",
+      "operator": "VOLTRUN",
+      "adres": "Karacaoğlan Mahallesi 11059 Sokağı  No:7 Kozan / ADANA",
+      "ilce": "Kozan",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.462687,
+      "boylam": 35.815888,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14303",
+      "ad": "PO Seyhan (Türkmenbaşı)",
+      "operator": "5 şarj",
+      "adres": "Pınar Mahallesi  No:2 Seyhan / ADANA",
+      "ilce": "Seyhan",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.0114,
+      "boylam": 35.2891,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14385",
+      "ad": "01 Burda AVM",
+      "operator": "wat mobilite",
+      "adres": "Ahmet Remzi Yüreğir Mahallesi Ahmet Remzi Yüreğir Sokağı  No:1/1 Seyhan / ADANA",
+      "ilce": "Seyhan",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.993575,
+      "boylam": 35.307931,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15801",
+      "ad": "Divan Adana",
+      "operator": "wat mobilite",
+      "adres": "Çınarlı Mahallesi Turhan Cemal Beriker Sokağı  No:14/0 Seyhan / ADANA",
+      "ilce": "Seyhan",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.991672,
+      "boylam": 35.327493,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19223",
+      "ad": "Opet Üç Kardeşler",
+      "operator": "wat mobilite",
+      "adres": "Karahan Mahallesi Çukurova / ADANA",
+      "ilce": "Çukurova",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.054021,
+      "boylam": 35.170314,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21905",
+      "ad": "Zeplin Ceyhan Çınar Hastanesi",
+      "operator": "ZEPLİN CAR rental",
+      "adres": "Cumhuriyet Mahallesi Ebulfeyz Elçibey Sokağı  No:64 Ceyhan / ADANA",
+      "ilce": "Ceyhan",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.019094,
+      "boylam": 35.82364,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 8.5,
+        "dc": 10.3,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4477",
+      "ad": "Adana Tenis Dağ ve Su Sporları Kulübü",
+      "operator": "VOLTGO",
+      "adres": "Güzelyalı Mah. Mahallesi Çukurova / ADANA",
+      "ilce": "Çukurova",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.039091,
+      "boylam": 35.321084,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.4,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5193",
+      "ad": "AOSB Bölge Müdürlüğü Otoparkı",
+      "operator": "VOLTGO",
+      "adres": "Acıdereosb Mahallesi Sarıçam / ADANA",
+      "ilce": "Sarıçam",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 36.974541,
+      "boylam": 35.592911,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.4,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5470",
+      "ad": "Adana Sanayi Odası Otoparkı",
+      "operator": "VOLTGO",
+      "adres": "Döşeme Mahallesi 60101 Sokağı  No:134 Seyhan / ADANA",
+      "ilce": "Seyhan",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 36.993054,
+      "boylam": 35.311351,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.4,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5650",
+      "ad": "ADASO Eğitim ve Dan. A.Ş. Otoparkı",
+      "operator": "VOLTGO",
+      "adres": "Yeşiloba Mahallesi Fatma Esma Nayman Sokağı  No:8/12 Seyhan / ADANA",
+      "ilce": "Seyhan",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 36.992253,
+      "boylam": 35.251967,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.4,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5921",
+      "ad": "Çukurova Teknokent Yönetim Binası Otoparkı",
+      "operator": "VOLTGO",
+      "adres": "Balcalı Mahallesi Güney Kampüs Caddesi 5 Sokağı  Merkez Sarıçam / ADANA",
+      "ilce": "Sarıçam",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.04286,
+      "boylam": 35.361527,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.4,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7025",
+      "ad": "AOSB Çarşı Merkez Otoparkı",
+      "operator": "VOLTGO",
+      "adres": "Acıdereosb Mahallesi  No:6 Sarıçam / ADANA",
+      "ilce": "Sarıçam",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 36.972409,
+      "boylam": 35.593284,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.4,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8053",
+      "ad": "ADANAVA Otel Otoparkı",
+      "operator": "VOLTGO",
+      "adres": "Levent Mahallesi Girne Caddesi  No:254 Yüreğir / ADANA",
+      "ilce": "Yüreğir",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 36.983081,
+      "boylam": 35.378551,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.4,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8252",
+      "ad": "Türkmen Riverside Otel Otoparkı",
+      "operator": "VOLTGO",
+      "adres": "Sinan Paşa Mahallesi Hacı Sabancı Sokağı  No:26 Yüreğir / ADANA",
+      "ilce": "Yüreğir",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 36.99037,
+      "boylam": 35.339402,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.4,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8591",
+      "ad": "ATOSEV Tesisleri Otoparkı",
+      "operator": "VOLTGO",
+      "adres": "Beyazevler Mahallesi  No:3  Dilberler Sekisi Çukurova / ADANA",
+      "ilce": "Çukurova",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.030492,
+      "boylam": 35.32776,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.4,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9301",
+      "ad": "Adana Ticaret Odası (ATO) Otoparkı",
+      "operator": "VOLTGO",
+      "adres": "Döşeme Mahallesi Turhan Cemal Beriker Caddesi  No:132 Seyhan / ADANA",
+      "ilce": "Seyhan",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.993256,
+      "boylam": 35.311988,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.4,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12630",
+      "ad": "Adana-Yüreğir-Noyaner Hyundai Plaza Otoparkı",
+      "operator": "VOLTGO",
+      "adres": "Levent Mahallesi Girne Sokağı  No:264/ Z01 Yüreğir / ADANA",
+      "ilce": "Yüreğir",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.983321,
+      "boylam": 35.38137,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.4,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17386",
+      "ad": "Adana-Çukurova-Hasan Usta Kebap Otoparkı (DC)",
+      "operator": "VOLTGO",
+      "adres": "Yurt Mahallesi Kurttepe Caddesi  No:4 Çukurova / ADANA",
+      "ilce": "Çukurova",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.049244,
+      "boylam": 35.280631,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.4,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17388",
+      "ad": "Adana-Seyhan-Arslandamı İşmerkezi Otoparkı",
+      "operator": "VOLTGO",
+      "adres": "Yeşiloba Mahallesi Fatma Esma Nayman Caddesi  No:A BLK NO:6 /ARSLANDAMI İŞMERKEZİ Seyhan / ADANA",
+      "ilce": "Seyhan",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 36.993184,
+      "boylam": 35.252137,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.4,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18491",
+      "ad": "Adana-Seyhan- Gülek Plaza",
+      "operator": "VOLTGO",
+      "adres": "Yeni Baraj Mahallesi 68001 Sokağı  No:4 Seyhan / ADANA",
+      "ilce": "Seyhan",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.015538,
+      "boylam": 35.324938,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.4,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8587",
+      "ad": "Karakuş Global (KDK Makaron) Otoparkı",
+      "operator": "VOLTGO",
+      "adres": "Sarıhamzalı Mahallesi 47173 Sokağı  No:6 Seyhan / ADANA",
+      "ilce": "Seyhan",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 36.98671,
+      "boylam": 35.23661,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.4,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24521",
+      "ad": "Koza Rezidans Greenwatt",
+      "operator": "Greenwatt",
+      "adres": "Yurt Mahallesi 71385 Sokağı  No:6 Çukurova / ADANA",
+      "ilce": "Çukurova",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.041747,
+      "boylam": 35.28998,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/17057",
+      "ad": "Yusuf Tunç Petrol, DC",
+      "operator": "Otopriz",
+      "adres": "Zeytinli Mahallesi  No:784/A Seyhan / ADANA",
+      "ilce": "Seyhan",
+      "gucKw": 109,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.98935,
+      "boylam": 35.148857,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5177",
+      "ad": "ŞİRİNPARK(MEMOİL)#BLUE ENERİ#",
+      "operator": "ŞarjMatik",
+      "adres": "Şakırpaşa Mahallesi Turan Cemil Bekir Caddesi  No:223/A Seyhan / ADANA",
+      "ilce": "Seyhan",
+      "gucKw": 90,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.994123,
+      "boylam": 35.278017,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/8625",
+      "ad": "Gizerler AVM, Adana",
+      "operator": "eşarj",
+      "adres": "Çınarlı Mahallesi 61012 Sokağı  No:5/B Seyhan / ADANA",
+      "ilce": "Seyhan",
+      "gucKw": 90,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.992907,
+      "boylam": 35.324596,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14415",
+      "ad": "İpek Petrol",
+      "operator": "ovolt",
+      "adres": "Güzel Cumhuriyet Mahallesi İncirlik Sokağı  No:320 Yüreğir / ADANA",
+      "ilce": "Yüreğir",
+      "gucKw": 80,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.981489,
+      "boylam": 35.435832,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22934",
+      "ad": "Adana - Seyhan - İki Kardeş Oto",
+      "operator": "VOLTGO",
+      "adres": "Yeşiloba Mahallesi Turhan Cemal Beriker Sokağı  No:49/  Bucak Merkez Seyhan / ADANA",
+      "ilce": "Seyhan",
+      "gucKw": 80,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 36.997732,
+      "boylam": 35.246667,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.4,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21919",
+      "ad": "Serine Petrol, Seyhan - DC",
+      "operator": "Otopriz",
+      "adres": "Şakirpapşa Mahallesi Turhan Cemal Bariker Caddesi  No:223A Seyhan / ADANA",
+      "ilce": "Seyhan",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.99435,
+      "boylam": 35.283908,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19692",
+      "ad": "Başkent Üniversitesi Hastanesi Kışla",
+      "operator": "otoWATT",
+      "adres": "Kazım Karabekir Mahallesi Gülhatmi Caddesi  No:37/A Yüreğir / ADANA",
+      "ilce": "Yüreğir",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.012783,
+      "boylam": 35.344323,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19693",
+      "ad": "Başkent Üniversitesi Hastanesi Seyhan",
+      "operator": "otoWATT",
+      "adres": "Gazipaşa Mahallesi Baraj Caddesi  No:7 Seyhan / ADANA",
+      "ilce": "Seyhan",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.007974,
+      "boylam": 35.323823,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19694",
+      "ad": "Başkent Üniversitesi Hastanesi Yüreğir",
+      "operator": "otoWATT",
+      "adres": "Dadaloğlu Mahallesi 2591 Sokağı  No:4/A Yüreğir / ADANA",
+      "ilce": "Yüreğir",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.003768,
+      "boylam": 35.362701,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13159",
+      "ad": "Akkoç Butik Otel, Adana",
+      "operator": "eşarj",
+      "adres": "Cemalpaşa Mahallesi 63005. Sokağı  No:22 Seyhan / ADANA",
+      "ilce": "Seyhan",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.003311,
+      "boylam": 35.324756,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11914",
+      "ad": "Öz Nergizler",
+      "operator": "ACROBAT",
+      "adres": "Ayşehoca Mahallesi Ayşehoca Sokağı  No:99 Kozan / ADANA",
+      "ilce": "Kozan",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.262304,
+      "boylam": 35.845384,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9,
+        "dc": 11,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1192",
+      "ad": "Adana 01 Burda AVM",
+      "operator": "zes",
+      "adres": "Ahmet Remzi Yüreğit Mahallesi Erdal Acet Caddesi  No:1 /333 Seyhan / ADANA",
+      "ilce": "Seyhan",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 36.993565,
+      "boylam": 35.30659,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1193",
+      "ad": "Anemon Adana Hotel",
+      "operator": "zes",
+      "adres": "Yeni Mahallesi 8072. Sokağı  No:50 Seyhan / ADANA",
+      "ilce": "Seyhan",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.0155,
+      "boylam": 35.2402,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1200",
+      "ad": "Ibis Hotel Adana",
+      "operator": "zes",
+      "adres": "Çınarlı Mahallesi  No:49 Seyhan / ADANA",
+      "ilce": "Seyhan",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.9916,
+      "boylam": 35.3214,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18898",
+      "ad": "Park Zirve Adana",
+      "operator": "zes",
+      "adres": "Karslılar Mahallesi 82046 Sokağı  No:2 Çukurova / ADANA",
+      "ilce": "Çukurova",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.057256,
+      "boylam": 35.30322,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2788",
+      "ad": "Metro Market Adana",
+      "operator": "zes",
+      "adres": "Yeşiloba Mahallesi 46003 Sokağı  No:2 Seyhan / ADANA",
+      "ilce": "Seyhan",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 8,
+      "enlem": 36.994341,
+      "boylam": 35.251442,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21826",
+      "ad": "Sevgi Göz Hastanesi",
+      "operator": "zes",
+      "adres": "Gazipaşa Mahallesi Mustafa Kemal Paşa Sokağı  No:25/1 Seyhan / ADANA",
+      "ilce": "Seyhan",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.005581,
+      "boylam": 35.318341,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23065",
+      "ad": "Özel Sezar Hastanesi",
+      "operator": "zes",
+      "adres": "Toros Mahallesi Kasım Ener Sokağı  No:25 Çukurova / ADANA",
+      "ilce": "Çukurova",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.036325,
+      "boylam": 35.297894,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23935",
+      "ad": "Adana - Seyhan - Bedesten Ocakbaşı",
+      "operator": "VOLTGO",
+      "adres": "Yenibaraj Mahallesi 68009 Sokağı  No:5/  Bucak Merkez Seyhan / ADANA",
+      "ilce": "Seyhan",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.021503,
+      "boylam": 35.32254,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.4,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14592",
+      "ad": "Erdoğanlar Akaryakıt",
+      "operator": "ovolt",
+      "adres": "Onur Mahallesi Turhan Cemal Beriker Sokağı  No:453 Seyhan / ADANA",
+      "ilce": "Seyhan",
+      "gucKw": 50,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.995849,
+      "boylam": 35.26137,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15438",
+      "ad": "Adana-Seyhan-BurgerKing İzzetbegovic Otoparkı",
+      "operator": "VOLTGO",
+      "adres": "Gürselpaşa Mahallesi 75530 Sokağı  No:1/A Seyhan / ADANA",
+      "ilce": "Seyhan",
+      "gucKw": 40,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.022103,
+      "boylam": 35.2605,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.4,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17389",
+      "ad": "Adana-Çukurova-Canyon Otel (Altıneller) Otoparkı",
+      "operator": "VOLTGO",
+      "adres": "Kurttepe Mahallesi 83001 Sokağı  No:10 Çukurova / ADANA",
+      "ilce": "Çukurova",
+      "gucKw": 40,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.058046,
+      "boylam": 35.281063,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.4,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15318",
+      "ad": "Hisar Cephe Otoparkı",
+      "operator": "VOLTGO",
+      "adres": "Pirili Mahallesi Ayzek Sokağı  No:51 Çukurova / ADANA",
+      "ilce": "Çukurova",
+      "gucKw": 40,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.09169,
+      "boylam": 35.147925,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.4,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18164",
+      "ad": "Adana-Çukurova-Algler Elektrik Otoparkı",
+      "operator": "VOLTGO",
+      "adres": "Toros Mahallesi Şehit İbrahim Engin Caddesi  No:6 Çukurova / ADANA",
+      "ilce": "Çukurova",
+      "gucKw": 40,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.032881,
+      "boylam": 35.30794,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.4,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23542",
+      "ad": "Adana - Seyhan - M1 AVM",
+      "operator": "VOLTGO",
+      "adres": "Yenimahallesi Mahallesi 174-02 / Sokağı  Zincirlibağlar  Merkez Seyhan / ADANA",
+      "ilce": "Seyhan",
+      "gucKw": 40,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.01691,
+      "boylam": 35.242918,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.4,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5706",
+      "ad": "Otojet - Yusuf Baysal Varsaklar",
+      "operator": "Otojet",
+      "adres": "Merkez Beldesi / Köyü Varsaklar Mahallesi Adana Sokağı  No:215 ( Ada: - , Pafta: - , Parsel: - )",
+      "ilce": null,
+      "gucKw": 30,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.434703,
+      "boylam": 35.793037,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9015",
+      "ad": "Civil- Seyhan Cadde, Adana",
+      "operator": "eşarj",
+      "adres": "Yeni Mahallesi 87071 Sokağı  No:52/A  Anemon Otel Altı Seyhan / ADANA",
+      "ilce": "Seyhan",
+      "gucKw": 30,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.015386,
+      "boylam": 35.24155,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17387",
+      "ad": "Adana-Seyhan-Baba Kebap Otoparkı",
+      "operator": "VOLTGO",
+      "adres": "Fevzipaşa Mahallesi 48056 Sokağı  No:138 Seyhan / ADANA",
+      "ilce": "Seyhan",
+      "gucKw": 28,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 36.99933,
+      "boylam": 35.259132,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.4,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5562",
+      "ad": "TÜVTÜRK Araç Muayene İstasyonu-Yüreğir/ADANA",
+      "operator": "TÜVTURK",
+      "adres": "Levent Mahallesi 1792 Sokağı  No:11  Merkez Yüreğir / ADANA",
+      "ilce": "Yüreğir",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 36.98347,
+      "boylam": 35.37126,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6787",
+      "ad": "VP-Adana Geri Dönüşüm",
+      "operator": "ar armaksis ar verdepunto",
+      "adres": "Yeşiloba Mahallesi 46237 Sokağı  No:35  Bucak Merkez Seyhan / ADANA",
+      "ilce": "Seyhan",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 36.997222,
+      "boylam": 35.245237,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.25,
+        "dc": 9.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15774",
+      "ad": "Aykan Adana - Volkswagen",
+      "operator": "D-Charge",
+      "adres": "Fevzipaşa Mahallesi Turhan Cemal Beriker Sokağı  No:386/A Seyhan / ADANA",
+      "ilce": "Seyhan",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 36.995598,
+      "boylam": 35.271839,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19801",
+      "ad": "Aykan İncirlik - Volkswagen",
+      "operator": "D-Charge",
+      "adres": "Yeni Mahallesi  No:283 / A Sarıçam / ADANA",
+      "ilce": "Sarıçam",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 36.983601,
+      "boylam": 35.394412,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21955",
+      "ad": "Adana Adalet Sarayı - Personel Kapalı Otoparkı",
+      "operator": "oncharge",
+      "adres": "Kazım Karabekir Mahallesi Mustafa Kemal Paşa Sokağı  No:29 Yüreğir / ADANA",
+      "ilce": "Yüreğir",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.010124,
+      "boylam": 35.3449,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21956",
+      "ad": "Adana Adliye Hakimler ve Savcılar Kapalı Otoparkı",
+      "operator": "oncharge",
+      "adres": "Kazım Karabekir Mahallesi Mustafa Kemal Paşa Sokağı  No:29 Yüreğir / ADANA",
+      "ilce": "Yüreğir",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.009709,
+      "boylam": 35.344396,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9448",
+      "ad": "Mükemmel Kafe",
+      "operator": "tunçmatik",
+      "adres": "Beyazevler Mahallesi 80054 Sokağı  No:3 / 2A Çukurova / ADANA",
+      "ilce": "Çukurova",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.028366,
+      "boylam": 35.321095,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17969",
+      "ad": "Tepelizade İş Merkezi",
+      "operator": "GEL DOL",
+      "adres": "Gürselpaşa Mahallesi Öğretmenler Sokağı  No:2/1  Bucak Seyhan / ADANA",
+      "ilce": "Seyhan",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.015995,
+      "boylam": 35.251398,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18954",
+      "ad": "Yenikent Sabuncu İş Merkezi, Seyhan - AC 1, AC 2",
+      "operator": "Otopriz",
+      "adres": "Döşeme Mahallesi Dr. Ali Menteşoğlu Caddesi 60024 Sokağı  No:31 Seyhan / ADANA",
+      "ilce": "Seyhan",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.993761,
+      "boylam": 35.320257,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21342",
+      "ad": "Tekbaş City, Seyhan - AC 1, AC 2, AC 3",
+      "operator": "Otopriz",
+      "adres": "Yeşiloba Mahallesi 46142 Sokağı  No:2 Seyhan / ADANA",
+      "ilce": "Seyhan",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 36.9992,
+      "boylam": 35.2332,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23136",
+      "ad": "Dreamloft Sitesi, Seyhan - AC 1, AC 2, AC 3, AC 4",
+      "operator": "Otopriz",
+      "adres": "Gürselpaşa Mahallesi 75584 Sokağı Seyhan / ADANA",
+      "ilce": "Seyhan",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.024469,
+      "boylam": 35.264086,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19691",
+      "ad": "Başkent Üniversitesi Hastanesi Çukurova",
+      "operator": "otoWATT",
+      "adres": "Belediye Evleri Mahallesi Dr.sadık Ahmet Sokağı  No:42/A Çukurova / ADANA",
+      "ilce": "Çukurova",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.044085,
+      "boylam": 35.256198,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5960",
+      "ad": "Adana Optimum",
+      "operator": "RÖNESANS CHARGER",
+      "adres": "Sinanpaşa Mahallesi  No:28 Yüreğir / ADANA",
+      "ilce": "Yüreğir",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.991671,
+      "boylam": 35.339271,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2709",
+      "ad": "Arif Kebap ve Lahmacun Salonu",
+      "operator": "zes",
+      "adres": "Yeşiloba Mahallesi  No:445 Seyhan / ADANA",
+      "ilce": "Seyhan",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.996523,
+      "boylam": 35.249934,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2716",
+      "ad": "Ünallar Petrol",
+      "operator": "zes",
+      "adres": "Büyükçe Mahallesi  No:22 Kozan / ADANA",
+      "ilce": "Kozan",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.443702,
+      "boylam": 35.796428,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6861",
+      "ad": "Aytemiz Serhat Petrol",
+      "operator": "zes",
+      "adres": "Modernevler Mahallesi  No:11 Ceyhan / ADANA",
+      "ilce": "Ceyhan",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.017032,
+      "boylam": 35.798392,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7356",
+      "ad": "İz Petrol",
+      "operator": "zes",
+      "adres": "Varsaklar Mahallesi Adana Sokağı  No:258 Kozan / ADANA",
+      "ilce": "Kozan",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.425857,
+      "boylam": 35.790061,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1189",
+      "ad": "ABM Bosch Araç Servisi Adana",
+      "operator": "zes",
+      "adres": "Yeni Mahallesi  No:19  Otoban Çıkışı Seyhan / ADANA",
+      "ilce": "Seyhan",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.023548,
+      "boylam": 35.252947,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1190",
+      "ad": "ABT Bosch Araç Servisi Adana",
+      "operator": "zes",
+      "adres": "Başak Mahallesi  No:180 /B Yüreğir / ADANA",
+      "ilce": "Yüreğir",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 36.984714,
+      "boylam": 35.365203,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1207",
+      "ad": "Riva Reşatbey Luxury Otel",
+      "operator": "zes",
+      "adres": "Reşat Bey Mahallesi Adalet Caddesi  No:20 Seyhan / ADANA",
+      "ilce": "Seyhan",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.993436,
+      "boylam": 35.329377,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1574",
+      "ad": "GÜNDOĞDU KOLEJİ",
+      "operator": "VOLTRUN",
+      "adres": "Huzurevleri Mahallesi  No:217 Çukurova / ADANA",
+      "ilce": "Çukurova",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.048869,
+      "boylam": 35.273113,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6164",
+      "ad": "PORT MARİNA HOTEL",
+      "operator": "VOLTRUN",
+      "adres": "Yeni Mahallesi 62 Sokağı  No:1 Karataş / ADANA",
+      "ilce": "Karataş",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 36.58528,
+      "boylam": 35.39598,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6509",
+      "ad": "ÖZEL CEYHAN ÇINAR HASTANESİ",
+      "operator": "VOLTRUN",
+      "adres": "Cumhuriyet Mahallesi Ebulfeyz Sokağı  No:64 Ceyhan / ADANA",
+      "ilce": "Ceyhan",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.019082,
+      "boylam": 35.823618,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6893",
+      "ad": "ORTADOĞU HASTANESİ",
+      "operator": "VOLTRUN",
+      "adres": "Ziyapaşa Mahallesi 67055 Sokağı  No:1 /101 Seyhan / ADANA",
+      "ilce": "Seyhan",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.014147,
+      "boylam": 35.325624,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23543",
+      "ad": "ATA PLAZA",
+      "operator": "VOLTRUN",
+      "adres": "Yeşilyurt Mahallesi 70629 Sokağı  No:2/1  Bucak Merkez Seyhan / ADANA",
+      "ilce": "Seyhan",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.02847,
+      "boylam": 35.299492,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18749",
+      "ad": "Zeplin Adana Hipodrom",
+      "operator": "ZEPLİN CAR rental",
+      "adres": "Yeşiloba Mahallesi 46197 Sokağı  No:2 Seyhan / ADANA",
+      "ilce": "Seyhan",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.99229,
+      "boylam": 35.227338,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.5,
+        "dc": 10.3,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7756",
+      "ad": "Hasan Usta Kebap (Kurttepe) Otoparkı",
+      "operator": "VOLTGO",
+      "adres": "Yurt Mahallesi Kurttepe Caddesi  No:4 Çukurova / ADANA",
+      "ilce": "Çukurova",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.04929,
+      "boylam": 35.28063,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.4,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7757",
+      "ad": "River Park Otoparkı",
+      "operator": "VOLTGO",
+      "adres": "Sinan Paşa Mahallesi 4101 Sokağı  No:15/1 Yüreğir / ADANA",
+      "ilce": "Yüreğir",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.005088,
+      "boylam": 35.338296,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.4,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8592",
+      "ad": "Bravo Market Pınar Şubesi Otoparkı",
+      "operator": "VOLTGO",
+      "adres": "Gürselpaşa Mahallesi Ali Bozdoğanoğlu Sokağı  No:58 Seyhan / ADANA",
+      "ilce": "Seyhan",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.02677,
+      "boylam": 35.27652,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.4,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8593",
+      "ad": "Bravo Market Sanayi Şubesi Otoparkı",
+      "operator": "VOLTGO",
+      "adres": "Onur Mahallesi Şakirpaşa Sokağı  No:306 Seyhan / ADANA",
+      "ilce": "Seyhan",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 36.987693,
+      "boylam": 35.26204,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.4,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8594",
+      "ad": "Bravo Market Reşatbey Şubesi Otoparkı",
+      "operator": "VOLTGO",
+      "adres": "Reşatbey Mahallesi 62012 Sokağı  No:36/A Seyhan / ADANA",
+      "ilce": "Seyhan",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 36.996618,
+      "boylam": 35.327968,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.4,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9039",
+      "ad": "Bravo Market Hayalpark Şubesi Otoparkı",
+      "operator": "VOLTGO",
+      "adres": "Toros Mahallesi 78107 Sokağı Çukurova / ADANA",
+      "ilce": "Çukurova",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.036419,
+      "boylam": 35.29818,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.4,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9040",
+      "ad": "Bravo Market Türkmenbaşı Şubesi Otoparkı",
+      "operator": "VOLTGO",
+      "adres": "Huzurevleri Mahallesi 77225 Sokağı  No:2 Çukurova / ADANA",
+      "ilce": "Çukurova",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.046153,
+      "boylam": 35.27223,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.4,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9693",
+      "ad": "Kapça Restaurant Otoparkı",
+      "operator": "VOLTGO",
+      "adres": "Yeşiloba Mahallesi 46075 Sokağı  No:1 Seyhan / ADANA",
+      "ilce": "Seyhan",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.98929,
+      "boylam": 35.25266,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.4,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9833",
+      "ad": "Bravo Market Gürselpaşa Otoparkı",
+      "operator": "VOLTGO",
+      "adres": "Gürselpaşa Mahallesi Yaşar Bayboğan Sokağı  No:7 Seyhan / ADANA",
+      "ilce": "Seyhan",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.018114,
+      "boylam": 35.258426,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.4,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18493",
+      "ad": "Adana- Seyhan - Ak Parti İl Başkanlığı",
+      "operator": "VOLTGO",
+      "adres": "Cemalpaşa Mahallesi Groseriüst Sokağı  Merkez Bucak Seyhan / ADANA",
+      "ilce": "Seyhan",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.007431,
+      "boylam": 35.325028,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.4,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20116",
+      "ad": "Adana-Sarıçam - Alparslan Türkeş Bilim ve Teknoloji Üni. Rektörlük Otoparkı",
+      "operator": "VOLTGO",
+      "adres": "Gültepe Mahallesi İ Elif Su Uludağ Sokağı  No:201/1 /  Bucak Merkez Sarıçam / ADANA",
+      "ilce": "Sarıçam",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.037938,
+      "boylam": 35.386217,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.4,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20117",
+      "ad": "Adana-Sarıçam - Alparslan Türkeş Bilim ve Teknoloji Üni. Rektörlük - Ek Bina Otoparkı",
+      "operator": "VOLTGO",
+      "adres": "Gültepe Mahallesi İ Elif Su Uludağ Sokağı  No:201/1 / Sarıçam / ADANA",
+      "ilce": "Sarıçam",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.039073,
+      "boylam": 35.38355,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.4,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20118",
+      "ad": "Adana-Sarıçam - Alparslan Türkeş Bilim ve Teknoloji Üni. Yabancı Diller Otoparkı",
+      "operator": "VOLTGO",
+      "adres": "Gültepe Mahallesi Elif Su Uludağ Sokağı  No:201/1 /  Bucak Merkez Sarıçam / ADANA",
+      "ilce": "Sarıçam",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.041983,
+      "boylam": 35.387265,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.4,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22407",
+      "ad": "Adana – Seyhan Çukurova Kulübü Derneği",
+      "operator": "VOLTGO",
+      "adres": "Çınarlı Mahallesi Cumhuriyet Sokağı  No:55/ dükkan  Merkez Seyhan / ADANA",
+      "ilce": "Seyhan",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 36.99538,
+      "boylam": 35.32294,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.4,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11364",
+      "ad": "Berrak Makina",
+      "operator": "ACROBAT",
+      "adres": "Acıdere Mahallesi D-400 Caddesi  No:141 Sarıçam / ADANA",
+      "ilce": "Sarıçam",
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 10,
+      "enlem": 36.966894,
+      "boylam": 35.625956,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9,
+        "dc": 11,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11365",
+      "ad": "Utku Ahşap Dünyası",
+      "operator": "ACROBAT",
+      "adres": "Güzelevler Mahallesi 2049 Sokağı  No:5 Yüreğir / ADANA",
+      "ilce": "Yüreğir",
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 10,
+      "enlem": 36.978477,
+      "boylam": 35.390226,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9,
+        "dc": 11,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8774",
+      "ad": "Münür Bosch Araç Servisi Adana",
+      "operator": "zes",
+      "adres": "Onur Mahallesi Turhan Cemal Bekirer Sokağı  No:379 Seyhan / ADANA",
+      "ilce": "Seyhan",
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 36.995592,
+      "boylam": 35.266296,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11366",
+      "ad": "Gündüz Kardeşler",
+      "operator": "ACROBAT",
+      "adres": "Güzelevler Mahallesi 2041 Sokağı  No:23 Yüreğir / ADANA",
+      "ilce": "Yüreğir",
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 7,
+      "enlem": 36.978924,
+      "boylam": 35.389489,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9,
+        "dc": 11,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18818",
+      "ad": "Adana- Çukurova- Şef Balık Otoparkı",
+      "operator": "VOLTGO",
+      "adres": "Karslılar Mahallesi 82002 Sokağı  No:56/  Merkez Bucak Çukurova / ADANA",
+      "ilce": "Çukurova",
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.062055,
+      "boylam": 35.291969,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.4,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22422",
+      "ad": "Adana – Seyhan Çukurova Park Otel",
+      "operator": "VOLTGO",
+      "adres": "Kuruköprü Mahallesi İnönü Sokağı  No:99/ Bodrum  Merkez Seyhan / ADANA",
+      "ilce": "Seyhan",
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.989887,
+      "boylam": 35.32198,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.4,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19375",
+      "ad": "Eonus Şarj İstasyonu",
+      "operator": "ACROBAT",
+      "adres": "Gürselpaşa Mahallesi Mahallesi Yüzbaşı Pilot Mehmet Ali Kurçer Caddesi  No:45g Seyhan / ADANA",
+      "ilce": "Seyhan",
+      "gucKw": 10.9,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.010614,
+      "boylam": 35.264846,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9,
+        "dc": 11,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8163",
+      "ad": "ALTAŞ BELLONA",
+      "operator": "enertürk rhg enerji",
+      "adres": "Belediye Evleri Mahallesi Dr.sadık Ahmet Sokağı  No:50 Çukurova / ADANA",
+      "ilce": "Çukurova",
+      "gucKw": 7,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.04744,
+      "boylam": 35.254063,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3542",
+      "ad": "80.Yıl Bulvarı",
+      "operator": "tunçmatik",
+      "adres": "Huzur Evleri Mahallesi  No:60/B  Kayhan Tuyan Apt. Çukurova / ADANA",
+      "ilce": "Çukurova",
+      "gucKw": 7,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.03267,
+      "boylam": 35.287608,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7685",
+      "ad": "EUROMASTER - ADANA",
+      "operator": "VOLTRUN",
+      "adres": "Şakirpaşa Mahallesi Turhan Cemal Beriker Sokağı  No:394/A Seyhan / ADANA",
+      "ilce": "Seyhan",
+      "gucKw": 3.7,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 36.995583,
+      "boylam": 35.272718,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    }
+  ]
+}

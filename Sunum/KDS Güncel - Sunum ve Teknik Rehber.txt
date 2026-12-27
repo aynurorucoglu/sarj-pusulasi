@@ -1,0 +1,70 @@
+﻿ŞARJ AĞI PLANLAMA | GÜNCEL KDS SUNUM VE SORU-CEVAP REHBERİ
+Aynur Oruçoğlu, Tuğçe Yıldız, Sümeyye Demirkıran
+
+Sunum 21 dakika, kişi başı yaklaşık 7 dakika. Slayt 23 ve 24’ü soru-cevapta açın. Aşağıdaki görev dağılımı sunum içindir; ekipte kimin hangi kodu yazdığını kendi çalışma kayıtlarınıza göre anlatın.
+
+AYNUR | 00:00–07:00 | Slayt 1–7
+1. Açılış. “Bir istasyon kurma hakkımız varsa hangi tesisi seçmek daha çok ilçeyi hedef içine alır?”
+2. Sürücü ile yatırım planlayıcısının ihtiyaçlarını ayır. Sürücü mevcut istasyon, planlayıcı yer seçimi alternatifleri inceler.
+3. Kaynaklar. eŞarjRadar’ın koordinatlı envanteri 12.478 kayıt. AEKHer veri seti 973 ilçe merkezi. İki ekran 81 ili kapsar. OSM tesis taraması pilot ilçelerdedir.
+4. Mimaride Node.js kaynak veriyi hazırlar ve web dosyalarını sunar. JavaScript tarayıcıda hesaplar. Harita için Leaflet, isteğe bağlı yol ölçümü için OSRM kullanılır.
+5. KDS akışı. Önce erişim açığı, sonra adaylar, en son kurulum senaryolarının sonuçları. Uygulama planlayıcıya karşılaştırma sunar.
+6. Sürücü ekranında konum, soket ve tercih alanlarını göster.
+7. driver.js → matching(). >= güç koşulu, includes() soket koşulu. Kod Demosu’nda 50’den 100 kW’a çıkınca aday kümesinin değişimini göster.
+
+TUĞÇE | 07:00–14:00 | Slayt 8–14
+8. rankCandidates(). Dengeli modda adayın mesafe oranı ve fiyat oranı %50’şer ağırlıkta. Kod en yüksek puanı üste alır.
+9. Ücret hesabı. Ekran örneğinde 12,50 TL/kWh × 30 kWh = 375 TL. kW güç, kWh enerji.
+10. Haversine kuş uçuşu, OSRM sürüş mesafesi ve süre. Sürücü yol hesabı ön sıralamadaki en çok 16 adayı kapsar.
+11. Canlı demo. Sabit konum ve soketle en yakın/en düşük ücret/dengeli seçeneklerini değiştir. Gerçek ekran aynı istasyonu önerirse çevrimdışı A–B örneğine geç.
+12. Yatırımcı girişini göster. Yönetici hesabı açar. Başarılı girişte sunucu oturum oluşturur, oturumsuz isteklere yatırım dosyalarını vermez. Sunumda parola alanını doldururken yansıtmayı kapat veya giriş yapılmış ikinci sekmeye geç.
+13. Muğla paneli. Güncel örnekte 13 ilçe merkezi, ilde 215 uygun referans DC kaydı, 15 km’yi aşan 1 ilçe merkezi.
+14. 50 kW CCS2, 15 km. Kavaklıdere 22,06 km, Ortaca 2,98 km. Aynı varsayımları kullanarak karşılaştır.
+
+SÜMEYYE | 14:00–21:00 | Slayt 15–22
+15. Aday tablosu. Kavaklıdere’de mevcut 22,1 km, aday 3,9 km, potansiyel kazanım 18,2 km.
+16. province.js → render(). Tek tesis puanı yol modunda %55 mesafe, %30 süre, %15 kullanım bilgisi. Kuş uçuşunda %85 mesafe, %15 kullanım.
+17. Canlı KDS demosu. Yatırım Senaryosu → 1 kurulum → Kavaklıdere adayını ekle. 12/13’ten 13/13’e geçişi göster. Ardından tek tesis alternatiflerini aç.
+18. investment-scenario.js → evaluateInvestment(). Her ilçe için Math.min ile en yakın seçenek alınır. İyileşme mesafe farkıdır. İki aday aynı ilçeyi kapsarsa ilçe bir kez sayılır.
+19. rankInvestments(). Önce hedefe yeni giren ilçe sayısına, eşitlikte toplam mesafe kazanımına bak. Birden çok kurulumda seçilen adayları tutup bir sonrakini değerlendir.
+20. app.js → topsis(). Önceki koridor pilotu. Ölçütler normalize edilir, ağırlıklandırılır ve ideal en iyi/en kötü noktalara uzaklık bulunur. Örnekte 0,6 / 0,8 = 0,75.
+21. Hedefi 15’ten 25 km’ye değiştir. Eski ağda Kavaklıdere’nin mesafesi aynı kalır, hedef durumu değişir. Bu bir duyarlılık örneğidir. Sonra 15 km’ye dön.
+22. Kapanış. “Sürücüye gerekçeli istasyon önerisi, planlayıcıya ise hangi yatırımın ne kadar fayda sağlayacağını karşılaştırma imkânı verdik.”
+
+HOCANIN SORABİLECEĞİ TEKNİK SORULAR
+
+Hangi yazılım ve teknolojiler kullanıldı?
+• HTML5 sayfa ve formları kurar. CSS yerleşim ve görünüm içindir. JavaScript filtre, puan ve ilçe analizini tarayıcıda çalıştırır.
+• Node.js, kaynak JSON’larını işleyen betikleri ve yerel HTTP sunucusunu çalıştırır. Sunucu Node’un yerleşik http, fs, path, crypto ve child_process modüllerini kullanır.
+• Leaflet harita kütüphanesi. OpenStreetMap harita altlığı ve aday tesis kaynağı. OSRM yol ağına bağlı mesafe/süre servisi. VS Code geliştirme editörü, Chrome demo tarayıcısıdır.
+• JSON kaynak aktarımı ve hesap dosyalarında, CSV indirilebilir raporlarda kullanılır. Hesaplar için yerel parola özeti dosyası vardır. Bu sürüm ilişkisel veritabanı kullanmaz.
+• Windows başlatıcıları .cmd. Veri hazırlamadaki eski aday tesis aktarım betiği PowerShell. Git sürüm takibi için, PowerPoint sunum için kullanılır.
+
+KDS’de hangi yöntemleri kullandınız?
+• Uygunluk filtresi (güç ve CCS2), Haversine (ön mesafe), eşik analizi (15 km gibi seçilebilir hedef), ağırlıklı puan (aday tesislerin sırası) ve senaryo karşılaştırması (mevcut/sonra).
+• Senaryo önerisi her adımda en iyi görünen adayı ekleyen açgözlü bir sezgiseldir. Birinci ölçüt yeni kapsanan ilçe sayısı, ikinci ölçüt mesafe kazanımı. Her kombinasyonu denemez.
+• TOPSİS önceki koridor pilotundadır. Güncel ilçe puanı ağırlıklı toplamdır. Kurulum senaryosu ilçe kapsamını ve mesafe kazanımını karşılaştırır.
+• KDS’de karar verici hedefi, asgari gücü ve kurulum adedini değiştirerek alternatifleri inceler. Seçimi yapan planlayıcıdır.
+
+Dosyaları nerede göstereceğiz?
+• dist/index.html ve dist/driver.js: kullanıcı ekranı, matching(), rankCandidates(), distance().
+• dist/province.html ve dist/province.js: yatırımcı ekranı, buildRows(), candidateSites(), render().
+• dist/investment-scenario.js: evaluateInvestment(), rankInvestments() ve öneri düğmesi.
+• serve-local.cjs: HTTP yönlendirme, login(), validSession(), oturum kapatma. configure-investor.cjs: yönetici kontrollü hesap ve parola özeti oluşturma.
+• dist/app.js: koridor pilotundaki topsis() ve rank().
+• build-driver-data.cjs ile build-province-data.cjs: kaynak JSON’lardan uygulama veri dosyaları. verify-province.cjs: il/ilçe analizi kontrolleri ve CSV’ler. build-facility-data.ps1: OSM tesis aktarımı.
+
+Kullanıcının yatırımcı olduğu nasıl anlaşılır?
+Gerçek dünyadaki mesleğini doğrulamıyoruz. Yönetici, kullanmasını istediği kişiye yatırımcı rolüyle hesap açar. Parolanın salt ile scrypt özeti web kökünün dışında tutulur. Sunucu HttpOnly oturum çerezindeki belirteci tanır. Çıkışta oturumu siler. Giriş, karar algoritmasından ayrı bir erişim kontrolüdür.
+
+Erişim hedefi, kurulum sınırı ve veri kapsamı neyi ifade eder?
+15 km bir proje senaryosudur, değiştirilebilir. Kurulum sınırı istasyon adedidir, TL bütçe değildir. Adayların yeni istasyon olarak seçili güçte CCS2 sunacağı varsayılır. Tesis taraması pilot ilçelerle sınırlı olsa da mevcut istasyon kapsama analizi 81 ilde yapılır. Gerçek saha erişimi, talep, mülkiyet ve şebeke kapasitesi ayrıca incelenir.
+
+Bu sistem makine öğrenmesi mi?
+Mevcut sürümde veriden öğrenilmiş bir model yok. Sürücü önerisi kural tabanlı ve ağırlıkları kodda tanımlanmış. KDS tarafındaki senaryo hesapları da kurallar ve seçilen ölçütlerle çalışır.
+
+Sonuçları nasıl doğruladınız?
+Kavaklıdere örneğinde 15 km hedefinde 12/13 → 13/13 sonucunu, 22,1 → 3,9 km mesafeyi ve 18,2 km kazanımı arayüzde kontrol edin. 25 km’de hedef durumunun değiştiğini, oturumsuz yatırım verisinin sunulmadığını ve çıkıştan sonra erişimin kapandığını gösterebilirsiniz.
+
+PROVA ÖNCESİ
+Projeyi Ac.cmd ile açın. Varsa yetkili demo hesabınızla önceden yatırım paneline giriş yapın. Parolayı slayta veya ortak notlara yazmayın. Muğla, 50 kW, 15 km ve bir kurulum seçili olsun. İnternet aksarsa PowerPoint’teki ekran görüntüsü üzerinden 12/13 → 13/13 sonucunu gösterin. Ayrı Kod Demosu.html dosyası önceki filtreleme, puan ve eşik örneklerini çevrimdışı çalıştırır.

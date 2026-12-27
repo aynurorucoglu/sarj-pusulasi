@@ -1,0 +1,4749 @@
+{
+  "kaynak": "EPDK şarj ağı işletmeci kayıtları",
+  "guncellendi": "2026-12-07",
+  "lisans": "Kaynak gösterilerek alıntılanabilir: eŞarjRadar (esarjradar.com)",
+  "il": "Denizli",
+  "sayfa": "https://esarjradar.com/denizli-sarj-istasyonlari/",
+  "toplam": 225,
+  "istasyonlar": [
+    {
+      "epdkNo": "ŞRJ/16037",
+      "ad": "Aydın Denizli Otoyolu 96.km Aydın Yönü",
+      "operator": "zes",
+      "adres": "Kumluca Mahallesi Kumluca Sokağı  No:1 Sarayköy / DENİZLİ",
+      "ilce": null,
+      "gucKw": 400,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.911067,
+      "boylam": 28.851129,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16038",
+      "ad": "Aydın Denizli Otoyolu 96.km Denizli Yönü",
+      "operator": "zes",
+      "adres": "Kumluca Mahallesi Kumluca Sokağı  No:1 Sarayköy / DENİZLİ",
+      "ilce": null,
+      "gucKw": 400,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.908172,
+      "boylam": 28.851493,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/588",
+      "ad": "Emporium AVM Denizli",
+      "operator": "zes",
+      "adres": "Sarabat Mahallesi Tavas / DENİZLİ",
+      "ilce": null,
+      "gucKw": 400,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 8,
+      "enlem": 37.635798,
+      "boylam": 29.214987,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21442",
+      "ad": "Parmahal AVM",
+      "operator": "zes",
+      "adres": "Cumhuriyet Mahallesi Denizli Muğla Yolu Caddesi  No:1 Serinhisar / DENİZLİ",
+      "ilce": null,
+      "gucKw": 400,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.54188,
+      "boylam": 29.297533,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16618",
+      "ad": "Turkuaz Denizli - Skoda",
+      "operator": "D-Charge",
+      "adres": "Bozburun Mah. Mahallesi  No:292 Merkezefendi / DENİZLİ",
+      "ilce": null,
+      "gucKw": 360,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.830701,
+      "boylam": 29.050757,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15252",
+      "ad": "Aydın Denizli Otoyolu 96. Km Aydın Yönü",
+      "operator": "eşarj",
+      "adres": "Aydın Denizli Otoyolu 96. Km Aydın Yönü Caddesi Sarayköy / DENİZLİ",
+      "ilce": null,
+      "gucKw": 360,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.908389,
+      "boylam": 28.852222,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15254",
+      "ad": "Aydın Denizli Otoyolu 96. Km Denizli Yönü",
+      "operator": "eşarj",
+      "adres": "Aydın Denizli Otoyolu 96. Km Denizli Yönü Caddesi Sarayköy / DENİZLİ",
+      "ilce": null,
+      "gucKw": 360,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.910778,
+      "boylam": 28.850472,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13735",
+      "ad": "Ender Dinlenme Tesisleri",
+      "operator": "NEVA ŞARJ",
+      "adres": "Fatih Mahallesi İzmir Ankara Caddesi  No:82 /2 Bozkurt / DENİZLİ",
+      "ilce": null,
+      "gucKw": 320,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 10,
+      "enlem": 37.828683,
+      "boylam": 29.595801,
+      "yesilEnerji": false,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9054",
+      "ad": "ASTORŞARJ ACIPAYAM SUIT PARK",
+      "operator": "ASTOR",
+      "adres": "Yassıhüyük Mahallesi Acıpayam / DENİZLİ",
+      "ilce": null,
+      "gucKw": 300,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.51804,
+      "boylam": 29.30308,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14791",
+      "ad": "Merkezefendi Denizli - 1",
+      "operator": "TESLA",
+      "adres": "Menderes Bulv. Caddesi  No:185 Merkezefendi / DENİZLİ",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.819734,
+      "boylam": 29.056435,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/14792",
+      "ad": "Merkezefendi Denizli - 2",
+      "operator": "TESLA",
+      "adres": "Menderes Bulvarı Caddesi  No:185 Merkezefendi / DENİZLİ",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.819669,
+      "boylam": 29.056485,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/13839",
+      "ad": "Dur Yolcu Sarıkavak Dinlenme Tesisleri",
+      "operator": "NEVA ŞARJ",
+      "adres": "Uluçam Mahallesi Vatan Caddesi  No:96 Kale / DENİZLİ",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.457375,
+      "boylam": 28.866377,
+      "yesilEnerji": false,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21831",
+      "ad": "Er-Der Petrol Ofisi",
+      "operator": "otoWATT",
+      "adres": "Yassıhüyük Mahallesi İnönü 8 Sokağı  No:2 Acıpayam / DENİZLİ",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.501979,
+      "boylam": 29.313,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19428",
+      "ad": "Hampton By Hilton Denizli",
+      "operator": "Trugo",
+      "adres": "Kervansaray Mahallesi 3023 Sokağı  No:9/1 Pamukkale / DENİZLİ",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.732571,
+      "boylam": 29.134476,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11974",
+      "ad": "MYPOWER",
+      "operator": "MYPOWER",
+      "adres": "Muratdede Mahallesi Karcı Yolu ( Tekden Hastanesi) Caddesi  No:57 Merkezefendi / DENİZLİ",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.7811,
+      "boylam": 29.0699,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 11.5,
+        "dc": 13.6,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20808",
+      "ad": "ER-DER HUB",
+      "operator": "ovolt",
+      "adres": "Yassıhöyük Mahallesi 51 Sokağı  No:No:53/1 Acıpayam / DENİZLİ",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.501622,
+      "boylam": 29.312867,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22330",
+      "ad": "ER-DER HUB",
+      "operator": "Sepaş Akıllı Çözümler Anonim Şirketi",
+      "adres": "Yassıhöyük Mahallesi 51. Sokağı  No:53/1 Acıpayam / DENİZLİ",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.501622,
+      "boylam": 29.312867,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 10.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21269",
+      "ad": "Mypower - Şelale Restaurant Pamukkale - Denizli",
+      "operator": "MYPOWER",
+      "adres": "Koyunaliler Mahallesi Pamukkale / DENİZLİ",
+      "ilce": null,
+      "gucKw": 200,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.803999,
+      "boylam": 29.221,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 11.5,
+        "dc": 13.6,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19760",
+      "ad": "Shell Tavas",
+      "operator": "SHELL",
+      "adres": "Solmaz Mahallesi Denizli Muğla Yolu Caddesi  No:9/A Tavas / DENİZLİ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.501709,
+      "boylam": 28.981684,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/11083",
+      "ad": "Tuna Dinlenme Tesisleri",
+      "operator": "tunçmatik",
+      "adres": "Cankurtaran Mahallesi Merkez / DENİZLİ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 8,
+      "enlem": 37.685002,
+      "boylam": 29.221845,
+      "yesilEnerji": false,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13109",
+      "ad": "İNCİ CLASS HOTEL",
+      "operator": "EN YAKIT",
+      "adres": "Asmalıevler Mahallesi  No:3 /1 Pamukkale / DENİZLİ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.751717,
+      "boylam": 29.106455,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13938",
+      "ad": "AYDIN DENİZLİ OTOYOLU SARAYKÖY TESİSLERİ AYDIN YÖNÜ",
+      "operator": "EN YAKIT",
+      "adres": "Kumluca Mahallesi Kumluca Sokağı  No:2 Sarayköy / DENİZLİ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.910658,
+      "boylam": 28.850447,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13939",
+      "ad": "AYDIN DENİZLİ OTOYOLU SARAYKÖY TESİSLERİ DENİZLİ YÖNÜ",
+      "operator": "EN YAKIT",
+      "adres": "Kumluca Mahallesi Kumluca Sokağı Sarayköy / DENİZLİ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.908472,
+      "boylam": 28.852222,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11894",
+      "ad": "Otojet - TotalEnergies Çolaklar Petrol",
+      "operator": "Otojet",
+      "adres": "Cumhuriyet Mahallesi  Alaşehir Yolu Üzeri Buldan / DENİZLİ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.040574,
+      "boylam": 28.867766,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18348",
+      "ad": "Otojet - Denizli Belediyesi Adalet Parkı",
+      "operator": "Otojet",
+      "adres": "Bahçelievler 1200 Evler Mahallesi Merkezefendi / DENİZLİ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.77664,
+      "boylam": 29.03852,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19449",
+      "ad": "Otojet - Horizon Garden AVM",
+      "operator": "Otojet",
+      "adres": "Sümer Mahallesi Çal Caddesi Merkezefendi / DENİZLİ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.790601,
+      "boylam": 29.089465,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19558",
+      "ad": "Otojet - Engelsiz Yaşam Merkesi",
+      "operator": "Otojet",
+      "adres": "Servergazi Mahallesi Gümüşçay Caddesi 4171 Sokağı Merkezefendi / DENİZLİ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.757198,
+      "boylam": 29.04487,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20668",
+      "ad": "Otojet - Kınıklı İtfaiye Yanı",
+      "operator": "Otojet",
+      "adres": "Yunusemre Mahallesi 1 Sokağı Pamukkale / DENİZLİ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 7,
+      "enlem": 37.744309,
+      "boylam": 29.108395,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3383",
+      "ad": "Sarayköy Shell",
+      "operator": "Trugo",
+      "adres": "Cumhuriyet Mahallesi  No:42  Shell Akaryakıt İstasyonu Sarayköy / DENİZLİ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.917101,
+      "boylam": 28.934251,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3400",
+      "ad": "Kaklık Shell",
+      "operator": "Trugo",
+      "adres": "İstiklal Mahallesi  No:141  Shell Akaryakıt İstasyonu Honaz / DENİZLİ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.837611,
+      "boylam": 29.424101,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8340",
+      "ad": "Shell Cankurtaran",
+      "operator": "Trugo",
+      "adres": "Cankurtaran Mahallesi Pamukkale / DENİZLİ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.6843,
+      "boylam": 29.2222,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8341",
+      "ad": "Shell Çukurköy",
+      "operator": "Trugo",
+      "adres": "Cankurtaran Mahallesi  Denizli Muğla Yolu Merkez / DENİZLİ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.6822,
+      "boylam": 29.2228,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9652",
+      "ad": "Denizli Işık Pen",
+      "operator": "Trugo",
+      "adres": "Aşağı Cevak Caddesi  No:7/B Çivril / DENİZLİ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.28061,
+      "boylam": 29.718091,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9654",
+      "ad": "Nutova Tesisleri",
+      "operator": "Trugo",
+      "adres": "Pınarlar Mahallesi  No:126 Tavas / DENİZLİ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.55032,
+      "boylam": 29.04674,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3417",
+      "ad": "Shell Gümüşler",
+      "operator": "Trugo",
+      "adres": "Akçeşme Mahallesi  No:85  Shell Akaryakıt İstasyonu Merkezefendi / DENİZLİ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.807481,
+      "boylam": 29.069591,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8339",
+      "ad": "Shell Dokuz Kavaklar",
+      "operator": "Trugo",
+      "adres": "Dokuzkavaklar Mahallesi Merkez / DENİZLİ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.7957,
+      "boylam": 29.10376,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3573",
+      "ad": "Grand İtimat Otel",
+      "operator": "Trugo",
+      "adres": "Cumhuriyet Mahallesi  No:205  Fevzi Çakmak Bulvarı Yanyolu Merkez / DENİZLİ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.755536,
+      "boylam": 29.106262,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5852",
+      "ad": "Denizli Sanayi Odası",
+      "operator": "Trugo",
+      "adres": "Kayalar Mahallesi 6013 Sokağı Merkezefendi / DENİZLİ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.82446,
+      "boylam": 29.05449,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3445",
+      "ad": "Hacı Şerif Üretim Merkezi",
+      "operator": "Trugo",
+      "adres": "Hacıeyüplü Mahallesi 3123 Sokağı  No:1  Hacı Şerif Çikolata Üretim Merkezi Merkezefendi / DENİZLİ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.835932,
+      "boylam": 29.042302,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14681",
+      "ad": "Emporia Hotel",
+      "operator": "Trugo",
+      "adres": "Siteler Mahallesi 6202 Sokağı  No:11 Pamukkale / DENİZLİ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.7484,
+      "boylam": 29.0947,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16665",
+      "ad": "Shell Kale Merkez",
+      "operator": "Trugo",
+      "adres": "Uluçam Mahallesi Denizli Caddesi Kale / DENİZLİ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.4549,
+      "boylam": 28.8583,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18022",
+      "ad": "Müdüroğlu Mobilya",
+      "operator": "Trugo",
+      "adres": "Orta Mahallesi  No:7 Tavas / DENİZLİ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.55605,
+      "boylam": 29.05523,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13550",
+      "ad": "Denizli Gürlesin Tekstil",
+      "operator": "Trugo",
+      "adres": "Kumkısık Mahallesi  Denizli Aydın Yolu Merkez / DENİZLİ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.8763,
+      "boylam": 29.0094,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20419",
+      "ad": "Doğrul Petrol",
+      "operator": "Trugo",
+      "adres": "Akhan Mahallesi  Ankara Aslaltı Üzeri Pamukkale / DENİZLİ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.8073,
+      "boylam": 29.1722,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18021",
+      "ad": "Müdüroğlu Mobilya-1",
+      "operator": "Trugo",
+      "adres": "Orta Mahallesi  No:7 Tavas / DENİZLİ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.55605,
+      "boylam": 29.05523,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10910",
+      "ad": "Denizli Honaz OSB",
+      "operator": "eşarj",
+      "adres": "Denizli Osb Mahallesi Yaşar Öncan Caddesi  No:1 Honaz / DENİZLİ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.806361,
+      "boylam": 29.241556,
+      "yesilEnerji": true,
+      "mekanTuru": "sanayi",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14178",
+      "ad": "Bulteks, Denizli",
+      "operator": "eşarj",
+      "adres": "Cumhuriyet Mahallesi Sarayköy Asfaltı Caddesi Buldan / DENİZLİ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.037111,
+      "boylam": 28.860833,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15243",
+      "ad": "Teras Park AVM, Denizli",
+      "operator": "eşarj",
+      "adres": "Yenişehir Mahallesi  No:55  Teraspark Avm Merkezefendi / DENİZLİ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.760028,
+      "boylam": 29.04175,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15838",
+      "ad": "Horizon Garden AVM, Denizli",
+      "operator": "eşarj",
+      "adres": "Sümer Mahallesi Çal Caddesi  No:1 Merkezefendi / DENİZLİ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.79025,
+      "boylam": 29.088806,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20321",
+      "ad": "Arat Petrol, Denizli",
+      "operator": "eşarj",
+      "adres": "Korucuk Mahallesi  No:116 Pamukkale / DENİZLİ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.839444,
+      "boylam": 29.134972,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23413",
+      "ad": "Parmahal AVM",
+      "operator": "evbee",
+      "adres": "Cumhuriyet Mahallesi  No:293 Serinhisar / DENİZLİ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.54227,
+      "boylam": 29.29723,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17634",
+      "ad": "HORİZON AVM",
+      "operator": "ovolt",
+      "adres": "Sümer Mahallesi Çal Caddesi  No:1 Merkezefendi / DENİZLİ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.790407,
+      "boylam": 29.089454,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22886",
+      "ad": "ASTORŞARJ PAMUKKALE DOĞRUL AKARYAKIT",
+      "operator": "ASTOR",
+      "adres": "Kale Mahallesi Pamukkale / DENİZLİ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.80733,
+      "boylam": 29.170916,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23578",
+      "ad": "ASTORŞARJ TAVAS ENERJİ PARK",
+      "operator": "ASTOR",
+      "adres": "Samanlık Mahallesi  No:37 Tavas / DENİZLİ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.54397,
+      "boylam": 29.046069,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/614",
+      "ad": "Teras Park AVM Denizli",
+      "operator": "zes",
+      "adres": "Merkezefendi Mahallesi 55 Sokağı  No:1 Merkezefendi / DENİZLİ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.760649,
+      "boylam": 29.044073,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18869",
+      "ad": "Karna Home",
+      "operator": "zes",
+      "adres": "Pınarkent Mahallesi  No:74 Pamukkale / DENİZLİ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.803815,
+      "boylam": 29.218977,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/583",
+      "ad": "Coşkunlar Otomotiv Denizli DC",
+      "operator": "zes",
+      "adres": "Akçeşme Mahallesi  No:224 Merkezefendi / DENİZLİ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "CHAdeMO",
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 37.81489,
+      "boylam": 29.062422,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18755",
+      "ad": "CV Charging-Demarin Hotel",
+      "operator": "CHARGING VEHICLES CV",
+      "adres": "Yunus Emre Mahallesi Yunus Emre Caddesi  No:89  Leman Kültür Hotel Pamukkale / DENİZLİ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.745406,
+      "boylam": 29.108101,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19233",
+      "ad": "North Point Hotel Denizli",
+      "operator": "CHARGING VEHICLES CV",
+      "adres": "Fatih Mahallesi  No:129 Pamukkale / DENİZLİ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.766144,
+      "boylam": 29.100317,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17555",
+      "ad": "PO Çivril-HS Gayrimenkul",
+      "operator": "5 şarj",
+      "adres": "Gürpınar Mahallesi  No:40/17 Çivril / DENİZLİ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.419435,
+      "boylam": 29.713461,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24274",
+      "ad": "PO Çameli-Güçlü",
+      "operator": "5 şarj",
+      "adres": "Yunuspınar Mahallesi  No:160 Çameli / DENİZLİ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.059827,
+      "boylam": 29.338739,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15693",
+      "ad": "Sarayköy Dinlenme Tesisleri Aydın Yönü",
+      "operator": "wat mobilite",
+      "adres": "Kumluca Mahallesi Küme Evleri Caddesi  No:111/A Sarayköy / DENİZLİ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.90954,
+      "boylam": 28.852399,
+      "yesilEnerji": true,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15694",
+      "ad": "Sarayköy Dinlenme Tesisleri Denizli Yönü",
+      "operator": "wat mobilite",
+      "adres": "Kumluca Mahallesi Küme Evleri Caddesi  No:111/A Sarayköy / DENİZLİ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.90954,
+      "boylam": 28.852399,
+      "yesilEnerji": true,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13614",
+      "ad": "Denizli Dedeman Otel",
+      "operator": "wat mobilite",
+      "adres": "Karşıyaka Mahallesi 2394 Sokağı  No:4 Pamukkale / DENİZLİ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.814079,
+      "boylam": 29.118799,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16869",
+      "ad": "Koçtaş Denizli",
+      "operator": "wat mobilite",
+      "adres": "Karşıyaka Mahallesi  Ankara Asfaltı 5. Km Pamukkale / DENİZLİ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.806788,
+      "boylam": 29.109811,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14218",
+      "ad": "Denizli İzdem Petrol",
+      "operator": "wat mobilite",
+      "adres": "Akalan Mahallesi Antalya Denizli Yolu Caddesi  No:1 Acıpayam / DENİZLİ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.378739,
+      "boylam": 29.431365,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22216",
+      "ad": "Uzun Otomotiv Denizli",
+      "operator": "wat mobilite",
+      "adres": "Deliktaş Mahallesi  No:5 Pamukkale / DENİZLİ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.781273,
+      "boylam": 29.097895,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20806",
+      "ad": "Delka Otomotiv",
+      "operator": "wat mobilite",
+      "adres": "Eskihisar Mahallesi 1287 Sokağı  No:37/1 Merkezefendi / DENİZLİ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.807661,
+      "boylam": 29.092405,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23459",
+      "ad": "Enerji Park",
+      "operator": "wat mobilite",
+      "adres": "Samanlık Mahallesi  No:37 Tavas / DENİZLİ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.543645,
+      "boylam": 29.045835,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2504",
+      "ad": "RİNDERA İŞ VE YAŞAM MERKEZİ",
+      "operator": "EN YAKIT",
+      "adres": "Denizli Osb Mahallesi Okul Caddesi  No:5 Honaz / DENİZLİ",
+      "ilce": null,
+      "gucKw": 150,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.806672,
+      "boylam": 29.24296,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12740",
+      "ad": "Otojet - TotalEnergies Kaynak Petrol",
+      "operator": "Otojet",
+      "adres": "Denizli Osb Mahallesi Honaz / DENİZLİ",
+      "ilce": null,
+      "gucKw": 150,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.87091,
+      "boylam": 29.252607,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22793",
+      "ad": "Varol Tekstil Fabrika Satış Mağazası",
+      "operator": "evbee",
+      "adres": "Irlıganlı Mahallesi  No:20 Pamukkale / DENİZLİ",
+      "ilce": null,
+      "gucKw": 150,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.8569,
+      "boylam": 29.1421,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13574",
+      "ad": "VoltUp Acıpayam İndos Mola",
+      "operator": "VOLTUP",
+      "adres": "Akalan Mahallesi  No:12/29 /1 Acıpayam / DENİZLİ",
+      "ilce": null,
+      "gucKw": 150,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.398855,
+      "boylam": 29.393035,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 7.8,
+        "dc": 9.8,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3513",
+      "ad": "VZX / NEŞE TEKSTİL",
+      "operator": "VİZYONEKS",
+      "adres": "Pınarkent Mahallesi  No:65 Pamukkale / DENİZLİ",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.805022,
+      "boylam": 29.2161,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16617",
+      "ad": "Turkuaz Denizli - Skoda Showroom Önü",
+      "operator": "D-Charge",
+      "adres": "Bozburun Mah. Mahallesi  No:290 Merkezefendi / DENİZLİ",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.830004,
+      "boylam": 29.051332,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10367",
+      "ad": "Batı Denizli - Audi",
+      "operator": "D-Charge",
+      "adres": "Eskihisar Mahallesi  No:325 Merkezefendi / DENİZLİ",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.819158,
+      "boylam": 29.12457,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5582",
+      "ad": "Otojet - Sadık Otomotiv",
+      "operator": "Otojet",
+      "adres": "Akçeşme Mahallesi İzmir Asfaltı Üzeri Caddesi  No:150 Merkezefendi / DENİZLİ",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.809082,
+      "boylam": 29.069007,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19123",
+      "ad": "Otojet - Denizli Belediyesi Karahasanlı Yüzme Havuzu Önü",
+      "operator": "Otojet",
+      "adres": "Çakmak Mahallesi Merkezefendi / DENİZLİ",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.793887,
+      "boylam": 29.015471,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19625",
+      "ad": "Otojet - Beyaz Cafe Önü",
+      "operator": "Otojet",
+      "adres": "Mehmetçik Mahallesi  No:49 Merkez / DENİZLİ",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.75213,
+      "boylam": 29.08564,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22509",
+      "ad": "Richmond Pamukkale Thermal Otel, Pamukkale - DC, AC",
+      "operator": "Otopriz",
+      "adres": "Karahayıt Mahallesi 163 Sokağı Pamukkale / DENİZLİ",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.953008,
+      "boylam": 29.101428,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3842",
+      "ad": "Ender Dinlenme Tesisleri",
+      "operator": "otoWATT",
+      "adres": "Başçeşme Mahallesi Başçeşme Caddesi Bozkurt / DENİZLİ",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.829078,
+      "boylam": 29.597128,
+      "yesilEnerji": true,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18934",
+      "ad": "Aydem Denizli Genel Merkez DC",
+      "operator": "otoWATT",
+      "adres": "Adalet Mahallesi  No:52 Merkezefendi / DENİZLİ",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.778198,
+      "boylam": 29.024205,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19746",
+      "ad": "Hyundai Turkuaz",
+      "operator": "otoWATT",
+      "adres": "Bozburun Mahallesi  No:290 Merkezefendi / DENİZLİ",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.830525,
+      "boylam": 29.052554,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23206",
+      "ad": "Sinpaş Aquamall AVM",
+      "operator": "otoWATT",
+      "adres": "Kayalar Mahallesi  No:185 Merkezefendi / DENİZLİ",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.819105,
+      "boylam": 29.057847,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17567",
+      "ad": "Horizon Garden AVM",
+      "operator": "Trugo",
+      "adres": "Sümer Mahallesi Çal Caddesi  No:1 Merkezefendi / DENİZLİ",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.790316,
+      "boylam": 29.087677,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20677",
+      "ad": "Güney Belediyesi Kapalı Yüzme Havuzu",
+      "operator": "Trugo",
+      "adres": "Yeni Mahallesi  Gü N Ey Belediyesi Kapalı Yü Zme Havu Zu Güney / DENİZLİ",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.15856,
+      "boylam": 29.022737,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21660",
+      "ad": "Tavas Total Petrol",
+      "operator": "Trugo",
+      "adres": "Samanlık Mahallesi Muğla Caddesi  No:6 Tavas / DENİZLİ",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.567264,
+      "boylam": 29.06475,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22606",
+      "ad": "Togg Deneyim Merkezi Denizli",
+      "operator": "Trugo",
+      "adres": "Eskihisar Mahallesi  No:322 Merkezefendi / DENİZLİ",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.819249,
+      "boylam": 29.124532,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23605",
+      "ad": "Tunç Dinlenme Tesisi",
+      "operator": "Trugo",
+      "adres": "Sarabat Mahallesi  Denizli Muğla Yolu Tavas / DENİZLİ",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.643423,
+      "boylam": 29.217198,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23634",
+      "ad": "Pamukkale Hierapolis",
+      "operator": "Trugo",
+      "adres": "Hierapolis Mahallesi Pamukkale / DENİZLİ",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.920784,
+      "boylam": 29.12991,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2546",
+      "ad": "Turkuaz Otomotiv, Denizli",
+      "operator": "eşarj",
+      "adres": "Bozburun Mahallesi  No:290 Merkezefendi / DENİZLİ",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.830667,
+      "boylam": 29.050917,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2547",
+      "ad": "Çeşmeliler Otomotiv, Denizli",
+      "operator": "eşarj",
+      "adres": "Akçeşme Mahallesi  No:146 Merkezefendi / DENİZLİ",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.807444,
+      "boylam": 29.071,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6439",
+      "ad": "Otopratik (Tuncerhan), Denizli",
+      "operator": "eşarj",
+      "adres": "Gümüşçay Mahallesi  No:33 Merkezefendi / DENİZLİ",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.802639,
+      "boylam": 29.073889,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6440",
+      "ad": "Hacıoğlu Otomotiv (Ford), Denizli",
+      "operator": "eşarj",
+      "adres": "Zafer Mahallesi 8020. Sokağı  No:32/A Merkezefendi / DENİZLİ",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.803694,
+      "boylam": 29.089722,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6457",
+      "ad": "Grand Keskin Hotel, Denizli",
+      "operator": "eşarj",
+      "adres": "Topraklık Mahallesi  No:11 Merkez / DENİZLİ",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.785694,
+      "boylam": 29.089806,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7597",
+      "ad": "Gürteks, Denizli",
+      "operator": "eşarj",
+      "adres": "Hacıeyüplü Mahallesi 3154. Sokağı  No:3 Merkez / DENİZLİ",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.841361,
+      "boylam": 29.03594,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10153",
+      "ad": "Lavin Otel, Denizli",
+      "operator": "eşarj",
+      "adres": "Gökpınar Mahallesi  No:33/ 1 Pamukkale / DENİZLİ",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.730944,
+      "boylam": 29.152639,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10549",
+      "ad": "ATS Sevindik İş Merkezi, Denizli",
+      "operator": "eşarj",
+      "adres": "Sevindik Mahallesi 2331. Sokağı Merkez / DENİZLİ",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.801583,
+      "boylam": 29.10175,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10956",
+      "ad": "Caner Otomotiv, Denizli",
+      "operator": "eşarj",
+      "adres": "Sümer Mahallesi 2290. Sokağı  No:96 Merkezefendi / DENİZLİ",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.805361,
+      "boylam": 29.09525,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12920",
+      "ad": "Acar Otomotiv, Denizli",
+      "operator": "eşarj",
+      "adres": "Sümer Mahallesi  No:29/C Merkezefendi / DENİZLİ",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.788889,
+      "boylam": 29.092833,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14165",
+      "ad": "Leblebi Çarşısı, Denizli",
+      "operator": "eşarj",
+      "adres": "Yassıhüyük Mahallesi İnönü Caddesi  No:48  Acıpayam-antalya Yolu Serinhisar / DENİZLİ",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.524194,
+      "boylam": 29.302611,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16321",
+      "ad": "Tarım Kredi, Denizli",
+      "operator": "eşarj",
+      "adres": "Akalan Mahallesi Aligöz Sokağı  No:5 Acıpayam / DENİZLİ",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.379511,
+      "boylam": 29.429331,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15555",
+      "ad": "Hampton by Hilton Denizli",
+      "operator": "varr TM",
+      "adres": "Kervansaray Mahallesi  No:112 Merkez / DENİZLİ",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 10,
+      "enlem": 37.732629,
+      "boylam": 29.134198,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7101",
+      "ad": "Akça Volvo Denizli",
+      "operator": "zes",
+      "adres": "Beylerbeyi Mahallesi Beylerbeyi Küme Evleri Sokağı  No:547  Volvo Blok Sarayköy / DENİZLİ",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.892143,
+      "boylam": 28.970051,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5229",
+      "ad": "CV Charging- Hastalya Otomotiv",
+      "operator": "CHARGING VEHICLES CV",
+      "adres": "Bozburun Mahallesi  No:260 /1 Merkezefendi / DENİZLİ",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.82249,
+      "boylam": 29.05722,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3323",
+      "ad": "ŞİİR BUTİK OTEL",
+      "operator": "VOLTRUN",
+      "adres": "Zeytinköy Mahallesi  No:25 Pamukkale / DENİZLİ",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.737465,
+      "boylam": 29.11614,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13773",
+      "ad": "PO Denizli (Özkanlar)",
+      "operator": "5 şarj",
+      "adres": "İncilipınar Mahallesi Fevzi Çakmak Caddesi  No:280 Pamukkale / DENİZLİ",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.759233,
+      "boylam": 29.105929,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14547",
+      "ad": "PO Tavas (Altıntop)",
+      "operator": "5 şarj",
+      "adres": "Sarabat Mahallesi Tavas / DENİZLİ",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.637858,
+      "boylam": 29.216215,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18513",
+      "ad": "Opet Akyol",
+      "operator": "wat mobilite",
+      "adres": "Sarabat Mahallesi  No:5 Tavas / DENİZLİ",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.640679,
+      "boylam": 29.216906,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16790",
+      "ad": "VoltUp Hazel Tekstil",
+      "operator": "VOLTUP",
+      "adres": "Gölköy Mahallesi Pamukkale / DENİZLİ",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.805265,
+      "boylam": 29.186128,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 7.8,
+        "dc": 9.8,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22788",
+      "ad": "ER-DER HUB",
+      "operator": "powerpay by metropolcard",
+      "adres": "Yassıhöyük Mahallesi Mahallesi 51. Sokak Sokağı  No:53 /1 Acıpayam / DENİZLİ",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.331565,
+      "boylam": 29.283906,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 11.29,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6429",
+      "ad": "Otojet - Özhan Akaryakıt",
+      "operator": "Otojet",
+      "adres": "Aşağıdere Mahallesi Aşağıdere Caddesi Honaz / DENİZLİ",
+      "ilce": null,
+      "gucKw": 90,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.822319,
+      "boylam": 29.383738,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11064",
+      "ad": "MYPOWER",
+      "operator": "MYPOWER",
+      "adres": "Sevindik Mahallesi 2290 Sokağı  No:78/b Merkezefendi / DENİZLİ",
+      "ilce": null,
+      "gucKw": 90,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.8047,
+      "boylam": 29.0963,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 11.5,
+        "dc": 13.6,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23593",
+      "ad": "Karahayıt Şelale Park",
+      "operator": "AOSTECHNOLOGY",
+      "adres": "Karahayıt Mahallesi 123 Cami Sokağı  No:7 Pamukkale / DENİZLİ",
+      "ilce": null,
+      "gucKw": 80,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.960129,
+      "boylam": 29.103466,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.8,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5122",
+      "ad": "VAROL TEKSTİL FABRİKA SATIŞ MAĞAZASI",
+      "operator": "MYCHARGE",
+      "adres": "Korucuk Mahallesi  No:187 Pamukkale / DENİZLİ",
+      "ilce": null,
+      "gucKw": 80,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.85672,
+      "boylam": 29.14151,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.65,
+        "dc": 15,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21161",
+      "ad": "Pamukkale Belediyesi Aktepe Sosyal Tesisleri",
+      "operator": "AOSTECHNOLOGY",
+      "adres": "Aktepe Mahallesi 2403 Sokağı  No:34 Pamukkale / DENİZLİ",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.792143,
+      "boylam": 29.11611,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.8,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21162",
+      "ad": "Pamukkale Belediyesi Gençlik Merkezi",
+      "operator": "AOSTECHNOLOGY",
+      "adres": "İncilipınar Mahallesi  No:234 Pamukkale / DENİZLİ",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.738844,
+      "boylam": 29.128426,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.8,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19947",
+      "ad": "Pamukkale Üniversitesi - Gölbahçe",
+      "operator": "oncharge",
+      "adres": "Kınıklı Mahallesi Üniversite Caddesi  Pamukkale Üniversitesi Pamukkale / DENİZLİ",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.73911,
+      "boylam": 29.097113,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22969",
+      "ad": "Forum Denizli AVM",
+      "operator": "oncharge",
+      "adres": "Mehmetçik Mahallesi Doğan Demirci Caddesi  No:2 Pamukkale / DENİZLİ",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.753457,
+      "boylam": 29.090031,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18222",
+      "ad": "Otojet - Denizli Belediyesi Otobüs Terminali Otoparkı",
+      "operator": "Otojet",
+      "adres": "Topraklık Mahallesi  No:41 Pamukkale / DENİZLİ",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 37.78431,
+      "boylam": 29.093272,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18224",
+      "ad": "Otojet - Denizli Belediyesi Egs Kongre Merkezi",
+      "operator": "Otojet",
+      "adres": "Gümüş Kayalar Mahallesi Merkezefendi / DENİZLİ",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.816876,
+      "boylam": 29.0522,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18225",
+      "ad": "Otojet - Denizli Belediyesi Teleferik",
+      "operator": "Otojet",
+      "adres": "Teleferik Bağbaşı Yaylası Mahallesi Alparslan Caddesi  No:35 Pamukkale / DENİZLİ",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.721702,
+      "boylam": 29.139788,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19151",
+      "ad": "Otojet - Denizli Belediyesi Hüseyin Yılmaz Caddesi",
+      "operator": "Otojet",
+      "adres": "Hüseyin Yılmaz Caddesi Pamukkale / DENİZLİ",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.745603,
+      "boylam": 29.09777,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19154",
+      "ad": "Otojet - Denizli Belediyesi İncilipınar Otoparkı",
+      "operator": "Otojet",
+      "adres": "İncilipınar Mahallesi Merkezefendi / DENİZLİ",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.761028,
+      "boylam": 29.097868,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19156",
+      "ad": "Otojet - Denizli Belediyesi Ahmet Hulusi Efendi Külliye Önü",
+      "operator": "Otojet",
+      "adres": "Kınıklı Üniversite Mahallesi  No:30 Merkez / DENİZLİ",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.7432,
+      "boylam": 29.100825,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19626",
+      "ad": "Otojet - Çamlık Caddesi Açık Otopark Taksi Durağı",
+      "operator": "Otojet",
+      "adres": "Kınıklı Mahallesi  No:74 Merkez / DENİZLİ",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.74643,
+      "boylam": 29.086924,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12934",
+      "ad": "Otonomi",
+      "operator": "otoWATT",
+      "adres": "Beylerbeyi Mahallesi Küme Evleri Caddesi  No:524 Sarayköy / DENİZLİ",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.882904,
+      "boylam": 28.997288,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13032",
+      "ad": "Pekdemir Bereketli AVM",
+      "operator": "otoWATT",
+      "adres": "Adalet Mahallesi  No:70 Merkezefendi / DENİZLİ",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.780434,
+      "boylam": 29.017544,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13649",
+      "ad": "Pekdemir Kayhan Opet",
+      "operator": "otoWATT",
+      "adres": "Kayıhan Mahallesi Eski Acıpayam Yolu Caddesi  No:121 Pamukkale / DENİZLİ",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.744064,
+      "boylam": 29.116938,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13650",
+      "ad": "Pekdemir Çiftliği Deliktaş Mağazası",
+      "operator": "otoWATT",
+      "adres": "85 Deliktaş Altgeçidi Mahallesi 1975 Sokağı Merkez / DENİZLİ",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.776256,
+      "boylam": 29.099279,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16140",
+      "ad": "Merkezefendi Belediyesi/Merkezefendi Kültür Merkezi",
+      "operator": "otoWATT",
+      "adres": "Merkezefendi Mahallesi Fesleğen Sokağı  No:1/2 Merkezefendi / DENİZLİ",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.772647,
+      "boylam": 29.056217,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16142",
+      "ad": "Merkezefendi Belediyesi/Bereketler Sergi Merkezi",
+      "operator": "otoWATT",
+      "adres": "Bereketler Mahallesi 10200 Sokağı  No:25/1 Merkezefendi / DENİZLİ",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.779083,
+      "boylam": 29.011733,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16143",
+      "ad": "Merkezefendi Belediyesi/Park Alanı Otoparkı",
+      "operator": "otoWATT",
+      "adres": "Adalet Mahallesi Kazım Karabekir Caddesi  No:23/1 Merkezefendi / DENİZLİ",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.780225,
+      "boylam": 29.02852,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17335",
+      "ad": "Denizli 80.Yıl Öğretmenevi",
+      "operator": "otoWATT",
+      "adres": "Zeytinköy Mahallesi 4083 Sokağı  No:17 Pamukkale / DENİZLİ",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.735112,
+      "boylam": 29.116334,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18077",
+      "ad": "Marlen Hotel Denizli",
+      "operator": "otoWATT",
+      "adres": "Fatih Mahallesi  No:153 Pamukkale / DENİZLİ",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.764586,
+      "boylam": 29.102529,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17737",
+      "ad": "FORUM ÇAMLIK",
+      "operator": "TORA",
+      "adres": "Mehmetçik Mahallesi Doğan Demircioğlu Caddesi  No:2 Pamukkale / DENİZLİ",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "CHAdeMO",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.754072,
+      "boylam": 29.090144,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17566",
+      "ad": "Denizli Çamlık Forum AVM",
+      "operator": "Trugo",
+      "adres": "Mehmetçik Mahallesi Doğan Demircioğlu Caddesi Pamukkale / DENİZLİ",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.754032,
+      "boylam": 29.090055,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21988",
+      "ad": "FORUM DENİZLİ AVM",
+      "operator": "Plug&drive",
+      "adres": "Mehmetçik Mahallesi Doğan Demircioğlu Caddesi  No:2 Pamukkale / DENİZLİ",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.753828,
+      "boylam": 29.090372,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/581",
+      "ad": "Anemon Denizli Hotel",
+      "operator": "zes",
+      "adres": "Sırakapılar Mahallesi 1581. Sokağı  No:4 Merkez / DENİZLİ",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.828274,
+      "boylam": 29.048893,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2552",
+      "ad": "Adempira Otel",
+      "operator": "zes",
+      "adres": "Karahayit Mahallesi 113 Mustafa Sezer Sokağı  No:5 /1 Pamukkale / DENİZLİ",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 37.952226,
+      "boylam": 29.104775,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1762",
+      "ad": "Turkuaz Motorlu Araçlar",
+      "operator": "zes",
+      "adres": "Bozburun Mahallesi  No:292 Merkezefendi / DENİZLİ",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.830763,
+      "boylam": 29.051191,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6343",
+      "ad": "Metro Market Denizli",
+      "operator": "zes",
+      "adres": "Kayalar Mahallesi  No:185/A Merkezefendi / DENİZLİ",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.817916,
+      "boylam": 29.059067,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17029",
+      "ad": "DENİZLİ BAROSU BAŞKANLIĞI",
+      "operator": "QC QUIKŞARJ",
+      "adres": "Adalet Mahallesi Fatih Sultan Mehmet Caddesi  No:3 /D Merkezefendi / DENİZLİ",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.7772,
+      "boylam": 29.0336,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22409",
+      "ad": "0035",
+      "operator": "windmark",
+      "adres": "Akçeşme Mahallesi 2029 Sokağı  No:43/A  Eren Vinç Pnömatik Hidrolik Sistemleri Merkezefendi / DENİZLİ",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.8129,
+      "boylam": 29.0674,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.9,
+        "dc": 9.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13092",
+      "ad": "HORİZON AVM OFİS OTOPARKI",
+      "operator": "ovolt",
+      "adres": "Sümer Mahallesi Çal Caddesi  No:1 Merkezefendi / DENİZLİ",
+      "ilce": null,
+      "gucKw": 50,
+      "soketler": [
+        "CCS2",
+        "CHAdeMO"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.790299,
+      "boylam": 29.088848,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16141",
+      "ad": "Merkezefendi Belediyesi/Selçuk Bey Spor Salonu",
+      "operator": "otoWATT",
+      "adres": "Selçukbey Mahallesi 699 Sokağı  No:1 Merkezefendi / DENİZLİ",
+      "ilce": null,
+      "gucKw": 40,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.791083,
+      "boylam": 29.028299,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22130",
+      "ad": "Pamukkale Tenis Kulübü",
+      "operator": "otoWATT",
+      "adres": "Cumhuriyet Mahallesi 1891 Sokağı  No:3 Merkezefendi / DENİZLİ",
+      "ilce": null,
+      "gucKw": 40,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.764737,
+      "boylam": 29.118405,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20381",
+      "ad": "Güney BES Otoparkı",
+      "operator": "Cavalier",
+      "adres": "Çorbacılar Mahallesi Güney / DENİZLİ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 10,
+      "enlem": 38.2075,
+      "boylam": 29.05255,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 10.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7796",
+      "ad": "Reis Termal 1-2",
+      "operator": "MEIS CHARGE",
+      "adres": "Karahayıt Mahallesi 155 Sokağı  No:1/a  Kızılseki Pamukkale / DENİZLİ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.9614,
+      "boylam": 29.100404,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7895",
+      "ad": "FINDIK 1",
+      "operator": "MEIS CHARGE",
+      "adres": "Alaattin Mahallesi 1. Cumhuriyet Caddesi  No:76/3 Acıpayam / DENİZLİ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.356635,
+      "boylam": 29.37801,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3027",
+      "ad": "MİGROS DENİZLİ MM",
+      "operator": "MİGGO",
+      "adres": "Cumhuriyet Mahallesi 3510 Sokağı  No:1 Pamukkale / DENİZLİ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.762226,
+      "boylam": 29.106285,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4814",
+      "ad": "Denizli İmtaş İzolasyon",
+      "operator": "ZEPLİN CAR rental",
+      "adres": "Zafer Mahallesi 1066 Sokağı  No:10 Merkezefendi / DENİZLİ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.802213,
+      "boylam": 29.086062,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.5,
+        "dc": 10.3,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6561",
+      "ad": "POWER ELEKTRONİK AKİ ENDÜSTRİ AC ŞARJ İSTASYONU",
+      "operator": "POWER ELEKTRONİK SANAYİ VE TİCARET LİMİTED ŞİRKETİ",
+      "adres": "Akçeşme Mahallesi Neşat Çakır Caddesi  No:21 Merkezefendi / DENİZLİ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.809804,
+      "boylam": 29.062996,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 11.5,
+        "dc": 16.25,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6562",
+      "ad": "POWER ELEKTRONİK İSTEK OKULLARI AC ŞARJ İSTASYONU",
+      "operator": "POWER ELEKTRONİK SANAYİ VE TİCARET LİMİTED ŞİRKETİ",
+      "adres": "Selçuk Bey Mahallesi 737 Sokağı  No:13 Merkezefendi / DENİZLİ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.787991,
+      "boylam": 29.03071,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 11.5,
+        "dc": 16.25,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5602",
+      "ad": "TÜVTÜRK Araç Muayene İstasyonu-Merkez/DENİZLİ",
+      "operator": "TÜVTURK",
+      "adres": "Hacıeyüplü Mahallesi 3204 Sokağı  No:2 /2 Merkezefendi / DENİZLİ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.84369,
+      "boylam": 29.0395,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8905",
+      "ad": "Halıcı Gölcükler Ulus Mağazası",
+      "operator": "solarşarj",
+      "adres": "Cumhuriyet Mahallesi  No:211  Acıpayam Yolu Üzeri Pamukkale / DENİZLİ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.754475,
+      "boylam": 29.105954,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.89,
+        "dc": 13.89,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10604",
+      "ad": "Çimenoğlu Otel",
+      "operator": "solarşarj",
+      "adres": "Topraklık Mahallesi Doğan Caddesi  No:4 Pamukkale / DENİZLİ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.783797,
+      "boylam": 29.092633,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 10.89,
+        "dc": 13.89,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4353",
+      "ad": "Dent20",
+      "operator": "getacharge",
+      "adres": "Sırakapılar Mahallesi 1771. Sokağı  No:5 A Merkezefendi / DENİZLİ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.7815,
+      "boylam": 29.080417,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8480",
+      "ad": "Ağam Butik Hotel",
+      "operator": "getacharge",
+      "adres": "Cumhuriyet Mahallesi 14 Mayıs Caddesi Buldan / DENİZLİ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.047226,
+      "boylam": 28.840635,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20109",
+      "ad": "Batı Denizli - Volkswagen",
+      "operator": "D-Charge",
+      "adres": "Eskihisar Mahallesi  No:325 Merkezefendi / DENİZLİ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.8192,
+      "boylam": 29.12678,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22702",
+      "ad": "Batı Denizli - Cupra",
+      "operator": "D-Charge",
+      "adres": "Eskihisar Mah. Mahallesi  No:325 Merkezefendi / DENİZLİ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.819294,
+      "boylam": 29.127736,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19950",
+      "ad": "Pamukkale Üniversitesi - İİBF",
+      "operator": "oncharge",
+      "adres": "Kınıklı Mahallesi Üniversite Caddesi  Pamukkale Üniversitesi İibf Pamukkale / DENİZLİ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.737457,
+      "boylam": 29.10672,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19952",
+      "ad": "Pamukkale Üniversitesi - Rektörlük",
+      "operator": "oncharge",
+      "adres": "Kınıklı Mahallesi Üniversite Caddesi  Pamukkale Üniversitesi Rektörlük Pamukkale / DENİZLİ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 37.738388,
+      "boylam": 29.10491,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19954",
+      "ad": "Pamukkale Üniversitesi - Spor Bilimleri Fakültesi",
+      "operator": "oncharge",
+      "adres": "Kınıklı Mahallesi Üniversite Caddesi Pamukkale / DENİZLİ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.738052,
+      "boylam": 29.094168,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3373",
+      "ad": "Otojet - Sadıkoğlu Petrol",
+      "operator": "Otojet",
+      "adres": "Uluçam Mahallesi Denizli Yolu Caddesi  No:35 Kale / DENİZLİ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.457266,
+      "boylam": 28.862435,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18223",
+      "ad": "Otojet - Denizli Belediyesi Hasan Gönüllü Otoparkı",
+      "operator": "Otojet",
+      "adres": "Sırakapılar Mahallesi 1771 Sokağı  No:10 Merkezefendi / DENİZLİ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.780903,
+      "boylam": 29.080829,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18226",
+      "ad": "Otojet - Denizli Belediyesi Nihat Zeybekçi Kongre Merkezi",
+      "operator": "Otojet",
+      "adres": "İncilipınar Mahallesi 3385 Sokağı Pamukkale / DENİZLİ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.759165,
+      "boylam": 29.094129,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18973",
+      "ad": "Otojet - Denizli Belediyesi Servergazi Parkı",
+      "operator": "Otojet",
+      "adres": "Gerzele Mahallesi Şahin Sokağı  No:6 Merkezefendi / DENİZLİ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.742488,
+      "boylam": 29.048106,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19152",
+      "ad": "Otojet - Denizli Belediyesi 15 Mayıs Otoparkı",
+      "operator": "Otojet",
+      "adres": "15 Mayıs Mahallesi Pamukkale / DENİZLİ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.775961,
+      "boylam": 29.092062,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19155",
+      "ad": "Otojet - Denizli Belediyesi Çal Caddesi",
+      "operator": "Otojet",
+      "adres": "Sümer Mahallesi Çal Caddesi Caddesi Merkezefendi / DENİZLİ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.789863,
+      "boylam": 29.089951,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19724",
+      "ad": "Otojet - Forum Çamlık Önü Doğan Demircioğlu",
+      "operator": "Otojet",
+      "adres": "Mehmetçik Mahallesi İncilipınar Caddesi  No:146 Pamukkale / DENİZLİ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.753021,
+      "boylam": 29.085821,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19738",
+      "ad": "Otojet - Çamlık Parkı İç Otoparkı",
+      "operator": "Otojet",
+      "adres": "Çamlaraltı Mahallesi Pamukkale / DENİZLİ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.742098,
+      "boylam": 29.088578,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19745",
+      "ad": "Otojet - Çamlık Katlı Otoparkı",
+      "operator": "Otojet",
+      "adres": "Kınıklı Mahallesi 6012 Sokağı  No:4 Pamukkale / DENİZLİ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.746687,
+      "boylam": 29.08819,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23498",
+      "ad": "Otojet — Ferah Evler Sitesi",
+      "operator": "Otojet",
+      "adres": "Yenişehir Mahallesi 65 Sokağı  No:3 Merkezefendi / DENİZLİ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.760767,
+      "boylam": 29.03543,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3482",
+      "ad": "Herakles Termal Otel",
+      "operator": "otoWATT",
+      "adres": "Karahayıt Mahallesi 118 Kızılhamam Caddesi  No:8/A Pamukkale / DENİZLİ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.960521,
+      "boylam": 29.109096,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3483",
+      "ad": "Denizli Özel Sağlık Hastanesi",
+      "operator": "otoWATT",
+      "adres": "Bahçelievler Mahallesi 3007. Sokağı  No:23A Merkezefendi / DENİZLİ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.775213,
+      "boylam": 29.046697,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3847",
+      "ad": "Casa Bianca Hotel",
+      "operator": "otoWATT",
+      "adres": "Servergazi Mahallesi Nar Sokağı  No:2 Merkezefendi / DENİZLİ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.765408,
+      "boylam": 29.052091,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4542",
+      "ad": "Pekdemir Bereketli AVM",
+      "operator": "otoWATT",
+      "adres": "Adalet Mahallesi  No:59-60 Merkezefendi / DENİZLİ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.780434,
+      "boylam": 29.017544,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8192",
+      "ad": "Garson Şükrü Aile Restaurant",
+      "operator": "otoWATT",
+      "adres": "Gökpınar Mahallesi  No:33 Merkez / DENİZLİ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.731059,
+      "boylam": 29.152641,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3845",
+      "ad": "Gün Market Bereketli Mağazası",
+      "operator": "otoWATT",
+      "adres": "Adalet Mahallesi  No:59-60 Merkezefendi / DENİZLİ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.779053,
+      "boylam": 29.020503,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23777",
+      "ad": "Golden Life",
+      "operator": "otoWATT",
+      "adres": "Yenişafak Mahallesi 1050 Sokağı  No:31/4 Merkezefendi / DENİZLİ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.796144,
+      "boylam": 29.027817,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24318",
+      "ad": "Güzelbahçe Sitesi",
+      "operator": "otoWATT",
+      "adres": "Yenişafak Mahallesi 1017 Sokağı  No:6A/1 Merkezefendi / DENİZLİ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.800357,
+      "boylam": 29.024536,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3292",
+      "ad": "ANGELS PARK",
+      "operator": "TORA",
+      "adres": "Sümer Mahallesi  No:51 Merkezefendi / DENİZLİ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.789286,
+      "boylam": 29.099236,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4849",
+      "ad": "NERGİZ BALIK RESTAURANT",
+      "operator": "MYCHARGE",
+      "adres": "Mehmetçik Mahallesi  No:53A /Z1 Pamukkale / DENİZLİ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.751789,
+      "boylam": 29.08613,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.65,
+        "dc": 15,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6356",
+      "ad": "DENİZLİ CANER OTOMOTİV",
+      "operator": "VOLTRUN",
+      "adres": "Sevindik Mahallesi . Caddesi 2290 Sokağı  No:96 Merkezefendi / DENİZLİ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.80532,
+      "boylam": 29.09546,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16436",
+      "ad": "Grand İtimat Otel-2",
+      "operator": "Trugo",
+      "adres": "Cumhuriyet Mahallesi  No:205 Pamukkale / DENİZLİ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.7552,
+      "boylam": 29.1063,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23216",
+      "ad": "BrewMood Cafe",
+      "operator": "Trugo",
+      "adres": "Çamlık Mahallesi Hasan Erbil Caddesi  No:8/A Acıpayam / DENİZLİ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.43078,
+      "boylam": 29.33904,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6311",
+      "ad": "B-CHARGE - ÖZPAM SUBARU",
+      "operator": "B-CHARGE",
+      "adres": "Kale Mahallesi 338 Sokağı  No:12/A Pamukkale / DENİZLİ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.80796,
+      "boylam": 29.17051,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 11.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/190",
+      "ad": "COLOSSAE HOTEL SPA",
+      "operator": "ovolt",
+      "adres": "Karahayıt Mahallesi 108 Oteller Sokağı  No:5 Pamukkale / DENİZLİ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.955287,
+      "boylam": 29.111267,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2553",
+      "ad": "Hiera Park Otel",
+      "operator": "zes",
+      "adres": "Karahayit Mahallesi 127 Kızılseki Sokağı  No:115 Pamukkale / DENİZLİ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.958559,
+      "boylam": 29.100296,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2554",
+      "ad": "Köklü Otel",
+      "operator": "zes",
+      "adres": "Kocabaş Mahallesi  No:65 Honaz / DENİZLİ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.812958,
+      "boylam": 29.320422,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2555",
+      "ad": "Ladik Termal",
+      "operator": "zes",
+      "adres": "Karahayit Mahallesi 141 Sevgi Yolu Sokağı  No:29 Pamukkale / DENİZLİ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.965195,
+      "boylam": 29.101887,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2556",
+      "ad": "Lycus River Otel",
+      "operator": "zes",
+      "adres": "Karahayit Mahallesi 108 Oteller Sokağı  No:3 Pamukkale / DENİZLİ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.954118,
+      "boylam": 29.10981,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2558",
+      "ad": "Özmeda Enerji Denizli",
+      "operator": "zes",
+      "adres": "Beylerbeyi Mahallesi Beylerbeyi Sokağı  No:1 Sarayköy / DENİZLİ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.885719,
+      "boylam": 28.99388,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2559",
+      "ad": "Pam Termal Otel",
+      "operator": "zes",
+      "adres": "Karahayit Mahallesi 120 Sağlık Sokağı  No:5 Pamukkale / DENİZLİ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.961535,
+      "boylam": 29.108183,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4196",
+      "ad": "Doğa Otel",
+      "operator": "zes",
+      "adres": "Karahayit Mahallesi 147 Seyir Sokağı  No:9/1 Pamukkale / DENİZLİ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.962477,
+      "boylam": 29.101616,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7507",
+      "ad": "Hometeks Tekstil Denizli",
+      "operator": "zes",
+      "adres": "Kumkısık Mahallesi  No:312 Merkezefendi / DENİZLİ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.875015,
+      "boylam": 29.018439,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7851",
+      "ad": "Polat Termal Otel",
+      "operator": "zes",
+      "adres": "Karahayıt Mahallesi 112 Sokağı  No:5 Pamukkale / DENİZLİ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.957725,
+      "boylam": 29.109254,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/584",
+      "ad": "Çeşmeliler Bosch Araç Servisi Denizli",
+      "operator": "zes",
+      "adres": "Sırakapılar Mahallesi 1581. Sokağı  No:4 Merkezefendi / DENİZLİ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.808205,
+      "boylam": 29.070913,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/585",
+      "ad": "Çok İyi Kaklık Mola Cafe&Restaurant Denizli",
+      "operator": "zes",
+      "adres": "Aşağı Dere Mahallesi Aşağı Dere Sokağı  No:324 /1 Honaz / DENİZLİ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.821322,
+      "boylam": 29.375762,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/609",
+      "ad": "Pamukkale Migros Denizli",
+      "operator": "zes",
+      "adres": "Cumhuriyet Mahallesi 1268 Sokağı Pamukkale / DENİZLİ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.762839,
+      "boylam": 29.107528,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/610",
+      "ad": "Park Dedeman Denizli Hotel",
+      "operator": "zes",
+      "adres": "Karşıyaka Mahallesi 2394 Sokağı  No:4 /1 Pamukkale / DENİZLİ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.814417,
+      "boylam": 29.11819,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/612",
+      "ad": "Sinpaş Aquamall AVM Açık Otopark Denizli",
+      "operator": "zes",
+      "adres": "Gökpınar Mahallesi  No:185 Merkezefendi / DENİZLİ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.818711,
+      "boylam": 29.058432,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/613",
+      "ad": "Sinpaş Aquamall AVM Kapalı Otopark Denizli",
+      "operator": "zes",
+      "adres": "Gökpınar Mahallesi  No:185 Merkezefendi / DENİZLİ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.818969,
+      "boylam": 29.056903,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2568",
+      "ad": "Villa Lycus Otel",
+      "operator": "zes",
+      "adres": "Karahayit Mahallesi  No:17 Pamukkale / DENİZLİ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.958876,
+      "boylam": 29.104219,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1753",
+      "ad": "Kasta Otomotiv",
+      "operator": "zes",
+      "adres": "Beylerbeyi Mahallesi Beylerbeyi Caddesi Sarayköy / DENİZLİ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.882415,
+      "boylam": 28.99615,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13945",
+      "ad": "LEMAN KÜLTÜR DENİZLİ",
+      "operator": "i-şarj",
+      "adres": "Yunusemre Mahallesi Yunus Emre Caddesi  No:89/1 Pamukkale / DENİZLİ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.74543,
+      "boylam": 29.10807,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.98,
+        "dc": 11.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/557",
+      "ad": "TRİPOLİS HOTEL PAMUKKALE",
+      "operator": "VOLTRUN",
+      "adres": "Pamukkale Mahallesi  No:96 Pamukkale / DENİZLİ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.919523,
+      "boylam": 29.109406,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10432",
+      "ad": "DENİZLİ CERRAHİ HASTANESİ",
+      "operator": "VOLTRUN",
+      "adres": "Zeytinköy Mahallesi  No:5/B Pamukkale / DENİZLİ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.739285,
+      "boylam": 29.113563,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12983",
+      "ad": "RAMADA RESORT BY WYNDHAM PAMUKALE THERMAL HOTEL",
+      "operator": "VOLTRUN",
+      "adres": "Karahayıt Mahallesi 15 Cami Sokağı  No:26/1 Pamukkale / DENİZLİ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.953096,
+      "boylam": 29.102433,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14249",
+      "ad": "Denizli Zima Office",
+      "operator": "wat mobilite",
+      "adres": "Merkezefendi Mahallesi Mahallesi Kadife Sokağı  No:17/D Merkezefendi / DENİZLİ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.766514,
+      "boylam": 29.051252,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22403",
+      "ad": "0030-0031-0032",
+      "operator": "windmark",
+      "adres": "Kınıklı Mahallesi Hüseyin Yılmaz Caddesi  No:67  Pamukkale Üni Pamukkale Teknokenti Pamukkale / DENİZLİ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.7387,
+      "boylam": 29.0923,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.9,
+        "dc": 9.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6072",
+      "ad": "0000112",
+      "operator": "windmark",
+      "adres": "Kınıklı Mahallesi Hüseyin Yılmaz Caddesi  No:67  Paü Teknokent Merkezefendi / DENİZLİ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.73873,
+      "boylam": 29.09199,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.9,
+        "dc": 9.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11883",
+      "ad": "Denizli Gürlesin Tekstil Satış Mağazası",
+      "operator": "Teknus",
+      "adres": "Kumkısık Mahallesi  Denizli Aydın Yolu Merkez / DENİZLİ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.8763,
+      "boylam": 29.0094,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/4815",
+      "ad": "Denizli İmtaş AŞ",
+      "operator": "ZEPLİN CAR rental",
+      "adres": "Akçeşme Mahallesi  No:228 Merkezefendi / DENİZLİ",
+      "ilce": null,
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.815651,
+      "boylam": 29.061883,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.5,
+        "dc": 10.3,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23187",
+      "ad": "Pamukkale Belediyesi Açık Otopark",
+      "operator": "AOSTECHNOLOGY",
+      "adres": "İncilipınar Mahallesi  No:234 Merkez / DENİZLİ",
+      "ilce": null,
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.76274,
+      "boylam": 29.102916,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.8,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10711",
+      "ad": "Halıcı Gölcükler 29 Ekim Bulvarı",
+      "operator": "solarşarj",
+      "adres": "Mehmet Akif Ersoy Mahallesi  No:152 Merkezefendi / DENİZLİ",
+      "ilce": null,
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.77833,
+      "boylam": 29.050224,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.89,
+        "dc": 13.89,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11291",
+      "ad": "Çameli Taş Konakları",
+      "operator": "solarşarj",
+      "adres": "Yeni Mahallesi  No:46 Çameli / DENİZLİ",
+      "ilce": null,
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.081534,
+      "boylam": 29.359567,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.89,
+        "dc": 13.89,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14020",
+      "ad": "Hayma Restoran",
+      "operator": "solarşarj",
+      "adres": "Yeni Mahallesi  No:31  Acıpayam Yolu Üzeri Gökpınar Merkez / DENİZLİ",
+      "ilce": null,
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.730938,
+      "boylam": 29.15323,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.89,
+        "dc": 13.89,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16139",
+      "ad": "Merkezefendi Belediyesi/Kırçiçeği",
+      "operator": "otoWATT",
+      "adres": "Başkarcı Mahallesi Kadılar Yolun Caddesi  No:77/2 Merkezefendi / DENİZLİ",
+      "ilce": null,
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.772656,
+      "boylam": 28.993099,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8780",
+      "ad": "Pivottex Makina",
+      "operator": "zes",
+      "adres": "Gazi Mahallesi  No:27  1. Küçük Sanayi Sitesi Küme Evleri Babadağ / DENİZLİ",
+      "ilce": null,
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.822203,
+      "boylam": 28.863679,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4719",
+      "ad": "CANLAR GIDA- FZY 04",
+      "operator": "FZYENERGY",
+      "adres": "Aşağı Dere Mahallesi  Kaklık Mevkii Honaz / DENİZLİ",
+      "ilce": null,
+      "gucKw": 7,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 11,
+      "enlem": 37.81798,
+      "boylam": 29.37713,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.3,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8908",
+      "ad": "Şelale Resturant",
+      "operator": "solarşarj",
+      "adres": "Pınarkent Mahallesi  No:88A Pamukkale / DENİZLİ",
+      "ilce": null,
+      "gucKw": 7,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.809083,
+      "boylam": 29.207074,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.89,
+        "dc": 13.89,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8911",
+      "ad": "Çağlayan Resturant",
+      "operator": "solarşarj",
+      "adres": "Yeni Mahalle Mahallesi  No:523 Acıpayam / DENİZLİ",
+      "ilce": null,
+      "gucKw": 7,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.411337,
+      "boylam": 29.368986,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.89,
+        "dc": 13.89,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10605",
+      "ad": "Çınaraltı Restoran",
+      "operator": "solarşarj",
+      "adres": "Emirazizli Mahallesi Honaz / DENİZLİ",
+      "ilce": null,
+      "gucKw": 7,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.76696,
+      "boylam": 29.251833,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.89,
+        "dc": 13.89,
+        "birim": "TL/kWh"
+      }
+    }
+  ]
+}

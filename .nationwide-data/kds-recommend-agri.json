@@ -1,0 +1,325 @@
+{
+  "kaynak": "EPDK şarj ağı işletmeci kayıtları",
+  "guncellendi": "2026-12-07",
+  "lisans": "Kaynak gösterilerek alıntılanabilir: eŞarjRadar (esarjradar.com)",
+  "il": "Ağrı",
+  "sayfa": "https://esarjradar.com/agri-sarj-istasyonlari/",
+  "toplam": 15,
+  "istasyonlar": [
+    {
+      "epdkNo": "ŞRJ/7636",
+      "ad": "Ağrı Girişi Shell",
+      "operator": "Trugo",
+      "adres": "Yolugüzel Mahallesi  Erzurum Ağrı Yolu Merkez / AĞRI",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.7239,
+      "boylam": 42.9819,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7637",
+      "ad": "Doğubayazıt Ertur Otel",
+      "operator": "Trugo",
+      "adres": "Vatan Mahallesi  Çevreyolu Üstü Doğubayazıt / AĞRI",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.5523,
+      "boylam": 44.0607,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7638",
+      "ad": "Ağrı Grand Cenas Otel",
+      "operator": "Trugo",
+      "adres": "Fırat Mahallesi  Erzurum Yolu Üzeri Dsi Karşısı Merkez / AĞRI",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.713457,
+      "boylam": 43.019943,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19863",
+      "ad": "Alpet Ağrı Acarbey Pet.",
+      "operator": "MYZCO",
+      "adres": "Leylek Pınar Mahallesi Hani Baba Caddesi  No:25 Merkez / AĞRI",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.719659,
+      "boylam": 43.059669,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 11.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11627",
+      "ad": "Çelikler Petrol",
+      "operator": "oncharge",
+      "adres": "Müftüselim Mahallesi 432. Sokağı  No:2/6 Eleşkirt / AĞRI",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.79327,
+      "boylam": 42.707302,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11628",
+      "ad": "Yurtpınar Petrol",
+      "operator": "oncharge",
+      "adres": "Fırat Mahallesi Çevreyolu Caddesi  No:414  Sanayi Sitesi Merkez / AĞRI",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.7143,
+      "boylam": 43.0268,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12142",
+      "ad": "Patnos Hükümet Konağı",
+      "operator": "oncharge",
+      "adres": "Alpaslan Mahallesi Atatürk Caddesi  No:368 Patnos / AĞRI",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.238101,
+      "boylam": 42.848639,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12168",
+      "ad": "Ağrı Millet Bahçesi",
+      "operator": "oncharge",
+      "adres": "Gazi Mahallesi  Erzurum Transit Yolu Ağrı Millet Bahçesi Merkez / AĞRI",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.720845,
+      "boylam": 43.037947,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12480",
+      "ad": "Dambat Maden Suyu",
+      "operator": "GREEN SCIENCE",
+      "adres": "Yolluyazı Mahallesi  Yolluyazı Merkez / AĞRI",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.6574,
+      "boylam": 43.0165,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 7.7,
+        "dc": 9.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12481",
+      "ad": "Yenigun Dinlenme Tesisleri",
+      "operator": "GREEN SCIENCE",
+      "adres": "Taşteker Mahallesi Taşteker Sokağı  No:1 /Cevdet yenigün Taşlıçay / AĞRI",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.6103,
+      "boylam": 43.5466,
+      "yesilEnerji": false,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 7.7,
+        "dc": 9.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12479",
+      "ad": "Şelale Cafe",
+      "operator": "GREEN SCIENCE",
+      "adres": "Merkez Esentepe Mahallesi Kasaba Karşısı Sokağı  No:16 Eleşkirt / AĞRI",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.7941,
+      "boylam": 42.675,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 7.7,
+        "dc": 9.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5987",
+      "ad": "Kadoil, Zana Petrol, Ağrı",
+      "operator": "eşarj",
+      "adres": "Doğubeyazıt - Iğdır Karayolu Caddesi  No:76  Karaca Doğubayazıt / AĞRI",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.600631,
+      "boylam": 44.053119,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6331",
+      "ad": "Grand Cenas Hotel & Petrol Ağrı",
+      "operator": "zes",
+      "adres": "Fırat Mahallesi Çevre Yolu Caddesi  No:97 Merkez / AĞRI",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.713726,
+      "boylam": 43.020008,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/779",
+      "ad": "Doğubayazıt AVM Ağrı",
+      "operator": "zes",
+      "adres": "Çiftepınar Mahallesi Rıfkıbaşkaya Caddesi  No:17 Doğubayazıt / AĞRI",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.547675,
+      "boylam": 44.082593,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18208",
+      "ad": "FLORYA CAFE & RESTAURANT AĞRI",
+      "operator": "VOLTRUN",
+      "adres": "Abide Mahallesi Yaşar Kemal Caddesi  No:25 Merkez / AĞRI",
+      "ilce": null,
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.721,
+      "boylam": 43.0368,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    }
+  ]
+}

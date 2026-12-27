@@ -1,0 +1,782 @@
+{
+  "kaynak": "EPDK şarj ağı işletmeci kayıtları",
+  "guncellendi": "2026-12-07",
+  "lisans": "Kaynak gösterilerek alıntılanabilir: eŞarjRadar (esarjradar.com)",
+  "il": "Uşak",
+  "sayfa": "https://esarjradar.com/usak-sarj-istasyonlari/",
+  "toplam": 37,
+  "istasyonlar": [
+    {
+      "epdkNo": "ŞRJ/20700",
+      "ad": "ASTORŞARJ UŞAK SHERATON HOTEL",
+      "operator": "ASTOR",
+      "adres": "Dikilitaş Mahallesi Merkez / UŞAK",
+      "ilce": null,
+      "gucKw": 480,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.679392,
+      "boylam": 29.378516,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1594",
+      "ad": "ArteMola Petrol Ofisi Benzin İstasyonu",
+      "operator": "zes",
+      "adres": "Beylerhan Mahallesi  No:559 /A  Beylerhan Merkez / UŞAK",
+      "ilce": null,
+      "gucKw": 400,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 38.672372,
+      "boylam": 29.218656,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12382",
+      "ad": "Uşak Festiva AVM",
+      "operator": "zes",
+      "adres": "Sarayaltı Mahallesi Gazi Bulvarı Yanyolu Caddesi  No:173 Merkez / UŞAK",
+      "ilce": null,
+      "gucKw": 400,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 38.677614,
+      "boylam": 29.441225,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20671",
+      "ad": "Merkez Uşak",
+      "operator": "TESLA",
+      "adres": "Fevzi Çakmak Mahallesi  No:2 Merkez / UŞAK",
+      "ilce": null,
+      "gucKw": 250,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 12,
+      "enlem": 38.670849,
+      "boylam": 29.424309,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/20672",
+      "ad": "Can Palas Turizm",
+      "operator": "Trugo",
+      "adres": "Karakuyu Mahallesi  No:35 Merkez / UŞAK",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.6292,
+      "boylam": 29.3858,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21092",
+      "ad": "KALE DİZAYN BEST ŞARJ İSTASYONU",
+      "operator": "ORBİT ENERJİ HAB. TEK. SAN. VE TİC. A.Ş.",
+      "adres": "Atatürk Mahallesi  No:1321 Merkez / UŞAK",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.652227,
+      "boylam": 29.44176,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.6,
+        "dc": 13.69,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21393",
+      "ad": "Shell Uşak Merkez",
+      "operator": "SHELL",
+      "adres": "Unalan Mahallesi  No:108 Merkez / UŞAK",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.67644,
+      "boylam": 29.38875,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/16262",
+      "ad": "Semitaş",
+      "operator": "solarşarj",
+      "adres": "Dilek Mahallesi Hüsnü Çakın Caddesi  No:16/7 Banaz / UŞAK",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 38.717769,
+      "boylam": 29.716388,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.89,
+        "dc": 13.89,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20011",
+      "ad": "Batı Uşak - Volkswagen",
+      "operator": "D-Charge",
+      "adres": "Fevzi Çakmak Mahallesi  No:104/A Merkez / UŞAK",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 38.675022,
+      "boylam": 29.436102,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9859",
+      "ad": "ÖZTAN HASTANESİ",
+      "operator": "EN YAKIT",
+      "adres": "Atatürk Mahallesi  No:139 Merkez / UŞAK",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.675983,
+      "boylam": 29.388265,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5720",
+      "ad": "Uşak OSB",
+      "operator": "Trugo",
+      "adres": "Uşak Organize Sanayi Mahallesi 111. Caddesi  No:304/5 Merkez / UŞAK",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.677,
+      "boylam": 29.2171,
+      "yesilEnerji": true,
+      "mekanTuru": "sanayi",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16224",
+      "ad": "Çiftçioğlu Otomotiv",
+      "operator": "Trugo",
+      "adres": "Fevzi Çakmak Mahallesi  No:86A Merkez / UŞAK",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.6738,
+      "boylam": 29.4293,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16453",
+      "ad": "Shell Banaz",
+      "operator": "Trugo",
+      "adres": "Gedikler Mahallesi  No:38/22  Afyon Uşak Yolu Banaz / UŞAK",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.7058,
+      "boylam": 29.693,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12871",
+      "ad": "FESTİVA OUTLET",
+      "operator": "wat mobilite",
+      "adres": "Sarayaltı Mahallesi Merkez / UŞAK",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.677739,
+      "boylam": 29.441408,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16577",
+      "ad": "Uşak Deri Karma OSB",
+      "operator": "varr TM",
+      "adres": "Osb Mahallesi 17 Caddesi  No:31 Merkez / UŞAK",
+      "ilce": null,
+      "gucKw": 160,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.626008,
+      "boylam": 29.485167,
+      "yesilEnerji": true,
+      "mekanTuru": "sanayi",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9728",
+      "ad": "GÜLCE PETROL",
+      "operator": "Rst ChargePoint",
+      "adres": "Banaz Mahallesi  Piren  Kızılcaören Banaz / UŞAK",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.72515,
+      "boylam": 29.730761,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 5.9,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9729",
+      "ad": "KADOİL PETROL",
+      "operator": "Rst ChargePoint",
+      "adres": "Sirge Mahallesi  İğdeli  Sirge Merkez / UŞAK",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.617835,
+      "boylam": 28.890038,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 5.9,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9730",
+      "ad": "TERMO PETROL",
+      "operator": "Rst ChargePoint",
+      "adres": "Konak Mahallesi  Karadede Sivaslı / UŞAK",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.50192,
+      "boylam": 29.67696,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 5.9,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23515",
+      "ad": "Çağrı Elektronik Turizm",
+      "operator": "Trugo",
+      "adres": "İslice Mahallesi 1. Dere Caddesi  No:46/A Merkez / UŞAK",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.6757,
+      "boylam": 29.4089,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7152",
+      "ad": "Çağdaş Otomotiv, Uşak",
+      "operator": "eşarj",
+      "adres": "Fevzi Çakmak Mahallesi 1. Sokağı  No:84/A Merkez / UŞAK",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.6735,
+      "boylam": 29.428389,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10672",
+      "ad": "Uşak OSB",
+      "operator": "wat mobilite",
+      "adres": "Uşak Organize Sanayi Bölgesi Mahallesi  No:365 Merkez / UŞAK",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.677323,
+      "boylam": 29.219928,
+      "yesilEnerji": true,
+      "mekanTuru": "sanayi",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9849",
+      "ad": "Opet Ağaoğlu",
+      "operator": "wat mobilite",
+      "adres": "Kemalöz Mahallesi  No:135/A Merkez / UŞAK",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.675874,
+      "boylam": 29.388825,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14494",
+      "ad": "Yalım Garden Park Uşak",
+      "operator": "wat mobilite",
+      "adres": "Kaşbelen Mahallesi 2.derin Sokağı  No:18  Kaşbelen Mücavir Mevkii  Kaşbelen Merkez / UŞAK",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.677758,
+      "boylam": 29.326092,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3372",
+      "ad": "Otojet - Altuğ Uşak",
+      "operator": "Otojet",
+      "adres": "Fevzi Çakmak Mahallesi  No:30/A Merkez / UŞAK",
+      "ilce": null,
+      "gucKw": 90,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.669915,
+      "boylam": 29.41332,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21264",
+      "ad": "Özdilek Uşak AVM",
+      "operator": "zes",
+      "adres": "Fevzi Çakmak Mahallesi  No:2 Merkez / UŞAK",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.671913,
+      "boylam": 29.425596,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5618",
+      "ad": "TÜVTÜRK Araç Muayene İstasyonu-Merkez/UŞAK",
+      "operator": "TÜVTURK",
+      "adres": "Kaşbelen Mahallesi  No:418 A  Kaşbelen Mücavir  Mende Merkez / UŞAK",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.67595,
+      "boylam": 29.3112,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5016",
+      "ad": "Karahallı Öğretmenevi",
+      "operator": "zes",
+      "adres": "Yeni Mahallesi Sarmaşık Caddesi  No:22 Karahallı / UŞAK",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.32299,
+      "boylam": 29.538967,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1242",
+      "ad": "Ulubey Kanyonu",
+      "operator": "zes",
+      "adres": "Dilaver Mahallesi  No:11  Eskibaş Değirmen Yollarıküme Evleri Ulubey / UŞAK",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.418952,
+      "boylam": 29.304161,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1248",
+      "ad": "Yalım Garden Park Uşak",
+      "operator": "zes",
+      "adres": "Atatürk Mahallesi  No:260 /1 Sivaslı / UŞAK",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.508289,
+      "boylam": 29.675432,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2756",
+      "ad": "Cebeci Otel",
+      "operator": "zes",
+      "adres": "Ortaköy Mahallesi  No:332 /2  Ortaköy Merkez / UŞAK",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.672112,
+      "boylam": 29.596685,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1241",
+      "ad": "Gedik Petrol",
+      "operator": "zes",
+      "adres": "Elvanlar Mahallesi Uşak Caddesi  No:29 Eşme / UŞAK",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.411682,
+      "boylam": 28.99892,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2757",
+      "ad": "Lina Kasap Restorant",
+      "operator": "zes",
+      "adres": "Ortaköy Mahallesi  Afyon Karayolu Üzeri  Ortaköy Merkez / UŞAK",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.674201,
+      "boylam": 29.562279,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1245",
+      "ad": "Uşak Hamam Boğazı Tesisleri",
+      "operator": "zes",
+      "adres": "Hamamboğazı Tesisleri Mahallesi Banaz / UŞAK",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.77769,
+      "boylam": 29.823183,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1243",
+      "ad": "OEPSAŞ Uşak",
+      "operator": "zes",
+      "adres": "Cumhuriyet Mahallesi  No:11 /H  Atapark Meydanı Merkez / UŞAK",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.666778,
+      "boylam": 29.399911,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1246",
+      "ad": "Uşak karun AVM",
+      "operator": "zes",
+      "adres": "Cumhuriyet Mahallesi  No:50  Yanyol Merkez / UŞAK",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.667766,
+      "boylam": 29.400941,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1247",
+      "ad": "Uşak Ticaret ve Sanayi Odası",
+      "operator": "zes",
+      "adres": "Sarayaltı Mahallesi Kılcan Caddesi  No:1 Merkez / UŞAK",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.676898,
+      "boylam": 29.440391,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9142",
+      "ad": "VİTRA ARTEMA - NEMSER",
+      "operator": "VOLTRUN",
+      "adres": "Fevzi Çakmak Mahallesi  No:108/2 Merkez / UŞAK",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.675451,
+      "boylam": 29.437987,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    }
+  ]
+}

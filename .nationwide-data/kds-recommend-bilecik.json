@@ -1,0 +1,776 @@
+{
+  "kaynak": "EPDK şarj ağı işletmeci kayıtları",
+  "guncellendi": "2026-12-07",
+  "lisans": "Kaynak gösterilerek alıntılanabilir: eŞarjRadar (esarjradar.com)",
+  "il": "Bilecik",
+  "sayfa": "https://esarjradar.com/bilecik-sarj-istasyonlari/",
+  "toplam": 37,
+  "istasyonlar": [
+    {
+      "epdkNo": "ŞRJ/12377",
+      "ad": "Bozüyük Sarar Outlet İstanbul Yönü",
+      "operator": "zes",
+      "adres": "Çarşı Mahallesi Çevre Yolu Caddesi  No:250 Bozüyük / BİLECİK",
+      "ilce": null,
+      "gucKw": 400,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 12,
+      "enlem": 39.917519,
+      "boylam": 30.01502,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12371",
+      "ad": "Bozüyük Sarar Outlet Eskişehir Yönü",
+      "operator": "zes",
+      "adres": "Malhatun Caddesi  Çevreyolu 3.km. Bozüyük / BİLECİK",
+      "ilce": null,
+      "gucKw": 400,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 12,
+      "enlem": 39.915027,
+      "boylam": 30.013471,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21394",
+      "ad": "Shell Osmaneli",
+      "operator": "SHELL",
+      "adres": "İstanbul Antalya Yolu Mahallesi  No:172  Selçik Osmaneli / BİLECİK",
+      "ilce": null,
+      "gucKw": 320,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.384968,
+      "boylam": 29.995161,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/24315",
+      "ad": "Shell Bilecik",
+      "operator": "SHELL",
+      "adres": "Aşağıköy Köyü Mahallesi  No:104  D100 Karayolu  Aşağıköy Merkez / BİLECİK",
+      "ilce": null,
+      "gucKw": 320,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.135672,
+      "boylam": 30.023179,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/7299",
+      "ad": "ASTORŞARJ BOZÜYÜK SARAR OUTLET BURSA YÖNÜ",
+      "operator": "ASTOR",
+      "adres": "Çarşı Çevre Yolu Mahallesi Bozüyük / BİLECİK",
+      "ilce": null,
+      "gucKw": 300,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.91636,
+      "boylam": 30.0183,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6956",
+      "ad": "ASTORŞARJ BOZÜYÜK SARAR OUTLET ESKİŞEHİR YÖNÜ",
+      "operator": "ASTOR",
+      "adres": "Yenidoğan Mahallesi Malhatun Caddesi Bozüyük / BİLECİK",
+      "ilce": null,
+      "gucKw": 300,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.902617,
+      "boylam": 30.02848,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7494",
+      "ad": "BİLECİK BOZÜYÜK KÖFTECİ YUSUF ŞARJ",
+      "operator": "KÖFTECİ YUSUF",
+      "adres": "Çarşı Belediye Mahallesi Çevreyolu Caddesi Bozüyük / BİLECİK",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 39.90945,
+      "boylam": 30.01931,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15428",
+      "ad": "BİLECİK BOZÜYÜK KÖFTECİ YUSUF ŞARJ",
+      "operator": "KÖFTECİ YUSUF",
+      "adres": "Yeni Doğan Mahallesi Mal Hatun Caddesi  No:91/1 Bozüyük / BİLECİK",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 39.902608,
+      "boylam": 30.02849,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8443",
+      "ad": "Shell Bozüyük Giriş",
+      "operator": "Trugo",
+      "adres": "Saraycık Mahallesi  Bursa Eskişehir Yolu 4. Km Bozüyük / BİLECİK",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.9123,
+      "boylam": 29.9957,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9212",
+      "ad": "Köfteci Yusuf Osmaneli",
+      "operator": "Trugo",
+      "adres": "Büyükyenice Köyü Mahallesi Büyükyenice Mücavir Köysokak Sokağı Osmaneli / BİLECİK",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 40.36832,
+      "boylam": 30.03499,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2178",
+      "ad": "Bozüyük Sarar Outlet İstanbul Yönü 1",
+      "operator": "zes",
+      "adres": "Çarşı Mahallesi Çevreyolu Caddesi  No:250  Petrol Ofisi Araç Yıkama Yeri Yanı Bozüyük / BİLECİK",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.91699,
+      "boylam": 30.015763,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9374",
+      "ad": "Bilecik Hükümet Meydanı",
+      "operator": "Trugo",
+      "adres": "Hürriyet Dumlupınar Mahallesi 5. Sokağı  No:2 Merkez / BİLECİK",
+      "ilce": null,
+      "gucKw": 150,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.14445,
+      "boylam": 29.98193,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24476",
+      "ad": "PO Bozüyük-Otosar Bursa Yönü",
+      "operator": "5 şarj",
+      "adres": "Çarşı Mahallesi Çevre Yolu Caddesi  No:25 Bozüyük / BİLECİK",
+      "ilce": null,
+      "gucKw": 150,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.957195,
+      "boylam": 30.016001,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9714",
+      "ad": "POYRA",
+      "operator": "Rst ChargePoint",
+      "adres": "Poyra Mahallesi  Çayır  Poyra Bozüyük / BİLECİK",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.865358,
+      "boylam": 30.207557,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 5.9,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9718",
+      "ad": "VEZİRHAN",
+      "operator": "Rst ChargePoint",
+      "adres": "Vezirhan Mahallesi  Çetilkova Merkez / BİLECİK",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.250931,
+      "boylam": 30.022491,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 5.9,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2863",
+      "ad": "Aytemiz, Bilecik",
+      "operator": "eşarj",
+      "adres": "Bursa - Eskişehir Yolu Caddesi  No:94-51  Kızılcapınar Bozüyük / BİLECİK",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.888222,
+      "boylam": 29.938583,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24037",
+      "ad": "ASTORŞARJ BİLECİK GÖMLEK SANAYİ",
+      "operator": "ASTOR",
+      "adres": "İstasyon Mahallesi Merkez / BİLECİK",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.256798,
+      "boylam": 30.020605,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14479",
+      "ad": "Bilecik OSB",
+      "operator": "wat mobilite",
+      "adres": "Bilecik 1. Organize Sanayi Bölgesi Hürriyet Mahallesi Mahallesi 2. Caddesi  No:6 Merkez / BİLECİK",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.168875,
+      "boylam": 29.97853,
+      "yesilEnerji": true,
+      "mekanTuru": "sanayi",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2799",
+      "ad": "Opet Şeker Petrol 2",
+      "operator": "wat mobilite",
+      "adres": "Yeşilkent Mah. Mahallesi  No:3  Kümeevler Bozüyük / BİLECİK",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.892244,
+      "boylam": 30.081948,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2889",
+      "ad": "Opet Şeker Petrol 1",
+      "operator": "wat mobilite",
+      "adres": "Yeşilkent Mahallesi  No:62 Bozüyük / BİLECİK",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.894959,
+      "boylam": 30.061468,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10588",
+      "ad": "Aytemiz, Bilecik",
+      "operator": "eşarj",
+      "adres": "Hürriyet Mahallesi  No:64/A Merkez / BİLECİK",
+      "ilce": null,
+      "gucKw": 90,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.161694,
+      "boylam": 29.977944,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5589",
+      "ad": "PGP PETROL OSMANELİ-1#BLUE ENERJİ#",
+      "operator": "ŞarjMatik",
+      "adres": "Camikebir Mahallesi Ankara Caddesi  No:116 Osmaneli / BİLECİK",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.3584,
+      "boylam": 30.0134,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/11819",
+      "ad": "FEDERAL MERMER",
+      "operator": "ROYAL",
+      "adres": "İstasyon Mah Mahallesi Gölpazarı Yolu Caddesi Merkez / BİLECİK",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.255105,
+      "boylam": 29.903506,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/295",
+      "ad": "Balcılar Petrol",
+      "operator": "zes",
+      "adres": "Zafer Mahallesi İnönü Caddesi  No:10 İnhisar / BİLECİK",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.055549,
+      "boylam": 30.384801,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/297",
+      "ad": "Bilecik İçmeler Tesisi",
+      "operator": "zes",
+      "adres": "Selçik Mah, Mahallesi  Adapazarı - Bilecik Yolu Osmaneli / BİLECİK",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.402851,
+      "boylam": 30.020145,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/321",
+      "ad": "Malaman Petrol",
+      "operator": "zes",
+      "adres": "Selimiye Köyü Mahallesi Şehit Eren Bülbül Caddesi  No:8 /1  Mücavir Mevkii Osmaneli / BİLECİK",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.325855,
+      "boylam": 30.060062,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/481",
+      "ad": "Göl-Teks Petrol",
+      "operator": "zes",
+      "adres": "Orta Mahallesi Ankara Caddesi Gölpazarı / BİLECİK",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.281166,
+      "boylam": 30.330446,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1236",
+      "ad": "Orallar Petrol",
+      "operator": "zes",
+      "adres": "Yeni Mahallesi Adnan Kahveci Caddesi  No:21 Yenipazar / BİLECİK",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.177333,
+      "boylam": 30.51353,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1228",
+      "ad": "Başköy Petrol",
+      "operator": "zes",
+      "adres": "Bilecik Eskişehir D-100 Karayolu Mahallesi  No:69 /1  Merkez  Başköy Merkez / BİLECİK",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.090229,
+      "boylam": 30.010211,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1240",
+      "ad": "Eğilmezler Petrol",
+      "operator": "zes",
+      "adres": "Gülümbe Mahallesi Merkez / BİLECİK",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.19791,
+      "boylam": 29.974885,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1226",
+      "ad": "Acar Restaurant",
+      "operator": "zes",
+      "adres": "Bilecik Bözüyük Yolu 7.km Mahallesi  Küplü Merkez / BİLECİK",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.101799,
+      "boylam": 29.998132,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1231",
+      "ad": "Cennet Vadisi",
+      "operator": "zes",
+      "adres": "Eskişehir-bilecik 10.km Mahallesi  Kalanlar Merkez / BİLECİK",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.071674,
+      "boylam": 30.017131,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1238",
+      "ad": "Tünel Restaurant",
+      "operator": "zes",
+      "adres": "Bozüyük Bilecik 15.km Karayolu Mahallesi Merkez / BİLECİK",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.027263,
+      "boylam": 30.026706,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1232",
+      "ad": "Cıngılli Köfte Restoran",
+      "operator": "zes",
+      "adres": "Demirköy Mahallesi  No:288 Pazaryeri / BİLECİK",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.002662,
+      "boylam": 30.00827,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1239",
+      "ad": "Yıldızoğulları Akaryakıt",
+      "operator": "zes",
+      "adres": "Türkmenbaşı Mahallesi Ertuğrulgazi Caddesi  No:108 Söğüt / BİLECİK",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.027175,
+      "boylam": 30.17811,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1234",
+      "ad": "Grand Çalı Otel",
+      "operator": "zes",
+      "adres": "Kasımpaşa Mahallesi Stad Caddesi  No:16 Bozüyük / BİLECİK",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.902271,
+      "boylam": 30.033437,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11014",
+      "ad": "MERSU ALABALIK",
+      "operator": "VOLTRUN",
+      "adres": "Saraycık Mahallesi  No:BOZÜYÜK BURSA KARAYOLU 8. KM Bozüyük / BİLECİK",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.887422,
+      "boylam": 29.983119,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    }
+  ]
+}

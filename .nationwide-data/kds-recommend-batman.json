@@ -1,0 +1,1229 @@
+{
+  "kaynak": "EPDK şarj ağı işletmeci kayıtları",
+  "guncellendi": "2026-12-07",
+  "lisans": "Kaynak gösterilerek alıntılanabilir: eŞarjRadar (esarjradar.com)",
+  "il": "Batman",
+  "sayfa": "https://esarjradar.com/batman-sarj-istasyonlari/",
+  "toplam": 58,
+  "istasyonlar": [
+    {
+      "epdkNo": "ŞRJ/21467",
+      "ad": "Petrolcity, Batman Merkez - DC 3",
+      "operator": "Otopriz",
+      "adres": "Gültepe Mahallesi  No:60 Merkez / BATMAN",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.9202,
+      "boylam": 41.1357,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17110",
+      "ad": "Petrolcity, Batman Merkez - DC 2",
+      "operator": "Otopriz",
+      "adres": "Gültepe Mahallesi  No:60 Merkez / BATMAN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.9202,
+      "boylam": 41.1357,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7962",
+      "ad": "Batman BMC Servis",
+      "operator": "Trugo",
+      "adres": "Siirt Yolu Üzeri Mahallesi  Kösetarla Merkez / BATMAN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.8933,
+      "boylam": 41.214,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14836",
+      "ad": "Shell Batman Kozluk",
+      "operator": "Trugo",
+      "adres": "Kozluk Mahallesi  Diyarbakır Bitlis Yolu Kozluk / BATMAN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.1682,
+      "boylam": 41.481,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5719",
+      "ad": "Petrolcity AVM",
+      "operator": "Trugo",
+      "adres": "Gültepe Mahallesi  No:60 Merkez / BATMAN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.9202,
+      "boylam": 41.1356,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19697",
+      "ad": "Petrolcity AVM-2",
+      "operator": "Trugo",
+      "adres": "Gültepe Mahallesi  No:60 Merkez / BATMAN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.9199,
+      "boylam": 40.1369,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23594",
+      "ad": "ASPLUS HASANKEYF KALE PETROL",
+      "operator": "ASPLUS",
+      "adres": "Dicle Mahallesi  No:4 Hasankeyf / BATMAN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.73697,
+      "boylam": 41.40855,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6195",
+      "ad": "ASTORŞARJ BATMAN WORLDMAR AVM",
+      "operator": "ASTOR",
+      "adres": "Pınarbaşı Mahallesi Merkez / BATMAN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.89692,
+      "boylam": 41.12998,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9801",
+      "ad": "Ramanlılar Petrol",
+      "operator": "CheckPoint",
+      "adres": "Cudi Mahallesi Merkez / BATMAN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.885264,
+      "boylam": 41.139473,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 6.49,
+        "dc": 8.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9802",
+      "ad": "Emin Auto",
+      "operator": "CheckPoint",
+      "adres": "Oto Galericiler Mahallesi Merkez / BATMAN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.906563,
+      "boylam": 41.104618,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 6.49,
+        "dc": 8.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12838",
+      "ad": "Hasbahçe Oteli",
+      "operator": "CheckPoint",
+      "adres": "Kültür Mahallesi 337 Sokağı  No:1 Hasankeyf / BATMAN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.72909,
+      "boylam": 41.422571,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 6.49,
+        "dc": 8.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12839",
+      "ad": "Alpoil Petrol",
+      "operator": "CheckPoint",
+      "adres": "Mehmet Yatkın Mahallesi  No:29 Beşiri / BATMAN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.924244,
+      "boylam": 41.295961,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 6.49,
+        "dc": 8.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10842",
+      "ad": "İl Özel İdaresi Çok Katlı Otopark",
+      "operator": "CheckPoint",
+      "adres": "Meydan Mahallesi Cumhuriyet Caddesi Merkez / BATMAN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.880714,
+      "boylam": 41.12639,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 6.49,
+        "dc": 8.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13409",
+      "ad": "Yeşil Batman Otomotiv",
+      "operator": "CheckPoint",
+      "adres": "Bayındır Mahallesi  No:Yeşil Batman Plaza 25 /1 Merkez / BATMAN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.87946,
+      "boylam": 41.167322,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 6.49,
+        "dc": 8.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5547",
+      "ad": "PETROLCİTY AVM",
+      "operator": "Fast-Go",
+      "adres": "Gültepe Mahallesi  No:60 Merkez / BATMAN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.9201,
+      "boylam": 41.1366,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7433",
+      "ad": "BALPET PETROL",
+      "operator": "Fast-Go",
+      "adres": "Kültür Mahallesi Yeni Diyarbakır Caddesi  Halısaha Yanı Merkez / BATMAN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.9064,
+      "boylam": 41.1247,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7434",
+      "ad": "BATMAN PARK AVM",
+      "operator": "Fast-Go",
+      "adres": "Kültür Mahallesi  No:91/B - 01 Merkez / BATMAN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.9038,
+      "boylam": 41.1308,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17470",
+      "ad": "HFC Mimarlık, Merkez - 2 DC, 6 AC",
+      "operator": "Otopriz",
+      "adres": "Gültepe Mahallesi Eflatun Caddesi  No:30 Merkez / BATMAN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 10,
+      "enlem": 37.9168,
+      "boylam": 41.133,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19431",
+      "ad": "Karmersan Petrol, Merkez - DC",
+      "operator": "Otopriz",
+      "adres": "Cudi Mahallesi  No:233 Merkez / BATMAN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.889556,
+      "boylam": 41.154598,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6406",
+      "ad": "Petrolcity, Batman Merkez - DC",
+      "operator": "Otopriz",
+      "adres": "Gültepe Mahallesi  No:No:65/185 Merkez / BATMAN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.920212,
+      "boylam": 41.135703,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22049",
+      "ad": "Gercüş Öğretmenevi",
+      "operator": "Trugo",
+      "adres": "Bağlarbaşı Mahallesi Hükümet Caddesi  No:49 Gercüş / BATMAN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.569,
+      "boylam": 41.385,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9433",
+      "ad": "Batmanpark AVM",
+      "operator": "CheckPoint",
+      "adres": "Kültür Mah. Mahallesi  No:3158-101  Batmanpark Avm Merkez / BATMAN",
+      "ilce": null,
+      "gucKw": 80,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.903957,
+      "boylam": 41.13142,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 6.49,
+        "dc": 8.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9432",
+      "ad": "Petrolcity AVM",
+      "operator": "CheckPoint",
+      "adres": "Gültepe Mag. Mahallesi  No:60 Merkez / BATMAN",
+      "ilce": null,
+      "gucKw": 80,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.920065,
+      "boylam": 41.137185,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 6.49,
+        "dc": 8.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24181",
+      "ad": "BATMAN GİZVAN KURUYEMİŞ",
+      "operator": "CheckPoint",
+      "adres": "Tilmerç Mah. Mahallesi Ataullah Hamid Cad. No:19 Caddesi Merkez / BATMAN",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.91241,
+      "boylam": 41.1533,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 6.49,
+        "dc": 8.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5770",
+      "ad": "Otojet - Aydiş Petrol",
+      "operator": "Otojet",
+      "adres": "Örme Göze Küme Evler Mahallesi  Organize Sanayi Bölgesi Beşiri / BATMAN",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.897263,
+      "boylam": 41.220225,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1980",
+      "ad": "Hasankeyf Asmalı Konak-2",
+      "operator": "turuncu mühendislik",
+      "adres": "D955 Caddesi  Suçeken Köyü Hasankeyf / BATMAN",
+      "ilce": null,
+      "gucKw": 50,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.733734,
+      "boylam": 41.307026,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9,
+        "dc": 12,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2079",
+      "ad": "SOİL PETROL-2",
+      "operator": "turuncu mühendislik",
+      "adres": "Fatih Mahallesi  No:137 Merkez / BATMAN",
+      "ilce": null,
+      "gucKw": 50,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.895577,
+      "boylam": 41.147919,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9,
+        "dc": 12,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16444",
+      "ad": "Turuncu Mühendislik Batman Ramada Otel",
+      "operator": "turuncu mühendislik",
+      "adres": "Gültepe Mahallesi  No:160 Merkez / BATMAN",
+      "ilce": null,
+      "gucKw": 50,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.9463,
+      "boylam": 41.1413,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9,
+        "dc": 12,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5159",
+      "ad": "GÜNEY GRUP OTOMOTİV",
+      "operator": "PROMASTER",
+      "adres": "Petrol Mahallesi  No:69 Merkez / BATMAN",
+      "ilce": null,
+      "gucKw": 50,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.885886,
+      "boylam": 41.159033,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 7,
+        "dc": 9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5162",
+      "ad": "DEGİRMEN GRUP SOIL",
+      "operator": "PROMASTER",
+      "adres": "Bayındırlık Mahallesi  Hasankeyf Yolu Merkez / BATMAN",
+      "ilce": null,
+      "gucKw": 50,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.855231,
+      "boylam": 41.171569,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 7,
+        "dc": 9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12840",
+      "ad": "Mesire Alanı",
+      "operator": "CheckPoint",
+      "adres": "Bağdu Mahallesi Beşiri / BATMAN",
+      "ilce": null,
+      "gucKw": 40,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.906173,
+      "boylam": 41.265955,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 6.49,
+        "dc": 8.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9079",
+      "ad": "Otopratik (Eren Tic.), Batman",
+      "operator": "eşarj",
+      "adres": "Pazaryeri Mahallesi  No:267/1  Otogar Yanı B Blok Merkez / BATMAN",
+      "ilce": null,
+      "gucKw": 30,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.906806,
+      "boylam": 41.113722,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1976",
+      "ad": "Hibrit 1",
+      "operator": "turuncu mühendislik",
+      "adres": "Yenişehir Mahallesi  No:17AA Merkez / BATMAN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.850005,
+      "boylam": 41.099138,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9,
+        "dc": 12,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1978",
+      "ad": "Hasankeyf Asmalı Konak",
+      "operator": "turuncu mühendislik",
+      "adres": "D955 Caddesi  Suçeken Köyü Hasankeyf / BATMAN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.733734,
+      "boylam": 41.307026,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9,
+        "dc": 12,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2069",
+      "ad": "Mim Ada-1",
+      "operator": "turuncu mühendislik",
+      "adres": "Çamlıtepe Mahallesi 4037/b Sokağı Merkez / BATMAN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.904861,
+      "boylam": 41.152558,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9,
+        "dc": 12,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2070",
+      "ad": "Mim Ada-2",
+      "operator": "turuncu mühendislik",
+      "adres": "Çamlıtepe Mahallesi 4037/b Sokağı Merkez / BATMAN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.904855,
+      "boylam": 41.152527,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9,
+        "dc": 12,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2071",
+      "ad": "Mim Ada-3",
+      "operator": "turuncu mühendislik",
+      "adres": "Çamlıtepe Mahallesi 4037/b Sokağı Merkez / BATMAN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.904855,
+      "boylam": 41.152483,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9,
+        "dc": 12,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2076",
+      "ad": "ZİYADE-1",
+      "operator": "turuncu mühendislik",
+      "adres": "Belde Mahallesi 3233 Sokağı Merkez / BATMAN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.909113,
+      "boylam": 41.136569,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9,
+        "dc": 12,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2077",
+      "ad": "ZİYADE-2",
+      "operator": "turuncu mühendislik",
+      "adres": "Belde Mahallesi 3233 Sokağı  No:1 Merkez / BATMAN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.909119,
+      "boylam": 41.136519,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9,
+        "dc": 12,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2078",
+      "ad": "SOİL PETROL-1",
+      "operator": "turuncu mühendislik",
+      "adres": "Fatih Mahallesi  No:137 Merkez / BATMAN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.895541,
+      "boylam": 41.14793,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9,
+        "dc": 12,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2156",
+      "ad": "Ramada Erzinia-2",
+      "operator": "turuncu mühendislik",
+      "adres": "Gültepe Mahallesi  No:68 Merkez / BATMAN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.945622,
+      "boylam": 41.141425,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9,
+        "dc": 12,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2333",
+      "ad": "Buket Lahmacun - 1",
+      "operator": "turuncu mühendislik",
+      "adres": "Kültür Mahallesi  No:243 Merkez / BATMAN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.906244,
+      "boylam": 41.119927,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9,
+        "dc": 12,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2334",
+      "ad": "Safir Plaza Batman - 1",
+      "operator": "turuncu mühendislik",
+      "adres": "Gap Mahallesi Diyarbakır Caddesi 2509 Sokağı Merkez / BATMAN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.900772,
+      "boylam": 41.131752,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9,
+        "dc": 12,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2335",
+      "ad": "Ramada Erzinia-1",
+      "operator": "turuncu mühendislik",
+      "adres": "Gültepe Mahallesi Merkez / BATMAN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.945622,
+      "boylam": 41.14138,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9,
+        "dc": 12,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3149",
+      "ad": "Auto Store-1",
+      "operator": "turuncu mühendislik",
+      "adres": "Girbereşik Mahallesi 3763 Sokağı Merkez / BATMAN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.906475,
+      "boylam": 41.104025,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9,
+        "dc": 12,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3150",
+      "ad": "Auto Store-2",
+      "operator": "turuncu mühendislik",
+      "adres": "Girbereşik Mahallesi 3763 Sokağı Merkez / BATMAN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.906463,
+      "boylam": 41.104086,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9,
+        "dc": 12,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3151",
+      "ad": "Auto Store-3",
+      "operator": "turuncu mühendislik",
+      "adres": "Girbereşik Mahallesi 3763 Sokağı Merkez / BATMAN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.906437,
+      "boylam": 41.104111,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9,
+        "dc": 12,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3152",
+      "ad": "Auto Store-4",
+      "operator": "turuncu mühendislik",
+      "adres": "Girbereşik Mahallesi 3763 Sokağı Merkez / BATMAN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.90642,
+      "boylam": 41.104157,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9,
+        "dc": 12,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13385",
+      "ad": "AYAZ_ÇİÇEK_MİDYAT_ANTİK_OTEL",
+      "operator": "ŞarjMatik",
+      "adres": "Bağlarbaşı Mah Mahallesi Yeni Çevre Yolu Cad Caddesi  No:0  Yolağzı Köyü Gercüş / BATMAN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.604074,
+      "boylam": 41.301183,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/4756",
+      "ad": "BATMAN OTOYURT",
+      "operator": "PROMASTER",
+      "adres": "Gırbereşık Mahallesi 4127 Sokağı Merkez / BATMAN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.9067,
+      "boylam": 41.108136,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 7,
+        "dc": 9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5018",
+      "ad": "BATMAN OTOYURT-2",
+      "operator": "PROMASTER",
+      "adres": "Gırbereşık Mahallesi 4127 Sokağı Merkez / BATMAN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.908567,
+      "boylam": 41.103586,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 7,
+        "dc": 9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5442",
+      "ad": "Beşiri Belediyesi",
+      "operator": "PROMASTER",
+      "adres": "Mili Egemenlik Mahallesi Cumhuriyet Caddesi Beşiri / BATMAN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.915511,
+      "boylam": 41.293089,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 7,
+        "dc": 9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17358",
+      "ad": "BEŞİRİ PTT",
+      "operator": "PROMASTER",
+      "adres": "Mehmet Yatkın Mahallesi Namık Kemal Caddesi Beşiri / BATMAN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.918694,
+      "boylam": 41.291022,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 7,
+        "dc": 9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5598",
+      "ad": "TÜVTÜRK Araç Muayene İstasyonu-Merkez/BATMAN",
+      "operator": "TÜVTURK",
+      "adres": "Site Mahallesi  No:180 Merkez / BATMAN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.86182,
+      "boylam": 41.16057,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6405",
+      "ad": "Kofan, Batman Merkez - AC",
+      "operator": "Otopriz",
+      "adres": "Korik Mahallesi  No:92  Kofan Petrol Sitesi Kofan Petrol Blok Merkez / BATMAN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.888471,
+      "boylam": 41.156697,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7029",
+      "ad": "ASTORŞARJ BATMAN YAŞAM HASTANESİ",
+      "operator": "ASTOR",
+      "adres": "Pınarbaşı Mahallesi 2204 Sokağı  No:9 Merkez / BATMAN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.89485,
+      "boylam": 41.12885,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7236",
+      "ad": "MSA Otomotiv Bosch Car Service",
+      "operator": "zes",
+      "adres": "Güzeltepe Mahallesi Yeni Sanayi Cad. Caddesi 22 Sokağı  No:447/b/3 Merkez / BATMAN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.924023,
+      "boylam": 41.133428,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/860",
+      "ad": "TP FSM Petrol Batman",
+      "operator": "zes",
+      "adres": "Bayındır Mahallesi  No:54 Merkez / BATMAN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.86868,
+      "boylam": 41.163921,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    }
+  ]
+}

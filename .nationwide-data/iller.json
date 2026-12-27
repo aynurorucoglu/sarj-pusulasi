@@ -1,0 +1,818 @@
+{
+  "kaynak": "EPDK şarj ağı işletmeci kayıtları",
+  "guncellendi": "2026-12-07",
+  "lisans": "Kaynak gösterilerek alıntılanabilir: eŞarjRadar (esarjradar.com)",
+  "toplam": 81,
+  "iller": [
+    {
+      "ad": "İstanbul",
+      "slug": "istanbul",
+      "istasyon": 2420,
+      "hizliSarj": 1501,
+      "soket": 8490,
+      "enYuksekGucKw": 720,
+      "sayfa": "https://esarjradar.com/istanbul-sarj-istasyonlari/",
+      "istasyonlar": "https://esarjradar.com/api/il/istanbul.json"
+    },
+    {
+      "ad": "Ankara",
+      "slug": "ankara",
+      "istasyon": 1173,
+      "hizliSarj": 701,
+      "soket": 3783,
+      "enYuksekGucKw": 480,
+      "sayfa": "https://esarjradar.com/ankara-sarj-istasyonlari/",
+      "istasyonlar": "https://esarjradar.com/api/il/ankara.json"
+    },
+    {
+      "ad": "Antalya",
+      "slug": "antalya",
+      "istasyon": 805,
+      "hizliSarj": 403,
+      "soket": 2050,
+      "enYuksekGucKw": 400,
+      "sayfa": "https://esarjradar.com/antalya-sarj-istasyonlari/",
+      "istasyonlar": "https://esarjradar.com/api/il/antalya.json"
+    },
+    {
+      "ad": "Bursa",
+      "slug": "bursa",
+      "istasyon": 567,
+      "hizliSarj": 333,
+      "soket": 1615,
+      "enYuksekGucKw": 400,
+      "sayfa": "https://esarjradar.com/bursa-sarj-istasyonlari/",
+      "istasyonlar": "https://esarjradar.com/api/il/bursa.json"
+    },
+    {
+      "ad": "İzmir",
+      "slug": "izmir",
+      "istasyon": 566,
+      "hizliSarj": 346,
+      "soket": 1564,
+      "enYuksekGucKw": 720,
+      "sayfa": "https://esarjradar.com/izmir-sarj-istasyonlari/",
+      "istasyonlar": "https://esarjradar.com/api/il/izmir.json"
+    },
+    {
+      "ad": "Muğla",
+      "slug": "mugla",
+      "istasyon": 423,
+      "hizliSarj": 215,
+      "soket": 981,
+      "enYuksekGucKw": 400,
+      "sayfa": "https://esarjradar.com/mugla-sarj-istasyonlari/",
+      "istasyonlar": "https://esarjradar.com/api/il/mugla.json"
+    },
+    {
+      "ad": "Kayseri",
+      "slug": "kayseri",
+      "istasyon": 344,
+      "hizliSarj": 246,
+      "soket": 1167,
+      "enYuksekGucKw": 400,
+      "sayfa": "https://esarjradar.com/kayseri-sarj-istasyonlari/",
+      "istasyonlar": "https://esarjradar.com/api/il/kayseri.json"
+    },
+    {
+      "ad": "Kocaeli",
+      "slug": "kocaeli",
+      "istasyon": 316,
+      "hizliSarj": 202,
+      "soket": 938,
+      "enYuksekGucKw": 480,
+      "sayfa": "https://esarjradar.com/kocaeli-sarj-istasyonlari/",
+      "istasyonlar": "https://esarjradar.com/api/il/kocaeli.json"
+    },
+    {
+      "ad": "Balıkesir",
+      "slug": "balikesir",
+      "istasyon": 312,
+      "hizliSarj": 212,
+      "soket": 862,
+      "enYuksekGucKw": 400,
+      "sayfa": "https://esarjradar.com/balikesir-sarj-istasyonlari/",
+      "istasyonlar": "https://esarjradar.com/api/il/balikesir.json"
+    },
+    {
+      "ad": "Konya",
+      "slug": "konya",
+      "istasyon": 278,
+      "hizliSarj": 177,
+      "soket": 741,
+      "enYuksekGucKw": 400,
+      "sayfa": "https://esarjradar.com/konya-sarj-istasyonlari/",
+      "istasyonlar": "https://esarjradar.com/api/il/konya.json"
+    },
+    {
+      "ad": "Denizli",
+      "slug": "denizli",
+      "istasyon": 225,
+      "hizliSarj": 145,
+      "soket": 547,
+      "enYuksekGucKw": 400,
+      "sayfa": "https://esarjradar.com/denizli-sarj-istasyonlari/",
+      "istasyonlar": "https://esarjradar.com/api/il/denizli.json"
+    },
+    {
+      "ad": "Sakarya",
+      "slug": "sakarya",
+      "istasyon": 220,
+      "hizliSarj": 131,
+      "soket": 586,
+      "enYuksekGucKw": 400,
+      "sayfa": "https://esarjradar.com/sakarya-sarj-istasyonlari/",
+      "istasyonlar": "https://esarjradar.com/api/il/sakarya.json"
+    },
+    {
+      "ad": "Mersin",
+      "slug": "mersin",
+      "istasyon": 217,
+      "hizliSarj": 153,
+      "soket": 520,
+      "enYuksekGucKw": 400,
+      "sayfa": "https://esarjradar.com/mersin-sarj-istasyonlari/",
+      "istasyonlar": "https://esarjradar.com/api/il/mersin.json"
+    },
+    {
+      "ad": "Aydın",
+      "slug": "aydin",
+      "istasyon": 213,
+      "hizliSarj": 132,
+      "soket": 583,
+      "enYuksekGucKw": 400,
+      "sayfa": "https://esarjradar.com/aydin-sarj-istasyonlari/",
+      "istasyonlar": "https://esarjradar.com/api/il/aydin.json"
+    },
+    {
+      "ad": "Adana",
+      "slug": "adana",
+      "istasyon": 201,
+      "hizliSarj": 143,
+      "soket": 497,
+      "enYuksekGucKw": 720,
+      "sayfa": "https://esarjradar.com/adana-sarj-istasyonlari/",
+      "istasyonlar": "https://esarjradar.com/api/il/adana.json"
+    },
+    {
+      "ad": "Manisa",
+      "slug": "manisa",
+      "istasyon": 183,
+      "hizliSarj": 131,
+      "soket": 531,
+      "enYuksekGucKw": 720,
+      "sayfa": "https://esarjradar.com/manisa-sarj-istasyonlari/",
+      "istasyonlar": "https://esarjradar.com/api/il/manisa.json"
+    },
+    {
+      "ad": "Samsun",
+      "slug": "samsun",
+      "istasyon": 171,
+      "hizliSarj": 111,
+      "soket": 410,
+      "enYuksekGucKw": 400,
+      "sayfa": "https://esarjradar.com/samsun-sarj-istasyonlari/",
+      "istasyonlar": "https://esarjradar.com/api/il/samsun.json"
+    },
+    {
+      "ad": "Afyonkarahisar",
+      "slug": "afyonkarahisar",
+      "istasyon": 165,
+      "hizliSarj": 97,
+      "soket": 571,
+      "enYuksekGucKw": 400,
+      "sayfa": "https://esarjradar.com/afyonkarahisar-sarj-istasyonlari/",
+      "istasyonlar": "https://esarjradar.com/api/il/afyonkarahisar.json"
+    },
+    {
+      "ad": "Tekirdağ",
+      "slug": "tekirdag",
+      "istasyon": 164,
+      "hizliSarj": 107,
+      "soket": 398,
+      "enYuksekGucKw": 400,
+      "sayfa": "https://esarjradar.com/tekirdag-sarj-istasyonlari/",
+      "istasyonlar": "https://esarjradar.com/api/il/tekirdag.json"
+    },
+    {
+      "ad": "Çanakkale",
+      "slug": "canakkale",
+      "istasyon": 161,
+      "hizliSarj": 97,
+      "soket": 371,
+      "enYuksekGucKw": 400,
+      "sayfa": "https://esarjradar.com/canakkale-sarj-istasyonlari/",
+      "istasyonlar": "https://esarjradar.com/api/il/canakkale.json"
+    },
+    {
+      "ad": "Trabzon",
+      "slug": "trabzon",
+      "istasyon": 157,
+      "hizliSarj": 84,
+      "soket": 357,
+      "enYuksekGucKw": 400,
+      "sayfa": "https://esarjradar.com/trabzon-sarj-istasyonlari/",
+      "istasyonlar": "https://esarjradar.com/api/il/trabzon.json"
+    },
+    {
+      "ad": "Diyarbakır",
+      "slug": "diyarbakir",
+      "istasyon": 156,
+      "hizliSarj": 81,
+      "soket": 387,
+      "enYuksekGucKw": 360,
+      "sayfa": "https://esarjradar.com/diyarbakir-sarj-istasyonlari/",
+      "istasyonlar": "https://esarjradar.com/api/il/diyarbakir.json"
+    },
+    {
+      "ad": "Malatya",
+      "slug": "malatya",
+      "istasyon": 141,
+      "hizliSarj": 48,
+      "soket": 211,
+      "enYuksekGucKw": 400,
+      "sayfa": "https://esarjradar.com/malatya-sarj-istasyonlari/",
+      "istasyonlar": "https://esarjradar.com/api/il/malatya.json"
+    },
+    {
+      "ad": "Eskişehir",
+      "slug": "eskisehir",
+      "istasyon": 140,
+      "hizliSarj": 93,
+      "soket": 360,
+      "enYuksekGucKw": 720,
+      "sayfa": "https://esarjradar.com/eskisehir-sarj-istasyonlari/",
+      "istasyonlar": "https://esarjradar.com/api/il/eskisehir.json"
+    },
+    {
+      "ad": "Nevşehir",
+      "slug": "nevsehir",
+      "istasyon": 133,
+      "hizliSarj": 55,
+      "soket": 287,
+      "enYuksekGucKw": 300,
+      "sayfa": "https://esarjradar.com/nevsehir-sarj-istasyonlari/",
+      "istasyonlar": "https://esarjradar.com/api/il/nevsehir.json"
+    },
+    {
+      "ad": "Gaziantep",
+      "slug": "gaziantep",
+      "istasyon": 119,
+      "hizliSarj": 90,
+      "soket": 309,
+      "enYuksekGucKw": 360,
+      "sayfa": "https://esarjradar.com/gaziantep-sarj-istasyonlari/",
+      "istasyonlar": "https://esarjradar.com/api/il/gaziantep.json"
+    },
+    {
+      "ad": "Bolu",
+      "slug": "bolu",
+      "istasyon": 107,
+      "hizliSarj": 74,
+      "soket": 353,
+      "enYuksekGucKw": 480,
+      "sayfa": "https://esarjradar.com/bolu-sarj-istasyonlari/",
+      "istasyonlar": "https://esarjradar.com/api/il/bolu.json"
+    },
+    {
+      "ad": "Kahramanmaraş",
+      "slug": "kahramanmaras",
+      "istasyon": 95,
+      "hizliSarj": 69,
+      "soket": 232,
+      "enYuksekGucKw": 400,
+      "sayfa": "https://esarjradar.com/kahramanmaras-sarj-istasyonlari/",
+      "istasyonlar": "https://esarjradar.com/api/il/kahramanmaras.json"
+    },
+    {
+      "ad": "Düzce",
+      "slug": "duzce",
+      "istasyon": 92,
+      "hizliSarj": 61,
+      "soket": 301,
+      "enYuksekGucKw": 300,
+      "sayfa": "https://esarjradar.com/duzce-sarj-istasyonlari/",
+      "istasyonlar": "https://esarjradar.com/api/il/duzce.json"
+    },
+    {
+      "ad": "Sivas",
+      "slug": "sivas",
+      "istasyon": 91,
+      "hizliSarj": 68,
+      "soket": 236,
+      "enYuksekGucKw": 400,
+      "sayfa": "https://esarjradar.com/sivas-sarj-istasyonlari/",
+      "istasyonlar": "https://esarjradar.com/api/il/sivas.json"
+    },
+    {
+      "ad": "Edirne",
+      "slug": "edirne",
+      "istasyon": 86,
+      "hizliSarj": 54,
+      "soket": 218,
+      "enYuksekGucKw": 400,
+      "sayfa": "https://esarjradar.com/edirne-sarj-istasyonlari/",
+      "istasyonlar": "https://esarjradar.com/api/il/edirne.json"
+    },
+    {
+      "ad": "Ordu",
+      "slug": "ordu",
+      "istasyon": 82,
+      "hizliSarj": 54,
+      "soket": 175,
+      "enYuksekGucKw": 360,
+      "sayfa": "https://esarjradar.com/ordu-sarj-istasyonlari/",
+      "istasyonlar": "https://esarjradar.com/api/il/ordu.json"
+    },
+    {
+      "ad": "Kütahya",
+      "slug": "kutahya",
+      "istasyon": 78,
+      "hizliSarj": 41,
+      "soket": 164,
+      "enYuksekGucKw": 400,
+      "sayfa": "https://esarjradar.com/kutahya-sarj-istasyonlari/",
+      "istasyonlar": "https://esarjradar.com/api/il/kutahya.json"
+    },
+    {
+      "ad": "Şanlıurfa",
+      "slug": "sanliurfa",
+      "istasyon": 77,
+      "hizliSarj": 64,
+      "soket": 178,
+      "enYuksekGucKw": 360,
+      "sayfa": "https://esarjradar.com/sanliurfa-sarj-istasyonlari/",
+      "istasyonlar": "https://esarjradar.com/api/il/sanliurfa.json"
+    },
+    {
+      "ad": "Isparta",
+      "slug": "isparta",
+      "istasyon": 76,
+      "hizliSarj": 49,
+      "soket": 211,
+      "enYuksekGucKw": 320,
+      "sayfa": "https://esarjradar.com/isparta-sarj-istasyonlari/",
+      "istasyonlar": "https://esarjradar.com/api/il/isparta.json"
+    },
+    {
+      "ad": "Erzurum",
+      "slug": "erzurum",
+      "istasyon": 73,
+      "hizliSarj": 52,
+      "soket": 151,
+      "enYuksekGucKw": 360,
+      "sayfa": "https://esarjradar.com/erzurum-sarj-istasyonlari/",
+      "istasyonlar": "https://esarjradar.com/api/il/erzurum.json"
+    },
+    {
+      "ad": "Hatay",
+      "slug": "hatay",
+      "istasyon": 72,
+      "hizliSarj": 57,
+      "soket": 158,
+      "enYuksekGucKw": 360,
+      "sayfa": "https://esarjradar.com/hatay-sarj-istasyonlari/",
+      "istasyonlar": "https://esarjradar.com/api/il/hatay.json"
+    },
+    {
+      "ad": "Çorum",
+      "slug": "corum",
+      "istasyon": 71,
+      "hizliSarj": 53,
+      "soket": 181,
+      "enYuksekGucKw": 400,
+      "sayfa": "https://esarjradar.com/corum-sarj-istasyonlari/",
+      "istasyonlar": "https://esarjradar.com/api/il/corum.json"
+    },
+    {
+      "ad": "Yalova",
+      "slug": "yalova",
+      "istasyon": 71,
+      "hizliSarj": 38,
+      "soket": 183,
+      "enYuksekGucKw": 400,
+      "sayfa": "https://esarjradar.com/yalova-sarj-istasyonlari/",
+      "istasyonlar": "https://esarjradar.com/api/il/yalova.json"
+    },
+    {
+      "ad": "Elazığ",
+      "slug": "elazig",
+      "istasyon": 67,
+      "hizliSarj": 52,
+      "soket": 162,
+      "enYuksekGucKw": 360,
+      "sayfa": "https://esarjradar.com/elazig-sarj-istasyonlari/",
+      "istasyonlar": "https://esarjradar.com/api/il/elazig.json"
+    },
+    {
+      "ad": "Mardin",
+      "slug": "mardin",
+      "istasyon": 62,
+      "hizliSarj": 47,
+      "soket": 149,
+      "enYuksekGucKw": 360,
+      "sayfa": "https://esarjradar.com/mardin-sarj-istasyonlari/",
+      "istasyonlar": "https://esarjradar.com/api/il/mardin.json"
+    },
+    {
+      "ad": "Kastamonu",
+      "slug": "kastamonu",
+      "istasyon": 61,
+      "hizliSarj": 40,
+      "soket": 130,
+      "enYuksekGucKw": 240,
+      "sayfa": "https://esarjradar.com/kastamonu-sarj-istasyonlari/",
+      "istasyonlar": "https://esarjradar.com/api/il/kastamonu.json"
+    },
+    {
+      "ad": "Aksaray",
+      "slug": "aksaray",
+      "istasyon": 60,
+      "hizliSarj": 47,
+      "soket": 154,
+      "enYuksekGucKw": 400,
+      "sayfa": "https://esarjradar.com/aksaray-sarj-istasyonlari/",
+      "istasyonlar": "https://esarjradar.com/api/il/aksaray.json"
+    },
+    {
+      "ad": "Rize",
+      "slug": "rize",
+      "istasyon": 59,
+      "hizliSarj": 33,
+      "soket": 125,
+      "enYuksekGucKw": 200,
+      "sayfa": "https://esarjradar.com/rize-sarj-istasyonlari/",
+      "istasyonlar": "https://esarjradar.com/api/il/rize.json"
+    },
+    {
+      "ad": "Tokat",
+      "slug": "tokat",
+      "istasyon": 59,
+      "hizliSarj": 34,
+      "soket": 108,
+      "enYuksekGucKw": 320,
+      "sayfa": "https://esarjradar.com/tokat-sarj-istasyonlari/",
+      "istasyonlar": "https://esarjradar.com/api/il/tokat.json"
+    },
+    {
+      "ad": "Batman",
+      "slug": "batman",
+      "istasyon": 58,
+      "hizliSarj": 30,
+      "soket": 118,
+      "enYuksekGucKw": 240,
+      "sayfa": "https://esarjradar.com/batman-sarj-istasyonlari/",
+      "istasyonlar": "https://esarjradar.com/api/il/batman.json"
+    },
+    {
+      "ad": "Giresun",
+      "slug": "giresun",
+      "istasyon": 58,
+      "hizliSarj": 40,
+      "soket": 129,
+      "enYuksekGucKw": 240,
+      "sayfa": "https://esarjradar.com/giresun-sarj-istasyonlari/",
+      "istasyonlar": "https://esarjradar.com/api/il/giresun.json"
+    },
+    {
+      "ad": "Van",
+      "slug": "van",
+      "istasyon": 57,
+      "hizliSarj": 34,
+      "soket": 127,
+      "enYuksekGucKw": 360,
+      "sayfa": "https://esarjradar.com/van-sarj-istasyonlari/",
+      "istasyonlar": "https://esarjradar.com/api/il/van.json"
+    },
+    {
+      "ad": "Zonguldak",
+      "slug": "zonguldak",
+      "istasyon": 55,
+      "hizliSarj": 39,
+      "soket": 123,
+      "enYuksekGucKw": 300,
+      "sayfa": "https://esarjradar.com/zonguldak-sarj-istasyonlari/",
+      "istasyonlar": "https://esarjradar.com/api/il/zonguldak.json"
+    },
+    {
+      "ad": "Kırklareli",
+      "slug": "kirklareli",
+      "istasyon": 53,
+      "hizliSarj": 36,
+      "soket": 138,
+      "enYuksekGucKw": 240,
+      "sayfa": "https://esarjradar.com/kirklareli-sarj-istasyonlari/",
+      "istasyonlar": "https://esarjradar.com/api/il/kirklareli.json"
+    },
+    {
+      "ad": "Amasya",
+      "slug": "amasya",
+      "istasyon": 52,
+      "hizliSarj": 31,
+      "soket": 126,
+      "enYuksekGucKw": 400,
+      "sayfa": "https://esarjradar.com/amasya-sarj-istasyonlari/",
+      "istasyonlar": "https://esarjradar.com/api/il/amasya.json"
+    },
+    {
+      "ad": "Yozgat",
+      "slug": "yozgat",
+      "istasyon": 47,
+      "hizliSarj": 31,
+      "soket": 97,
+      "enYuksekGucKw": 240,
+      "sayfa": "https://esarjradar.com/yozgat-sarj-istasyonlari/",
+      "istasyonlar": "https://esarjradar.com/api/il/yozgat.json"
+    },
+    {
+      "ad": "Burdur",
+      "slug": "burdur",
+      "istasyon": 43,
+      "hizliSarj": 25,
+      "soket": 115,
+      "enYuksekGucKw": 400,
+      "sayfa": "https://esarjradar.com/burdur-sarj-istasyonlari/",
+      "istasyonlar": "https://esarjradar.com/api/il/burdur.json"
+    },
+    {
+      "ad": "Karabük",
+      "slug": "karabuk",
+      "istasyon": 42,
+      "hizliSarj": 25,
+      "soket": 98,
+      "enYuksekGucKw": 240,
+      "sayfa": "https://esarjradar.com/karabuk-sarj-istasyonlari/",
+      "istasyonlar": "https://esarjradar.com/api/il/karabuk.json"
+    },
+    {
+      "ad": "Kırıkkale",
+      "slug": "kirikkale",
+      "istasyon": 41,
+      "hizliSarj": 35,
+      "soket": 104,
+      "enYuksekGucKw": 400,
+      "sayfa": "https://esarjradar.com/kirikkale-sarj-istasyonlari/",
+      "istasyonlar": "https://esarjradar.com/api/il/kirikkale.json"
+    },
+    {
+      "ad": "Çankırı",
+      "slug": "cankiri",
+      "istasyon": 39,
+      "hizliSarj": 34,
+      "soket": 123,
+      "enYuksekGucKw": 320,
+      "sayfa": "https://esarjradar.com/cankiri-sarj-istasyonlari/",
+      "istasyonlar": "https://esarjradar.com/api/il/cankiri.json"
+    },
+    {
+      "ad": "Niğde",
+      "slug": "nigde",
+      "istasyon": 39,
+      "hizliSarj": 29,
+      "soket": 104,
+      "enYuksekGucKw": 400,
+      "sayfa": "https://esarjradar.com/nigde-sarj-istasyonlari/",
+      "istasyonlar": "https://esarjradar.com/api/il/nigde.json"
+    },
+    {
+      "ad": "Bilecik",
+      "slug": "bilecik",
+      "istasyon": 37,
+      "hizliSarj": 21,
+      "soket": 106,
+      "enYuksekGucKw": 400,
+      "sayfa": "https://esarjradar.com/bilecik-sarj-istasyonlari/",
+      "istasyonlar": "https://esarjradar.com/api/il/bilecik.json"
+    },
+    {
+      "ad": "Uşak",
+      "slug": "usak",
+      "istasyon": 37,
+      "hizliSarj": 25,
+      "soket": 93,
+      "enYuksekGucKw": 480,
+      "sayfa": "https://esarjradar.com/usak-sarj-istasyonlari/",
+      "istasyonlar": "https://esarjradar.com/api/il/usak.json"
+    },
+    {
+      "ad": "Osmaniye",
+      "slug": "osmaniye",
+      "istasyon": 32,
+      "hizliSarj": 24,
+      "soket": 90,
+      "enYuksekGucKw": 300,
+      "sayfa": "https://esarjradar.com/osmaniye-sarj-istasyonlari/",
+      "istasyonlar": "https://esarjradar.com/api/il/osmaniye.json"
+    },
+    {
+      "ad": "Adıyaman",
+      "slug": "adiyaman",
+      "istasyon": 29,
+      "hizliSarj": 15,
+      "soket": 59,
+      "enYuksekGucKw": 180,
+      "sayfa": "https://esarjradar.com/adiyaman-sarj-istasyonlari/",
+      "istasyonlar": "https://esarjradar.com/api/il/adiyaman.json"
+    },
+    {
+      "ad": "Karaman",
+      "slug": "karaman",
+      "istasyon": 29,
+      "hizliSarj": 16,
+      "soket": 68,
+      "enYuksekGucKw": 240,
+      "sayfa": "https://esarjradar.com/karaman-sarj-istasyonlari/",
+      "istasyonlar": "https://esarjradar.com/api/il/karaman.json"
+    },
+    {
+      "ad": "Artvin",
+      "slug": "artvin",
+      "istasyon": 25,
+      "hizliSarj": 14,
+      "soket": 48,
+      "enYuksekGucKw": 200,
+      "sayfa": "https://esarjradar.com/artvin-sarj-istasyonlari/",
+      "istasyonlar": "https://esarjradar.com/api/il/artvin.json"
+    },
+    {
+      "ad": "Kırşehir",
+      "slug": "kirsehir",
+      "istasyon": 25,
+      "hizliSarj": 17,
+      "soket": 62,
+      "enYuksekGucKw": 400,
+      "sayfa": "https://esarjradar.com/kirsehir-sarj-istasyonlari/",
+      "istasyonlar": "https://esarjradar.com/api/il/kirsehir.json"
+    },
+    {
+      "ad": "Sinop",
+      "slug": "sinop",
+      "istasyon": 25,
+      "hizliSarj": 7,
+      "soket": 41,
+      "enYuksekGucKw": 180,
+      "sayfa": "https://esarjradar.com/sinop-sarj-istasyonlari/",
+      "istasyonlar": "https://esarjradar.com/api/il/sinop.json"
+    },
+    {
+      "ad": "Bitlis",
+      "slug": "bitlis",
+      "istasyon": 22,
+      "hizliSarj": 16,
+      "soket": 41,
+      "enYuksekGucKw": 180,
+      "sayfa": "https://esarjradar.com/bitlis-sarj-istasyonlari/",
+      "istasyonlar": "https://esarjradar.com/api/il/bitlis.json"
+    },
+    {
+      "ad": "Erzincan",
+      "slug": "erzincan",
+      "istasyon": 22,
+      "hizliSarj": 17,
+      "soket": 55,
+      "enYuksekGucKw": 240,
+      "sayfa": "https://esarjradar.com/erzincan-sarj-istasyonlari/",
+      "istasyonlar": "https://esarjradar.com/api/il/erzincan.json"
+    },
+    {
+      "ad": "Muş",
+      "slug": "mus",
+      "istasyon": 22,
+      "hizliSarj": 12,
+      "soket": 58,
+      "enYuksekGucKw": 180,
+      "sayfa": "https://esarjradar.com/mus-sarj-istasyonlari/",
+      "istasyonlar": "https://esarjradar.com/api/il/mus.json"
+    },
+    {
+      "ad": "Bartın",
+      "slug": "bartin",
+      "istasyon": 21,
+      "hizliSarj": 13,
+      "soket": 47,
+      "enYuksekGucKw": 180,
+      "sayfa": "https://esarjradar.com/bartin-sarj-istasyonlari/",
+      "istasyonlar": "https://esarjradar.com/api/il/bartin.json"
+    },
+    {
+      "ad": "Gümüşhane",
+      "slug": "gumushane",
+      "istasyon": 20,
+      "hizliSarj": 16,
+      "soket": 42,
+      "enYuksekGucKw": 240,
+      "sayfa": "https://esarjradar.com/gumushane-sarj-istasyonlari/",
+      "istasyonlar": "https://esarjradar.com/api/il/gumushane.json"
+    },
+    {
+      "ad": "Bingöl",
+      "slug": "bingol",
+      "istasyon": 19,
+      "hizliSarj": 11,
+      "soket": 32,
+      "enYuksekGucKw": 180,
+      "sayfa": "https://esarjradar.com/bingol-sarj-istasyonlari/",
+      "istasyonlar": "https://esarjradar.com/api/il/bingol.json"
+    },
+    {
+      "ad": "Şırnak",
+      "slug": "sirnak",
+      "istasyon": 19,
+      "hizliSarj": 15,
+      "soket": 44,
+      "enYuksekGucKw": 180,
+      "sayfa": "https://esarjradar.com/sirnak-sarj-istasyonlari/",
+      "istasyonlar": "https://esarjradar.com/api/il/sirnak.json"
+    },
+    {
+      "ad": "Ağrı",
+      "slug": "agri",
+      "istasyon": 15,
+      "hizliSarj": 12,
+      "soket": 29,
+      "enYuksekGucKw": 180,
+      "sayfa": "https://esarjradar.com/agri-sarj-istasyonlari/",
+      "istasyonlar": "https://esarjradar.com/api/il/agri.json"
+    },
+    {
+      "ad": "Kars",
+      "slug": "kars",
+      "istasyon": 14,
+      "hizliSarj": 8,
+      "soket": 25,
+      "enYuksekGucKw": 180,
+      "sayfa": "https://esarjradar.com/kars-sarj-istasyonlari/",
+      "istasyonlar": "https://esarjradar.com/api/il/kars.json"
+    },
+    {
+      "ad": "Hakkari",
+      "slug": "hakkari",
+      "istasyon": 13,
+      "hizliSarj": 8,
+      "soket": 21,
+      "enYuksekGucKw": 180,
+      "sayfa": "https://esarjradar.com/hakkari-sarj-istasyonlari/",
+      "istasyonlar": "https://esarjradar.com/api/il/hakkari.json"
+    },
+    {
+      "ad": "Bayburt",
+      "slug": "bayburt",
+      "istasyon": 12,
+      "hizliSarj": 10,
+      "soket": 23,
+      "enYuksekGucKw": 240,
+      "sayfa": "https://esarjradar.com/bayburt-sarj-istasyonlari/",
+      "istasyonlar": "https://esarjradar.com/api/il/bayburt.json"
+    },
+    {
+      "ad": "Siirt",
+      "slug": "siirt",
+      "istasyon": 12,
+      "hizliSarj": 11,
+      "soket": 26,
+      "enYuksekGucKw": 180,
+      "sayfa": "https://esarjradar.com/siirt-sarj-istasyonlari/",
+      "istasyonlar": "https://esarjradar.com/api/il/siirt.json"
+    },
+    {
+      "ad": "Tunceli",
+      "slug": "tunceli",
+      "istasyon": 11,
+      "hizliSarj": 7,
+      "soket": 19,
+      "enYuksekGucKw": 180,
+      "sayfa": "https://esarjradar.com/tunceli-sarj-istasyonlari/",
+      "istasyonlar": "https://esarjradar.com/api/il/tunceli.json"
+    },
+    {
+      "ad": "Iğdır",
+      "slug": "igdir",
+      "istasyon": 9,
+      "hizliSarj": 5,
+      "soket": 15,
+      "enYuksekGucKw": 180,
+      "sayfa": "https://esarjradar.com/igdir-sarj-istasyonlari/",
+      "istasyonlar": "https://esarjradar.com/api/il/igdir.json"
+    },
+    {
+      "ad": "Ardahan",
+      "slug": "ardahan",
+      "istasyon": 8,
+      "hizliSarj": 7,
+      "soket": 16,
+      "enYuksekGucKw": 180,
+      "sayfa": "https://esarjradar.com/ardahan-sarj-istasyonlari/",
+      "istasyonlar": "https://esarjradar.com/api/il/ardahan.json"
+    },
+    {
+      "ad": "Kilis",
+      "slug": "kilis",
+      "istasyon": 7,
+      "hizliSarj": 5,
+      "soket": 12,
+      "enYuksekGucKw": 180,
+      "sayfa": "https://esarjradar.com/kilis-sarj-istasyonlari/",
+      "istasyonlar": "https://esarjradar.com/api/il/kilis.json"
+    }
+  ]
+}

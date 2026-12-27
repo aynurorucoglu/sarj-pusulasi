@@ -1,0 +1,828 @@
+{
+  "kaynak": "EPDK şarj ağı işletmeci kayıtları",
+  "guncellendi": "2026-12-07",
+  "lisans": "Kaynak gösterilerek alıntılanabilir: eŞarjRadar (esarjradar.com)",
+  "il": "Çankırı",
+  "sayfa": "https://esarjradar.com/cankiri-sarj-istasyonlari/",
+  "toplam": 39,
+  "istasyonlar": [
+    {
+      "epdkNo": "ŞRJ/22017",
+      "ad": "AOS Ilgaz Tesis",
+      "operator": "AOSTECHNOLOGY",
+      "adres": "Ziraat Mahallesi İstanbul Yönü Caddesi Ilgaz / ÇANKIRI",
+      "ilce": null,
+      "gucKw": 320,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 24,
+      "enlem": 40.9088,
+      "boylam": 33.6288,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.8,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14000",
+      "ad": "ASTORŞARJ ÇERKEŞ HENDEK DİNLENME TESİSLERİ",
+      "operator": "ASTOR",
+      "adres": "İstasyon Mahallesi Çerkeş / ÇANKIRI",
+      "ilce": null,
+      "gucKw": 300,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.815812,
+      "boylam": 32.86595,
+      "yesilEnerji": false,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6858",
+      "ad": "ASTORŞARJ ŞEKERLER DİNLENME TESİSİ",
+      "operator": "ASTOR",
+      "adres": "Hürriyet Mahallesi Kaplıca Sokağı  No:41 Kurşunlu / ÇANKIRI",
+      "ilce": null,
+      "gucKw": 300,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.841368,
+      "boylam": 33.167027,
+      "yesilEnerji": false,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13209",
+      "ad": "Ilgaz Çankırı",
+      "operator": "TESLA",
+      "adres": "Samsun İstanbul Yolu Caddesi  No:9/2  Dörtyol Mevkii  Pk:18400 Ilgaz / ÇANKIRI",
+      "ilce": null,
+      "gucKw": 250,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 8,
+      "enlem": 40.906634,
+      "boylam": 33.644844,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/20320",
+      "ad": "Ilgaz Doğruyol Dinlenme Tesisleri",
+      "operator": "AOSTECHNOLOGY",
+      "adres": "Ilgaz Caddesi  No:26 Ilgaz / ÇANKIRI",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.907932,
+      "boylam": 33.632016,
+      "yesilEnerji": false,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 9.8,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20441",
+      "ad": "Ilgaz Doğruyol Dinlenme Tesisi",
+      "operator": "Trugo",
+      "adres": "Ziraat Mahallesi Samsun Sokağı  No:1/1 Ilgaz / ÇANKIRI",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.908256,
+      "boylam": 33.63192,
+      "yesilEnerji": true,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20095",
+      "ad": "Ilgaz Doğruyol Dinlenme Tesisleri",
+      "operator": "eşarj",
+      "adres": "Ziraat Mahallesi Ilgaz / ÇANKIRI",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.908313,
+      "boylam": 33.631294,
+      "yesilEnerji": true,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14648",
+      "ad": "Filiz Çelik Akaryakıt",
+      "operator": "ovolt",
+      "adres": "Abdulhalik Renda Mahallesi Galericiler Sokağı  No:1 Merkez / ÇANKIRI",
+      "ilce": null,
+      "gucKw": 200,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.575956,
+      "boylam": 33.617348,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15676",
+      "ad": "ILGAZ PAZAR YERİ",
+      "operator": "AOSTECHNOLOGY",
+      "adres": "Gazidede Mahallesi Cemil Çelik Caddesi Ilgaz / ÇANKIRI",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.91793,
+      "boylam": 33.623625,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.8,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4228",
+      "ad": "AKBAK TESİSLERİ",
+      "operator": "EN YAKIT",
+      "adres": "İnköy Mahallesi 1/1 Sokağı  İnköy Ilgaz / ÇANKIRI",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.902599,
+      "boylam": 33.650138,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7733",
+      "ad": "Çankırı Koç Otel",
+      "operator": "Trugo",
+      "adres": "Abdullhalik Renda Mahallesi Ankara Caddesi Merkez / ÇANKIRI",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.57425,
+      "boylam": 33.6162,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7822",
+      "ad": "Gökçe TP",
+      "operator": "Trugo",
+      "adres": "Merkez Mahallesi İnköy Sokağı Ilgaz / ÇANKIRI",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.905634,
+      "boylam": 33.646237,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7732",
+      "ad": "Çankırı Yunus AVM",
+      "operator": "Trugo",
+      "adres": "Buğday Pazarı Mahallesi Çarşamba Pazarı Caddesi Merkez / ÇANKIRI",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.598402,
+      "boylam": 33.621032,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9996",
+      "ad": "Shell Çankırı",
+      "operator": "Trugo",
+      "adres": "Refik Saydam Mahallesi Merkez / ÇANKIRI",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.594857,
+      "boylam": 33.617949,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15218",
+      "ad": "Ilgaz Akbak Dinlenme Tesisleri",
+      "operator": "Trugo",
+      "adres": "Hacıhasan Mahallesi Hacıhasan Sokağı  No:218/1 Ilgaz / ÇANKIRI",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.902806,
+      "boylam": 33.661071,
+      "yesilEnerji": true,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17023",
+      "ad": "Gökçe TP Akaryakıt İstasyonu-2",
+      "operator": "Trugo",
+      "adres": "Fatih Mahallesi 24/1 Sokağı Ilgaz / ÇANKIRI",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.905511,
+      "boylam": 33.6456,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17293",
+      "ad": "Shell Çerkeş",
+      "operator": "Trugo",
+      "adres": "İstasyon Mahallesi Aytaç Sokağı  No:201/1 Çerkeş / ÇANKIRI",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.823611,
+      "boylam": 32.845423,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21359",
+      "ad": "Shell Ilgaz Merkez",
+      "operator": "Trugo",
+      "adres": "Ziraat Mahallesi E-80 Karayolu Sokağı  No:9/2 Ilgaz / ÇANKIRI",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.906653,
+      "boylam": 33.646464,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13719",
+      "ad": "Kocalar Çerkeş Dinlenme Tesisi",
+      "operator": "zes",
+      "adres": "İstanbul Samsun Yolu Caddesi Çerkeş / ÇANKIRI",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.832639,
+      "boylam": 32.732215,
+      "yesilEnerji": true,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22427",
+      "ad": "GÖKMENOĞLU PETROL OPET",
+      "operator": "ovolt",
+      "adres": "Kalekapu Mahallesi Kazım Karabekir Sokağı  No:33 Kurşunlu / ÇANKIRI",
+      "ilce": null,
+      "gucKw": 160,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.848225,
+      "boylam": 33.216256,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21213",
+      "ad": "Çankırı Belediyesi Meydan Otopark",
+      "operator": "AOSTECHNOLOGY",
+      "adres": "Cumhuriyet Mahallesi Atatürk Sokağı  No:15 Merkez / ÇANKIRI",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 40.59971,
+      "boylam": 33.617381,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.8,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24424",
+      "ad": "Şabanözü Belediyesi",
+      "operator": "AOSTECHNOLOGY",
+      "adres": "Cumhuriyet Mahallesi Terminal Sokağı  No:3 Şabanözü / ÇANKIRI",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.485059,
+      "boylam": 33.281472,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.8,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24440",
+      "ad": "RTE Parkı DC",
+      "operator": "AOSTECHNOLOGY",
+      "adres": "Esentepe Mahallesi Esentepe Caddesi  No:54 Merkez / ÇANKIRI",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.595098,
+      "boylam": 33.633501,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.8,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12663",
+      "ad": "Ilgaz Doğruyol Dinlenme Tesisi",
+      "operator": "oncharge",
+      "adres": "Ziraat Mahallesi 2 Sokağı  E-80 Karayolu Ilgaz / ÇANKIRI",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.908178,
+      "boylam": 33.631462,
+      "yesilEnerji": true,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12830",
+      "ad": "Ayanoğlu Petrol",
+      "operator": "oncharge",
+      "adres": "Abdulhalik Renda Mahallesi Ankara Caddesi  No:22 Merkez / ÇANKIRI",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.5918,
+      "boylam": 33.6205,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16258",
+      "ad": "DC KARATEKİN  / AC KARATEKİN 1-2",
+      "operator": "MYCHARGE",
+      "adres": "Kırkevler Mahallesi Uluyazı Kampüsü Ring Yolu Caddesi Merkez / ÇANKIRI",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 40.62144,
+      "boylam": 33.62174,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.65,
+        "dc": 15,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20447",
+      "ad": "İpeksoy Termal Otel",
+      "operator": "Trugo",
+      "adres": "Çavundur Mahallesi Kaplıca Sokağı  No:41/2 Kurşunlu / ÇANKIRI",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.834036,
+      "boylam": 33.176415,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8623",
+      "ad": "Enerjisa Başkent Elektrik Dağıtım O.M., Çankırı",
+      "operator": "eşarj",
+      "adres": "Abdulhalik Renda Mahallesi İstiklal Caddesi Merkez / ÇANKIRI",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.59245,
+      "boylam": 33.608856,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3301",
+      "ad": "Hazar Petrol Kadoil, Çankırı",
+      "operator": "eşarj",
+      "adres": "İstanbul Samsun Yolu Caddesi  Çördük Çerkeş / ÇANKIRI",
+      "ilce": null,
+      "gucKw": 90,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.839711,
+      "boylam": 32.708131,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16452",
+      "ad": "GKM Akaryakıt",
+      "operator": "ovolt",
+      "adres": "Erenler Mahallesi Benzinlik Ve Sanayii Caddesi  No:1/1 Kurşunlu / ÇANKIRI",
+      "ilce": null,
+      "gucKw": 80,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.848036,
+      "boylam": 33.218285,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21490",
+      "ad": "JOYANA OTEL",
+      "operator": "ovolt",
+      "adres": "Cumhuriyet Mahallesi Necip Fazıl Kısakürek Sokağı  No:10 Merkez / ÇANKIRI",
+      "ilce": null,
+      "gucKw": 80,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.599143,
+      "boylam": 33.615266,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24115",
+      "ad": "Otojet - M Oil Dilara Akaryakıt",
+      "operator": "Otojet",
+      "adres": "Yeni Mahallesi Orta Caddesi  No:1 Şabanözü / ÇANKIRI",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.47522,
+      "boylam": 33.273722,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22714",
+      "ad": "Çerkeş Belediyesi",
+      "operator": "ovolt",
+      "adres": "Yeni Mahallesi İnönü Sokağı  No:28 Çerkeş / ÇANKIRI",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 40.810167,
+      "boylam": 32.894424,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/379",
+      "ad": "TÜRKCAN GLOBAL TP",
+      "operator": "ovolt",
+      "adres": "Kıran Mahallesi Dursun Ulusoy Caddesi  No:15 Atkaracalar / ÇANKIRI",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.809325,
+      "boylam": 33.084406,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20087",
+      "ad": "Türk Telekom Çankırı Ofisi",
+      "operator": "E4 ŞARJ",
+      "adres": "Cumhuriyet Mahallesi Şehit Pilot Üst. Erdem Öztürk Sokağı Merkez / ÇANKIRI",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 40.59793,
+      "boylam": 33.618235,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5429",
+      "ad": "İPEKSOY THERMAL HOTEL",
+      "operator": "AOSTECHNOLOGY",
+      "adres": "Hürriyet Mahallesi Kaplıca Sokağı  No:41 /2  Çavundur Kurşunlu / ÇANKIRI",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.834073,
+      "boylam": 33.176307,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.8,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24439",
+      "ad": "Tuz Life Otel AC",
+      "operator": "AOSTECHNOLOGY",
+      "adres": "Abdulhalik Renda Mahallesi Ankara Sokağı Merkez / ÇANKIRI",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.557169,
+      "boylam": 33.613797,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.8,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7103",
+      "ad": "Andinata Termal Otel",
+      "operator": "zes",
+      "adres": "Budakpınar Mahallesi  Kervan Konağı  Budakpınar Atkaracalar / ÇANKIRI",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.840572,
+      "boylam": 33.167297,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8778",
+      "ad": "TP Canbolat Petrol Sülüklü",
+      "operator": "zes",
+      "adres": "Aşağıpelitözü Mahallesi Çankırı-ankara Karayolu 18.km Sokağı  Sülüklü Mevkii Merkez / ÇANKIRI",
+      "ilce": null,
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.44444,
+      "boylam": 33.659142,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    }
+  ]
+}

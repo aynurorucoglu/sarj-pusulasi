@@ -1,0 +1,1511 @@
+{
+  "kaynak": "EPDK şarj ağı işletmeci kayıtları",
+  "guncellendi": "2026-12-07",
+  "lisans": "Kaynak gösterilerek alıntılanabilir: eŞarjRadar (esarjradar.com)",
+  "il": "Yalova",
+  "sayfa": "https://esarjradar.com/yalova-sarj-istasyonlari/",
+  "toplam": 71,
+  "istasyonlar": [
+    {
+      "epdkNo": "ŞRJ/1081",
+      "ad": "Oksijen O14 İstanbul Yönü",
+      "operator": "zes",
+      "adres": "İstanbul Yönü Tesisi, Devletyolu Üstü Mahallesi  Çavuşçiftliği Köyü Altınova / YALOVA",
+      "ilce": null,
+      "gucKw": 400,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 8,
+      "enlem": 40.681831,
+      "boylam": 29.467719,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1082",
+      "ad": "Oksijen O14 İzmir Yönü",
+      "operator": "zes",
+      "adres": "İzmir Yönü Tesisi, Devletyolu Üstü Mahallesi  Çavuşçiftliği Köyü Altınova / YALOVA",
+      "ilce": null,
+      "gucKw": 400,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 8,
+      "enlem": 40.684838,
+      "boylam": 29.468162,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13651",
+      "ad": "ALTINOVAOKSİJEN Q14 (İZMİR YÖNÜ)",
+      "operator": "LUMİCLE",
+      "adres": "Çavuşçiftlik Mh. Mahallesi  No:1 /221 Altınova / YALOVA",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.684238,
+      "boylam": 29.468008,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13652",
+      "ad": "ALTINOVAOKSİJEN Q14 (İSTANBUL YÖNÜ)",
+      "operator": "LUMİCLE",
+      "adres": "Çavuşçiftlik Mh. Mahallesi  No:1 /221 Altınova / YALOVA",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.684253,
+      "boylam": 29.468024,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7561",
+      "ad": "YALOVA KÖFTECİ YUSUF ŞARJ",
+      "operator": "KÖFTECİ YUSUF",
+      "adres": "Bursa Yolu Üzeri 4.km Kirazlı Sapağı Caddesi  159/a Merkez / YALOVA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.62498,
+      "boylam": 29.27156,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7805",
+      "ad": "Shell Yalova",
+      "operator": "SHELL",
+      "adres": "Yeni Bursa Yolu Üzeri 4.km Mahallesi  Balandere  Soğucak Köyü Merkez / YALOVA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.623692,
+      "boylam": 29.270381,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/12013",
+      "ad": "Yalova 01 – AKA Catering",
+      "operator": "SOLARGIZE",
+      "adres": "Taşköprü Merkez Mahallesi Açelya Caddesi  No:18/1 Çiftlikköy / YALOVA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.687207,
+      "boylam": 29.429853,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11356",
+      "ad": "Vega AVM Yalova",
+      "operator": "oncharge",
+      "adres": "Kazım Karabekir Mahallesi Ömer Faydalı Caddesi  No:233 Merkez / YALOVA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.653017,
+      "boylam": 29.254771,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15002",
+      "ad": "Vega AVM, Yalova - DC",
+      "operator": "Otopriz",
+      "adres": "Kazım Karabekir Mahallesi Ömer Faydalı Caddesi  No:233 Merkez / YALOVA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.653117,
+      "boylam": 29.254438,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19470",
+      "ad": "Grand Termal Otel, Yalova - DC, AC",
+      "operator": "Otopriz",
+      "adres": "Köyiçi Mahallesi Ayrı Sokağı  No:5/1 Termal / YALOVA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 40.6194,
+      "boylam": 29.1889,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5781",
+      "ad": "Yalova Limak Termal Otel",
+      "operator": "Trugo",
+      "adres": "Gökçedere Mahallesi Sıcak Su Caddesi Termal / YALOVA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.605546,
+      "boylam": 29.175697,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14769",
+      "ad": "O14 Oksijen Altınova İzmir Yönü",
+      "operator": "Trugo",
+      "adres": "Çavuşçiftlik Mahallesi  No:221/1  Devlet Yolu Üstü Altınova / YALOVA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.683918,
+      "boylam": 29.467189,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14785",
+      "ad": "O14 Oksijen Altınova İstanbul Yönü",
+      "operator": "Trugo",
+      "adres": "Çavuşçiftlik Mahallesi  No:221/1  Devlet Yolu Üstü Altınova / YALOVA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.681932,
+      "boylam": 29.467886,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1068",
+      "ad": "Hilton Garden lnn Yalova",
+      "operator": "zes",
+      "adres": "Bayraktepe Mahallesi  No:92 /1  Bursa Yolu Merkez / YALOVA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 40.646245,
+      "boylam": 29.282005,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7251",
+      "ad": "ASTORŞARJ VEGA AVM YALOVA",
+      "operator": "ASTOR",
+      "adres": "Kazım Karabekir Mahallesi Şehit Ömer Faydalı Caddesi  No:233 Merkez / YALOVA",
+      "ilce": null,
+      "gucKw": 160,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.65385,
+      "boylam": 29.25439,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12664",
+      "ad": "Mertur Otel",
+      "operator": "oncharge",
+      "adres": "Gazi Abdullah Erbaş Caddesi  No:309  Kılıç Çiftlikköy / YALOVA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.6819,
+      "boylam": 29.3577,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12774",
+      "ad": "Yalova Migros Kaytazdere",
+      "operator": "oncharge",
+      "adres": "Merkez Mahallesi  No:11 Çiftlikköy / YALOVA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.69324,
+      "boylam": 29.543667,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14148",
+      "ad": "Kardelen, Çiftlikköy - DC",
+      "operator": "Otopriz",
+      "adres": "Çiftlik Mahallesi Mahallesi İzmit Karayolu Üzeri Narkent Sitesi Karşısı Caddesi Çiftlikköy / YALOVA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.673316,
+      "boylam": 29.345192,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16669",
+      "ad": "Elegance Resort Otel",
+      "operator": "Trugo",
+      "adres": "Topçular Mahallesi  Tavşanlı Beldesi Altınova / YALOVA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.687727,
+      "boylam": 29.444914,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18311",
+      "ad": "Vega Yalova AVM",
+      "operator": "Trugo",
+      "adres": "Kazım Karabekir Mahallesi Şht. Ömer Faydalı Caddesi  No:233 Merkez / YALOVA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.652958,
+      "boylam": 29.254331,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3309",
+      "ad": "Peugeot Soysal, Yalova",
+      "operator": "eşarj",
+      "adres": "Taşköprü Merkez Mahallesi Yalova İzmit Yolu Caddesi  No:67 Çiftlikköy / YALOVA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.677306,
+      "boylam": 29.38625,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6423",
+      "ad": "Soysallar Otomotiv, Yalova",
+      "operator": "eşarj",
+      "adres": "Bayraktepe Mahallesi  No:61 Merkez / YALOVA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.648972,
+      "boylam": 29.284583,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12452",
+      "ad": "Zeytinöz, Yalova",
+      "operator": "eşarj",
+      "adres": "Bayır Mahallesi Kaplıca Caddesi  No:149 Armutlu / YALOVA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 40.529694,
+      "boylam": 28.833778,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24282",
+      "ad": "SUBAŞI BELEDİYE BAŞKANLIĞI",
+      "operator": "BÖLGEM mobilite",
+      "adres": "Denizgören Mahallesi  No:138 Altınova / YALOVA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 40.67355,
+      "boylam": 29.483569,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.59,
+        "dc": 12.39,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12941",
+      "ad": "ATAKENT HASTANESİ",
+      "operator": "fixcharge",
+      "adres": "Adnan Menderes Mahallesi Ufuk Sokağı  No:7 Merkez / YALOVA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.65703,
+      "boylam": 29.26737,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 11.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8922",
+      "ad": "RIHTIM OTOPARK",
+      "operator": "fixcharge",
+      "adres": "Süleymanbey Mah. Mahallesi Yalı Cd. Caddesi Merkez / YALOVA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 40.65883,
+      "boylam": 29.27287,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 11.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9610",
+      "ad": "RAİF DİNÇKÖK KÜLTÜR MERKEZİ",
+      "operator": "fixcharge",
+      "adres": "Adnan Menderes Mahallesi Şahit Ömer Faydalı Caddesi Gamze Sokağı  No:2 Merkez / YALOVA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.65186,
+      "boylam": 29.26264,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 11.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9782",
+      "ad": "YALOVA MAKİNE İHTİSAS OSB",
+      "operator": "fixcharge",
+      "adres": "Mustafa Varank Cad. Caddesi  No:4/1  Laledere Köyü Merkez Çiftlikköy / YALOVA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 40.630899,
+      "boylam": 29.375936,
+      "yesilEnerji": false,
+      "mekanTuru": "sanayi",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 11.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17365",
+      "ad": "ÇINARCIK TAŞ LİMANI",
+      "operator": "fixcharge",
+      "adres": "Taşliman Mahallesi Turgut Kurt Caddesi Çınarcık / YALOVA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.646877,
+      "boylam": 29.129149,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 11.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18376",
+      "ad": "SETUR YALOVA MARİNA",
+      "operator": "fixcharge",
+      "adres": "Süleyman Bey Mahallesi Cengiz Koçal Caddesi  No:45 Merkez / YALOVA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.660062,
+      "boylam": 29.278003,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 11.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15140",
+      "ad": "PO Yalova (Yalova Ege)",
+      "operator": "5 şarj",
+      "adres": "Soğucak Mahallesi Merkez / YALOVA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.5918,
+      "boylam": 29.2848,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13416",
+      "ad": "MNY Grup Enza Home",
+      "operator": "wat mobilite",
+      "adres": "Mehmet Akif Ersoy Mahallesi Mahallesi İzmit Karayolu Caddesi  No:48 Çiftlikköy / YALOVA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.662704,
+      "boylam": 29.31569,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18710",
+      "ad": "Zeplin Onurlu",
+      "operator": "ZEPLİN CAR rental",
+      "adres": "Yalova İzmit Karayolu Mahallesi Gazı Abdullah Erbas Caddesi  No:353 Çiftlikköy / YALOVA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.680503,
+      "boylam": 29.3695,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.5,
+        "dc": 10.3,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23705",
+      "ad": "Sade Kebap",
+      "operator": "GREENWATT",
+      "adres": "Atatürk Caddesi  No:46 Çiftlikköy / YALOVA",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 12,
+      "enlem": 40.664175,
+      "boylam": 29.322751,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 10.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8042",
+      "ad": "SAMANKÖY İÇİ RESTAURANT",
+      "operator": "onLIFE",
+      "adres": "Termal Yolu Caddesi  No:21  Merkez  Samanlıköyü Merkez / YALOVA",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.641666,
+      "boylam": 29.228888,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1108",
+      "ad": "Vega AVM Yalova",
+      "operator": "zes",
+      "adres": "Kazım Karabekir Mahallesi Şht.ömer Faydalı Caddesi  No:233 Merkez / YALOVA",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.653175,
+      "boylam": 29.254895,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17477",
+      "ad": "Özdilek Yalova AVM",
+      "operator": "zes",
+      "adres": "Sahil Mahallesi  No:85  İzmit Yalova Yolu Çiftlikköy / YALOVA",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 7,
+      "enlem": 40.66521,
+      "boylam": 29.321304,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13070",
+      "ad": "YALOVA BELEDİYE OTOPARK",
+      "operator": "fixcharge",
+      "adres": "Süleyman Mahallesi Sefabey Caddesi  Merkez Merkez / YALOVA",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.6574,
+      "boylam": 29.274118,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 11.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8370",
+      "ad": "ALTINOVA BELEDİYESİ",
+      "operator": "fixcharge",
+      "adres": "Cumhuriyet Mahallesi 19 Mayıs Caddesi  No:8 Altınova / YALOVA",
+      "ilce": null,
+      "gucKw": 30,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.697575,
+      "boylam": 29.50938,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 11.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12967",
+      "ad": "TAŞKÖPRÜ BELEDİYE SOSYAL TESİS",
+      "operator": "fixcharge",
+      "adres": "Merkez Mahallesi Fatih Caddesi  No:21 Çiftlikköy / YALOVA",
+      "ilce": null,
+      "gucKw": 30,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.681831,
+      "boylam": 29.398999,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 11.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13518",
+      "ad": "ALTINOVA MARİN TURİZM",
+      "operator": "fixcharge",
+      "adres": "İzmit Yolu Üzeri Mahallesi İpek Kağıt Fabrikası Yanı Caddesi Altınova / YALOVA",
+      "ilce": null,
+      "gucKw": 30,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.70034,
+      "boylam": 29.47433,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 11.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8358",
+      "ad": "DURU OTO YIKAMA",
+      "operator": "fixcharge",
+      "adres": "Bahçelievler Mahallesi Muammer Aksoy Sokağı Merkez / YALOVA",
+      "ilce": null,
+      "gucKw": 30,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.653171,
+      "boylam": 29.25852,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 11.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8367",
+      "ad": "YALOVA TİCARET SANAYİ ODASI",
+      "operator": "fixcharge",
+      "adres": "Kazım Karabekir Mahallesi Termal Yolu Caddesi  No:3 Merkez / YALOVA",
+      "ilce": null,
+      "gucKw": 30,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.653717,
+      "boylam": 29.24563,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 11.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17411",
+      "ad": "ÇINARCIK HARMANLAR",
+      "operator": "fixcharge",
+      "adres": "Harmanlar Mahallesi Poyraz Caddesi Çınarcık / YALOVA",
+      "ilce": null,
+      "gucKw": 30,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.64371,
+      "boylam": 29.115251,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 11.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17428",
+      "ad": "ÇINARCIK ÇINARALTI",
+      "operator": "fixcharge",
+      "adres": "Barbaros Mahallesi Taşliman Caddesi Çınarcık / YALOVA",
+      "ilce": null,
+      "gucKw": 30,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.64651,
+      "boylam": 29.117825,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 11.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12956",
+      "ad": "ESENKÖY BELEDİYE",
+      "operator": "fixcharge",
+      "adres": "Aliye Hanım Mahallesi Sahil Caddesi  No:107 Çınarcık / YALOVA",
+      "ilce": null,
+      "gucKw": 30,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.607754,
+      "boylam": 28.941827,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 11.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8359",
+      "ad": "YALOVA OTOGAR",
+      "operator": "fixcharge",
+      "adres": "Bayraktepe Mahallesi Otobus Terminali Caddesi Merkez / YALOVA",
+      "ilce": null,
+      "gucKw": 30,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.63406,
+      "boylam": 29.27363,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 11.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8320",
+      "ad": "ARONİA BUNGALOV",
+      "operator": "fixcharge",
+      "adres": "Kirazlı Mahallesi Cumhuriyet Cd. Caddesi  No:No:102/1 Merkez / YALOVA",
+      "ilce": null,
+      "gucKw": 30,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.603901,
+      "boylam": 29.28964,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 11.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5577",
+      "ad": "Yalova/Kirazlı",
+      "operator": "GREEN ŞARJ İSTASYONLARI",
+      "adres": "Merkez Mahallesi 12 Sokağı  No:3 Merkez / YALOVA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.62916,
+      "boylam": 29.280324,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.49,
+        "dc": 11.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8346",
+      "ad": "Yalova Ro-Ro Terminali",
+      "operator": "tunçmatik",
+      "adres": "Topçular İskelesi Yanı Mahallesi  Topçular  Taşköprü Çiftlikköy / YALOVA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.689073,
+      "boylam": 29.432322,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17308",
+      "ad": "TOGER - BENİM KENTİM YALOVA",
+      "operator": "TOGER",
+      "adres": "50.yıl Mahallesi  No:3  Keçikaya Küme Evleri Armutlu / YALOVA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.558223,
+      "boylam": 28.82852,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.39,
+        "dc": 11.39,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17056",
+      "ad": "METEOR ENDÜSTRİ",
+      "operator": "ovolt",
+      "adres": "Bayraktepe Mahallesi Merkez / YALOVA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.635308,
+      "boylam": 29.275427,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17391",
+      "ad": "METEOR TOTAL",
+      "operator": "ovolt",
+      "adres": "İsmet Paşa Mahallesi  No:156 Merkez / YALOVA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.659391,
+      "boylam": 29.300402,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4917",
+      "ad": "Lagun Castle Hotel&Spa",
+      "operator": "zes",
+      "adres": "Merkez Mahallesi 20. Sokağı  No:19/1 Altınova / YALOVA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.682592,
+      "boylam": 29.492569,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1052",
+      "ad": "Atakent Hastanesi Yalova",
+      "operator": "zes",
+      "adres": "Adnan Menderes Mahallesi Ufuk Sokağı  No:7 Merkez / YALOVA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.643292,
+      "boylam": 29.258707,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1076",
+      "ad": "Limak Thermal Boutique Hotel Yalova",
+      "operator": "zes",
+      "adres": "Gökçedere Mahallesi Sıcaksu Caddesi  No:1 /3 Termal / YALOVA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.605456,
+      "boylam": 29.176307,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9123",
+      "ad": "Yalova Ticaret ve Sanayi Odası - 2",
+      "operator": "zes",
+      "adres": "Kazım Karabekir Mahallesi Termal Yolu Sokağı  No:3 Merkez / YALOVA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 40.653265,
+      "boylam": 29.24576,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4893",
+      "ad": "Yalova Ticaret ve Sanayi Odası - 1",
+      "operator": "zes",
+      "adres": "Kazım Karabekir Mahallesi  No:3 Merkez / YALOVA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.65365,
+      "boylam": 29.246013,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22261",
+      "ad": "İdo Yalova",
+      "operator": "zes",
+      "adres": "Süleymanbey Mahallesi Rıhtım Caddesi  İskele Meydanı Merkez / YALOVA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.659531,
+      "boylam": 29.279119,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20173",
+      "ad": "YALOVA ÜNİV.REKTÖRLÜK",
+      "operator": "fixcharge",
+      "adres": "Bahçelievler Mahallesi Çınarcık Yolu Caddesi Çınarcık / YALOVA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.652,
+      "boylam": 29.212,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 11.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20210",
+      "ad": "YALOVA ÜNİV.TIP FAKÜLTESİ OTOPARK",
+      "operator": "fixcharge",
+      "adres": "Bahçelievler Mahallesi Çınarcık Yolu Caddesi Merkez / YALOVA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.6537,
+      "boylam": 29.217,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 11.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8372",
+      "ad": "ELMA KENT",
+      "operator": "fixcharge",
+      "adres": "Yeni Mahallesi A.hikmet Kulunyar Caddesi  No:3 Çiftlikköy / YALOVA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.690062,
+      "boylam": 29.368423,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 11.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10998",
+      "ad": "MAXWELL OTEL",
+      "operator": "fixcharge",
+      "adres": "Akköy Köyü Mahallesi Ayrım Sokağı  No:5/1  Akköy Köyü Termal / YALOVA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.619408,
+      "boylam": 29.18877,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 11.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8924",
+      "ad": "KAYTAZDERE BELEDİYESİ",
+      "operator": "fixcharge",
+      "adres": "Merkez Mh. Mahallesi Altınova / YALOVA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.691898,
+      "boylam": 29.53985,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 11.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8920",
+      "ad": "TATİL PARK",
+      "operator": "fixcharge",
+      "adres": "Bahçelievler Mah. Mahallesi Tigem 1kapı Caddesi Merkez / YALOVA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.65737,
+      "boylam": 29.23853,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 11.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20199",
+      "ad": "YALOVA ÜNİV.SPOR BİLİMLERİ OTOPARK",
+      "operator": "fixcharge",
+      "adres": "Bahçelievler Mahallesi Çınarcık Yolu Caddesi Merkez / YALOVA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.651,
+      "boylam": 29.225,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 11.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20194",
+      "ad": "YALOVA ÜNİV.ARAŞTIRMA LABARATUARI OTOPARK",
+      "operator": "fixcharge",
+      "adres": "Bahçelievler Mahallesi Çınarcık Yolu Caddesi Merkez / YALOVA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 40.6525,
+      "boylam": 29.218,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 11.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21783",
+      "ad": "Aydınkent 1",
+      "operator": "fixcharge",
+      "adres": "Yalova İzmit Karayolu Mahallesi Abdullah Erbaş Caddesi Çiftlikköy / YALOVA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.6829,
+      "boylam": 29.362,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 11.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9878",
+      "ad": "THE GREEN OASİS OTEL",
+      "operator": "fixcharge",
+      "adres": "Merkez Mahallesi Gölet Sokağı  No:1 Merkez / YALOVA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.599824,
+      "boylam": 29.204952,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 11.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9535",
+      "ad": "Setur Marina Yalova",
+      "operator": "wat mobilite",
+      "adres": "Süleymanbey Mah. Mahallesi Yalı Cad. Caddesi Yat Limanı Sokağı Merkez / YALOVA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.660678,
+      "boylam": 29.27789,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8363",
+      "ad": "BEYTTÜRK PLUS",
+      "operator": "fixcharge",
+      "adres": "Çamlık Çamlıca Yolu Caddesi  Koru Çınarcık / YALOVA",
+      "ilce": null,
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.64941,
+      "boylam": 29.16395,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 11.49,
+        "birim": "TL/kWh"
+      }
+    }
+  ]
+}

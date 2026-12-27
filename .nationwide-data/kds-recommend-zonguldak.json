@@ -1,0 +1,1173 @@
+{
+  "kaynak": "EPDK şarj ağı işletmeci kayıtları",
+  "guncellendi": "2026-12-07",
+  "lisans": "Kaynak gösterilerek alıntılanabilir: eŞarjRadar (esarjradar.com)",
+  "il": "Zonguldak",
+  "sayfa": "https://esarjradar.com/zonguldak-sarj-istasyonlari/",
+  "toplam": 55,
+  "istasyonlar": [
+    {
+      "epdkNo": "ŞRJ/16585",
+      "ad": "ASTORŞARJ EREĞLİ YAZICIOĞLU",
+      "operator": "ASTOR",
+      "adres": "Müftü Mahallesi Şehit Ömer Halisdemir Sokağı  No:34 Ereğli / ZONGULDAK",
+      "ilce": null,
+      "gucKw": 300,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.272886,
+      "boylam": 31.432483,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17072",
+      "ad": "BAYRAKTEPE AKARYAKIT",
+      "operator": "ovolt",
+      "adres": "Fatih Mahallesi Ereğli Yolu Caddesi  No:42 A İÇ NO:1 Kozlu / ZONGULDAK",
+      "ilce": null,
+      "gucKw": 200,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.433752,
+      "boylam": 31.72917,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12507",
+      "ad": "Yazıcıoğlu Zonguldak - Volkswagen",
+      "operator": "D-Charge",
+      "adres": "Müftü Mahallesi  No:24 Ereğli / ZONGULDAK",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 41.272701,
+      "boylam": 31.4325,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9514",
+      "ad": "Demirpark AVM",
+      "operator": "oncharge",
+      "adres": "İncivez Mahallesi Milli Egemenlik Caddesi  No:128/A Merkez / ZONGULDAK",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.455382,
+      "boylam": 31.765482,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10322",
+      "ad": "Neslişah Restoran",
+      "operator": "oncharge",
+      "adres": "Fatih Mahallesi Foça Sokağı  No:1/B Kozlu / ZONGULDAK",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.431472,
+      "boylam": 31.728082,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8660",
+      "ad": "BÜYÜK ANADOLU EREĞLİ HOTEL",
+      "operator": "EN YAKIT",
+      "adres": "Örencik Mahallesi  No:2  Gülüç Ereğli / ZONGULDAK",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.25306,
+      "boylam": 31.423386,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7868",
+      "ad": "Demirpark AVM",
+      "operator": "Trugo",
+      "adres": "İncivez Mahallesi Milli Egemenlik Sokağı  No:128 Merkez / ZONGULDAK",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.454716,
+      "boylam": 31.765058,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5892",
+      "ad": "Echomar Hastanesi",
+      "operator": "Trugo",
+      "adres": "Müftü Mahallesi Suat Başol Sokağı Ereğli / ZONGULDAK",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.273446,
+      "boylam": 31.431704,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15864",
+      "ad": "Shell Çaycuma Kavşağı",
+      "operator": "Trugo",
+      "adres": "Katırcılar Mahallesi Katırcılar Sokağı  No:7  Kayıkçılar Köyü Çaycuma / ZONGULDAK",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.400008,
+      "boylam": 32.086267,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16430",
+      "ad": "Shell Çaycuma",
+      "operator": "Trugo",
+      "adres": "Katırcılar Mahallesi Kayıkcılar Sokağı  No:16/A Çaycuma / ZONGULDAK",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.399669,
+      "boylam": 32.085543,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15896",
+      "ad": "Azim Otomotiv, Zonguldak",
+      "operator": "eşarj",
+      "adres": "Ören Mahallesi Hüseyin İbrahim İzmirli Caddesi  No:210/1/Tic Ereğli / ZONGULDAK",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.283319,
+      "boylam": 31.510258,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15156",
+      "ad": "GO - Gökçebey",
+      "operator": "varr TM",
+      "adres": "Çukur Mahallesi Gökçebey Sokağı  No:56  Karabük - Zonguldak Yolu Gökçebey / ZONGULDAK",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.301488,
+      "boylam": 32.112376,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23526",
+      "ad": "ASTORŞARJ DEVREK DEVPET AKARYAKIT",
+      "operator": "ASTOR",
+      "adres": "Yeni Mahallesi  No:6 Devrek / ZONGULDAK",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.207929,
+      "boylam": 31.953457,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14358",
+      "ad": "ASTORŞARJ GÖKÇEBEY HUZURPARK KUP PETROL TESİSLERİ",
+      "operator": "ASTOR",
+      "adres": "Çukur Mahallesi Gökçebey Sokağı Gökçebey / ZONGULDAK",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 41.295521,
+      "boylam": 32.129138,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19559",
+      "ad": "Opet Kar Petrol",
+      "operator": "wat mobilite",
+      "adres": "Merkez Mahallesi Kayrak Sokağı  No:15  Osmanlı Merkez / ZONGULDAK",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 41.382625,
+      "boylam": 31.953584,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11830",
+      "ad": "Otojet - TotalEnergies Keleşler Petrol",
+      "operator": "Otojet",
+      "adres": "Güney Mahallesi Zonguldak Yolu Caddesi  No:8A Kozlu / ZONGULDAK",
+      "ilce": null,
+      "gucKw": 150,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.445968,
+      "boylam": 31.797308,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4445",
+      "ad": "RIVERMILL DC",
+      "operator": "MYZCO",
+      "adres": "Merkez Mahallesi 19 Mayıs Caddesi  No:150 Devrek / ZONGULDAK",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.269806,
+      "boylam": 32.046673,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 11.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6751",
+      "ad": "Kozlu Park Özsüt",
+      "operator": "oncharge",
+      "adres": "Merkez Mahallesi Karaelmas Caddesi  No:10/A Kozlu / ZONGULDAK",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.431919,
+      "boylam": 31.732059,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12692",
+      "ad": "Ay City İş Merkezi",
+      "operator": "oncharge",
+      "adres": "Müftü Mahallesi Meydan Başı 30 Sokağı Ereğli / ZONGULDAK",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.278137,
+      "boylam": 31.423982,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12707",
+      "ad": "River Mill Park Hotel Aqua Spa",
+      "operator": "oncharge",
+      "adres": "Kemerler Mahallesi  Çaydeğirmeni Devrek / ZONGULDAK",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.268956,
+      "boylam": 32.045848,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18451",
+      "ad": "Coşkunoğlu Kasap, Ereğli - DC",
+      "operator": "Otopriz",
+      "adres": "Gökçeler Mahallesi Vatan Caddesi Ereğli / ZONGULDAK",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.320415,
+      "boylam": 31.540097,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19244",
+      "ad": "Simge Otomotiv, Ereğli - DC",
+      "operator": "Otopriz",
+      "adres": "Müftü Mahallesi  No:Örnek Ersan 4B Ereğli / ZONGULDAK",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.274576,
+      "boylam": 31.429766,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9993",
+      "ad": "67 BURDA AVM",
+      "operator": "VOLTRUN",
+      "adres": "İncivez Mahallesi Milli  Egemenlik Sokağı  No:130 Merkez / ZONGULDAK",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.454796,
+      "boylam": 31.764488,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13411",
+      "ad": "İstikbal-Kayacan AVM Mobilya",
+      "operator": "Trugo",
+      "adres": "Kavaklık Mahallesi Devrek Yolu Sokağı  No:26 Ereğli / ZONGULDAK",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.269172,
+      "boylam": 31.443313,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3492",
+      "ad": "Ereza Hotel",
+      "operator": "Trugo",
+      "adres": "Çukur Mahallesi  No:50/1 Gökçebey / ZONGULDAK",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.301104,
+      "boylam": 32.110446,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18993",
+      "ad": "Dedeman Otel Zonguldak",
+      "operator": "Trugo",
+      "adres": "İncivez Mahallesi Milli Egemenlik Sokağı  No:128/1 Merkez / ZONGULDAK",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.455607,
+      "boylam": 31.764647,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8616",
+      "ad": "Enerjisa, Zonguldak OM",
+      "operator": "eşarj",
+      "adres": "Süleymanlar Mahallesi Açıkhava Çıkmaz Sokağı  No:1 Ereğli / ZONGULDAK",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.291788,
+      "boylam": 31.404476,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8629",
+      "ad": "Zonbel, Zonguldak",
+      "operator": "eşarj",
+      "adres": "Terakki Mahallesi Milli Egemenlik Caddesi  No:50 Merkez / ZONGULDAK",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.454194,
+      "boylam": 31.780139,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10898",
+      "ad": "Alaplı OSB, Zonguldak",
+      "operator": "eşarj",
+      "adres": "Alaplı Osb Mahallesi 1 Nolu Osb Sokağı  No:1  Gökhasan Köyü Merkez Ereğli / ZONGULDAK",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 41.200278,
+      "boylam": 31.438639,
+      "yesilEnerji": true,
+      "mekanTuru": "sanayi",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3320",
+      "ad": "GERSAN ELEKTRİK ÇAYCUMA",
+      "operator": "G-Charge",
+      "adres": "Çaycuma Organize Sanayi Bölgesi 1 Nolu Osb Meydanı Mahallesi 6 - 7 Sk. Sokağı Çaycuma / ZONGULDAK",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 41.4073,
+      "boylam": 32.127942,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18743",
+      "ad": "Çaycuma Belediyesi 120Kw DC Elektrikli Araç Şarj İstasyonu",
+      "operator": "G-Charge",
+      "adres": "Yeni Mahallesi Oktay-olcay Yurtbay Sokağı  No:2 Çaycuma / ZONGULDAK",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.423245,
+      "boylam": 32.082265,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14067",
+      "ad": "Zonguldak 67 Burda AVM",
+      "operator": "wat mobilite",
+      "adres": "İncivez Mahallesi Milli Egemenlik Sokağı  No:130/3 Merkez / ZONGULDAK",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.454948,
+      "boylam": 31.764402,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7400",
+      "ad": "BEÜ FARABİ KAMPÜSÜ KONUKEVİ",
+      "operator": "Tripy",
+      "adres": "İncivez Mahallesi Merkez / ZONGULDAK",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 41.451166,
+      "boylam": 31.763378,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 7.8,
+        "dc": 11,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7401",
+      "ad": "BEÜ 15 TEMMUZ ŞEHİTLERİ KAMPÜSÜ",
+      "operator": "Tripy",
+      "adres": "İncivez Mahallesi Milli Egemenlik Caddesi Caddesi Merkez / ZONGULDAK",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 41.454495,
+      "boylam": 31.761383,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 7.8,
+        "dc": 11,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7402",
+      "ad": "BEÜ İBN-i SİNA KAMPÜSÜ",
+      "operator": "Tripy",
+      "adres": "Esenköy Mahallesi  Esenköy Kozlu / ZONGULDAK",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 41.414179,
+      "boylam": 31.703844,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 7.8,
+        "dc": 11,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10540",
+      "ad": "Divan Künefe Cafe",
+      "operator": "tunçmatik",
+      "adres": "Güney Mahallesi Sevimli Sokağı  No:24/5 A  Bucak Merkez Kozlu / ZONGULDAK",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.447355,
+      "boylam": 31.761777,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3875",
+      "ad": "Otojet - Özerler Renault",
+      "operator": "Otojet",
+      "adres": "Kepez Mahallesi Prof Muammer Aksoy Caddesi  No:201 Ereğli / ZONGULDAK",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.266604,
+      "boylam": 31.475971,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1456",
+      "ad": "67 Burda AVM",
+      "operator": "zes",
+      "adres": "İncivez Mahallesi Milli Egemenlik Caddesi  No:130 Merkez / ZONGULDAK",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 41.454849,
+      "boylam": 31.763811,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17307",
+      "ad": "Opet Alpay Petrol",
+      "operator": "wat mobilite",
+      "adres": "İstasyon Mahallesi İstanbul Caddesi 60 Sokağı Çaycuma / ZONGULDAK",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.408511,
+      "boylam": 32.088708,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12448",
+      "ad": "Carrefoursa, Ereğli, Zonguldak",
+      "operator": "eşarj",
+      "adres": "Kavaklık Mahallesi Devrek Caddesi  Değirmen Yüzü Ereğli / ZONGULDAK",
+      "ilce": null,
+      "gucKw": 30,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.268139,
+      "boylam": 31.456472,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23404",
+      "ad": "Zonguldak Kadın Doğum ve Çocuk Hastalıkları Hastanesi",
+      "operator": "Tripy",
+      "adres": "Tepebaşı Mahallesi Değirmenbaşı Sokağı Merkez / ZONGULDAK",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.459779,
+      "boylam": 31.81172,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 7.8,
+        "dc": 11,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11299",
+      "ad": "Zeplin Ereğli Hyundai",
+      "operator": "ZEPLİN CAR rental",
+      "adres": "Müftü Mahallesi Şehitömerhalisdemir Sokağı  No:4 Ereğli / ZONGULDAK",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 41.274784,
+      "boylam": 31.429545,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.5,
+        "dc": 10.3,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5634",
+      "ad": "TÜVTÜRK Araç Muayene İstasyonu-Ereğli/ZONGULDAK",
+      "operator": "TÜVTURK",
+      "adres": "Elma Tepe Mahallesi Yarma Cami Sokağı  No:59 /1  Merkez Ereğli / ZONGULDAK",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.26316,
+      "boylam": 31.440966,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7290",
+      "ad": "YURTBAY MOBİLYA - ÇAYCUMA",
+      "operator": "Trugo",
+      "adres": "Yeni Mahallesi  No:94 Çaycuma / ZONGULDAK",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.426236,
+      "boylam": 32.084826,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2108",
+      "ad": "DOĞAL YAŞAM ÇİFTLİĞİ",
+      "operator": "ovolt",
+      "adres": "Merkez Mahallesi  No:6  Karaman Merkez / ZONGULDAK",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.377958,
+      "boylam": 31.957192,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/259",
+      "ad": "KUZEY POYRAZ PETROL",
+      "operator": "ovolt",
+      "adres": "İstasyon Mahallesi İstanbul Caddesi  No:44 Çaycuma / ZONGULDAK",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.419937,
+      "boylam": 32.091566,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2627",
+      "ad": "Güray Alpay Petrol Zonguldak",
+      "operator": "zes",
+      "adres": "İstasyon Mahallesi İstasyon Caddesi  No:60 Çaycuma / ZONGULDAK",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.408702,
+      "boylam": 32.088459,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3577",
+      "ad": "Karadeniz Ereğli Aquapark",
+      "operator": "zes",
+      "adres": "Göktepe Mahallesi Kilisecik Sokağı  No:11 Ereğli / ZONGULDAK",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.224014,
+      "boylam": 31.402897,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3640",
+      "ad": "Keleşler Park Otel",
+      "operator": "zes",
+      "adres": "Müftü Mahallesi Süheyla Erel Sokağı  No:2 Ereğli / ZONGULDAK",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.277,
+      "boylam": 31.424336,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14572",
+      "ad": "Ereylin AVM Zonguldak",
+      "operator": "zes",
+      "adres": "Bağlık Mahallesi Erdemir Sokağı  No:160 Ereğli / ZONGULDAK",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.27199,
+      "boylam": 31.43689,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2616",
+      "ad": "Zonguldak Ticaret ve Sanayi Odası",
+      "operator": "zes",
+      "adres": "Meşrutiyet Mahallesi Kadırga Caddesi Yayla Sokağı  No:5 Merkez / ZONGULDAK",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.457162,
+      "boylam": 31.78881,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1458",
+      "ad": "Dedeman Zonguldak Hotel",
+      "operator": "zes",
+      "adres": "Güney Mahallesi Milli Eğemenlik Caddesi  No:128 Merkez / ZONGULDAK",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.455141,
+      "boylam": 31.764685,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12264",
+      "ad": "Keleşsan Kozlu",
+      "operator": "zes",
+      "adres": "Güney Mahallesi Milli Egemenlik Caddesi  No:129 Kozlu / ZONGULDAK",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.443795,
+      "boylam": 31.754146,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12620",
+      "ad": "Ekol Pastanesi",
+      "operator": "zes",
+      "adres": "Çaydeğirmeni Mahallesi 19 Mayıs Sokağı  No:38 Devrek / ZONGULDAK",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.219185,
+      "boylam": 31.955672,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12619",
+      "ad": "Devrek Ticaret ve Sanayi Odası",
+      "operator": "zes",
+      "adres": "Eski Mahallesi  No:1  Zonguldak Asfaltı Devrek / ZONGULDAK",
+      "ilce": null,
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.226473,
+      "boylam": 31.961696,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "kaynak": "EPDK şarj ağı işletmeci kayıtları",
+  "guncellendi": "2026-12-07",
+  "lisans": "Kaynak gösterilerek alıntılanabilir: eŞarjRadar (esarjradar.com)",
+  "il": "Tunceli",
+  "sayfa": "https://esarjradar.com/tunceli-sarj-istasyonlari/",
+  "toplam": 11,
+  "istasyonlar": [
+    {
+      "epdkNo": "ŞRJ/12428",
+      "ad": "Tunceli 15 Temmuz Şehitler Bulvarı",
+      "operator": "Trugo",
+      "adres": "Atatürk Mahallesi 21. Sokağı Merkez / TUNCELİ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.075148,
+      "boylam": 39.533722,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14818",
+      "ad": "Shell Tunceli",
+      "operator": "Trugo",
+      "adres": "Cumhuriyet Mahallesi  Tunceli Elazığ Yolu Merkez / TUNCELİ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.1007,
+      "boylam": 39.5469,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8815",
+      "ad": "EREN DOĞAN PETROL",
+      "operator": "Rst ChargePoint",
+      "adres": "Pahnik(kepekteşı) Mahallesi  Akpazar Beldesi Mazgirt / TUNCELİ",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.868886,
+      "boylam": 39.719814,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 5.9,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8896",
+      "ad": "HALİS AKARYAKIT-1",
+      "operator": "Rst ChargePoint",
+      "adres": "Atatürk Mahallesi  No:81 Merkez / TUNCELİ",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.073644,
+      "boylam": 39.533071,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 5.9,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8897",
+      "ad": "HALİS AKARYAKIT-2",
+      "operator": "Rst ChargePoint",
+      "adres": "Göktepe Mahallesi  Tunceli Elazığ Yolu Mazgirt / TUNCELİ",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.93029,
+      "boylam": 39.617807,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 5.9,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12863",
+      "ad": "TUNCELİ ZAGGE RESTORANT",
+      "operator": "wat mobilite",
+      "adres": "Büyükyurt Mahallesi  No:1/1 Nazımiye / TUNCELİ",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.3007,
+      "boylam": 39.7773,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18197",
+      "ad": "Tungaş Un",
+      "operator": "eşarj",
+      "adres": "Çarşıbaşı Mahallesi  Akpazar Köyü Yolu Mazgirt / TUNCELİ",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 38.858889,
+      "boylam": 39.704389,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5605",
+      "ad": "TÜVTÜRK Araç Muayene İstasyonu-Merkez/TUNCELİ",
+      "operator": "TÜVTURK",
+      "adres": "İsmet İnönü Mahallesi  No:60 /1  Harçik  Kümeevler Merkez / TUNCELİ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.10151,
+      "boylam": 39.60011,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15174",
+      "ad": "AKM Charge - Tunceli Pertek - 22 kW - 1AC",
+      "operator": "akmcharge",
+      "adres": "İstiklal Mahallesi Ali Emre Fındık Caddesi Fındık Sokağı  No:12 Pertek / TUNCELİ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.87164,
+      "boylam": 39.32437,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2107",
+      "ad": "DERSİM PETROL",
+      "operator": "ovolt",
+      "adres": "Atatürk Mahallesi  No:50/1 Merkez / TUNCELİ",
+      "ilce": null,
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.074455,
+      "boylam": 39.531604,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9137",
+      "ad": "KANOĞLU ET BALIK RESTAURANT",
+      "operator": "VOLTRUN",
+      "adres": "Kanoğlu Köyü Mahallesi Tunceli Elazığ Yolu 17. Km Caddesi Merkez / TUNCELİ",
+      "ilce": null,
+      "gucKw": 7.4,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.989475,
+      "boylam": 39.500475,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    }
+  ]
+}

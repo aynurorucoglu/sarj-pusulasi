@@ -1,0 +1,828 @@
+{
+  "kaynak": "EPDK şarj ağı işletmeci kayıtları",
+  "guncellendi": "2026-12-07",
+  "lisans": "Kaynak gösterilerek alıntılanabilir: eŞarjRadar (esarjradar.com)",
+  "il": "Niğde",
+  "sayfa": "https://esarjradar.com/nigde-sarj-istasyonlari/",
+  "toplam": 39,
+  "istasyonlar": [
+    {
+      "epdkNo": "ŞRJ/12261",
+      "ad": "Demireller Başmakçı Dinlenme Tesisi Niğde Yönü",
+      "operator": "zes",
+      "adres": "Küme 1 Mahallesi  Niğde - Pozantı Otoyolu 330+0000 Ulukışla / NİĞDE",
+      "ilce": null,
+      "gucKw": 400,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.653199,
+      "boylam": 34.7013,
+      "yesilEnerji": true,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14975",
+      "ad": "Demireller Başmakçı Dinlenme Tesisi Adana Yönü",
+      "operator": "zes",
+      "adres": "Küme 1 Mahallesi  Niğde - Pozantı Otoyolu 330+0000 Ulukışla / NİĞDE",
+      "ilce": null,
+      "gucKw": 400,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.654299,
+      "boylam": 34.701,
+      "yesilEnerji": true,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21266",
+      "ad": "Sazlıca İpekyolu Tesisleri Adana Yönü",
+      "operator": "EN YAKIT",
+      "adres": "Yeni Mahallesi Nığde Güney Otoyolu Caddesi  Niğde Pozantı Otoyolu Km: 298 + 500 Niğde (sazlıca) Merkez / NİĞDE",
+      "ilce": null,
+      "gucKw": 320,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.881716,
+      "boylam": 34.671053,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21267",
+      "ad": "Sazlıca İpekyolu Tesisleri Ankara Yönü",
+      "operator": "EN YAKIT",
+      "adres": "Yeni Mahallesi Nığde Güney Otoyolu Caddesi  No:niğde Pozantı Otoyolu Km: 298 + 500 Niğde (sazlıc Merkez / NİĞDE",
+      "ilce": null,
+      "gucKw": 320,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.879536,
+      "boylam": 34.672255,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16676",
+      "ad": "İpekyolu Kırkgeçit Tesisleri 2",
+      "operator": "EN YAKIT",
+      "adres": "Küme1 Mahallesi Tarsus Caddesi Ulukışla / NİĞDE",
+      "ilce": null,
+      "gucKw": 300,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.591773,
+      "boylam": 34.747522,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11155",
+      "ad": "ASTORŞARJ DEMİRELLER DİNLENME TESİSİ ADANA YÖNÜ",
+      "operator": "ASTOR",
+      "adres": "Küme 1 Mahallesi Tarsus Caddesi Ulukışla / NİĞDE",
+      "ilce": null,
+      "gucKw": 300,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.65266,
+      "boylam": 34.69933,
+      "yesilEnerji": false,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11156",
+      "ad": "ASTORŞARJ DEMİRELLER DİNLENME TESİSİ ANKARA YÖNÜ",
+      "operator": "ASTOR",
+      "adres": "Küme 1 Mahallesi Tarsus Caddesi Ulukışla / NİĞDE",
+      "ilce": null,
+      "gucKw": 300,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.65482,
+      "boylam": 34.70135,
+      "yesilEnerji": false,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21387",
+      "ad": "Niğde Ömer Halisdemir Üniversitesi Teknopark",
+      "operator": "Trugo",
+      "adres": "Fertek Mahallesi Merkez / NİĞDE",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.941124,
+      "boylam": 34.624996,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22503",
+      "ad": "Sazlıca Dinlenme Tesisleri Adana Yönü",
+      "operator": "Trugo",
+      "adres": "Yeni Mahallesi Koloğlu Caddesi  No:203 Merkez / NİĞDE",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.879611,
+      "boylam": 34.672333,
+      "yesilEnerji": true,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22607",
+      "ad": "Sazlıca Dinlenme Tesisleri Adana Yönü-2",
+      "operator": "Trugo",
+      "adres": "Yeni Mahallesi Koloğlu Caddesi  No:201 Merkez / NİĞDE",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.882028,
+      "boylam": 34.671311,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22608",
+      "ad": "Sazlıca Dinlenme Tesisleri Ankara Yönü-2",
+      "operator": "Trugo",
+      "adres": "Yeni Mahallesi Koloğlu Caddesi  No:201 Merkez / NİĞDE",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.879172,
+      "boylam": 34.6721,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24307",
+      "ad": "Dem-Pet Akaryakıt İstasyonu",
+      "operator": "Trugo",
+      "adres": "Alpağut Mahallesi Adana Ankara Caddesi  No:9 Ulukışla / NİĞDE",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.55938,
+      "boylam": 34.457272,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16058",
+      "ad": "Ulukışla Kırkgeçit İpekyolu Tesisleri",
+      "operator": "EN YAKIT",
+      "adres": "Küme1 Mahallesi Tarsus Caddesi Ulukışla / NİĞDE",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.590773,
+      "boylam": 34.747968,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12742",
+      "ad": "Otojet - TotalEnergies Turcanlar Petrol",
+      "operator": "Otojet",
+      "adres": "Niğde Osb Bor Yolu Caddesi  No:44 Bor / NİĞDE",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.939928,
+      "boylam": 34.614632,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12870",
+      "ad": "Otojet - Niğde Belediyesi Hastane Yanı",
+      "operator": "Otojet",
+      "adres": "Aşağıkayabaşı Mahallesi Hastaneler Caddesi Merkez / NİĞDE",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.966905,
+      "boylam": 34.645631,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10171",
+      "ad": "Niğde OSB",
+      "operator": "Trugo",
+      "adres": "Niğde Osb Mahallesi 8. Caddesi  No:7 Merkez / NİĞDE",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.9479,
+      "boylam": 34.6136,
+      "yesilEnerji": true,
+      "mekanTuru": "sanayi",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17291",
+      "ad": "Kırkgeçit İpekyolu Dinlenme Tesisleri",
+      "operator": "Trugo",
+      "adres": "Küme 1 Mahallesi Tarsus Caddesi  Kırkgeçit Dinlenme Tesisi Ulukışla / NİĞDE",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 8,
+      "enlem": 37.591867,
+      "boylam": 34.74736,
+      "yesilEnerji": true,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22023",
+      "ad": "Sazlıca Dinlenme Tesisleri Adana Yönü",
+      "operator": "Trugo",
+      "adres": "Yeni Mahallesi 21. Caddesi Merkez / NİĞDE",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.8822,
+      "boylam": 34.67086,
+      "yesilEnerji": true,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22349",
+      "ad": "Sazlıca Dinlenme Tesisleri Ankara Yönü",
+      "operator": "Trugo",
+      "adres": "Yeni Mahallesi Koloğlu Caddesi  No:203 Merkez / NİĞDE",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.879611,
+      "boylam": 34.672333,
+      "yesilEnerji": true,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21959",
+      "ad": "Sazlıca İpekyolu Tesisleri Adana Yönü 2",
+      "operator": "EN YAKIT",
+      "adres": "Yeni Mahallesi Nığde Güney Otoyolu Caddesi  Niğde Pozantı Otoyolu Km: 298 + 500 Niğde (sazlıca) B Tipi Otoyol Hizmet Tesisi (çift Taraflı) Merkez / NİĞDE",
+      "ilce": null,
+      "gucKw": 160,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.88211,
+      "boylam": 34.671283,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3371",
+      "ad": "Otojet - Çelikhan Petrol",
+      "operator": "Otojet",
+      "adres": "Aşağıkayabaşı Mahallesi  No:6 Merkez / NİĞDE",
+      "ilce": null,
+      "gucKw": 150,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.963539,
+      "boylam": 34.660826,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4675",
+      "ad": "Arcona / Hafızlar otomotiv lastik akaryakıt Niğde",
+      "operator": "AARCONA",
+      "adres": "Nar Mahallesi Çevreyolu Caddesi Merkez / NİĞDE",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.964326,
+      "boylam": 34.702689,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.95,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10296",
+      "ad": "Niğde Bor Sanayi Sitesi",
+      "operator": "eşarj",
+      "adres": "Organize Sanayi Bölgesi Mahallesi  Aksaray Niğde Yolu Merkez / NİĞDE",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.858556,
+      "boylam": 34.478778,
+      "yesilEnerji": true,
+      "mekanTuru": "sanayi",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2237",
+      "ad": "NİĞSAC",
+      "operator": "POWERŞARJ",
+      "adres": "İlhanlı Mahallesi Merkez / NİĞDE",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.977507,
+      "boylam": 34.711361,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13178",
+      "ad": "Otopratik, Ufuk Güngör, Niğde",
+      "operator": "eşarj",
+      "adres": "İlhanlı Mahallesi Atasanayi 100. Yıl Sokağı  No:37 Merkez / NİĞDE",
+      "ilce": null,
+      "gucKw": 90,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.981528,
+      "boylam": 34.713444,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13934",
+      "ad": "Çetin ve Akifoğulları Tarım",
+      "operator": "varr TM",
+      "adres": "Yeni Mahallesi Sanayi Caddesi  Aktaş Yolu 13.km Merkez / NİĞDE",
+      "ilce": null,
+      "gucKw": 80,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.01719,
+      "boylam": 34.74291,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6946",
+      "ad": "Otojet - Nitar Tarım Petrol",
+      "operator": "Otojet",
+      "adres": "İlhanlı Mahallesi Kayseri Yolu Caddesi  No:84/1 Merkez / NİĞDE",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.9737,
+      "boylam": 34.6971,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12869",
+      "ad": "Otojet - Niğde Belediyesi Otogar",
+      "operator": "Otojet",
+      "adres": "İlhanlı Mahallesi Sanayi Caddesi  No:45 Merkez / NİĞDE",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.958206,
+      "boylam": 34.701885,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8661",
+      "ad": "Otojet - Niğde Belediyesi Başkanlığı",
+      "operator": "Otojet",
+      "adres": "Yukarıkayabaşı Mahallesi Adliye Caddesi  No:1 Merkez / NİĞDE",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 37.96943,
+      "boylam": 34.67498,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18494",
+      "ad": "Niğde- Merkez - Sefa Alüminyum Otoparkı",
+      "operator": "VOLTGO",
+      "adres": "Nar Mahallesi Atasanayi Caddesi Atasanayi Sokağı  No:54 Merkez / NİĞDE",
+      "ilce": null,
+      "gucKw": 40,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.983416,
+      "boylam": 34.71677,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.4,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8280",
+      "ad": "ECON - BOR BELEDİYESİ",
+      "operator": "ENERGY CHARGING OPERATOR NETWORK ECON",
+      "adres": "Selçuk Mahallesi Şeyh Ahmet Kuddusi Caddesi  No:31 Bor / NİĞDE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.89948,
+      "boylam": 34.5579,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16014",
+      "ad": "ECON ­ NESOB ENERJİ TİCARET ve SANAYİ LTD. ŞTİ.",
+      "operator": "ENERGY CHARGING OPERATOR NETWORK ECON",
+      "adres": "Şahsüleyman Mahallesi Terminal 2 Caddesi  No:5 Merkez / NİĞDE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.97181,
+      "boylam": 34.68429,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1579",
+      "ad": "NİĞDE OSB",
+      "operator": "beefull",
+      "adres": "Nigde Bor Karayolu 7.km Mahallesi 8 Caddesi  No:7 Merkez / NİĞDE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.948173,
+      "boylam": 34.614615,
+      "yesilEnerji": true,
+      "mekanTuru": "sanayi",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8827",
+      "ad": "Tekir Petrol",
+      "operator": "zes",
+      "adres": "Zafer Mahallesi Kayseri Yolu 1 Caddesi  No:2 Merkez / NİĞDE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.175001,
+      "boylam": 34.944335,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2263",
+      "ad": "Cihan Petrol Niğde",
+      "operator": "zes",
+      "adres": "Kemalpaşa Mahallesi Adana - Ankara Yolu Caddesi  No:133 Ulukışla / NİĞDE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.59239,
+      "boylam": 34.415224,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12409",
+      "ad": "NİĞDE AQUAPARK",
+      "operator": "evroad",
+      "adres": "Yukarı Mahallesi  No:2/2  Sazlıca Kasabası Merkez / NİĞDE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 37.912636,
+      "boylam": 34.627283,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16437",
+      "ad": "Bor Öğretmenevi",
+      "operator": "Teknus",
+      "adres": "Ahmet Kuddisi Mahallesi Doğan Baran Caddesi  No:2/1 Bor / NİĞDE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.90772,
+      "boylam": 34.564306,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/24564",
+      "ad": "ECON - NESOB 02",
+      "operator": "ENERGY CHARGING OPERATOR NETWORK ECON",
+      "adres": "Şahsüleyman Mahallesi Terminal 2 Sokağı  No:5 Merkez / NİĞDE",
+      "ilce": null,
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.971279,
+      "boylam": 34.685515,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9967",
+      "ad": "BURÇ OTOMOTİV VE EMLAK",
+      "operator": "VOLTRUN",
+      "adres": "Maden Mahallesi Pazaryeri Caddesi  No:84 Çamardı / NİĞDE",
+      "ilce": null,
+      "gucKw": 3.7,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.82879,
+      "boylam": 34.989924,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    }
+  ]
+}

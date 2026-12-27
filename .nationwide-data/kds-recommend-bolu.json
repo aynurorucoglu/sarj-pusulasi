@@ -1,0 +1,2258 @@
+{
+  "kaynak": "EPDK şarj ağı işletmeci kayıtları",
+  "guncellendi": "2026-12-07",
+  "lisans": "Kaynak gösterilerek alıntılanabilir: eŞarjRadar (esarjradar.com)",
+  "il": "Bolu",
+  "sayfa": "https://esarjradar.com/bolu-sarj-istasyonlari/",
+  "toplam": 107,
+  "istasyonlar": [
+    {
+      "epdkNo": "ŞRJ/10387",
+      "ad": "BOLU HIGHWAY OUTLET AVM",
+      "operator": "VOLTRUN",
+      "adres": "Ankara-istanbul Otoyolu 227.km Elmalık Mevkii Mahallesi  No:5 Merkez / BOLU",
+      "ilce": null,
+      "gucKw": 480,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 40.724239,
+      "boylam": 31.46356,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1116",
+      "ad": "Bolu Highway Outlet",
+      "operator": "zes",
+      "adres": "Istanbul 227. Km Mahallesi  No:5  Elmalık Mevkii Merkez / BOLU",
+      "ilce": null,
+      "gucKw": 400,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 16,
+      "enlem": 40.724025,
+      "boylam": 31.464986,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12438",
+      "ad": "Highway Outlet Alışveriş ve Yaşam Merkezi 2",
+      "operator": "eşarj",
+      "adres": "Anadolu Otoyolu Caddesi  Elmalık Merkez / BOLU",
+      "ilce": null,
+      "gucKw": 360,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.724104,
+      "boylam": 31.463927,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11345",
+      "ad": "BOLU HİGHWAY 360kW",
+      "operator": "gotedygo",
+      "adres": "Elmalık Mahallesi  No:111 Merkez / BOLU",
+      "ilce": null,
+      "gucKw": 360,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 7,
+      "enlem": 40.723615,
+      "boylam": 31.465303,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23664",
+      "ad": "Via 14 Yaşam Merkezi",
+      "operator": "EN YAKIT",
+      "adres": "Kılıçarslan Mahallesi  No:1-a Merkez / BOLU",
+      "ilce": null,
+      "gucKw": 320,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.736734,
+      "boylam": 31.568134,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12687",
+      "ad": "GIOev - Bolu Highway Outlet",
+      "operator": "GIOEV",
+      "adres": "Yolçatı Mahallesi Anadolu Otoyolu Abant Bağlantısı 227.km Caddesi Merkez / BOLU",
+      "ilce": null,
+      "gucKw": 300,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 8,
+      "enlem": 40.722703,
+      "boylam": 31.468397,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2998",
+      "ad": "Bolu Highway Outlet",
+      "operator": "Trugo",
+      "adres": "Yolçatı Mahallesi  Elmalık Köyü - Highway Outlet Otoparkı Merkez / BOLU",
+      "ilce": null,
+      "gucKw": 300,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 12,
+      "enlem": 40.723937,
+      "boylam": 31.463176,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11206",
+      "ad": "BOLU HİGHWAY-1",
+      "operator": "Trugo",
+      "adres": "Ankara-istanbul Otoyolu Caddesi  Elmalık Merkez / BOLU",
+      "ilce": null,
+      "gucKw": 300,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 8,
+      "enlem": 40.722222,
+      "boylam": 31.468055,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11207",
+      "ad": "BOLU HİGHWAY-2",
+      "operator": "Trugo",
+      "adres": "Ankara-istanbul Otoyolu Caddesi  Elmalık Merkez / BOLU",
+      "ilce": null,
+      "gucKw": 300,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 40.722222,
+      "boylam": 31.468055,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12771",
+      "ad": "ASTORŞARJ DÖRTDİVAN METRO ANKARA YÖNÜ",
+      "operator": "ASTOR",
+      "adres": "Karslar Mahallesi  No:11 Dörtdivan / BOLU",
+      "ilce": null,
+      "gucKw": 300,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.74971,
+      "boylam": 32.08476,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13883",
+      "ad": "ASTORŞARJ BAYZADE METRO DİNLENME TESİSİ İSTANBUL YÖNÜ",
+      "operator": "ASTOR",
+      "adres": "Yukarısoku Mahallesi Merkez / BOLU",
+      "ilce": null,
+      "gucKw": 300,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.7662,
+      "boylam": 31.63817,
+      "yesilEnerji": false,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13884",
+      "ad": "ASTORŞARJ BAYZADE METRO DİNLENME TESİSİ ANKARA YÖNÜ",
+      "operator": "ASTOR",
+      "adres": "Yukarısoku Mahallesi Merkez / BOLU",
+      "ilce": null,
+      "gucKw": 300,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.76537,
+      "boylam": 31.63869,
+      "yesilEnerji": false,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13885",
+      "ad": "ASTORŞARJ YEDİGÖLLER METRO DİNLENME TESİSİ ANKARA YÖNÜ",
+      "operator": "ASTOR",
+      "adres": "Gidiriş Mahallesi Merkez / BOLU",
+      "ilce": null,
+      "gucKw": 300,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.74268,
+      "boylam": 31.85969,
+      "yesilEnerji": false,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13886",
+      "ad": "ASTORŞARJ YEDİGÖLLER METRO DİNLENME TESİSİ İSTANBUL YÖNÜ",
+      "operator": "ASTOR",
+      "adres": "Gidiriş Mahallesi Merkez / BOLU",
+      "ilce": null,
+      "gucKw": 300,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.74362,
+      "boylam": 31.85982,
+      "yesilEnerji": false,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14945",
+      "ad": "ASTORŞARJ DÖRTDİVAN METRO DİNLENME TESİSLERİ İSTANBUL YÖNÜ",
+      "operator": "ASTOR",
+      "adres": "Gücükler Mahallesi Gücükler Köy Sokağı Dörtdivan / BOLU",
+      "ilce": null,
+      "gucKw": 300,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.75078,
+      "boylam": 32.08375,
+      "yesilEnerji": false,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7668",
+      "ad": "ASTORŞARJ BOLU HIGHWAY OUTLET",
+      "operator": "ASTOR",
+      "adres": "Elmalık Mevkii Mahallesi Merkez / BOLU",
+      "ilce": null,
+      "gucKw": 300,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 7,
+      "enlem": 40.72243,
+      "boylam": 31.4683,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3013",
+      "ad": "Bolu Highway Outlet Ankara Yönü",
+      "operator": "TESLA",
+      "adres": "Istanbul Bolu 227.km Caddesi  No:5  Elmalık Merkez / BOLU",
+      "ilce": null,
+      "gucKw": 250,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 12,
+      "enlem": 40.724023,
+      "boylam": 31.464784,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/24223",
+      "ad": "Merkez Bolu Kılıçarslan",
+      "operator": "TESLA",
+      "adres": "Kılıçarslan Mahallesi  No:1 Merkez / BOLU",
+      "ilce": null,
+      "gucKw": 250,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 8,
+      "enlem": 40.736495,
+      "boylam": 31.568144,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/8257",
+      "ad": "Bolu Highway Outlet",
+      "operator": "NEVA ŞARJ",
+      "adres": "Kuruçay Koop. Mevkii Mahallesi  C Istanbul 227. Km Elmalık Mevkii No:5, Merkez / BOLU",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 8,
+      "enlem": 40.723865,
+      "boylam": 31.464213,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9239",
+      "ad": "Highway",
+      "operator": "FORTIS ENERJİ",
+      "adres": "Kuruçay Kpr, Istanbul 227. Km Elmalık Mevkii No:5, Anadolu Otoyolu Abant Bağlantısı Mahallesi Merkez / BOLU",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.722649,
+      "boylam": 31.468826,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8336",
+      "ad": "HIGHWAY OUTLET A-1 OTOPARK",
+      "operator": "INTERDATA",
+      "adres": "Elmalık Mahallesi  Elmalık Merkez / BOLU",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 40.723613,
+      "boylam": 31.465887,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 6.1,
+        "dc": 7.7,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22866",
+      "ad": "BOLU ABANT İZZET BAYSAL DİŞ HEKİMLİĞİ",
+      "operator": "PROMASTER",
+      "adres": "Gölköy Mahallesi Merkez / BOLU",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.71756,
+      "boylam": 31.524687,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 7,
+        "dc": 9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9625",
+      "ad": "14-BOLU-HIGHWAY OUTLET AVM",
+      "operator": "LUMİCLE",
+      "adres": "Elmalık Mahallesi Ankara İstanbul Otoyolu 227. Km Caddesi  No:5 Merkez / BOLU",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 40.723591,
+      "boylam": 31.465482,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9965",
+      "ad": "Bolu Highway Outlet AVM",
+      "operator": "oncharge",
+      "adres": "Elmalık Mahallesi Elmalık Caddesi  No:5  Elmalık Merkez / BOLU",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 10,
+      "enlem": 40.723747,
+      "boylam": 31.464498,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9206",
+      "ad": "HIGHWAY OUTLET AVM 2",
+      "operator": "EN YAKIT",
+      "adres": "Ankara İstanbul Otoyolu Caddesi 227.km Sokağı  No:5  Elmalık Merkez / BOLU",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.722712,
+      "boylam": 31.464376,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9299",
+      "ad": "HIGHWAY OUTLET AVM 1",
+      "operator": "EN YAKIT",
+      "adres": "Ankara İstanbul Otoyolu Caddesi 227.km Sokağı  Elmalık Merkez / BOLU",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.722712,
+      "boylam": 31.464376,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4272",
+      "ad": "Gerede ikbal",
+      "operator": "PLECO advertise.charge.",
+      "adres": "Ankara-istanbul Otoyolu Mahallesi  Cankurtaran Mevkii Gerede / BOLU",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.6125,
+      "boylam": 32.256944,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10024",
+      "ad": "Shell Mepet OHT Bolu Ankara Yönü",
+      "operator": "Trugo",
+      "adres": "Gücükler Mahallesi  Metro Dinlenme Tesisleri Ankara Yönü Dörtdivan / BOLU",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.7493,
+      "boylam": 32.0832,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14786",
+      "ad": "Shell Kuruçay",
+      "operator": "Trugo",
+      "adres": "Çıkınlar Mahallesi  Ankara Bolu Yolu Kuruçay Mevkii Merkez / BOLU",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.7348,
+      "boylam": 31.6304,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10025",
+      "ad": "Shell Mepet OHT Bolu İstanbul Yönü",
+      "operator": "Trugo",
+      "adres": "Gücükler Mahallesi  Metro Dinlenme Tesisleri İstanbul Yönü Dörtdivan / BOLU",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.753953,
+      "boylam": 32.075646,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22843",
+      "ad": "Via14 AVM",
+      "operator": "Trugo",
+      "adres": "Kılıçarslan Mahallesi  No:1 Merkez / BOLU",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 40.7369,
+      "boylam": 31.568,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24180",
+      "ad": "Via14 AVM",
+      "operator": "Trugo",
+      "adres": "Kılıçarslan Mahallesi  No:1 Merkez / BOLU",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.736928,
+      "boylam": 31.568032,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2424",
+      "ad": "Highway Outlet Alışveriş ve Yaşam Merkezi",
+      "operator": "eşarj",
+      "adres": "Ankara-istanbul Otoyolu Caddesi  No:5  Elmalık Merkez / BOLU",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.722942,
+      "boylam": 31.466892,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7363",
+      "ad": "Elifim Resort Otel",
+      "operator": "zes",
+      "adres": "Yeni Mahallesi Çayırören Köyü Sokağı  Merkez Gerede / BOLU",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.792214,
+      "boylam": 32.208485,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17693",
+      "ad": "Dorukkaya Dinlenme Tesisi",
+      "operator": "zes",
+      "adres": "Mehmet Beylik Yaylası Mahallesi  No:88  Dipsizgöl Gerede / BOLU",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.60965,
+      "boylam": 32.252679,
+      "yesilEnerji": true,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19414",
+      "ad": "Bolu Koru Hotel",
+      "operator": "zes",
+      "adres": "Yeşilköy Mahallesi Otel Sokağı  No:19 Merkez / BOLU",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 40.725004,
+      "boylam": 31.436977,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18090",
+      "ad": "İkbal Dinlenme Tesisi",
+      "operator": "zes",
+      "adres": "Havullu Mahallesi  No:26  Mehmet Beylik Yaylası Cankurtaran Gerede / BOLU",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.6127,
+      "boylam": 32.257562,
+      "yesilEnerji": true,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23568",
+      "ad": "PO Gerede-Kaya Turistik",
+      "operator": "5 şarj",
+      "adres": "Havullu Mehmet Beylik Mahallesi Gerede / BOLU",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.613097,
+      "boylam": 32.2583,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24104",
+      "ad": "Via14 – Bolu Merkez",
+      "operator": "5 şarj",
+      "adres": "Kılıçarslan Mahallesi  No:1 Merkez / BOLU",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.736801,
+      "boylam": 31.568112,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14150",
+      "ad": "Bolu Highway Outlet",
+      "operator": "wat mobilite",
+      "adres": "Elmalık Mahallesi Kuruçayır Köprüsü Sokağı  No:5  227. Km Merkez / BOLU",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.72243,
+      "boylam": 31.4683,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23569",
+      "ad": "İkbal Dinlenme Tesisleri İstanbul Yönü",
+      "operator": "wat mobilite",
+      "adres": "Havullu Mahallesi  Mehmet Beylik Yaylası Gerede / BOLU",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.61296,
+      "boylam": 32.257755,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13556",
+      "ad": "Opet CBA Petrol",
+      "operator": "wat mobilite",
+      "adres": "Karaağaç Mahallesi  No:540 Merkez / BOLU",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.736739,
+      "boylam": 31.6579,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9857",
+      "ad": "HIGHWAY OUTLET DC-1, DC-2",
+      "operator": "beefull",
+      "adres": "Merkez Mahallesi  No:5  Ankara İstanbul Otoyolu 227. Km Elmalık Merkez / BOLU",
+      "ilce": null,
+      "gucKw": 160,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.723731,
+      "boylam": 31.464701,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20573",
+      "ad": "ASTORŞARJ MENGEN ŞENYÜREK AKARYAKIT",
+      "operator": "ASTOR",
+      "adres": "Türkbeyli Mahallesi Zonguldak Caddesi  No:121 Mengen / BOLU",
+      "ilce": null,
+      "gucKw": 160,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.943997,
+      "boylam": 32.074699,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7601",
+      "ad": "Opet, Çizmecioğlu, Bolu",
+      "operator": "eşarj",
+      "adres": "Beşkavaklar Mahallesi D-100 Karayolu Caddesi  No:35/B Merkez / BOLU",
+      "ilce": null,
+      "gucKw": 150,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.735839,
+      "boylam": 31.585531,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8191",
+      "ad": "HIGHWAY OUTLET AVM",
+      "operator": "Fast-Go",
+      "adres": "Ankara- İstanbul Otoyolu 227. Km Mahallesi  Elmalık Merkez / BOLU",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.723587,
+      "boylam": 31.466502,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8471",
+      "ad": "DUDU KONAK GEREDE",
+      "operator": "AOSTECHNOLOGY",
+      "adres": "Bolu Samsun Yolu Caddesi  Kapaklı Gerede / BOLU",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.83645,
+      "boylam": 32.41477,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.8,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10651",
+      "ad": "Bolu Koru Hotels",
+      "operator": "getacharge",
+      "adres": "Yeşilköy Mahallesi Otel Sokağı  No:19 Merkez / BOLU",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.724761,
+      "boylam": 31.437324,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11459",
+      "ad": "Bolu Teco Petrol",
+      "operator": "oncharge",
+      "adres": "Çayören Mahallesi  No:108/99  Çayören Köy Yolu Küme Evleri Gerede / BOLU",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.818366,
+      "boylam": 32.297705,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12817",
+      "ad": "Ars Petrol",
+      "operator": "oncharge",
+      "adres": "Çıkınlar Mahallesi D-100 Karayolu Caddesi  No:466/1 Merkez / BOLU",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.736114,
+      "boylam": 31.647564,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13123",
+      "ad": "My Dream City AVM",
+      "operator": "oncharge",
+      "adres": "Beşkavaklar Mahallesi Behiye Baysal Caddesi  No:30 /10 Merkez / BOLU",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.7405,
+      "boylam": 31.593561,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9179",
+      "ad": "BOLU HIGHWAY OUTLET",
+      "operator": "Otopriz",
+      "adres": "Anadolu Otoyolu Abant Bağlantısı Caddesi  Elmalık  Yolçatı Merkez / BOLU",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.722538,
+      "boylam": 31.463824,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10173",
+      "ad": "14 BURDA AVM",
+      "operator": "VOLTRUN",
+      "adres": "Paşaköy Mahallesi D-100 Karayolu Caddesi  No:8-16 Merkez / BOLU",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.732201,
+      "boylam": 31.563282,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7906",
+      "ad": "Palazzo Kartalkaya DC",
+      "operator": "PLECO advertise.charge.",
+      "adres": "Kartalkaya Mahallesi 14750 Tazılar Caddesi Seben / BOLU",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.593888,
+      "boylam": 31.805277,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11699",
+      "ad": "Elmalık Petrol",
+      "operator": "Trugo",
+      "adres": "Elmalık Mucavir Mahallesi Elmalık Köy Yolu Caddesi Merkez / BOLU",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.72122,
+      "boylam": 31.452564,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11877",
+      "ad": "Mengen Lezzet Dünyası",
+      "operator": "Trugo",
+      "adres": "Merkez Mevkii Mahallesi Ankara Zonguldak Yolu Caddesi Kümeevler Sokağı  No:49 Yeniçağa / BOLU",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.798802,
+      "boylam": 32.04858,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11878",
+      "ad": "Karpalas Otel",
+      "operator": "Trugo",
+      "adres": "Kasaplar Mahallesi D-100 Karayolu Caddesi 26 Sokağı Merkez / BOLU",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.729392,
+      "boylam": 31.553513,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6502",
+      "ad": "ARDIHAN MOBİLYA",
+      "operator": "Trugo",
+      "adres": "Borozanlar Mahallesi 417. Sokağı  No:4 Merkez / BOLU",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 40.734364,
+      "boylam": 31.584029,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3819",
+      "ad": "Domino Tekstil, Bolu",
+      "operator": "eşarj",
+      "adres": "Karaağaç Mahallesi Karalar Sokağı  No:3/A Merkez / BOLU",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.739028,
+      "boylam": 31.660194,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17059",
+      "ad": "BOLÇİ CAFE RESTAURANT",
+      "operator": "ovolt",
+      "adres": "Kılıçarslan Mahallesi  No:34 /A Merkez / BOLU",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.740431,
+      "boylam": 31.579486,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19246",
+      "ad": "V Orman Otel",
+      "operator": "Trugo",
+      "adres": "Çevreli Devremülkler Mahallesi Köy Sokağı  No:14 Mudurnu / BOLU",
+      "ilce": null,
+      "gucKw": 90,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.5285,
+      "boylam": 31.0495,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23699",
+      "ad": "SAROT TERMAL VADİ",
+      "operator": "AOSTECHNOLOGY",
+      "adres": "Karacasu Mahallesi  Mandıra Mudurnu / BOLU",
+      "ilce": null,
+      "gucKw": 80,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.588686,
+      "boylam": 31.012611,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.8,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17773",
+      "ad": "Narven Sağlık Termal, Merkez - DC, AC 1, AC 2, AC 3",
+      "operator": "Otopriz",
+      "adres": "Demirciler Mahallesi  Merkez  Demirciler, Küme Evler 1 Merkez / BOLU",
+      "ilce": null,
+      "gucKw": 80,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 40.691433,
+      "boylam": 31.670915,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11755",
+      "ad": "Hampton By Hilton Bolu",
+      "operator": "varr TM",
+      "adres": "Paşaköy Mahallesi Eski İstanbul Caddesi  No:73 Merkez / BOLU",
+      "ilce": null,
+      "gucKw": 80,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.73109,
+      "boylam": 31.569298,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11776",
+      "ad": "Hampton By Hilton Bolu DC-2",
+      "operator": "varr TM",
+      "adres": "Paşaköy Mahallesi Eski İstanbul Caddesi  No:78 Merkez / BOLU",
+      "ilce": null,
+      "gucKw": 80,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.73115,
+      "boylam": 31.569059,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16480",
+      "ad": "SAROT VADİ DC",
+      "operator": "AOSTECHNOLOGY",
+      "adres": "Karacasumandıra Caddesi Mudurnu / BOLU",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.588993,
+      "boylam": 31.012207,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.8,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23720",
+      "ad": "Sarot Termal Otel DC",
+      "operator": "AOSTECHNOLOGY",
+      "adres": "Karacasu Mahallesi  Mandıra Mudurnu / BOLU",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.598613,
+      "boylam": 31.007193,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.8,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11052",
+      "ad": "Otojet - TotalEnergies Sarkon Enerji",
+      "operator": "Otojet",
+      "adres": "Kasaplar Mahallesi E-5 Caddesi  No:36 Merkez / BOLU",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 40.72787,
+      "boylam": 31.5511,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18938",
+      "ad": "ELMALIK PETROL OPET",
+      "operator": "ovolt",
+      "adres": "Merkez Mahallesi Bolu Düzce Yolu Caddesi Merkez / BOLU",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.725014,
+      "boylam": 31.465302,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1109",
+      "ad": "14 Burda AVM Bolu",
+      "operator": "zes",
+      "adres": "Paşa Köy Mahallesi D-100 Karayolu Caddesi  No:8 /16 Merkez / BOLU",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.732163,
+      "boylam": 31.562367,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7362",
+      "ad": "Büyük Abant Oteli",
+      "operator": "zes",
+      "adres": "Örencik Mahallesi  Abant Merkez / BOLU",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.612056,
+      "boylam": 31.280976,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14589",
+      "ad": "Mc Donald's Bolu",
+      "operator": "zes",
+      "adres": "Karamanlı Mahallesi  No:12 Merkez / BOLU",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.7344,
+      "boylam": 31.59981,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21439",
+      "ad": "Özdilek Bolu AVM",
+      "operator": "zes",
+      "adres": "Paşaköy Mahallesi Yeni Terminal Sokağı  No:2 Merkez / BOLU",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 40.734218,
+      "boylam": 31.570526,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23799",
+      "ad": "Abant Köşk Hoteli",
+      "operator": "zes",
+      "adres": "Dereceören Mahallesi Abant Yolu Sokağı  No:15/1 Merkez / BOLU",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 40.601168,
+      "boylam": 31.275269,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12450",
+      "ad": "Mengen Rüya Çiftliği, Bolu",
+      "operator": "eşarj",
+      "adres": "Merkez Mahallesi  No:1/2  Değirmenbükü  Babahızır Mengen / BOLU",
+      "ilce": null,
+      "gucKw": 30,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.906553,
+      "boylam": 32.078278,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2881",
+      "ad": "MUHTAR'IN YERİ PİDE VE KEBAP SALONU",
+      "operator": "Elaris Elektrikli Araç Şarj Hizmetleri",
+      "adres": "Ağaççılar Mahallesi Merkez / BOLU",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.749911,
+      "boylam": 31.56482,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 10,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3003",
+      "ad": "MİGROS BOLU MM",
+      "operator": "MİGGO",
+      "adres": "Karaçayır Mahallesi Fuar Sokağı  No:3 Merkez / BOLU",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.7268,
+      "boylam": 31.60355,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19972",
+      "ad": "Türk Telekom Kültür Hizmet Binası (Bolu)",
+      "operator": "E4 ŞARJ",
+      "adres": "Kültür Mahallesi Pınar Sokağı  No:58 Merkez / BOLU",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.73,
+      "boylam": 31.606,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22867",
+      "ad": "Bolu Üniversitesi İdari Bina",
+      "operator": "PROMASTER",
+      "adres": "Karaköy Mahallesi  Karaköy Merkez / BOLU",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.714699,
+      "boylam": 31.516895,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 7,
+        "dc": 9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22869",
+      "ad": "Bolu Üniversitesi Kültür Merkezi",
+      "operator": "PROMASTER",
+      "adres": "Gölköy Mahallesi Merkez / BOLU",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.715515,
+      "boylam": 31.513987,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 7,
+        "dc": 9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5513",
+      "ad": "SAROT PALAS",
+      "operator": "AOSTECHNOLOGY",
+      "adres": "Karacasumandura Mahallesi  No:1001 /0 Mudurnu / BOLU",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.590569,
+      "boylam": 31.013049,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.8,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10680",
+      "ad": "DENGEKORU DOĞAL YAŞAM TESİSİ - TAŞKESTİ",
+      "operator": "AOSTECHNOLOGY",
+      "adres": "İpekyolu Caddesi Taşkesti Sokağı  No:25 Mudurnu / BOLU",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.585747,
+      "boylam": 31.011146,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.8,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5511",
+      "ad": "SAROT VADİ",
+      "operator": "AOSTECHNOLOGY",
+      "adres": "Karacasumandıra Mahallesi Adapazarı Mudurnu Yolu Caddesi  No:1 /1 Mudurnu / BOLU",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 40.588993,
+      "boylam": 31.012207,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.8,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17774",
+      "ad": "Narven Sağlık Termal, Merkez - AC 4, AC 5, AC 6",
+      "operator": "Otopriz",
+      "adres": "Demirciler Mahallesi  Merkez  Demirciler, Küme Evler 1 Merkez / BOLU",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 40.694579,
+      "boylam": 31.671539,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18092",
+      "ad": "Narven Sağlık Termal, Merkez - AC 7, AC 8, AC 9",
+      "operator": "Otopriz",
+      "adres": "Demirciler Köy Yolu Mahallesi  No:165/34  Küme Evler 1 Blok Merkez / BOLU",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 40.694579,
+      "boylam": 31.671539,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7905",
+      "ad": "Gerede İkbal AC",
+      "operator": "PLECO advertise.charge.",
+      "adres": "Ankara-istanbul Otoyolu Km:94+700 Mahallesi  Cankurtaran Gerede / BOLU",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.6125,
+      "boylam": 32.256944,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3791",
+      "ad": "Palazzo Kartalkaya",
+      "operator": "PLECO advertise.charge.",
+      "adres": "- Mahallesi - Caddesi  Kartalkaya  Tazılar Merkez / BOLU",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.593888,
+      "boylam": 31.805277,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3772",
+      "ad": "Dorukkaya Kartalkaya",
+      "operator": "PLECO advertise.charge.",
+      "adres": "- Mahallesi - Caddesi  Kartalkaya  Tazılar Merkez / BOLU",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.591944,
+      "boylam": 31.806388,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13065",
+      "ad": "VONRESORT ABANT HOTEL & SPA",
+      "operator": "AKSA ŞARJ",
+      "adres": "Ömerler Mahallesi Abant Sokağı  Abant Sapağı 3. Km Merkez / BOLU",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 40.7069,
+      "boylam": 31.457,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4073",
+      "ad": "B-CHARGE - HANCAR",
+      "operator": "B-CHARGE",
+      "adres": "Kuruçay Mahallesi  No:237-1 Merkez / BOLU",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.73633,
+      "boylam": 31.6397,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 11.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4746",
+      "ad": "B-CHARGE - ERZURUM CAĞ KEBAP",
+      "operator": "B-CHARGE",
+      "adres": "Kuruçay Mahallesi D100 Karayolu Caddesi  No:237/1 Merkez / BOLU",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.73618,
+      "boylam": 31.63935,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 11.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/157",
+      "ad": "BOLÇİ CAFE",
+      "operator": "ovolt",
+      "adres": "Kılıçaslan Mahallesi  No:34/A Merkez / BOLU",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.74042,
+      "boylam": 31.579485,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20376",
+      "ad": "KARTALTEPE OTEL BOLU",
+      "operator": "ovolt",
+      "adres": "Sadun Bozbey Mahallesi Alpağutbey Caddesi  No:10 /2  Saraycik Koyu Merkez / BOLU",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.736158,
+      "boylam": 31.743071,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1599",
+      "ad": "Bolu Bayzade Tesisleri Ankara Yönü",
+      "operator": "zes",
+      "adres": "Bayzade Tesisleri, Ankara Yönü, Mahallesi  Yukarısoku Merkez / BOLU",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.765449,
+      "boylam": 31.638645,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1600",
+      "ad": "Bolu Bayzade Tesisleri İstanbul Yönü",
+      "operator": "zes",
+      "adres": "Bolu Beyzade Tesisleri İstanbul Yönü Mahallesi  Yukarısoku Merkez / BOLU",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.766278,
+      "boylam": 31.638795,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1603",
+      "ad": "Elmalık Petrol",
+      "operator": "zes",
+      "adres": "Emlmalık Öyü E-5 Üzeri Mahallesi Ömertepe Köy Sokağı  No:99  Elmalık Mücavir Merkez / BOLU",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.721089,
+      "boylam": 31.453086,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1111",
+      "ad": "Abant Lotus Otel",
+      "operator": "zes",
+      "adres": "Bolu Abant Yolu 6.km Mahallesi  Açalan Merkez / BOLU",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.674531,
+      "boylam": 31.44003,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1117",
+      "ad": "Bolu Migros",
+      "operator": "zes",
+      "adres": "Karaçayır Mahallesi Fuar Sokağı Merkez / BOLU",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.727351,
+      "boylam": 31.603304,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1121",
+      "ad": "Gazelle Resort Bolu",
+      "operator": "zes",
+      "adres": "Fatih Mahallesi Kökez Caddesi  No:23 Merkez / BOLU",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.683104,
+      "boylam": 31.629462,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1122",
+      "ad": "Hampton by Hilton Bolu",
+      "operator": "zes",
+      "adres": "Paşaköy Mahallesi Eski İstanbul Caddesi  No:73 Merkez / BOLU",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.73119,
+      "boylam": 31.569125,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1123",
+      "ad": "Kartalkaya Kartal Otel Bolu",
+      "operator": "zes",
+      "adres": "Gökpınar Yaylası Mahallesi  No:1  Gökpınar Yayla Yolu Merkez / BOLU",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.590558,
+      "boylam": 31.807031,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1112",
+      "ad": "Abant Palace Hotel Bolu",
+      "operator": "zes",
+      "adres": "Abant Göl Kenarı Mahallesi Merkez / BOLU",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.611067,
+      "boylam": 31.275312,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2011",
+      "ad": "Destina Elektrikli Araç Şarj İstasyonu",
+      "operator": "CHARGING VEHICLES CV",
+      "adres": "Merkez Mahallesi  No:43  Merkez  Akçaalan Merkez / BOLU",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.659734,
+      "boylam": 31.407344,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12331",
+      "ad": "V-RESORT ORMAN",
+      "operator": "VOLTRUN",
+      "adres": "Aşağıova Mahallesi  Çevrelik Köyü Ekinören Mudurnu / BOLU",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.528306,
+      "boylam": 31.049019,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10106",
+      "ad": "THE SİGN HOTEL BOLU",
+      "operator": "Wattarya",
+      "adres": "Kitirler Mahallesi  No:1  Esentepe Mesireliği Gerede / BOLU",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 40.804736,
+      "boylam": 32.192764,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9578",
+      "ad": "Madanlar Konağı",
+      "operator": "solarşarj",
+      "adres": "Hızırfakı Mahallesi Değirmen Sokağı  No:5 Mudurnu / BOLU",
+      "ilce": null,
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.459225,
+      "boylam": 31.215279,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.89,
+        "dc": 13.89,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20234",
+      "ad": "KORU AURA OTEL",
+      "operator": "TR CHARGE",
+      "adres": "Kediler Mahallesi Küme Evleri Caddesi  No:20 Mengen / BOLU",
+      "ilce": null,
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.93274,
+      "boylam": 32.04611,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.5,
+        "birim": "TL/kWh"
+      }
+    }
+  ]
+}

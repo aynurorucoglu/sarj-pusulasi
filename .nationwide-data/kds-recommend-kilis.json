@@ -1,0 +1,157 @@
+{
+  "kaynak": "EPDK şarj ağı işletmeci kayıtları",
+  "guncellendi": "2026-12-07",
+  "lisans": "Kaynak gösterilerek alıntılanabilir: eŞarjRadar (esarjradar.com)",
+  "il": "Kilis",
+  "sayfa": "https://esarjradar.com/kilis-sarj-istasyonlari/",
+  "toplam": 7,
+  "istasyonlar": [
+    {
+      "epdkNo": "ŞRJ/18669",
+      "ad": "Servet Akaryakıt Kilis OSB Girişi",
+      "operator": "EN YAKIT",
+      "adres": "Osb Mahallesi 15 Caddesi  No:20 Merkez / KİLİS",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.720832,
+      "boylam": 37.2171,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18626",
+      "ad": "Otojet - TotalEnergies Servet Enerji Kilis",
+      "operator": "Otojet",
+      "adres": "Organize Sanayi Bölgesi Mahallesi 15 Nolu Caddesi  No:20 Merkez / KİLİS",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.721603,
+      "boylam": 37.219943,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6996",
+      "ad": "Kilis OSB",
+      "operator": "Trugo",
+      "adres": "Kilis Osb Mahallesi 14 Caddesi Merkez / KİLİS",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.72016,
+      "boylam": 37.216618,
+      "yesilEnerji": true,
+      "mekanTuru": "sanayi",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10592",
+      "ad": "Enerjisa Kilis",
+      "operator": "eşarj",
+      "adres": "Mehmet Sanlı Mahallesi Erdoğan Bayraktar Caddesi Merkez / KİLİS",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.733108,
+      "boylam": 37.096725,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15413",
+      "ad": "OPET KAYABAŞ PETROL",
+      "operator": "ovolt",
+      "adres": "Ebulübe Mahallesi Faruk Kayabaş Sokağı  No:6 Merkez / KİLİS",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.7043,
+      "boylam": 37.1113,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21479",
+      "ad": "GRAND AYKANATLAR DÜĞÜN SALONU",
+      "operator": "QC QUIKŞARJ",
+      "adres": "Kazım Karabekir Mahallesi Abdullah Gül Sokağı  No:20  Bucak Merkez / KİLİS",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 36.708478,
+      "boylam": 37.108434,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18860",
+      "ad": "Alpet Mahmut Dağaçıkan Petrol Kilis",
+      "operator": "zes",
+      "adres": "Şehit Sakıp Mahallesi Mercidabık Sokağı  No:245 Merkez / KİLİS",
+      "ilce": null,
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 36.714123,
+      "boylam": 37.12523,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    }
+  ]
+}

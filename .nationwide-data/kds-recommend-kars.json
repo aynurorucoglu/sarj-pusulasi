@@ -1,0 +1,304 @@
+{
+  "kaynak": "EPDK şarj ağı işletmeci kayıtları",
+  "guncellendi": "2026-12-07",
+  "lisans": "Kaynak gösterilerek alıntılanabilir: eŞarjRadar (esarjradar.com)",
+  "il": "Kars",
+  "sayfa": "https://esarjradar.com/kars-sarj-istasyonlari/",
+  "toplam": 14,
+  "istasyonlar": [
+    {
+      "epdkNo": "ŞRJ/8931",
+      "ad": "FEVSAN AKARYAKIT LUKOİL",
+      "operator": "EN YAKIT",
+      "adres": "Hafızpaşa Mahallesi Cumhuriyet Caddesi  No:106 /1 Merkez / KARS",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.603572,
+      "boylam": 43.103031,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6107",
+      "ad": "Kars Kafkas",
+      "operator": "Trugo",
+      "adres": "Cumhuriyet Mahallesi  No:36100 Merkez / KARS",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.600568,
+      "boylam": 43.095432,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19239",
+      "ad": "ASTORŞARJ KARS HYUNDAİ DC",
+      "operator": "ASTOR",
+      "adres": "30 Ekim Mahallesi Alparslan Türkeş Caddesi  No:20/1 Merkez / KARS",
+      "ilce": null,
+      "gucKw": 160,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.5745,
+      "boylam": 43.1067,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9236",
+      "ad": "Alparslan Cami",
+      "operator": "oncharge",
+      "adres": "Cumhuriyet Mahallesi Faikbey Caddesi  No:142 Merkez / KARS",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.606503,
+      "boylam": 43.099275,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9428",
+      "ad": "Tunahan Petrol",
+      "operator": "oncharge",
+      "adres": "Topkaya Mahallesi Kars Caddesi  No:14 Akyaka / KARS",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.741579,
+      "boylam": 43.598056,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17986",
+      "ad": "KARS KALE MOBİLYA",
+      "operator": "Trugo",
+      "adres": "Halitpaşa Mahallesi  No:1 Merkez / KARS",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.5759,
+      "boylam": 43.1041,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12841",
+      "ad": "GES Çiftlik",
+      "operator": "GREEN SCIENCE",
+      "adres": "Yamaçlı Mahallesi  No:60  Benli Ahmet Selim / KARS",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.501127,
+      "boylam": 42.915573,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 7.7,
+        "dc": 9.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12881",
+      "ad": "Kristal Kar Tanesi Otel",
+      "operator": "GREEN SCIENCE",
+      "adres": "İnönü Mahallesi Oteller Bölgesi Sokağı Sarıkamış / KARS",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.324414,
+      "boylam": 42.617432,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 7.7,
+        "dc": 9.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10572",
+      "ad": "Otopratik (Yüceler), Kars",
+      "operator": "eşarj",
+      "adres": "Fevzi Çakmak Mahallesi Rauf Denktaş Caddesi  No:166/2 Merkez / KARS",
+      "ilce": null,
+      "gucKw": 30,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.602703,
+      "boylam": 43.086585,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6885",
+      "ad": "Snow Flake Dağ Oteli",
+      "operator": "zes",
+      "adres": "İnönü Mahallesi  No:48  Hançerli Düzü Küme Evleri Sarıkamış / KARS",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.321704,
+      "boylam": 42.616306,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7138",
+      "ad": "Winter City Hotel Kars",
+      "operator": "zes",
+      "adres": "Yenişehir Mahallesi  No:70 Merkez / KARS",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.581436,
+      "boylam": 43.099037,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13917",
+      "ad": "KAYI RESORT OTEL",
+      "operator": "VOLTRUN",
+      "adres": "İnönü Mahallesi Sarıkamış / KARS",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.319986,
+      "boylam": 42.619709,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13918",
+      "ad": "KAYI SNOW OTEL",
+      "operator": "VOLTRUN",
+      "adres": "İnönü Mahallesi Sarıkamış / KARS",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.321726,
+      "boylam": 42.617295,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17724",
+      "ad": "ARİFOĞLU AIRPORT OTEL",
+      "operator": "GREEN SCIENCE",
+      "adres": "Karacaören Mahallesi Havaalanı Sokağı  No:8 /Arifoğlu Otel Merkez / KARS",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.573141,
+      "boylam": 43.104292,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 7.7,
+        "dc": 9.9,
+        "birim": "TL/kWh"
+      }
+    }
+  ]
+}

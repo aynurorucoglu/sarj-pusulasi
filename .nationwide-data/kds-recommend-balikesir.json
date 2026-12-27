@@ -1,0 +1,6566 @@
+{
+  "kaynak": "EPDK şarj ağı işletmeci kayıtları",
+  "guncellendi": "2026-12-07",
+  "lisans": "Kaynak gösterilerek alıntılanabilir: eŞarjRadar (esarjradar.com)",
+  "il": "Balıkesir",
+  "sayfa": "https://esarjradar.com/balikesir-sarj-istasyonlari/",
+  "toplam": 312,
+  "istasyonlar": [
+    {
+      "epdkNo": "ŞRJ/13075",
+      "ad": "O178 OKSİJEN SUSURLUK - İSTANBUL YÖNÜ",
+      "operator": "AKSA ŞARJ",
+      "adres": "Yeni Mahallesi O5 Caddesi Susurluk / BALIKESİR",
+      "ilce": "Susurluk",
+      "gucKw": 400,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.9225,
+      "boylam": 28.1331,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13076",
+      "ad": "O178 OKSİJEN SUSURLUK - İZMİR YÖNÜ",
+      "operator": "AKSA ŞARJ",
+      "adres": "Yeni Mahallesi O5 Caddesi Susurluk / BALIKESİR",
+      "ilce": "Susurluk",
+      "gucKw": 400,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.9238,
+      "boylam": 28.1316,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20934",
+      "ad": "ASTORŞARJ AYVALIK KIRLANGIÇ AVM",
+      "operator": "ASTOR",
+      "adres": "150 Evler Mahallesi Yeni İzmir Yolu Caddesi 172 Sokağı  No:1 Ayvalık / BALIKESİR",
+      "ilce": "Ayvalık",
+      "gucKw": 400,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 39.332737,
+      "boylam": 26.700151,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20522",
+      "ad": "ASTORŞARJ BANDIRMA AKARYAKIT",
+      "operator": "ASTOR",
+      "adres": "Akçapınar Mahallesi Bandırma / BALIKESİR",
+      "ilce": "Bandırma",
+      "gucKw": 400,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.265228,
+      "boylam": 28.061218,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2185",
+      "ad": "Oksijen O204 İstanbul Yönü",
+      "operator": "zes",
+      "adres": "İbirler Mahallesi Karesi / BALIKESİR",
+      "ilce": "Karesi",
+      "gucKw": 400,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.756426,
+      "boylam": 27.962175,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1092",
+      "ad": "Oksijen O204 İzmir Yönü",
+      "operator": "zes",
+      "adres": "İbirler Mahallesi Karesi / BALIKESİR",
+      "ilce": "Karesi",
+      "gucKw": 400,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 39.757898,
+      "boylam": 27.962994,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6352",
+      "ad": "Tellioğlu Dinlenme Tesisleri",
+      "operator": "zes",
+      "adres": "Yeniköy Mahallesi Bursa Yolu 17.km Caddesi Karesi / BALIKESİR",
+      "ilce": "Karesi",
+      "gucKw": 400,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 8,
+      "enlem": 39.749913,
+      "boylam": 27.999936,
+      "yesilEnerji": true,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1090",
+      "ad": "Oksijen O178 İstanbul Yönü",
+      "operator": "zes",
+      "adres": "Yeni Mahallesi  Oksijen O178 İstanbul Yönü Susurluk / BALIKESİR",
+      "ilce": "Susurluk",
+      "gucKw": 400,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 10,
+      "enlem": 39.92252,
+      "boylam": 28.13308,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1054",
+      "ad": "Ayvalık Paragon AVM",
+      "operator": "zes",
+      "adres": "Ali Çetinkaya Mahallesi Atatürk Caddesi  No:77 Ayvalık / BALIKESİR",
+      "ilce": "Ayvalık",
+      "gucKw": 400,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.332897,
+      "boylam": 26.717639,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18871",
+      "ad": "Köklü Zeytincilik Dinlenme Tesisi",
+      "operator": "zes",
+      "adres": "Ali Çetinkaya Mahallesi  No:772 Ayvalık / BALIKESİR",
+      "ilce": "Ayvalık",
+      "gucKw": 400,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.343957,
+      "boylam": 26.766667,
+      "yesilEnerji": true,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19422",
+      "ad": "Köklü Zeytincilik Fabrika Satış Mağazası",
+      "operator": "zes",
+      "adres": "Ali Çetinkaya Mahallesi  No:772 Ayvalık / BALIKESİR",
+      "ilce": "Ayvalık",
+      "gucKw": 400,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.343957,
+      "boylam": 26.766667,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20780",
+      "ad": "Yörsan Dinlenme Tesisi",
+      "operator": "zes",
+      "adres": "Sultaniye Mahallesi Balıkesir Caddesi  No:97 Susurluk / BALIKESİR",
+      "ilce": "Susurluk",
+      "gucKw": 400,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.905461,
+      "boylam": 28.166003,
+      "yesilEnerji": true,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1091",
+      "ad": "Oksijen O178 İzmir Yönü DC",
+      "operator": "zes",
+      "adres": "Yeni Mahallesi Bağlar Caddesi  No:126 Susurluk / BALIKESİR",
+      "ilce": "Susurluk",
+      "gucKw": 400,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 10,
+      "enlem": 39.923381,
+      "boylam": 28.132234,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17525",
+      "ad": "Geniş Petrol Opet Burhaniye",
+      "operator": "zes",
+      "adres": "Hürriyet Mahallesi  No:58 Burhaniye / BALIKESİR",
+      "ilce": "Burhaniye",
+      "gucKw": 400,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 39.498574,
+      "boylam": 26.966491,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1093",
+      "ad": "Oksijen O228 İstanbul Yönü",
+      "operator": "zes",
+      "adres": "Bakacak Mahallesi 4500. Sokağı  No:70 Karesi / BALIKESİR",
+      "ilce": "Karesi",
+      "gucKw": 400,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 8,
+      "enlem": 39.655401,
+      "boylam": 27.73063,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4910",
+      "ad": "Oksijen O228 İzmir Yönü",
+      "operator": "zes",
+      "adres": "Bakacak Mahallesi Karesi / BALIKESİR",
+      "ilce": "Karesi",
+      "gucKw": 400,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 8,
+      "enlem": 39.655266,
+      "boylam": 27.729403,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13036",
+      "ad": "O228 Balıkesir Batı İzmir Yönü",
+      "operator": "5 şarj",
+      "adres": "Bakacak Mahallesi 40590 Sokağı  No:70 Karesi / BALIKESİR",
+      "ilce": "Karesi",
+      "gucKw": 400,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.654916,
+      "boylam": 27.729278,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13035",
+      "ad": "O228 Balıkesir Batı İstanbul Yönü",
+      "operator": "5 şarj",
+      "adres": "Bakacak Mahallesi 40590 Sokağı  No:70 Karesi / BALIKESİR",
+      "ilce": "Karesi",
+      "gucKw": 400,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.654485,
+      "boylam": 27.730044,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12767",
+      "ad": "O178 Susurluk İzmir Yönü",
+      "operator": "5 şarj",
+      "adres": "Yeni Mahalle Mahallesi Bağlar Caddesi  No:126 Susurluk / BALIKESİR",
+      "ilce": "Susurluk",
+      "gucKw": 400,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.923771,
+      "boylam": 28.13181,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12769",
+      "ad": "O178 Susurluk İstanbul Yönü",
+      "operator": "5 şarj",
+      "adres": "Yeni Mahalle Mahallesi Bağlar Caddesi  No:126 Susurluk / BALIKESİR",
+      "ilce": "Susurluk",
+      "gucKw": 400,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.922838,
+      "boylam": 28.134061,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13560",
+      "ad": "Yağcı Balıkesir - Skoda",
+      "operator": "D-Charge",
+      "adres": "Çayırhisar Mahallesi Yeni İzmir Caddesi  No:163/2 Altıeylül / BALIKESİR",
+      "ilce": "Altıeylül",
+      "gucKw": 360,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.607647,
+      "boylam": 27.907659,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14692",
+      "ad": "Otojet - Okijen O228 İstanbul Yönü",
+      "operator": "Otojet",
+      "adres": "Bakacak Mahallesi  No:70 Karesi / BALIKESİR",
+      "ilce": "Karesi",
+      "gucKw": 360,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 8,
+      "enlem": 39.654365,
+      "boylam": 27.729966,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14693",
+      "ad": "Otojet - Okijen O228 İzmir Yönü",
+      "operator": "Otojet",
+      "adres": "Bakacak Mahallesi  No:70 Karesi / BALIKESİR",
+      "ilce": "Karesi",
+      "gucKw": 360,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 8,
+      "enlem": 39.65583,
+      "boylam": 27.72985,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21899",
+      "ad": "Küçükler Petrol Ofisi Burhaniye",
+      "operator": "POWERŞARJ",
+      "adres": "Öğretmenler Mahallesi İzmir Asfaltı Üstü Caddesi  No:54/4 Burhaniye / BALIKESİR",
+      "ilce": "Burhaniye",
+      "gucKw": 320,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.48658,
+      "boylam": 26.94605,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3245",
+      "ad": "GIOev - Festiva Outlet Susurluk",
+      "operator": "GIOEV",
+      "adres": "Sultançayır Mahallesi Balıkesir Caddesi  No:12  Bayraktar Susurluk / BALIKESİR",
+      "ilce": "Susurluk",
+      "gucKw": 300,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.842827,
+      "boylam": 28.144067,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12690",
+      "ad": "GIOev - Ayvalık Kırlangıç AVM",
+      "operator": "GIOEV",
+      "adres": "150 Evler Mahallesi  No:267 Ayvalık / BALIKESİR",
+      "ilce": "Ayvalık",
+      "gucKw": 300,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.332305,
+      "boylam": 26.700161,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14771",
+      "ad": "O204 Oksijen İstanbul Yönü",
+      "operator": "Trugo",
+      "adres": "İbirler Caddesi  No:31 Karesi / BALIKESİR",
+      "ilce": "Karesi",
+      "gucKw": 300,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 8,
+      "enlem": 39.756303,
+      "boylam": 27.961613,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14770",
+      "ad": "O204 Oksijen İzmir Yönü",
+      "operator": "Trugo",
+      "adres": "İbirler Caddesi  No:31 Karesi / BALIKESİR",
+      "ilce": "Karesi",
+      "gucKw": 300,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 8,
+      "enlem": 39.757721,
+      "boylam": 27.960519,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16091",
+      "ad": "ASTORŞARJ O204 BALIKESİR KUZEY İSTANBUL YÖNÜ",
+      "operator": "ASTOR",
+      "adres": "İbirler Mahallesi 46999 Caddesi  No:31 Karesi / BALIKESİR",
+      "ilce": "Karesi",
+      "gucKw": 300,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.755899,
+      "boylam": 27.962491,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7975",
+      "ad": "ASTORŞARJ SUSURLUK METRO TESİSLERİ",
+      "operator": "ASTOR",
+      "adres": "Yeni Mahallesi Bandırma Caddesi Susurluk / BALIKESİR",
+      "ilce": "Susurluk",
+      "gucKw": 300,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.93648,
+      "boylam": 28.16074,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14704",
+      "ad": "Balıkesir Kuzey O204 İzmir yönü",
+      "operator": "TESLA",
+      "adres": "Otoyol Caddesi  İbirler Karesi / BALIKESİR",
+      "ilce": "Karesi",
+      "gucKw": 250,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 8,
+      "enlem": 39.75781,
+      "boylam": 27.963136,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/16838",
+      "ad": "Balıkesir Kuzey O204 İstanbul yönü",
+      "operator": "TESLA",
+      "adres": "İbirler Mahallesi  İbirler Karesi / BALIKESİR",
+      "ilce": "Karesi",
+      "gucKw": 250,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 8,
+      "enlem": 39.75652,
+      "boylam": 27.959979,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/11315",
+      "ad": "OKSİJEN Q178 (İZMİR YÖNÜ)",
+      "operator": "LUMİCLE",
+      "adres": "Yeni Bağlar Caddesi  No:126 Susurluk / BALIKESİR",
+      "ilce": "Susurluk",
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.923808,
+      "boylam": 28.132027,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11316",
+      "ad": "SUSURLUK Q178 (İSTANBUL YÖNÜ)",
+      "operator": "LUMİCLE",
+      "adres": "Yeni Bağlar Caddesi  No:126 Susurluk / BALIKESİR",
+      "ilce": "Susurluk",
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.922846,
+      "boylam": 28.133889,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14049",
+      "ad": "10-BALIKESİR-O204-İZMİRYÖNÜ",
+      "operator": "LUMİCLE",
+      "adres": "İbirler Mahallesi 46999 Caddesi  No:31 Karesi / BALIKESİR",
+      "ilce": "Karesi",
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.757588,
+      "boylam": 27.963188,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14051",
+      "ad": "10-BALIKESİR-O204-İSTANBULYÖNÜ",
+      "operator": "LUMİCLE",
+      "adres": "İbirler Mahallesi 46999 Caddesi  No:31 Karesi / BALIKESİR",
+      "ilce": "Karesi",
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.75647,
+      "boylam": 27.961505,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14308",
+      "ad": "10-BALIKESİR-O228-İZMİRYÖNÜ",
+      "operator": "LUMİCLE",
+      "adres": "Bakacak Mahallesi  No:70 Karesi / BALIKESİR",
+      "ilce": "Karesi",
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.655567,
+      "boylam": 27.729653,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14523",
+      "ad": "10-BALIKESİR-O228-İSTANBULYÖNÜ",
+      "operator": "LUMİCLE",
+      "adres": "Bakacak Mahallesi  No:70 Karesi / BALIKESİR",
+      "ilce": "Karesi",
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.655064,
+      "boylam": 27.730432,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14904",
+      "ad": "10-BALIKESİR-GÖNEN",
+      "operator": "LUMİCLE",
+      "adres": "100. Yıl Mahallesi Mahallesi Cumhuriyet Caddesi Caddesi  No:6 Gönen / BALIKESİR",
+      "ilce": "Gönen",
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 40.1156,
+      "boylam": 27.6608,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13091",
+      "ad": "10-BANDIRMA MİRAPLAR",
+      "operator": "LUMİCLE",
+      "adres": "17 Eylül Mahallesi Çanakkale Asfaltı Caddesi  No:2 Bandırma / BALIKESİR",
+      "ilce": "Bandırma",
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 10,
+      "enlem": 40.342031,
+      "boylam": 27.98022,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18782",
+      "ad": "CMRT 1923",
+      "operator": "Trugo",
+      "adres": "Keremköy Mahallesi 6011 Sokağı  No:5 Gömeç / BALIKESİR",
+      "ilce": "Gömeç",
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.35,
+      "boylam": 26.795,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24332",
+      "ad": "Gönen Doğan Elektromekanik Depo",
+      "operator": "Trugo",
+      "adres": "Buğdaylı Mahallesi Buğdaylı Caddesi  No:82 Gönen / BALIKESİR",
+      "ilce": "Gönen",
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.218832,
+      "boylam": 27.76157,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17545",
+      "ad": "TELLİOĞLU DEĞİRMEN CAFE & RESTAURANT",
+      "operator": "ovolt",
+      "adres": "Yeniköy Mahallesi Karesi / BALIKESİR",
+      "ilce": "Karesi",
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 39.750462,
+      "boylam": 28.000765,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23844",
+      "ad": "OPET KEMKÖSE AKARYAKIT",
+      "operator": "ovolt",
+      "adres": "Fethiye Mahallesi İzmir-çanakkale Yolu Caddesi Ayvalık / BALIKESİR",
+      "ilce": "Ayvalık",
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.316911,
+      "boylam": 26.721094,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8126",
+      "ad": "Banban Petrol Bandırma",
+      "operator": "POWERŞARJ",
+      "adres": "Ayyıldız Mahallesi Erdek Yolu Caddesi  No:46/A Bandırma / BALIKESİR",
+      "ilce": "Bandırma",
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.35259,
+      "boylam": 27.94239,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17723",
+      "ad": "TELLİOĞLU DEĞİRMEN CAFE & RESTAURANT",
+      "operator": "VOLTRUN",
+      "adres": "Yeniköy Mahallesi Yeniköy 51 Sokağı  No:198 Karesi / BALIKESİR",
+      "ilce": "Karesi",
+      "gucKw": 200,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.68072,
+      "boylam": 27.93814,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7551",
+      "ad": "SUSURLUK KÖFTECİ YUSUF ŞARJ",
+      "operator": "KÖFTECİ YUSUF",
+      "adres": "Yeni Mahallesi Bandırma Yolu Caddesi  No:79 Susurluk / BALIKESİR",
+      "ilce": "Susurluk",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 7,
+      "enlem": 39.92944,
+      "boylam": 28.15615,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7745",
+      "ad": "Shell Ayvalık Girişi",
+      "operator": "SHELL",
+      "adres": "150 Evler Mahallesi Çanakkale Asfaltı Sokağı  No:No:25 Ayvalık / BALIKESİR",
+      "ilce": "Ayvalık",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.335376,
+      "boylam": 26.737454,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/9180",
+      "ad": "Shell Edincik",
+      "operator": "SHELL",
+      "adres": "Edincik Mahallesi  Bursa Çanakkale Yolu 5. Km Bandırma / BALIKESİR",
+      "ilce": "Bandırma",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.327919,
+      "boylam": 27.869268,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/16248",
+      "ad": "Shell Altınoluk",
+      "operator": "SHELL",
+      "adres": "Güre Cumhuriyet Mahallesi  No:69/1 Edremit / BALIKESİR",
+      "ilce": "Edremit",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.578594,
+      "boylam": 26.857309,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/19214",
+      "ad": "Shell Körfezyolu Balıkesir",
+      "operator": "SHELL",
+      "adres": "Gökçeyazı Mahallesi Çanakkale 2 Caddesi  No:88 İvrindi / BALIKESİR",
+      "ilce": "İvrindi",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.639686,
+      "boylam": 27.685933,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/22802",
+      "ad": "Shell Burhaniye",
+      "operator": "SHELL",
+      "adres": "Öğretmenler Mahallesi  No:2 Burhaniye / BALIKESİR",
+      "ilce": "Burhaniye",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.4867,
+      "boylam": 26.95,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/6809",
+      "ad": "10-EDREMİT-SARIKIZ-OLİVECİTY",
+      "operator": "LUMİCLE",
+      "adres": "Sarıkız Mahallesi 133. Sk Sokağı  No:4 Edremit / BALIKESİR",
+      "ilce": "Edremit",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 10,
+      "enlem": 39.5906,
+      "boylam": 26.9299,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16788",
+      "ad": "BALIKESİR YÜKSEL DİNLENME TESİSLERİ",
+      "operator": "AOSTECHNOLOGY",
+      "adres": "Akçaköy Mahallesi 275 Sokağı Altıeylül / BALIKESİR",
+      "ilce": "Altıeylül",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.426531,
+      "boylam": 27.939292,
+      "yesilEnerji": false,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 9.8,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14984",
+      "ad": "Yağcı Edremit - Volkswagen",
+      "operator": "D-Charge",
+      "adres": "Zeytinli Mahallesi  No:6  Arapöldü Küme Evler Edremit / BALIKESİR",
+      "ilce": "Edremit",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 39.597034,
+      "boylam": 26.956295,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10391",
+      "ad": "Yağcı Balıkesir - Cupra",
+      "operator": "D-Charge",
+      "adres": "Çayırhisar Mahallesi Yeni İzmir Yolu Caddesi  No:163a Altıeylül / BALIKESİR",
+      "ilce": "Altıeylül",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 39.607515,
+      "boylam": 27.90755,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11479",
+      "ad": "Tellioğlu Dinlenme Tesisleri",
+      "operator": "tunçmatik",
+      "adres": "Yeniköy Mahallesi Yeniköy Sokağı  No:461 Karesi / BALIKESİR",
+      "ilce": "Karesi",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.750037,
+      "boylam": 28.000208,
+      "yesilEnerji": false,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11227",
+      "ad": "Erdem Yatakları Gökçeyazı",
+      "operator": "tunçmatik",
+      "adres": "Gökçeyazı Mahallesi İvrindi / BALIKESİR",
+      "ilce": "İvrindi",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.637087,
+      "boylam": 27.667097,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2248",
+      "ad": "SUSURLUK YASA TESİSLERİ",
+      "operator": "EN YAKIT",
+      "adres": "Orta Mahallesi Balıkesir Caddesi  No:6 /1 Susurluk / BALIKESİR",
+      "ilce": "Susurluk",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.915129,
+      "boylam": 28.1614,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2253",
+      "ad": "AKÇAY YASA AVM",
+      "operator": "EN YAKIT",
+      "adres": "Güre Lale Mahallesi  No:171 Edremit / BALIKESİR",
+      "ilce": "Edremit",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.590866,
+      "boylam": 26.927837,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10946",
+      "ad": "NERMİN HANIM ZEYTİNLİĞİ",
+      "operator": "EN YAKIT",
+      "adres": "Mescit Mahallesi Edremit-balıkesir Yolu Caddesi 32/1 Sokağı Havran / BALIKESİR",
+      "ilce": "Havran",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.555575,
+      "boylam": 27.11277,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14903",
+      "ad": "TELLİOĞLU DEĞİRMEN TESİSLERİ",
+      "operator": "EN YAKIT",
+      "adres": "Tellioğlu Dinlenme Tesisleri Mahallesi 51 Sokağı  No:198  Bursa Yolu 17.km Karesi / BALIKESİR",
+      "ilce": "Karesi",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.750343,
+      "boylam": 28.00065,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11201",
+      "ad": "Otojet - TotalEnergies Akkuşlar Petrol",
+      "operator": "Otojet",
+      "adres": "Küçükköy Mahallesi  Tellikavak Ayvalık / BALIKESİR",
+      "ilce": "Ayvalık",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.279379,
+      "boylam": 26.704407,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15716",
+      "ad": "Otojet - TotalEnergies Kazdağları",
+      "operator": "Otojet",
+      "adres": "Cennetyatağı Mahallesi  No:18/1 Edremit / BALIKESİR",
+      "ilce": "Edremit",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.57626,
+      "boylam": 27.039983,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3436",
+      "ad": "Otojet - Mizey Gıda",
+      "operator": "Otojet",
+      "adres": "Sultaniye Mahallesi Balıkesir Caddesi  No:107 Susurluk / BALIKESİR",
+      "ilce": "Susurluk",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.905912,
+      "boylam": 28.165855,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17519",
+      "ad": "Tellioğlu Dinlenme Tesisleri, Karesi - DC 1, DC 2",
+      "operator": "Otopriz",
+      "adres": "Yeniköy Mahallesi Yeniköy Sokağı  No:461 Karesi / BALIKESİR",
+      "ilce": "Karesi",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.75063,
+      "boylam": 28.000747,
+      "yesilEnerji": false,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13924",
+      "ad": "Shell İvrindi",
+      "operator": "Trugo",
+      "adres": "Kocaeli Mahallesi  No:113  Sarıçal İvrindi / BALIKESİR",
+      "ilce": "İvrindi",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.6011,
+      "boylam": 27.525,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9692",
+      "ad": "Edremit Akkaş Plaza",
+      "operator": "Trugo",
+      "adres": "Cennetyatağı Mahallesi Alparslan Türkeş Caddesi 2 Sokağı  No:1 Edremit / BALIKESİR",
+      "ilce": "Edremit",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.574225,
+      "boylam": 27.040735,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10474",
+      "ad": "Balıkesir Sanayi Odası",
+      "operator": "Trugo",
+      "adres": "Gazi Osman Paşa Osb Mahallesi 11 Caddesi  No:2/B Altıeylül / BALIKESİR",
+      "ilce": "Altıeylül",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.593,
+      "boylam": 27.8424,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6641",
+      "ad": "Bandırma Ticaret Odası",
+      "operator": "Trugo",
+      "adres": "Paşabayır Mahallesi Mehmet Akif Ersoy Caddesi  No:29/2 Bandırma / BALIKESİR",
+      "ilce": "Bandırma",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.350227,
+      "boylam": 27.965666,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5777",
+      "ad": "Balıkesir Akkaş Plaza",
+      "operator": "Trugo",
+      "adres": "Cennetyatağı Mahallesi Alparslan Türkeş Sokağı  No:1 Edremit / BALIKESİR",
+      "ilce": "Edremit",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.574225,
+      "boylam": 27.040735,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10613",
+      "ad": "Ayvalık VE Hotels",
+      "operator": "Trugo",
+      "adres": "Küçükköy Mahallesi Ayvalık / BALIKESİR",
+      "ilce": "Ayvalık",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.269207,
+      "boylam": 26.652662,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14772",
+      "ad": "O228 Oksijen İstanbul Yönü",
+      "operator": "Trugo",
+      "adres": "Bakacak Mahallesi 40590 Sokağı  No:70 Karesi / BALIKESİR",
+      "ilce": "Karesi",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.654649,
+      "boylam": 27.730252,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14773",
+      "ad": "O228 Oksijen İzmir Yönü",
+      "operator": "Trugo",
+      "adres": "Bakacak Mahallesi 40590 Sokağı  No:70 Karesi / BALIKESİR",
+      "ilce": "Karesi",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.655905,
+      "boylam": 27.729705,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15991",
+      "ad": "Balıkesir Ticaret Merkezi",
+      "operator": "Trugo",
+      "adres": "Hacı İlbey Mahallesi Anafartalar Caddesi  No:48 Altıeylül / BALIKESİR",
+      "ilce": "Altıeylül",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 39.64598,
+      "boylam": 27.879645,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19688",
+      "ad": "Anka KLC Olive",
+      "operator": "Trugo",
+      "adres": "Pelitköy Mahallesi Gazi Mustafa Kemal Paşa Caddesi  No:157 Burhaniye / BALIKESİR",
+      "ilce": "Burhaniye",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.4626,
+      "boylam": 26.9027,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15794",
+      "ad": "O228 Oksijen İstanbul Yönü",
+      "operator": "Trugo",
+      "adres": "Bakacak Mahallesi 40590 Sokağı  No:75 Karesi / BALIKESİR",
+      "ilce": "Karesi",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.654732,
+      "boylam": 27.730574,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15795",
+      "ad": "O228 Oksijen İzmir Yönü",
+      "operator": "Trugo",
+      "adres": "Bakacak Mahallesi 40590 Sokağı  No:70 Karesi / BALIKESİR",
+      "ilce": "Karesi",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.656292,
+      "boylam": 27.730042,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6428",
+      "ad": "Toyota Plaza Altan, Balıkesir",
+      "operator": "eşarj",
+      "adres": "Çayırhisar Mahallesi  İzmir Yolu 5. Km Merkez / BALIKESİR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.605472,
+      "boylam": 27.905806,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6633",
+      "ad": "Toyota Plaza Altan, Bandırma",
+      "operator": "eşarj",
+      "adres": "Doğruca Mahallesi  Balıkesir Asfaltı 5. Km Bandırma / BALIKESİR",
+      "ilce": "Bandırma",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.299083,
+      "boylam": 28.029944,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12456",
+      "ad": "Tellioğlu Değirmen Cafe & Restaurant, Balıkesir",
+      "operator": "eşarj",
+      "adres": "Yeniköy Mahallesi Karesi / BALIKESİR",
+      "ilce": "Karesi",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.74998,
+      "boylam": 27.999995,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15893",
+      "ad": "Oksijen 178 İstanbul Yönü, Balıkesir",
+      "operator": "eşarj",
+      "adres": "Yeni Mahallesi  Oksijen O178 İstanbul Yönü Susurluk / BALIKESİR",
+      "ilce": "Susurluk",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.923278,
+      "boylam": 28.133972,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15895",
+      "ad": "Oksijen 178 İzmir Yönü, Balıkesir",
+      "operator": "eşarj",
+      "adres": "Yeni Mahallesi Bağlar Caddesi  No:126 Susurluk / BALIKESİR",
+      "ilce": "Susurluk",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.92375,
+      "boylam": 28.132056,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21970",
+      "ad": "Edremit Petrol Ofisi",
+      "operator": "eşarj",
+      "adres": "Camisavat Mahallesi  2.km Edremit / BALIKESİR",
+      "ilce": "Edremit",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 39.575031,
+      "boylam": 27.039088,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23801",
+      "ad": "Altınöz Süt Ürünleri, Balıkesir",
+      "operator": "eşarj",
+      "adres": "Fatih Mahallesi 15005. Sokağı  No:4/9 Savaştepe / BALIKESİR",
+      "ilce": "Savaştepe",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.366782,
+      "boylam": 27.648575,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16092",
+      "ad": "ASTORŞARJ O204 BALIKESİR KUZEY İZMİR YÖNÜ",
+      "operator": "ASTOR",
+      "adres": "İbirler Mahallesi 46999 Caddesi  No:31 Karesi / BALIKESİR",
+      "ilce": "Karesi",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.757869,
+      "boylam": 27.961499,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20521",
+      "ad": "ASTORŞARJ EDREMİT EGEDENEVE AHŞAP STORE",
+      "operator": "ASTOR",
+      "adres": "Bostancı Mahallesi  No:7  Hacıkirazlar Kümeevleri Edremit / BALIKESİR",
+      "ilce": "Edremit",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.558885,
+      "boylam": 27.029655,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17793",
+      "ad": "ASTORŞARJ KARESİ UGO DİNLENME TESİSİ",
+      "operator": "ASTOR",
+      "adres": "Kalaycılar Mahallesi  No:200/A  Kalaycılar Karesi / BALIKESİR",
+      "ilce": "Karesi",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.64581,
+      "boylam": 27.778396,
+      "yesilEnerji": false,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22888",
+      "ad": "ASTORŞARJ EDREMİT BAYDAR ZEYTİN",
+      "operator": "ASTOR",
+      "adres": "Tuzcumurat Mahallesi Edremit / BALIKESİR",
+      "ilce": "Edremit",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.61336,
+      "boylam": 27.04639,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6772",
+      "ad": "Bandırma Liman AVM",
+      "operator": "zes",
+      "adres": "17 Eylül Mahallesi Gönen Yolu Caddesi  No:2/1 Bandırma / BALIKESİR",
+      "ilce": "Bandırma",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.344179,
+      "boylam": 27.980759,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1095",
+      "ad": "Oksijen O266 İzmir Yönü",
+      "operator": "zes",
+      "adres": "Karaçam Mahallesi  Oksijen O266 İzmir Yönü Savaştepe / BALIKESİR",
+      "ilce": "Savaştepe",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.347489,
+      "boylam": 27.626864,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1094",
+      "ad": "Oksijen O266 İstanbul Yönü",
+      "operator": "zes",
+      "adres": "Karaçam Mahallesi Savaştepe / BALIKESİR",
+      "ilce": "Savaştepe",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.349714,
+      "boylam": 27.629332,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1102",
+      "ad": "Susurluk Festiva Outlet",
+      "operator": "zes",
+      "adres": "Aziziye Mahallesi Susurluk / BALIKESİR",
+      "ilce": "Susurluk",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.842749,
+      "boylam": 28.142802,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15618",
+      "ad": "Balıkesir Ticaret Merkezi",
+      "operator": "zes",
+      "adres": "Hacı İlbey Mahallesi  Saat Kulesi Yanı Altıeylül / BALIKESİR",
+      "ilce": "Altıeylül",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.645112,
+      "boylam": 27.879349,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19632",
+      "ad": "Lukoil Bandırma",
+      "operator": "zes",
+      "adres": "Akçapınar Mahallesi  No:21/A Bandırma / BALIKESİR",
+      "ilce": "Bandırma",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.265116,
+      "boylam": 28.060871,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15631",
+      "ad": "Geniş Petrol Opet Havran",
+      "operator": "zes",
+      "adres": "Tekke Mahallesi Edremit Balıkesir Yolu Caddesi  No:33 Havran / BALIKESİR",
+      "ilce": "Havran",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 39.555927,
+      "boylam": 27.083968,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1065",
+      "ad": "Edremit Akın AVM DC",
+      "operator": "zes",
+      "adres": "Güre Mahallesi  İzmir-çanakkale Yolu Edremit / BALIKESİR",
+      "ilce": "Edremit",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 10,
+      "enlem": 39.597777,
+      "boylam": 26.973701,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23973",
+      "ad": "TATLISU DİNLENME TESİSİ",
+      "operator": "evroad",
+      "adres": "Tatlısu Mahallesi Köy İçi Yolu Caddesi Erdek / BALIKESİR",
+      "ilce": "Erdek",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.412274,
+      "boylam": 27.92732,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3038",
+      "ad": "Capital Enerji Turizm Ltd. Şti. -Willmont Hotel",
+      "operator": "CHARGING VEHICLES CV",
+      "adres": "Kuvayi Milliye Mahallesi 196 Sokağı  No:2 Karesi / BALIKESİR",
+      "ilce": "Karesi",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 39.659534,
+      "boylam": 27.84569,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13739",
+      "ad": "PO Altıeylül (Demiraslan)",
+      "operator": "5 şarj",
+      "adres": "Kasaplar Mahallesi Yeni İzmir Yolu Caddesi  No:58 Altıeylül / BALIKESİR",
+      "ilce": "Altıeylül",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.633336,
+      "boylam": 27.882032,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13775",
+      "ad": "PO Susurluk (Ertaş Madencilik)",
+      "operator": "5 şarj",
+      "adres": "Orta Mahallesi Bandırma Caddesi  No:18/B Susurluk / BALIKESİR",
+      "ilce": "Susurluk",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.917601,
+      "boylam": 28.159895,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13241",
+      "ad": "PO Burhaniye (Solinay)",
+      "operator": "5 şarj",
+      "adres": "Kızıklı Mahallesi Ahlatkırı Sokağı  No:7  Kumtepe Burhaniye / BALIKESİR",
+      "ilce": "Burhaniye",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.533757,
+      "boylam": 27.009486,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13235",
+      "ad": "PO Burhaniye (Cevat Salın)",
+      "operator": "5 şarj",
+      "adres": "Edremit Yolu Üzeri Caddesi  Çoruk Köy Mevkii Burhaniye / BALIKESİR",
+      "ilce": "Burhaniye",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.532451,
+      "boylam": 27.007462,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15099",
+      "ad": "Oksijen O204 İstanbul Yönü",
+      "operator": "wat mobilite",
+      "adres": "İbirler Karesi Mahallesi  İbirler Karesi Karesi / BALIKESİR",
+      "ilce": "Karesi",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.756288,
+      "boylam": 27.96167,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15443",
+      "ad": "Oksijen O204 İzmir Yönü",
+      "operator": "wat mobilite",
+      "adres": "İbirler Karesi Mahallesi İbirler Karesi Caddesi Karesi / BALIKESİR",
+      "ilce": "Karesi",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.75767,
+      "boylam": 27.96048,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13606",
+      "ad": "Opet Baştaş",
+      "operator": "wat mobilite",
+      "adres": "Edincik İçyolu Mahallesi Bandırma / BALIKESİR",
+      "ilce": "Bandırma",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.331174,
+      "boylam": 27.89179,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2668",
+      "ad": "Opet Tellioğlu Dinlenme Tesisleri",
+      "operator": "wat mobilite",
+      "adres": "Yeniköy Mahallesi Yeniköy Sokağı  No:469/a Karesi / BALIKESİR",
+      "ilce": "Karesi",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 39.750643,
+      "boylam": 28.00078,
+      "yesilEnerji": true,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18411",
+      "ad": "Novada Edremit AVM Balıkesir Yönü",
+      "operator": "wat mobilite",
+      "adres": "Eroğlan Çanakkale Yolu Caddesi  No:105 Edremit / BALIKESİR",
+      "ilce": "Edremit",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 39.598028,
+      "boylam": 26.982505,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18432",
+      "ad": "Novada Edremit AVM Çanakkale Yönü",
+      "operator": "wat mobilite",
+      "adres": "Kuvai Milliye Sezgin İnan Caddesi  No:104/1 Edremit / BALIKESİR",
+      "ilce": "Edremit",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 39.599365,
+      "boylam": 26.983837,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20389",
+      "ad": "Güre Termal Resort, Edremit - DC",
+      "operator": "Otopriz",
+      "adres": "Güre Mahallesi Salih Reis Caddesi  No:2 Edremit / BALIKESİR",
+      "ilce": "Edremit",
+      "gucKw": 160,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.589234,
+      "boylam": 26.886499,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22029",
+      "ad": "Elbis Otel",
+      "operator": "Trugo",
+      "adres": "Narlı Mahallesi Mıhlı Asfaltı Sokağı  No:82 Edremit / BALIKESİR",
+      "ilce": "Edremit",
+      "gucKw": 160,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.556987,
+      "boylam": 26.664492,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20346",
+      "ad": "Zeplin Ugo Otomotiv",
+      "operator": "ZEPLİN CAR rental",
+      "adres": "Edremit Yolu Üzeri Caddesi  No:200 /A  Kalaycılar Köyü Karesi / BALIKESİR",
+      "ilce": "Karesi",
+      "gucKw": 160,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.6449,
+      "boylam": 27.778,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.5,
+        "dc": 10.3,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8230",
+      "ad": "Shell Balıkesir Merkez",
+      "operator": "SHELL",
+      "adres": "Plevne Mahallesi Savaştepe Caddesi  No:20 Altıeylül / BALIKESİR",
+      "ilce": "Altıeylül",
+      "gucKw": 159,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.619727,
+      "boylam": 27.893287,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/20444",
+      "ad": "ASTORŞARJ KARESİ KIRCAL AKARYAKIT",
+      "operator": "ASTOR",
+      "adres": "Paşaalanı Mahallesi Bandırma Caddesi  No:89 Karesi / BALIKESİR",
+      "ilce": "Karesi",
+      "gucKw": 150,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.659788,
+      "boylam": 27.908294,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21599",
+      "ad": "PO Edremit-Çetin",
+      "operator": "5 şarj",
+      "adres": "Güre Mahallesi  No:2-4 Edremit / BALIKESİR",
+      "ilce": "Edremit",
+      "gucKw": 150,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.585453,
+      "boylam": 26.906221,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13469",
+      "ad": "PO Edremit (Çapanoğlu)",
+      "operator": "5 şarj",
+      "adres": "Hamidiye Mahallesi Vehbi Görgün Caddesi Edremit / BALIKESİR",
+      "ilce": "Edremit",
+      "gucKw": 133,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.5892,
+      "boylam": 27.012,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9228",
+      "ad": "AKÇAY TERMİNAL",
+      "operator": "EKOS",
+      "adres": "Akçay Mahallesi Mahallesi  Akçay Otobüs Terminali Edremit / BALIKESİR",
+      "ilce": "Edremit",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 39.589382,
+      "boylam": 26.927743,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9506",
+      "ad": "AVLU PARK ALANLARI",
+      "operator": "EKOS",
+      "adres": "Gümüşçeşme Mahallesi 8054. Sokağı  Avlu Otopark Altıeylül / BALIKESİR",
+      "ilce": "Altıeylül",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 39.653561,
+      "boylam": 27.902379,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17496",
+      "ad": "ONON KAFE PAŞAALANI",
+      "operator": "EKOS",
+      "adres": "Paşaalanı Mahallesi Sema Sokağı  No:6 /1 Karesi / BALIKESİR",
+      "ilce": "Karesi",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.660543,
+      "boylam": 27.07336,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21508",
+      "ad": "BİŞOKOP-1",
+      "operator": "EKOS",
+      "adres": "Abacı Mahallesi Atatürk Caddesi  No:109 /119 Bigadiç / BALIKESİR",
+      "ilce": "Bigadiç",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.39721,
+      "boylam": 28.128079,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21510",
+      "ad": "BİŞOKOP-2",
+      "operator": "EKOS",
+      "adres": "Çavuş Mahallesi Atatürk Caddesi  No:114 Bigadiç / BALIKESİR",
+      "ilce": "Bigadiç",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.400244,
+      "boylam": 28.123655,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22251",
+      "ad": "BANÜ REKTÖRLÜK",
+      "operator": "EKOS",
+      "adres": "Yeni Mahallesi Şehit Astsubay Mustafa Soner Varlık Caddesi  No:77 Bandırma / BALIKESİR",
+      "ilce": "Bandırma",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 40.33781,
+      "boylam": 27.9357,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22252",
+      "ad": "BANÜ ATM",
+      "operator": "EKOS",
+      "adres": "Yeni Mahallesi Şehit Astsubay Mustafa Soner Varlık Caddesi  No:77 Bandırma / BALIKESİR",
+      "ilce": "Bandırma",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.338153,
+      "boylam": 27.935868,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22253",
+      "ad": "BANÜ MERKEZİ DERSLİK",
+      "operator": "EKOS",
+      "adres": "Yeni Mahallesi Şehit Astsubay Mustafa Soner Varlık Caddesi  No:77 Bandırma / BALIKESİR",
+      "ilce": "Bandırma",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.334753,
+      "boylam": 27.937664,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22254",
+      "ad": "BANÜ SPOR SALONU",
+      "operator": "EKOS",
+      "adres": "Yeni Mahallesi Şehit Astsubay Mustafa Soner Varlık Caddesi  No:77 Bandırma / BALIKESİR",
+      "ilce": "Bandırma",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.332916,
+      "boylam": 27.94101,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23337",
+      "ad": "DURSUNBEY ERENLER LOKUM",
+      "operator": "EKOS",
+      "adres": "Üçeylül Mahallesi  Balıkesir Karayolu 3.km Dursunbey / BALIKESİR",
+      "ilce": "Dursunbey",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.573851,
+      "boylam": 28.594345,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9480",
+      "ad": "BALIKESİR 1 – TEZMADRA OTEL",
+      "operator": "SOLARGIZE",
+      "adres": "Öğretmenler Mahallesi Muammer Aksoy Caddesi  No:4 Burhaniye / BALIKESİR",
+      "ilce": "Burhaniye",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 39.49264,
+      "boylam": 26.934511,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21444",
+      "ad": "Balıkesir 2 – ALTINÖZ SÜT ÜRÜNLERİ",
+      "operator": "SOLARGIZE",
+      "adres": "Fatih Mahallesi 15005 Sokağı  No:4/9 Savaştepe / BALIKESİR",
+      "ilce": "Savaştepe",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.366882,
+      "boylam": 27.64844,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7734",
+      "ad": "10-AYVALIK-MARLO HOTEL",
+      "operator": "LUMİCLE",
+      "adres": "Tıfıllar Mahallesi Tıfıllar Sokağı  No:133/1 Ayvalık / BALIKESİR",
+      "ilce": "Ayvalık",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 39.31482,
+      "boylam": 26.87997,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10389",
+      "ad": "10-AYVALIK-İSTİKBAL",
+      "operator": "LUMİCLE",
+      "adres": "Küçükköy Mahallesi Ayvalık / BALIKESİR",
+      "ilce": "Ayvalık",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.280233,
+      "boylam": 26.704722,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7827",
+      "ad": "Cem Otomotiv",
+      "operator": "tunçmatik",
+      "adres": "Paşa Alanı Mahallesi 9. Sokağı  No:1 Karesi / BALIKESİR",
+      "ilce": "Karesi",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.665806,
+      "boylam": 27.919256,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9147",
+      "ad": "TOYOTA PLAZA KUZEN-EDREMİT",
+      "operator": "Otopriz",
+      "adres": "Cennetyatağı Mahallesi  No:20 Edremit / BALIKESİR",
+      "ilce": "Edremit",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.576185,
+      "boylam": 27.039609,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9974",
+      "ad": "10 BURDA AVM",
+      "operator": "VOLTRUN",
+      "adres": "Gaziosmanpaşa Mahallesi Atatürk Devlet Hastanesi Acil Girişi Yanı Caddesi Altıeylül / BALIKESİR",
+      "ilce": "Altıeylül",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.613798,
+      "boylam": 27.893473,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10647",
+      "ad": "Balıkesir Ticaret Odası",
+      "operator": "Trugo",
+      "adres": "Gücükler Mahallesi Avlu Caddesi  No:4/42 Merkez / BALIKESİR",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.65295,
+      "boylam": 27.90055,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18787",
+      "ad": "Tellioğlu Değirmen Dinlenme Tesisi",
+      "operator": "Trugo",
+      "adres": "Yeniköy Mahallesi  17.km Karesi / BALIKESİR",
+      "ilce": "Karesi",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.750803,
+      "boylam": 28.000897,
+      "yesilEnerji": true,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19309",
+      "ad": "Yörsan Dinlenme Tesisleri",
+      "operator": "Trugo",
+      "adres": "Sultaniye Mahallesi Balıkesir Caddesi  No:107 Susurluk / BALIKESİR",
+      "ilce": "Susurluk",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.906132,
+      "boylam": 28.166094,
+      "yesilEnerji": true,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19310",
+      "ad": "5M Migros Karesi",
+      "operator": "Trugo",
+      "adres": "Bandırma Caddesi  No:126/A Karesi / BALIKESİR",
+      "ilce": "Karesi",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.660554,
+      "boylam": 27.910441,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19589",
+      "ad": "Liman Avm",
+      "operator": "Trugo",
+      "adres": "17 Eylül Mahallesi Gönen Yolu Caddesi  No:2/1 Bandırma / BALIKESİR",
+      "ilce": "Bandırma",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.343994,
+      "boylam": 27.981427,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13264",
+      "ad": "Shell Altınova",
+      "operator": "Trugo",
+      "adres": "Altınova Mahallesi  İzmir Balıkesir Yolu Ayvalık / BALIKESİR",
+      "ilce": "Ayvalık",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.237241,
+      "boylam": 26.75914,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20676",
+      "ad": "Burhaniye Devlet Hastanesi",
+      "operator": "Trugo",
+      "adres": "Hürriyet Mahallesi  No:104 Burhaniye / BALIKESİR",
+      "ilce": "Burhaniye",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 39.497539,
+      "boylam": 26.964422,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20679",
+      "ad": "Edremit Devlet Hastanesi",
+      "operator": "Trugo",
+      "adres": "Cennetayağı Mahallesi Edremit / BALIKESİR",
+      "ilce": "Edremit",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.576746,
+      "boylam": 27.043141,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20680",
+      "ad": "Gömeç Devlet Hastanesi",
+      "operator": "Trugo",
+      "adres": "Kemalpaşa Mahallesi Ayanoğlu Sokağı  No:14 Gömeç / BALIKESİR",
+      "ilce": "Gömeç",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.393864,
+      "boylam": 26.843929,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20833",
+      "ad": "Ayvalık Devlet Hastanesi",
+      "operator": "Trugo",
+      "adres": "Yeni Mahallesi Ahmet Taner Kışlalı Caddesi  No:17 Ayvalık / BALIKESİR",
+      "ilce": "Ayvalık",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 39.320483,
+      "boylam": 26.709233,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20915",
+      "ad": "Bigadiç Devlet Hastanesi",
+      "operator": "Trugo",
+      "adres": "Çavuş Mahallesi  No:6 Bigadiç / BALIKESİR",
+      "ilce": "Bigadiç",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 39.4005,
+      "boylam": 28.127088,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20916",
+      "ad": "Dursunbey Devlet Hastanesi",
+      "operator": "Trugo",
+      "adres": "Cebeci Mahallesi Taşköprü Caddesi  No:2 Dursunbey / BALIKESİR",
+      "ilce": "Dursunbey",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 39.592399,
+      "boylam": 28.63059,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20917",
+      "ad": "İvrindi Devlet Hastanesi",
+      "operator": "Trugo",
+      "adres": "Kurtuluş Mahallesi 46046 Sokağı İvrindi / BALIKESİR",
+      "ilce": "İvrindi",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 39.59424,
+      "boylam": 27.494022,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20918",
+      "ad": "Manyas Devlet Hastanesi",
+      "operator": "Trugo",
+      "adres": "Çarşı Mahallesi  Manyas Devlet Hastanesi Manyas / BALIKESİR",
+      "ilce": "Manyas",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.042433,
+      "boylam": 27.972619,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20919",
+      "ad": "Gönen Devlet Hastanesi",
+      "operator": "Trugo",
+      "adres": "Gündoğdu Prof. Işık Şenkaya Caddesi  No:1 Gönen / BALIKESİR",
+      "ilce": "Gönen",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.100823,
+      "boylam": 27.678362,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20920",
+      "ad": "Havran Devlet Hastanesi",
+      "operator": "Trugo",
+      "adres": "Mescit Mahallesi 293 Sokağı  No:12 Havran / BALIKESİR",
+      "ilce": "Havran",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.551592,
+      "boylam": 27.097499,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20921",
+      "ad": "Bandırma Ağız ve Diş Sağlığı Merkezi",
+      "operator": "Trugo",
+      "adres": "Sunullah Mahallesi Hacı Cafer Yaşbek Caddesi  No:4 Bandırma / BALIKESİR",
+      "ilce": "Bandırma",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.340827,
+      "boylam": 27.96965,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20951",
+      "ad": "Balıkesir Ağız ve Diş Sağlığı Hastanesi",
+      "operator": "Trugo",
+      "adres": "Bahçelievler Mahallesi 100. Yıl Caddesi  No:289 Altıeylül / BALIKESİR",
+      "ilce": "Altıeylül",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 39.627662,
+      "boylam": 27.90098,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21223",
+      "ad": "Atatürk Şehir Hastanesi",
+      "operator": "Trugo",
+      "adres": "Gaziosmanpaşa Mahallesi 209. Sokağı  No:26 Altıeylül / BALIKESİR",
+      "ilce": "Altıeylül",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 39.611013,
+      "boylam": 27.891464,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22019",
+      "ad": "5M Migros Ayvalık",
+      "operator": "Trugo",
+      "adres": "150 Evler Mahallesi 29 Mayıs Caddesi 37. Sokağı Ayvalık / BALIKESİR",
+      "ilce": "Ayvalık",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.328066,
+      "boylam": 26.713645,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22020",
+      "ad": "3M Migros Burhaniye",
+      "operator": "Trugo",
+      "adres": "Hürriyet Mahallesi Karınca Caddesi Burhaniye / BALIKESİR",
+      "ilce": "Burhaniye",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.497365,
+      "boylam": 26.967451,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23219",
+      "ad": "Togg Deneyim Merkezi Koçaslanlar Altıeylül",
+      "operator": "Trugo",
+      "adres": "Kesirven Mahallesi Kesirven Sokağı  No:346/A Altıeylül / BALIKESİR",
+      "ilce": "Altıeylül",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.570118,
+      "boylam": 27.89977,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7289",
+      "ad": "Kuvai Milliye File Market Balıkesir",
+      "operator": "Trugo",
+      "adres": "Kuvayı Milliye Mahallesi 194. Sokağı Merkez / BALIKESİR",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 39.65865,
+      "boylam": 27.8462,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2024",
+      "ad": "Beyaz Filo Otomotiv, Balıkesir",
+      "operator": "eşarj",
+      "adres": "Kesirven Mahallesi İsmail Akçay Sokağı  No:311 Altıeylül / BALIKESİR",
+      "ilce": "Altıeylül",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.569889,
+      "boylam": 27.9002,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3253",
+      "ad": "Mobayn Mobilya, Balıkesir",
+      "operator": "eşarj",
+      "adres": "Yolören Mahallesi Akçay Yolu 3. Km Caddesi  No:3 Edremit / BALIKESİR",
+      "ilce": "Edremit",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.597417,
+      "boylam": 26.978472,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3330",
+      "ad": "Kürşat Zeytin Evi, Balıkesir",
+      "operator": "eşarj",
+      "adres": "Küçükköy Mahallesi Çanakkale Yolu E87 Caddesi Ayvalık / BALIKESİR",
+      "ilce": "Ayvalık",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.287611,
+      "boylam": 26.706778,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7595",
+      "ad": "Nissan Akoto, Balıkesir",
+      "operator": "eşarj",
+      "adres": "Kesirven Mahallesi Akçakaya Sokağı  No:348/1  Akçakaya Yolu Merkez / BALIKESİR",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.579194,
+      "boylam": 27.903528,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10593",
+      "ad": "Anka KLC Olive, Balıkesir",
+      "operator": "eşarj",
+      "adres": "Pelitköy Mahallesi Gazı Mustafa Kemal Paşa Caddesi  No:159 Burhaniye / BALIKESİR",
+      "ilce": "Burhaniye",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.462611,
+      "boylam": 26.902778,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15889",
+      "ad": "Hyundai Uytun, Balıkesir",
+      "operator": "eşarj",
+      "adres": "Cennetayağı Mahallesi  No:45  İzmir Yolu Üzeri 2.km Edremit / BALIKESİR",
+      "ilce": "Edremit",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.580972,
+      "boylam": 27.033556,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3228",
+      "ad": "Tellioğlu Değirmen Cafe & Restaurant 2",
+      "operator": "ovolt",
+      "adres": "Yeniköy Mahallesi Bursa Yolu 17. Km Caddesi Karesi / BALIKESİR",
+      "ilce": "Karesi",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.750465,
+      "boylam": 28.000737,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10095",
+      "ad": "BALIKESİR OTOBÜS TERMİNALİ",
+      "operator": "HIZZLAN Charge N'Drive",
+      "adres": "Paşa Alanı Mahallesi  10020 Karesi / BALIKESİR",
+      "ilce": "Karesi",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.675843,
+      "boylam": 27.942812,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10128",
+      "ad": "AVLU AVM OTOPARK",
+      "operator": "HIZZLAN Charge N'Drive",
+      "adres": "Gümüşçeşme Mahallesi Avlu Caddesi Merkez / BALIKESİR",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.65324,
+      "boylam": 27.90223,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10129",
+      "ad": "EDREMİT ESKİ HAN OTOPARK",
+      "operator": "HIZZLAN Charge N'Drive",
+      "adres": "Camivasat Mahallesi Edremit / BALIKESİR",
+      "ilce": "Edremit",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.59166,
+      "boylam": 27.02048,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10130",
+      "ad": "BALPARK OTOPARK AKCAY(OTOGAR ARKASI)",
+      "operator": "HIZZLAN Charge N'Drive",
+      "adres": "Sarıkız Mahallesi  Akçay Otobüs Terminali Arkası Edremit / BALIKESİR",
+      "ilce": "Edremit",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.589345,
+      "boylam": 26.928543,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10476",
+      "ad": "KAZDAĞLARI ALLIA THERMAL HEALTH & SPA",
+      "operator": "HIZZLAN Charge N'Drive",
+      "adres": "Güre Cumhuriyet Mahallesi  No:11 Edremit / BALIKESİR",
+      "ilce": "Edremit",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.585666,
+      "boylam": 26.8913,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10520",
+      "ad": "CUNDA ADASI KADINLAR PLAJI OTOPARKI",
+      "operator": "HIZZLAN Charge N'Drive",
+      "adres": "Mithatpaşa Mahallesi Kadınlar Plajı Sokağı  Cunda Ayvalık / BALIKESİR",
+      "ilce": "Ayvalık",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.33006,
+      "boylam": 26.66284,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11109",
+      "ad": "BURHANİYE OTOBÜS TERMİNALİ",
+      "operator": "HIZZLAN Charge N'Drive",
+      "adres": "Geriş Mahallesi  Burhaniye Otobüs Terminali Burhaniye / BALIKESİR",
+      "ilce": "Burhaniye",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.51199,
+      "boylam": 26.97708,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11771",
+      "ad": "TONE OTEL",
+      "operator": "HIZZLAN Charge N'Drive",
+      "adres": "Yaya Mahallesi Yaya Caddesi  No:14/12 Gömeç / BALIKESİR",
+      "ilce": "Gömeç",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.38666,
+      "boylam": 26.83385,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11865",
+      "ad": "AYDIN OTOMATİV",
+      "operator": "HIZZLAN Charge N'Drive",
+      "adres": "Cumhuriyet Mahallesi  No:15/N Burhaniye / BALIKESİR",
+      "ilce": "Burhaniye",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.495944,
+      "boylam": 26.972668,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13375",
+      "ad": "VENÜS TERMAL BUTİK OTEL",
+      "operator": "HIZZLAN Charge N'Drive",
+      "adres": "Güre Mahallesi Turgut Reis Caddesi 10 Sokağı  No:1 Edremit / BALIKESİR",
+      "ilce": "Edremit",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.5848,
+      "boylam": 26.9,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11867",
+      "ad": "ERDEK OTOGAR YANI BALPARK OTOPARK",
+      "operator": "HIZZLAN Charge N'Drive",
+      "adres": "Atatürk Mahallesi Adnan Menderes Caddesi  No:23 Erdek / BALIKESİR",
+      "ilce": "Erdek",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.39931,
+      "boylam": 27.795224,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11864",
+      "ad": "BANDIRMA BALPARK",
+      "operator": "HIZZLAN Charge N'Drive",
+      "adres": "17 Eylül Mahallesi Cabi Sokağı  No:19 Bandırma / BALIKESİR",
+      "ilce": "Bandırma",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.352527,
+      "boylam": 27.972196,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11803",
+      "ad": "HAVRAN YENİ TERMİNAL",
+      "operator": "HIZZLAN Charge N'Drive",
+      "adres": "Ebubekir Mahallesi  Balpark Havran Terminal Havran / BALIKESİR",
+      "ilce": "Havran",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.560827,
+      "boylam": 27.080864,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10477",
+      "ad": "UÇARLAR ET RESTAURANT",
+      "operator": "HIZZLAN Charge N'Drive",
+      "adres": "Soğanbükü Mahallesi 35 Sokağı  No:16/3 İvrindi / BALIKESİR",
+      "ilce": "İvrindi",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.622284,
+      "boylam": 27.590787,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24475",
+      "ad": "ASTORŞARJ BANDIRMA AKGÜN ELEKTRİK",
+      "operator": "ASTOR",
+      "adres": "600 Evler Mahallesi 1356 Sokağı  No:9 Bandırma / BALIKESİR",
+      "ilce": "Bandırma",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.313248,
+      "boylam": 28.004497,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18166",
+      "ad": "GÜRE DEDEMAN OTEL",
+      "operator": "efish",
+      "adres": "Güre Mahallesi  No:1  Hattuşa Karşısı Küme Evler Edremit / BALIKESİR",
+      "ilce": "Edremit",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.591318,
+      "boylam": 26.885983,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14493",
+      "ad": "AYER GIDA OTOPARK",
+      "operator": "VOLTRUN",
+      "adres": "100.yıl Mahallesi 124 Sokağı Gönen / BALIKESİR",
+      "ilce": "Gönen",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.13611,
+      "boylam": 27.675829,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13933",
+      "ad": "Balıkesir 10 Burda AVM",
+      "operator": "wat mobilite",
+      "adres": "Gaziosmanpaşa Mahallesi Yeni İzmir Caddesi 381 Sokağı  No:3 Altıeylül / BALIKESİR",
+      "ilce": "Altıeylül",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.613609,
+      "boylam": 27.893458,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13604",
+      "ad": "Setur Marina Ayvalık",
+      "operator": "wat mobilite",
+      "adres": "Kemal Paşa Mahallesi  No:61 Ayvalık / BALIKESİR",
+      "ilce": "Ayvalık",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 39.312155,
+      "boylam": 26.68694,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19988",
+      "ad": "EKABLKSRDC1",
+      "operator": "EKA ENERJİ",
+      "adres": "Gümüşçeşme Mahallesi Fatin Sultan Mehmet Caddesi  No:7/6A Altıeylül / BALIKESİR",
+      "ilce": "Altıeylül",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.648254,
+      "boylam": 27.891863,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.49,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14492",
+      "ad": "ÖZSU MAKİNE",
+      "operator": "HIZZLAN Charge N'Drive",
+      "adres": "Kurtuluş Mahallesi 74 Sokağı  No:33 Gönen / BALIKESİR",
+      "ilce": "Gönen",
+      "gucKw": 100,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.119602,
+      "boylam": 27.664279,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9229",
+      "ad": "ALTINOLUK TERMİNAL",
+      "operator": "EKOS",
+      "adres": "Altınoluk Mahallesi Mahallesi  Şahindere Köprüsü Edremit / BALIKESİR",
+      "ilce": "Edremit",
+      "gucKw": 90,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 39.569324,
+      "boylam": 26.75442,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9781",
+      "ad": "Otojet - Eruzunlar Petrol",
+      "operator": "Otojet",
+      "adres": "Geriş Mahallesi E-87 Karayolu Üzeri Caddesi  No:1 Burhaniye / BALIKESİR",
+      "ilce": "Burhaniye",
+      "gucKw": 90,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.51331,
+      "boylam": 26.97782,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18604",
+      "ad": "MARMARA ADASI",
+      "operator": "EKOS",
+      "adres": "Saraylar Mahallesi Cami Sokağı Marmara / BALIKESİR",
+      "ilce": "Marmara",
+      "gucKw": 80,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.656167,
+      "boylam": 27.658472,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22922",
+      "ad": "ROYAL HASTANESİ BANDIRMA",
+      "operator": "TORA",
+      "adres": "Paşa Konak Sağlık Caddesi  No:4 Bandırma / BALIKESİR",
+      "ilce": "Bandırma",
+      "gucKw": 80,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.342939,
+      "boylam": 27.979313,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13382",
+      "ad": "HILTON GARDEN INN BALIKESİR",
+      "operator": "AKSA ŞARJ",
+      "adres": "Hacı İlbey Mahallesi Anafartalar Caddesi  No:48/1  Saat Kulesi Yanı Otel Altıeylül / BALIKESİR",
+      "ilce": "Altıeylül",
+      "gucKw": 80,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 39.6446,
+      "boylam": 27.8796,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12240",
+      "ad": "NOVA VERA ŞARJ İSTASYONU",
+      "operator": "ORBİT ENERJİ HAB. TEK. SAN. VE TİC. A.Ş.",
+      "adres": "Küçükköy Mahallesi Tellikavak Caddesi 34. Sokağı  No:6/2 Ayvalık / BALIKESİR",
+      "ilce": "Ayvalık",
+      "gucKw": 80,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.2928,
+      "boylam": 26.7111,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.6,
+        "dc": 13.69,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7947",
+      "ad": "Robotik Otopark",
+      "operator": "EKOS",
+      "adres": "Eskikuyumcular Mahallesi Hacıgaybi Sokağı  No:3/A Karesi / BALIKESİR",
+      "ilce": "Karesi",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 39.645861,
+      "boylam": 27.884528,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9221",
+      "ad": "DURSUNBEY SAZ RESTORAN",
+      "operator": "EKOS",
+      "adres": "Cebeci Mahallesi Mahallesi Saz Kanal Sokak Sokağı Dursunbey / BALIKESİR",
+      "ilce": "Dursunbey",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 39.590247,
+      "boylam": 28.629224,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9230",
+      "ad": "AYVALIK CUNDA OTOPARK",
+      "operator": "EKOS",
+      "adres": "Mithatpaşa Mahallesi Mahallesi Mevlana Caddesi Caddesi Ayvalık / BALIKESİR",
+      "ilce": "Ayvalık",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.330049,
+      "boylam": 26.662788,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9231",
+      "ad": "BURHANİYE TERMİNAL",
+      "operator": "EKOS",
+      "adres": "Geriş Mahallesi Mahallesi Burhaniye / BALIKESİR",
+      "ilce": "Burhaniye",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.511975,
+      "boylam": 26.977112,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12670",
+      "ad": "PAMUKÇU ONHANN THERMAL",
+      "operator": "EKOS",
+      "adres": "Pamukçu Mahallesi Bengi Caddesi  No:39 Altıeylül / BALIKESİR",
+      "ilce": "Altıeylül",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.520405,
+      "boylam": 27.906245,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13481",
+      "ad": "İVRİNDİ OTOBÜS TERMİNALİ",
+      "operator": "EKOS",
+      "adres": "Kurtuluş Mahallesi  İvrindi Otogar İvrindi / BALIKESİR",
+      "ilce": "İvrindi",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.595128,
+      "boylam": 27.497475,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15101",
+      "ad": "Balıkesir OSB 1",
+      "operator": "EKOS",
+      "adres": "Gaziosmanpaşa Osb Mahallesi 5. Caddesi  No:6 Altıeylül / BALIKESİR",
+      "ilce": "Altıeylül",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.587056,
+      "boylam": 27.852142,
+      "yesilEnerji": false,
+      "mekanTuru": "sanayi",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23920",
+      "ad": "TEKNOKENT",
+      "operator": "EKOS",
+      "adres": "Çağış Mahallesi  Balıkesir Üniversitesi Teknoloji Geliştirme Bölgesi Aş. Bigadiç / BALIKESİR",
+      "ilce": "Bigadiç",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 39.52774,
+      "boylam": 28.014509,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2971",
+      "ad": "MİGROS BALIKESİR 5M",
+      "operator": "MİGGO",
+      "adres": "Paşaalanı Mahallesi Bandırma Caddesi 126/a Sokağı Karesi / BALIKESİR",
+      "ilce": "Karesi",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 39.660412,
+      "boylam": 27.910117,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2970",
+      "ad": "MİGROS AYVALIK 5M",
+      "operator": "MİGGO",
+      "adres": "150 Evler Mahallesi Ahmet Taner Kışlalı Caddesi  No:9 Ayvalık / BALIKESİR",
+      "ilce": "Ayvalık",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 39.328243,
+      "boylam": 26.713155,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20012",
+      "ad": "MİGROS BURHANİYE MMM",
+      "operator": "MİGGO",
+      "adres": "Hürriyet Mahallesi Karınca Caddesi  No:7 Burhaniye / BALIKESİR",
+      "ilce": "Burhaniye",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 39.497775,
+      "boylam": 26.967707,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10454",
+      "ad": "Grand Serenay Hotel",
+      "operator": "tunçmatik",
+      "adres": "Haydar Çavuş Mahallesi Kırık Merdiven Sokağı  No:21 Bandırma / BALIKESİR",
+      "ilce": "Bandırma",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.353031,
+      "boylam": 27.971369,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11861",
+      "ad": "Çetin Prestij Resort",
+      "operator": "tunçmatik",
+      "adres": "Ocaklar Mahallesi Gonia Caddesi  No:56 Erdek / BALIKESİR",
+      "ilce": "Erdek",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 40.448852,
+      "boylam": 27.754028,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16576",
+      "ad": "Highway Otel, Balıkesir - DC",
+      "operator": "Otopriz",
+      "adres": "Hürriyet Mahallesi  No:316 Burhaniye / BALIKESİR",
+      "ilce": "Burhaniye",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.490253,
+      "boylam": 26.960165,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21294",
+      "ad": "AKSA DOĞALGAZ BALIKESİR",
+      "operator": "AKSA ŞARJ",
+      "adres": "Paşa Aslanı Mahallesi 395 Sokağı  No:1 Merkez / BALIKESİR",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.656519,
+      "boylam": 27.908675,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2168",
+      "ad": "Balıkesir Ayvalık Metro",
+      "operator": "zes",
+      "adres": "150 Evler Mahallesi 29 Mayıs Caddesi  No:19 /E Ayvalık / BALIKESİR",
+      "ilce": "Ayvalık",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.328755,
+      "boylam": 26.714478,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1045",
+      "ad": "10 Burda AVM Balıkesir",
+      "operator": "zes",
+      "adres": "Gaziosmanpaşa Mahallesi 381. Sokağı  No:3 Altıeylül / BALIKESİR",
+      "ilce": "Altıeylül",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.613693,
+      "boylam": 27.89169,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17704",
+      "ad": "YaşamKent Balıkesir",
+      "operator": "zes",
+      "adres": "Paşa Alanı Mahallesi Ali Gaffar Okkan Caddesi  No:22 Karesi / BALIKESİR",
+      "ilce": "Karesi",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 39.661796,
+      "boylam": 27.909505,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4905",
+      "ad": "Metro Market Edremit",
+      "operator": "zes",
+      "adres": "Edremit Balıkesir Yolu Mahallesi  No:3 Edremit / BALIKESİR",
+      "ilce": "Edremit",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.596777,
+      "boylam": 26.966804,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6771",
+      "ad": "Bacacan Ayvalık Otel",
+      "operator": "zes",
+      "adres": "Sakarya Mahallesi Atatürk Caddesi  No:225 Ayvalık / BALIKESİR",
+      "ilce": "Ayvalık",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.326325,
+      "boylam": 26.696667,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15620",
+      "ad": "Cunda Callisto Hotel & Spa",
+      "operator": "zes",
+      "adres": "Mithatpaşa Mahallesi Mevlana Caddesi  No:68 Ayvalık / BALIKESİR",
+      "ilce": "Ayvalık",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.331914,
+      "boylam": 26.673409,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13740",
+      "ad": "KOÇASLANLAR OTOMOTİV BALIKESİR",
+      "operator": "ŞARJSTART",
+      "adres": "Kesirven Mahallesi Kesirven Sokağı  No:346A Altıeylül / BALIKESİR",
+      "ilce": "Altıeylül",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.570344,
+      "boylam": 27.899585,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.75,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18479",
+      "ad": "Altınova - Olft Co. Gıda",
+      "operator": "MYPOWER",
+      "adres": "Altınova Mahallesi Ayvalık / BALIKESİR",
+      "ilce": "Ayvalık",
+      "gucKw": 44,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.2381,
+      "boylam": 26.7423,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 11.5,
+        "dc": 13.6,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6632",
+      "ad": "Ajlan OİA, Balıkesir",
+      "operator": "eşarj",
+      "adres": "Namık Kemal Mahallesi 15 Eylül Caddesi  No:76 Ayvalık / BALIKESİR",
+      "ilce": "Ayvalık",
+      "gucKw": 30,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.337139,
+      "boylam": 26.660028,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12454",
+      "ad": "Civil, Karesi, Balıkesir",
+      "operator": "eşarj",
+      "adres": "Yıldırım Mahallesi  No:8 Karesi / BALIKESİR",
+      "ilce": "Karesi",
+      "gucKw": 30,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.649722,
+      "boylam": 27.884861,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14700",
+      "ad": "FOX YAKIT İSTASYONU",
+      "operator": "ŞS ŞARJSTOP Güvenli Şarj Noktası",
+      "adres": "Pamukçu Mahallesi 49040 Sokağı  No:4 Altıeylül / BALIKESİR",
+      "ilce": "Altıeylül",
+      "gucKw": 24,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.54323,
+      "boylam": 27.901732,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 14.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7552",
+      "ad": "TINAZ KÖFTECİ YUSUF ŞARJ",
+      "operator": "KÖFTECİ YUSUF",
+      "adres": "Gökçeyazı Mahallesi Çanakkale Caddesi  No:86 İvrindi / BALIKESİR",
+      "ilce": "İvrindi",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 39.64042,
+      "boylam": 27.68737,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7467",
+      "ad": "Balıkesir Terminal",
+      "operator": "EKOS",
+      "adres": "Paşaalanı Mahallesi Yeni Teminal Caddesi  No:37 Karesi / BALIKESİR",
+      "ilce": "Karesi",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.677833,
+      "boylam": 27.940333,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7807",
+      "ad": "1 NO'LU KATLI OTOPARK",
+      "operator": "EKOS",
+      "adres": "Hisariçi Mahallesi Mahallesi Dilek Sokak Sokağı  No:10/A Karesi / BALIKESİR",
+      "ilce": "Karesi",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 39.650583,
+      "boylam": 27.882056,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7808",
+      "ad": "2 NOLU KURTDERELİ OTOPARKI",
+      "operator": "EKOS",
+      "adres": "Altıeylül Mahallesi Mahallesi Çiğdem Sokak Sokağı  No:6/A Altıeylül / BALIKESİR",
+      "ilce": "Altıeylül",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.644472,
+      "boylam": 27.882667,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7810",
+      "ad": "ÇAMLIK PARK ALANLARI 2",
+      "operator": "EKOS",
+      "adres": "Kabakdere Mahallesi  Çamlık Tepesi Karesi / BALIKESİR",
+      "ilce": "Karesi",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.647028,
+      "boylam": 27.87075,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7948",
+      "ad": "3 NOLU KAPALI OTOPARK",
+      "operator": "EKOS",
+      "adres": "Yıldırım Mahallesi Mahallesi Paşasaray Sokak Sokağı Karesi / BALIKESİR",
+      "ilce": "Karesi",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.64875,
+      "boylam": 27.884306,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8073",
+      "ad": "ALİ HİKMET PAŞA SPOR TESİSLERİ",
+      "operator": "EKOS",
+      "adres": "Gümüşçeşme Mahallesi Altıeylül / BALIKESİR",
+      "ilce": "Altıeylül",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 39.65398,
+      "boylam": 27.927715,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9224",
+      "ad": "SUSURLUK TERMİNAL",
+      "operator": "EKOS",
+      "adres": "Orta Mahallesi Mahallesi Ertan Ve Sertan Soylu Caddesi Caddesi  No:12 Susurluk / BALIKESİR",
+      "ilce": "Susurluk",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.916812,
+      "boylam": 28.16138,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9226",
+      "ad": "EDREMİT TERMİNAL",
+      "operator": "EKOS",
+      "adres": "Hamidiye Mahallesi Mahallesi Yeni Garaj Caddesi Caddesi 544. Sokak Sokağı  No:1 Edremit / BALIKESİR",
+      "ilce": "Edremit",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.593472,
+      "boylam": 27.014472,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18627",
+      "ad": "BALIKESİR OSB 2",
+      "operator": "EKOS",
+      "adres": "Gaziosmanpaşa Osb Mahallesi 7. Caddesi  No:2 Altıeylül / BALIKESİR",
+      "ilce": "Altıeylül",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.591517,
+      "boylam": 27.834309,
+      "yesilEnerji": false,
+      "mekanTuru": "sanayi",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19007",
+      "ad": "AYVALIK GÜMÜŞ ASPAVA",
+      "operator": "EKOS",
+      "adres": "150 Evler Mahallesi Ayvalık / BALIKESİR",
+      "ilce": "Ayvalık",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.331985,
+      "boylam": 26.710381,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19017",
+      "ad": "FIRINTAŞ CAFE YENİ MAHALLE",
+      "operator": "EKOS",
+      "adres": "Yeni Mahallesi 104 Sokağı Karesi / BALIKESİR",
+      "ilce": "Karesi",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.694526,
+      "boylam": 27.942721,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7809",
+      "ad": "ÇAMLIK PARK ALANLARI 1",
+      "operator": "EKOS",
+      "adres": "Kabakdere Mahallesi  Çamlık Tepesi Karesi / BALIKESİR",
+      "ilce": "Karesi",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.648361,
+      "boylam": 27.865722,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6299",
+      "ad": "JURA OTEL ALTINOLUK",
+      "operator": "ŞS ŞARJSTOP Güvenli Şarj Noktası",
+      "adres": "Tahtakuşlar Mahallesi Kırdaoğlu Sokağı  No:60/1 A Edremit / BALIKESİR",
+      "ilce": "Edremit",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.565696,
+      "boylam": 26.839441,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 14.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3884",
+      "ad": "Petrol Ofisi - Çanakkale 2 Caddesi Gökçeyazı",
+      "operator": "e-POwer",
+      "adres": "Gökçeyazı Mahallesi  No:16  Çanakkale Köseağlar Kümeevleri İvrindi / BALIKESİR",
+      "ilce": "İvrindi",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.640081,
+      "boylam": 27.685161,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 8.49,
+        "dc": 10.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4028",
+      "ad": "Petrol Ofisi - Gümüşçeşme",
+      "operator": "e-POwer",
+      "adres": "Gümüşçeşme Mahallesi 8182 Sokağı  No:2 Altıeylül / BALIKESİR",
+      "ilce": "Altıeylül",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.652411,
+      "boylam": 27.917511,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 8.49,
+        "dc": 10.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4330",
+      "ad": "Petrol Ofisi - Ayvalık",
+      "operator": "e-POwer",
+      "adres": "Sakarya Mahallesi Atatürk Caddesi  Otogar Karşısı Ayvalık / BALIKESİR",
+      "ilce": "Ayvalık",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.329962,
+      "boylam": 26.698377,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 8.49,
+        "dc": 10.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3880",
+      "ad": "Petrol Ofisi - Yeni İzmir Caddesi Çayırhisar",
+      "operator": "e-POwer",
+      "adres": "Çayırhisar Mahallesi Yeni İzmir Caddesi  No:11/3 Altıeylül / BALIKESİR",
+      "ilce": "Altıeylül",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.608101,
+      "boylam": 27.902881,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 8.49,
+        "dc": 10.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2969",
+      "ad": "KİPA  EDREMİT AVM",
+      "operator": "MİGGO",
+      "adres": "Yolören Mahallesi 19 Sokak Caddesi  No:4 Edremit / BALIKESİR",
+      "ilce": "Edremit",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.597465,
+      "boylam": 26.972191,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15226",
+      "ad": "MİGROS BANDIRMA MM",
+      "operator": "MİGGO",
+      "adres": "Paşabayır Mahallesi Hamit Kaplan Caddesi 1018. Sokağı Bandırma / BALIKESİR",
+      "ilce": "Bandırma",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.343177,
+      "boylam": 27.966511,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20170",
+      "ad": "Türk Telekom Adnan Menderes Ofisi (Balikesir)",
+      "operator": "E4 ŞARJ",
+      "adres": "Adnan Menderes Mahallesi Merkez / BALIKESİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.6529,
+      "boylam": 27.8591,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6378",
+      "ad": "ATAM TİCARET",
+      "operator": "enertürk rhg enerji",
+      "adres": "Yolören Mahallesi Çanakkale Caddesi  No:6 Edremit / BALIKESİR",
+      "ilce": "Edremit",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.59861,
+      "boylam": 26.97963,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5492",
+      "ad": "ÜÇGÜN KOZA MOBİLYA",
+      "operator": "enertürk rhg enerji",
+      "adres": "Küçükköy Mahallesi Akkuşlar Yanı Caddesi Ayvalık / BALIKESİR",
+      "ilce": "Ayvalık",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.28043,
+      "boylam": 26.70493,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5596",
+      "ad": "TÜVTÜRK Araç Muayene İstasyonu-Ayvalık/BALIKESİR",
+      "operator": "TÜVTURK",
+      "adres": "Küçükköy Mahallesi Telli Kavak Caddesi 31 Sokağı  No:5 Ayvalık / BALIKESİR",
+      "ilce": "Ayvalık",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.29463,
+      "boylam": 26.707046,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3955",
+      "ad": "Mola Cunda Otel",
+      "operator": "solarşarj",
+      "adres": "Namık Kemal Mahallesi 3 Kuyular Caddesi  No:18 Ayvalık / BALIKESİR",
+      "ilce": "Ayvalık",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 39.331597,
+      "boylam": 26.652403,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 10.89,
+        "dc": 13.89,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4580",
+      "ad": "Gönen OSB",
+      "operator": "solarşarj",
+      "adres": "Bostancı Mahallesi  Taştepe Gönen / BALIKESİR",
+      "ilce": "Gönen",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 40.204338,
+      "boylam": 27.726994,
+      "yesilEnerji": true,
+      "mekanTuru": "sanayi",
+      "fiyat": {
+        "ac": 10.89,
+        "dc": 13.89,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10709",
+      "ad": "Form Termal Otel",
+      "operator": "solarşarj",
+      "adres": "Güre Mahallesi Bedreddin Cömert Caddesi  No:3 Edremit / BALIKESİR",
+      "ilce": "Edremit",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.592896,
+      "boylam": 26.890782,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 10.89,
+        "dc": 13.89,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10710",
+      "ad": "Şahser Liva Otel",
+      "operator": "solarşarj",
+      "adres": "Ocaklar Mahallesi Deniz Sokağı  No:1 Erdek / BALIKESİR",
+      "ilce": "Erdek",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.455672,
+      "boylam": 27.744436,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 10.89,
+        "dc": 13.89,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3799",
+      "ad": "VZX / IVY SAILING RESORT HOTEL",
+      "operator": "VİZYONEKS",
+      "adres": "Küçükköy Mahallesi Şeytan Sofrası Yolu Üzeri Caddesi  Altınkum Ayvalık / BALIKESİR",
+      "ilce": "Ayvalık",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.282566,
+      "boylam": 26.659245,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 8,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10218",
+      "ad": "BİZİMKÖY MOLA DİNLENME TESİSİ",
+      "operator": "MYZCO",
+      "adres": "Taylıeli Mahallesi  No:53  İzmir Çanakkale Yolu Burhaniye / BALIKESİR",
+      "ilce": "Burhaniye",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.48631,
+      "boylam": 26.94747,
+      "yesilEnerji": false,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 11.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14435",
+      "ad": "Yağcı Balıkesir - Volkswagen",
+      "operator": "D-Charge",
+      "adres": "Çayırhisar Mahallesi Yeni İzmir Caddesi  No:163/A Altıeylül / BALIKESİR",
+      "ilce": "Altıeylül",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.606955,
+      "boylam": 27.908073,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8160",
+      "ad": "Despot Evi Cunda",
+      "operator": "tunçmatik",
+      "adres": "Alibey Mithatpaşa Mahallesi Mektep Sokak Geçidi Sokağı  No:2/1 Ayvalık / BALIKESİR",
+      "ilce": "Ayvalık",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.330962,
+      "boylam": 26.661772,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22050",
+      "ad": "Laleli Restoran",
+      "operator": "tunçmatik",
+      "adres": "İskele Mahallesi  Taylıeli Burhaniye / BALIKESİR",
+      "ilce": "Burhaniye",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.481518,
+      "boylam": 26.929343,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7327",
+      "ad": "Genç Sandıkçılar Mobilya Otoparkı",
+      "operator": "GEL DOL",
+      "adres": "G.o.p Mahallesi 159. Sokağı  No:1 /Zemin Dükkan Altıeylül / BALIKESİR",
+      "ilce": "Altıeylül",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.618475,
+      "boylam": 27.889879,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17741",
+      "ad": "Beykonağı Otel",
+      "operator": "GEL DOL",
+      "adres": "Avcılar Mahallesi Fener Sokağı  No:14 Edremit / BALIKESİR",
+      "ilce": "Edremit",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.562144,
+      "boylam": 26.831264,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7325",
+      "ad": "Güzel Gömeç Belediyesi",
+      "operator": "GEL DOL",
+      "adres": "Mithatpaşa Mahallesi Atatürk Caddesi  Saadettin Baycan Parkı Cafe Gömeç / BALIKESİR",
+      "ilce": "Gömeç",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.386434,
+      "boylam": 26.838395,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9497",
+      "ad": "ÜLKÜ TEPESİ AC-1",
+      "operator": "beefull",
+      "adres": "Tuzcu Murat Mahallesi 138. Sokağı Edremit / BALIKESİR",
+      "ilce": "Edremit",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.598896,
+      "boylam": 27.035342,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2943",
+      "ad": "ADRİNA OTEL",
+      "operator": "TORA",
+      "adres": "Güre Cumhuriyet Mahallesi Melek Hangül Evler Sokağı  No:2 Edremit / BALIKESİR",
+      "ilce": "Edremit",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 39.585653,
+      "boylam": 26.887818,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/517",
+      "ad": "İskele Marina Hotel, Balıkesir",
+      "operator": "eşarj",
+      "adres": "İskele Mahallesi Ayhan Özerdem Caddesi  No:14 Burhaniye / BALIKESİR",
+      "ilce": "Burhaniye",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.483233,
+      "boylam": 26.927209,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6631",
+      "ad": "Ajlan Hotel Cunda, Balıkesir",
+      "operator": "eşarj",
+      "adres": "Namık Kemal Mahallesi 15 Eylül Caddesi 24. Sokağı  No:6  Cunda Adası Ayvalık / BALIKESİR",
+      "ilce": "Ayvalık",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.333194,
+      "boylam": 26.6565,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22864",
+      "ad": "Ege Vadi Otel",
+      "operator": "evbee",
+      "adres": "Aliçetinkaya Mahallesi 3035 Sokağı  No:4 Ayvalık / BALIKESİR",
+      "ilce": "Ayvalık",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 39.3383,
+      "boylam": 26.7147,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5964",
+      "ad": "SOKOL YAPI MARKET",
+      "operator": "ovolt",
+      "adres": "Küçükköy Mahallesi Ayvalık / BALIKESİR",
+      "ilce": "Ayvalık",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.307347,
+      "boylam": 26.707294,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10127",
+      "ad": "UÇARLAR ET RESTAURANT",
+      "operator": "HIZZLAN Charge N'Drive",
+      "adres": "Soğanbükü Mahallesi  No:1  Kümeevler İvrindi / BALIKESİR",
+      "ilce": "İvrindi",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 39.622167,
+      "boylam": 27.590929,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10304",
+      "ad": "PRESTİJ OTO PARK&OTO YIKAMA",
+      "operator": "HIZZLAN Charge N'Drive",
+      "adres": "Dumlupınar Mahallesi Anafartalar Caddesi  No:34 /8 Karesi / BALIKESİR",
+      "ilce": "Karesi",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.646771,
+      "boylam": 27.879926,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23874",
+      "ad": "ASTORŞARJ KARESİ THE MILLENIUM RESİDENCE",
+      "operator": "ASTOR",
+      "adres": "Maltepe Mahallesi 21056 Sokağı  No:2 /7 Karesi / BALIKESİR",
+      "ilce": "Karesi",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.671518,
+      "boylam": 27.883702,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4883",
+      "ad": "TP Şenka Petrol",
+      "operator": "zes",
+      "adres": "Kemalpaşa Mahallesi  No:61 Gömeç / BALIKESİR",
+      "ilce": "Gömeç",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.391792,
+      "boylam": 26.838506,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4912",
+      "ad": "Aymis Zeytincilik",
+      "operator": "zes",
+      "adres": "Ocaklar Mahallesi Tema Deresi Caddesi  No:15 Erdek / BALIKESİR",
+      "ilce": "Erdek",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 40.437091,
+      "boylam": 27.765088,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4919",
+      "ad": "Başaran Oto",
+      "operator": "zes",
+      "adres": "Yeni Sanayi Sitesi Mahallesi 19 Ağustos Caddesi  No:40 Karesi / BALIKESİR",
+      "ilce": "Karesi",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.663808,
+      "boylam": 27.914734,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4952",
+      "ad": "Valent Business Otel",
+      "operator": "zes",
+      "adres": "Altınkum Mahallesi 16. Sokağı Edremit / BALIKESİR",
+      "ilce": "Edremit",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.596027,
+      "boylam": 26.960271,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6335",
+      "ad": "Haliç Park Otel",
+      "operator": "zes",
+      "adres": "Mithatpaşa Mahallesi 15 Eylül Caddesi  No:68/1 Ayvalık / BALIKESİR",
+      "ilce": "Ayvalık",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.344308,
+      "boylam": 26.694345,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7102",
+      "ad": "Akkızhan Otel",
+      "operator": "zes",
+      "adres": "Karaağaç Mahallesi Küçük Sanayi Caddesi  No:12 Gömeç / BALIKESİR",
+      "ilce": "Gömeç",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.41837,
+      "boylam": 26.856571,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7115",
+      "ad": "Grand Hotel Temizel",
+      "operator": "zes",
+      "adres": "Küçükköy Mahallesi  No:84 Ayvalık / BALIKESİR",
+      "ilce": "Ayvalık",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.268147,
+      "boylam": 26.687051,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7120",
+      "ad": "Özemle Yaşam",
+      "operator": "zes",
+      "adres": "Çoruk Mahallesi Çaruk Caddesi  No:91 Burhaniye / BALIKESİR",
+      "ilce": "Burhaniye",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.532013,
+      "boylam": 27.00718,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7130",
+      "ad": "TP Susurluk Petrol",
+      "operator": "zes",
+      "adres": "Han Mahallesi Bandırma Caddesi  No:9 Susurluk / BALIKESİR",
+      "ilce": "Susurluk",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.916481,
+      "boylam": 28.159852,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1057",
+      "ad": "Balıkesir Kipa",
+      "operator": "zes",
+      "adres": "Paşa Alanı Mahallesi Bandırma Caddesi  No:126 /A Karesi / BALIKESİR",
+      "ilce": "Karesi",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.660975,
+      "boylam": 27.911352,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1060",
+      "ad": "Bayraktar Otomotiv Bosch Araç Servisi",
+      "operator": "zes",
+      "adres": "Hamidiye Mahallesi  Akçay Asfaltı Edremit / BALIKESİR",
+      "ilce": "Edremit",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.598754,
+      "boylam": 27.02384,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1061",
+      "ad": "Burhaniye Kipa AVM",
+      "operator": "zes",
+      "adres": "Hürriyet Mahallesi Karınca Caddesi  No:11 Burhaniye / BALIKESİR",
+      "ilce": "Burhaniye",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.497096,
+      "boylam": 26.967392,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1069",
+      "ad": "Hotel Billurcu",
+      "operator": "zes",
+      "adres": "Küçük Köy Mahallesi  No:116 Ayvalık / BALIKESİR",
+      "ilce": "Ayvalık",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.269215,
+      "boylam": 26.655063,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1079",
+      "ad": "Musho Hotel Ayvalık",
+      "operator": "zes",
+      "adres": "Küçük Köy Mahallesi 6. Caddesi  No:9 Ayvalık / BALIKESİR",
+      "ilce": "Ayvalık",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.268525,
+      "boylam": 26.677914,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1099",
+      "ad": "Ramada Resort Kazdağları Balıkesir",
+      "operator": "zes",
+      "adres": "Güre Köyü Mahallesi  Güre Köyü Yolu Edremit / BALIKESİR",
+      "ilce": "Edremit",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.602177,
+      "boylam": 26.892642,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1107",
+      "ad": "Üsküplü Bosch Araç Servisi",
+      "operator": "zes",
+      "adres": "Hürriyet Mahallesi Melih Pabuççuoğlu Sokağı  No:2 /1 Burhaniye / BALIKESİR",
+      "ilce": "Burhaniye",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.496757,
+      "boylam": 26.972957,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1420",
+      "ad": "Akkaş Renault Bayi Edremit",
+      "operator": "zes",
+      "adres": "Bostancı Mahallesi  No:17  Bataklar Küme Evleri Edremit / BALIKESİR",
+      "ilce": "Edremit",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.574088,
+      "boylam": 27.040436,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1422",
+      "ad": "Erdek Pınar Otel",
+      "operator": "zes",
+      "adres": "Zeytinli Mahallesi Arifkalıpsızoğlu Caddesi  No:148 Erdek / BALIKESİR",
+      "ilce": "Erdek",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.387265,
+      "boylam": 27.855882,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1423",
+      "ad": "Nermin Hanım Zeytinliği",
+      "operator": "zes",
+      "adres": "Mescit Mahallesi  No:32 /1  Edremit Balıkesir Yolu Havran / BALIKESİR",
+      "ilce": "Havran",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.555467,
+      "boylam": 27.112827,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1424",
+      "ad": "Sındırgı Belediyesi Kapalı Pazar",
+      "operator": "zes",
+      "adres": "Camicedit Mahallesi A.refik Paşa Caddesi  Pazaryeri Sındırgı / BALIKESİR",
+      "ilce": "Sındırgı",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.240375,
+      "boylam": 28.177384,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1425",
+      "ad": "Sındırgı Belediyesi",
+      "operator": "zes",
+      "adres": "Camicedit Mahallesi Cumhuriyet Caddesi  No:1 Sındırgı / BALIKESİR",
+      "ilce": "Sındırgı",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.238119,
+      "boylam": 28.174963,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1426",
+      "ad": "Solinay Petrol",
+      "operator": "zes",
+      "adres": "Kızıklı Mahallesi  No:3  Kumtepe Küme Evleri Burhaniye / BALIKESİR",
+      "ilce": "Burhaniye",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.533949,
+      "boylam": 27.00899,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9111",
+      "ad": "Memlük Atlı Spor Kulubü",
+      "operator": "zes",
+      "adres": "Doğruca Mahallesi  No:416  Balıkesir Asfaltı Bandırma / BALIKESİR",
+      "ilce": "Bandırma",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.284981,
+      "boylam": 28.046194,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9124",
+      "ad": "Yücel Et",
+      "operator": "zes",
+      "adres": "Ayvatlar Mahallesi  Değirmenboğazı Bandırma / BALIKESİR",
+      "ilce": "Bandırma",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.707941,
+      "boylam": 27.968588,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6319",
+      "ad": "Ayvalık Kipa AVM",
+      "operator": "zes",
+      "adres": "150 Evler Mahallesi Ayvalık / BALIKESİR",
+      "ilce": "Ayvalık",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.327941,
+      "boylam": 26.713785,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17843",
+      "ad": "Mas Kaz Dağı Kamping",
+      "operator": "zes",
+      "adres": "Pınarbaşı, Mahallesi 9 Sokağı  No:200 Edremit / BALIKESİR",
+      "ilce": "Edremit",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.664957,
+      "boylam": 26.943448,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1421",
+      "ad": "Eken Otel",
+      "operator": "zes",
+      "adres": "Mehmet Akif Ersoy Caddesi  No:7 Bandırma / BALIKESİR",
+      "ilce": "Bandırma",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.351217,
+      "boylam": 27.966847,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4916",
+      "ad": "Hattuşa Vacation Thermal Club Kazdağları",
+      "operator": "zes",
+      "adres": "Güre Merkez Mahallesi Astra Caddesi Edremit / BALIKESİR",
+      "ilce": "Edremit",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.591457,
+      "boylam": 26.889094,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15695",
+      "ad": "GÜVEN OTO ELEKTRİK",
+      "operator": "VOLTRUN",
+      "adres": "Gündoğdu Mahallesi 3024 Sokağı  No:4-F Gönen / BALIKESİR",
+      "ilce": "Gönen",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.099455,
+      "boylam": 27.674055,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9515",
+      "ad": "Bizim Toptan Balıkesir",
+      "operator": "wat mobilite",
+      "adres": "Karadere Mevkii Mahallesi Çanakkale Yolu 4. Km Caddesi  Yolören Köyü Edremit / BALIKESİR",
+      "ilce": "Edremit",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.598277,
+      "boylam": 26.976463,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9533",
+      "ad": "Parmos Hotel",
+      "operator": "wat mobilite",
+      "adres": "Zeytinli Mahallesi 26. Bölge Sokak Sokağı  No:18 Erdek / BALIKESİR",
+      "ilce": "Erdek",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.385848,
+      "boylam": 27.859913,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21528",
+      "ad": "Orjan AC-2",
+      "operator": "AUTOLL",
+      "adres": "Çoruk Mahallesi Mahallesi Burhaniye / BALIKESİR",
+      "ilce": "Burhaniye",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.544086,
+      "boylam": 26.948452,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 14,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21529",
+      "ad": "Orjan AC-3",
+      "operator": "AUTOLL",
+      "adres": "Çoruk Mahallesi Mahallesi Burhaniye / BALIKESİR",
+      "ilce": "Burhaniye",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.543327,
+      "boylam": 26.947716,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 14,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21530",
+      "ad": "Orjan AC-4",
+      "operator": "AUTOLL",
+      "adres": "Çoruk Mahallesi Mahallesi Burhaniye / BALIKESİR",
+      "ilce": "Burhaniye",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.542154,
+      "boylam": 26.945177,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 14,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21531",
+      "ad": "Orjan AC-5",
+      "operator": "AUTOLL",
+      "adres": "Çoruk Mahallesi Mahallesi Burhaniye / BALIKESİR",
+      "ilce": "Burhaniye",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.540466,
+      "boylam": 26.943535,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 14,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22176",
+      "ad": "ORJAN AC-6",
+      "operator": "AUTOLL",
+      "adres": "Çoruk Mahallesi Burhaniye / BALIKESİR",
+      "ilce": "Burhaniye",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.54164,
+      "boylam": 26.95352,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 14,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22177",
+      "ad": "ORJAN AC-7",
+      "operator": "AUTOLL",
+      "adres": "Çoruk Mahallesi Burhaniye / BALIKESİR",
+      "ilce": "Burhaniye",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.539701,
+      "boylam": 26.944874,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 14,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22178",
+      "ad": "ORJAN AC-8",
+      "operator": "AUTOLL",
+      "adres": "Çoruk Mahallesi Burhaniye / BALIKESİR",
+      "ilce": "Burhaniye",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.541362,
+      "boylam": 26.948958,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 14,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21527",
+      "ad": "Orjan AC-1",
+      "operator": "AUTOLL",
+      "adres": "Çoruk Mahallesi Mahallesi Burhaniye / BALIKESİR",
+      "ilce": "Burhaniye",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.542023,
+      "boylam": 26.951015,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 14,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17623",
+      "ad": "Mukha Otel",
+      "operator": "Teknus",
+      "adres": "Ormanlı Mahallesi 1. Sokağı  No:34 Erdek / BALIKESİR",
+      "ilce": "Erdek",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.509815,
+      "boylam": 27.831677,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/4635",
+      "ad": "Ali Baba Restaurant",
+      "operator": "GREEN SCIENCE",
+      "adres": "Plevne Mahallesi 32.ynei İzmir Caddesi  No:109/111 Altıeylül / BALIKESİR",
+      "ilce": "Altıeylül",
+      "gucKw": 18,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.62003,
+      "boylam": 27.889463,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 7.7,
+        "dc": 9.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15857",
+      "ad": "Kadıoğlu Otel",
+      "operator": "solarşarj",
+      "adres": "Kurtuluş Mahallesi Şht. Zeki Aydemir Caddesi  No:20 Gönen / BALIKESİR",
+      "ilce": "Gönen",
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.11157,
+      "boylam": 27.652561,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 10.89,
+        "dc": 13.89,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4367",
+      "ad": "Erpey Ferah Otel",
+      "operator": "tunçmatik",
+      "adres": "İskele Mahallesi 638 Caddesi  No:3-1 Burhaniye / BALIKESİR",
+      "ilce": "Burhaniye",
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.474524,
+      "boylam": 26.903332,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10738",
+      "ad": "MANASTIRHAN OTEL1",
+      "operator": "MYPOWER",
+      "adres": "Tahtakuşlar , Manastır Küme Evleri Mahallesi  No:2 Edremit / BALIKESİR",
+      "ilce": "Edremit",
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.5744,
+      "boylam": 26.8361,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 11.5,
+        "dc": 13.6,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12223",
+      "ad": "Cihan Gündüz",
+      "operator": "MYPOWER",
+      "adres": "Soğanbükü Koyu Mahallesi İvrindi / BALIKESİR",
+      "ilce": "İvrindi",
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.6211,
+      "boylam": 27.5799,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 11.5,
+        "dc": 13.6,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8775",
+      "ad": "Çanakçı Bosch Araç Servisi Balıkesir",
+      "operator": "zes",
+      "adres": "Paşa Alanı Mahallesi Bandırma Caddesi Karesi / BALIKESİR",
+      "ilce": "Karesi",
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.679779,
+      "boylam": 27.935398,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8862",
+      "ad": "TP Edremit Balıkesir",
+      "operator": "zes",
+      "adres": "Hamidiye Mahallesi  İzmir Çanakkale Otoyolu Edremit / BALIKESİR",
+      "ilce": "Edremit",
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.599136,
+      "boylam": 27.000318,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4637",
+      "ad": "Bahçelievler",
+      "operator": "GREEN SCIENCE",
+      "adres": "Bahçelievler Mahallesi Kırım Sokağı  No:23 Altıeylül / BALIKESİR",
+      "ilce": "Altıeylül",
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.6359,
+      "boylam": 27.892447,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 7.7,
+        "dc": 9.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4641",
+      "ad": "Yağmursu Petrol",
+      "operator": "GREEN SCIENCE",
+      "adres": "Pamukçu Mahallesi 49004 Sokağı  No:13 Altıeylül / BALIKESİR",
+      "ilce": "Altıeylül",
+      "gucKw": 10,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.53251,
+      "boylam": 27.8976,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 7.7,
+        "dc": 9.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4809",
+      "ad": "Zeplin Balıkesir",
+      "operator": "ZEPLİN CAR rental",
+      "adres": "2.gündoğan Mahallesi Çevreyolu Caddesi  No:29  Halalca Altıeylül / BALIKESİR",
+      "ilce": "Altıeylül",
+      "gucKw": 7,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.638889,
+      "boylam": 27.916486,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.5,
+        "dc": 10.3,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5360",
+      "ad": "Marina Akaryakıt",
+      "operator": "GREEN SCIENCE",
+      "adres": "Hacı Osman Köyü Girişi Mahallesi Gömeç / BALIKESİR",
+      "ilce": "Gömeç",
+      "gucKw": 7,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.37863,
+      "boylam": 26.830364,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 7.7,
+        "dc": 9.9,
+        "birim": "TL/kWh"
+      }
+    }
+  ]
+}

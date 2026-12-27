@@ -1,0 +1,3311 @@
+{
+  "kaynak": "EPDK şarj ağı işletmeci kayıtları",
+  "guncellendi": "2026-12-07",
+  "lisans": "Kaynak gösterilerek alıntılanabilir: eŞarjRadar (esarjradar.com)",
+  "il": "Trabzon",
+  "sayfa": "https://esarjradar.com/trabzon-sarj-istasyonlari/",
+  "toplam": 157,
+  "istasyonlar": [
+    {
+      "epdkNo": "ŞRJ/5007",
+      "ad": "Vatan Çay",
+      "operator": "zes",
+      "adres": "Yalıboyu Mahallesi  No:51 Araklı / TRABZON",
+      "ilce": null,
+      "gucKw": 400,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.955917,
+      "boylam": 40.012144,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16616",
+      "ad": "CKR Trabzon - Skoda",
+      "operator": "D-Charge",
+      "adres": "Sancak Mah. Mahallesi Liman Sok. Sokağı  No:11 Yomra / TRABZON",
+      "ilce": null,
+      "gucKw": 360,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.959073,
+      "boylam": 39.850514,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23863",
+      "ad": "Ortahisar Trabzon",
+      "operator": "TESLA",
+      "adres": "Pazarkapı Mahallesi Devlet Sahil Yolu Caddesi  No:40 Ortahisar / TRABZON",
+      "ilce": null,
+      "gucKw": 250,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 8,
+      "enlem": 41.010327,
+      "boylam": 39.71968,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/20943",
+      "ad": "Park Dedeman Trabzon",
+      "operator": "Trugo",
+      "adres": "Kaşüstü Mahallesi Devlet Karayolu Caddesi  No:49 Yomra / TRABZON",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.9614,
+      "boylam": 39.8436,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21968",
+      "ad": "Hasanbaşoğlu Oto, Trabzon",
+      "operator": "eşarj",
+      "adres": "Pelitli Mahallesi Rize Caddesi  No:38 Ortahisar / TRABZON",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.990389,
+      "boylam": 37.799306,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21463",
+      "ad": "HANİFE HATUN CAMİİ DOĞU OTOPARK",
+      "operator": "VOLTRUN",
+      "adres": "Pazarkapı Mahallesi Moloz Sokağı  No:1 Ortahisar / TRABZON",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.010003,
+      "boylam": 39.72249,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21893",
+      "ad": "HANİFE HATUN CAMİ BATI OTOPARK",
+      "operator": "VOLTRUN",
+      "adres": "Trabzon Büyükşehir Bel. Mahallesi Pazarkapı Sokağı  No:0 Ortahisar / TRABZON",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.01022,
+      "boylam": 39.72222,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23355",
+      "ad": "FORUM TRABZON AVM 2",
+      "operator": "efish",
+      "adres": "Devlet Sahil Yolu Caddesi  100.yıl Parkı Yanı Ortahisar / TRABZON",
+      "ilce": null,
+      "gucKw": 200,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 12,
+      "enlem": 40.999666,
+      "boylam": 39.759902,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6922",
+      "ad": "SHELL YOMRA",
+      "operator": "SHELL",
+      "adres": "Sancak Mahallesi Trabzon Caddesi Yomra / TRABZON",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.958101,
+      "boylam": 39.852801,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/13941",
+      "ad": "CEMİL USTA AKÇAABAT KÖFTE",
+      "operator": "EN YAKIT",
+      "adres": "Dürbinnar Mahallesi  Sahil Park Sahası Cemil Usta Bölgesi Akçaabat / TRABZON",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 41.022545,
+      "boylam": 39.57153,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16981",
+      "ad": "Grand Vaves Otel",
+      "operator": "EN YAKIT",
+      "adres": "Sanayi Mahallesi  No:44 Ortahisar / TRABZON",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.993623,
+      "boylam": 39.753506,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21424",
+      "ad": "Yazıcılar Mobilya, Ortahisar - DC",
+      "operator": "Otopriz",
+      "adres": "Pelitli Mahallesi Rize Caddesi  No:48 Ortahisar / TRABZON",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.9895,
+      "boylam": 39.8016,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13543",
+      "ad": "DC  ATAKOÇ DİNLENME TESİSİ",
+      "operator": "MYCHARGE",
+      "adres": "Yolgören Mahallesi Yeni Sahil Yolu Caddesi  No:10 Araklı / TRABZON",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.933567,
+      "boylam": 40.067051,
+      "yesilEnerji": false,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 10.65,
+        "dc": 15,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9175",
+      "ad": "Trabzon Yeni Otogar",
+      "operator": "Trugo",
+      "adres": "Sanayi Mahallesi  Trabzon Yeni Otogar Ortahisar / TRABZON",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.98791,
+      "boylam": 39.74865,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10412",
+      "ad": "Trabzon Ortahisar Migros",
+      "operator": "Trugo",
+      "adres": "İnönü Mahallesi  No:321 Ortahisar / TRABZON",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.999132,
+      "boylam": 39.70067,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10009",
+      "ad": "KTÜ Koru Otel",
+      "operator": "Trugo",
+      "adres": "Üniversite Mahallesi Milli Egemenlik Caddesi  No:23 Merkez / TRABZON",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.9988,
+      "boylam": 39.7658,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10010",
+      "ad": "KTÜ Sahil Tesisleri",
+      "operator": "Trugo",
+      "adres": "Üniversite Mahallesi Ahmet Suat Özyazıcı Caddesi  No:23 Merkez / TRABZON",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.0014,
+      "boylam": 39.7769,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10060",
+      "ad": "KTÜ Farabi Hastanesi",
+      "operator": "Trugo",
+      "adres": "Üniversite Mahallesi Farabi Caddesi  No:64 Merkez / TRABZON",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.9927,
+      "boylam": 39.7693,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5804",
+      "ad": "Trabzon Atapark",
+      "operator": "Trugo",
+      "adres": "Gülbaharhatun Mahallesi Kahramanmaraş Caddesi  No:159 Ortahisar / TRABZON",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.0063,
+      "boylam": 39.715747,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15870",
+      "ad": "Hancıoğlu Restoran",
+      "operator": "Trugo",
+      "adres": "Küçük İskele Mahallesi  No:30/1  Kümeevler Sürmene / TRABZON",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.9242,
+      "boylam": 40.2131,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15871",
+      "ad": "Panagia Premier Otel",
+      "operator": "Trugo",
+      "adres": "Toklu Mahallesi Devlet Sahil Yolu Caddesi  No:391  Sümela Sitesi Ortahisar / TRABZON",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.00009,
+      "boylam": 39.6862,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9534",
+      "ad": "Of Belediyesi Sanayi Caddesi",
+      "operator": "Trugo",
+      "adres": "Yenimahalle Mahallesi  Of Belediye Başkanlığı Of / TRABZON",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.94722,
+      "boylam": 40.2743,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21193",
+      "ad": "Hanife Hatun Camii Açık Otopark",
+      "operator": "Trugo",
+      "adres": "Pazarkapı Mahallesi  No:18 Ortahisar / TRABZON",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 41.0107,
+      "boylam": 39.7231,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11436",
+      "ad": "TERMİNAL PİDE UÇAK KAFE RESTORAN",
+      "operator": "AKSA ŞARJ",
+      "adres": "Hükümet Caddesi 10 Sokağı  Sancak Karayolu Üzeri Çay Bahçesi Yomra / TRABZON",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.958,
+      "boylam": 39.8558,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4155",
+      "ad": "AKSA ÇORUH TRABZON",
+      "operator": "AKSA ŞARJ",
+      "adres": "Pelit Mahallesi Rize Caddesi  No:38/F Ortahisar / TRABZON",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 40.99129,
+      "boylam": 39.79672,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10904",
+      "ad": "Yılmazlar Lastik, Trabzon",
+      "operator": "eşarj",
+      "adres": "Kaymaklı Mahallesi  No:105 Ortahisar / TRABZON",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 40.976167,
+      "boylam": 39.748083,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12924",
+      "ad": "Royal Uzungöl Otel, Çaykara, Trabzon",
+      "operator": "eşarj",
+      "adres": "Uzungöl Mahallesi Dursun Ali İnan Caddesi  No:95 Çaykara / TRABZON",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.617528,
+      "boylam": 40.310056,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12550",
+      "ad": "ASTORŞARJ TRABZON YAVUZ SELİM OTOPARKI",
+      "operator": "ASTOR",
+      "adres": "Çarşı Mahallesi Ceviz Altı Sokağı Ortahisar / TRABZON",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.00575,
+      "boylam": 39.72292,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13293",
+      "ad": "ATAKOÇ RESTAURANT VE PETROL (DC)",
+      "operator": "VOLTRUN",
+      "adres": "Yolgören Mahallesi Yeni Sahil Yolu Caddesi  No:10 Araklı / TRABZON",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.933567,
+      "boylam": 40.067051,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14268",
+      "ad": "Akçaabat Cemil Usta",
+      "operator": "wat mobilite",
+      "adres": "Dürbinar Mahallesi Sahil Park Alanı Caddesi  No:120 Akçaabat / TRABZON",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 41.02313,
+      "boylam": 39.571864,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18927",
+      "ad": "İskenderpaşa Katlı Otoparkı",
+      "operator": "Trugo",
+      "adres": "İskenderpaşa Mahallesi Ortahisar / TRABZON",
+      "ilce": null,
+      "gucKw": 160,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.005,
+      "boylam": 39.7333,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2181",
+      "ad": "TRABZON HOLIDAY INN",
+      "operator": "EN YAKIT",
+      "adres": "Sancak Devlet Karayolu Caddesi  No:63/A  Yalı  Sancak Yomra / TRABZON",
+      "ilce": null,
+      "gucKw": 150,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.96005,
+      "boylam": 39.84779,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20621",
+      "ad": "Ramada Vakfıkebir Hotel",
+      "operator": "360° ENERJİ",
+      "adres": "Çarşı Mahallesi Gülbahar Hatun Caddesi  No:71/101 Vakfıkebir / TRABZON",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.048492,
+      "boylam": 39.274987,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 11.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17922",
+      "ad": "Bahadır Trabzon",
+      "operator": "D-Charge",
+      "adres": "Yıldızlı Mahallesi Sahil Yolu Caddesi  No:7 Akçaabat / TRABZON",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 41.00851,
+      "boylam": 39.621961,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14814",
+      "ad": "Macar Taşı Hotel",
+      "operator": "Trugo",
+      "adres": "Öğütlü Mahallesi Kenan Oltan Caddesi  No:67 Maçka / TRABZON",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.86053,
+      "boylam": 39.679,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15945",
+      "ad": "Trabzon Best Western Hotel",
+      "operator": "Trugo",
+      "adres": "Kemaliye Mahallesi Aydınlık Sokağı  No:55E Arsin / TRABZON",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.9591,
+      "boylam": 39.9992,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18677",
+      "ad": "Gündoğdu Mobilya",
+      "operator": "Trugo",
+      "adres": "Pelitli Mahallesi Rize Caddesi  No:54  Havaalanı Karşısı Ortahisar / TRABZON",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.9891,
+      "boylam": 39.8036,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16019",
+      "ad": "KTÜ Koru Otel",
+      "operator": "Trugo",
+      "adres": "Üniversite Mahallesi Milli Egemenlik Caddesi  No:23 Merkez / TRABZON",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.9988,
+      "boylam": 39.7658,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21400",
+      "ad": "ADIGÜZEL AKARYAKIT",
+      "operator": "AKSA ŞARJ",
+      "adres": "Öğütlü Mahallesi Kenan Oltan Öğütlü Caddesi  No:46 Maçka / TRABZON",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.873461,
+      "boylam": 39.684212,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5975",
+      "ad": "Best Garaj Eurorpar Car Servis Trabzon",
+      "operator": "eşarj",
+      "adres": "Sanayi Mahallesi 302. Sokağı  No:20  Büyük Sanayi Sit. Ortahisar / TRABZON",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.000778,
+      "boylam": 39.756442,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9035",
+      "ad": "Ünal Lastik, Trabzon",
+      "operator": "eşarj",
+      "adres": "İncesu Mahallesi Trabzon Yolu Caddesi  No:2 Ortahisar / TRABZON",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.949789,
+      "boylam": 39.743611,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12928",
+      "ad": "Aytemiz, Pelitli, Trabzon",
+      "operator": "eşarj",
+      "adres": "Pelitli Mahallesi Pelitli İstiklal Caddesi  No:1/1 Ortahisar / TRABZON",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.9915,
+      "boylam": 39.790889,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14188",
+      "ad": "Çakırlar Otomotiv, Trabzon",
+      "operator": "eşarj",
+      "adres": "Kaşüstü Mahallesi Devlet Sahil Yolu Caddesi  No:43/71  Kaşüstü Yomra / TRABZON",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.962556,
+      "boylam": 39.841667,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14189",
+      "ad": "Grand Çaykaram Hotel, Trabzon",
+      "operator": "eşarj",
+      "adres": "Şahinkaya Mahallesi  No:2/2  Hurmalık 1 Küme Evleri Çaykara / TRABZON",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.742459,
+      "boylam": 40.241255,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4516",
+      "ad": "TRABZON FORUM",
+      "operator": "efish",
+      "adres": "Devlet Sahil Yolu Caddesi Ortahisar / TRABZON",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 40.999666,
+      "boylam": 39.759902,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15554",
+      "ad": "YILDIZ LİFE OTEL - BYD PLAZA",
+      "operator": "VOLTRUN",
+      "adres": "Çimenli Mahallesi Rize Caddesi  No:82/101 Ortahisar / TRABZON",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.987057,
+      "boylam": 39.809147,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9361",
+      "ad": "SARAY KÖFTE BALIK RESTAURANT AKÇAABAT",
+      "operator": "VOLTRUN",
+      "adres": "Orta Mahallesi Adnan Menderes Caddesi  No:46 Akçaabat / TRABZON",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 41.024269,
+      "boylam": 39.567809,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12403",
+      "ad": "Saklıcennet Cafe",
+      "operator": "GREEN SCIENCE",
+      "adres": "Kaleköy Mahallesi Çarşıbaşı / TRABZON",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.07228,
+      "boylam": 39.352661,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 7.7,
+        "dc": 9.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12408",
+      "ad": "Black Pearly Otel",
+      "operator": "GREEN SCIENCE",
+      "adres": "Kuzguncuk Mahallesi  No:44 Arsin / TRABZON",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.963284,
+      "boylam": 39.994413,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 7.7,
+        "dc": 9.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8068",
+      "ad": "Bayrak Grand Otel",
+      "operator": "GREEN SCIENCE",
+      "adres": "Çağlayan Mahallesi Ali Kemal Bayrak Sokağı  No:1 /1 Ortahisar / TRABZON",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.90381,
+      "boylam": 39.717025,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 7.7,
+        "dc": 9.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15299",
+      "ad": "YALIKÖY MİLLET BAHÇESİ-1",
+      "operator": "GREEN SCIENCE",
+      "adres": "Yalıköy Mahallesi Millet Bahçesi Otoparkı Caddesi Vakfıkebir / TRABZON",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.0658,
+      "boylam": 39.33551,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 7.7,
+        "dc": 9.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15300",
+      "ad": "YALIKÖY MİLLET BAHÇESİ-2",
+      "operator": "GREEN SCIENCE",
+      "adres": "Yalıköy Mahallesi Millet Bahçesi Otoparkı Caddesi Vakfıkebir / TRABZON",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.065889,
+      "boylam": 39.335739,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 7.7,
+        "dc": 9.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8176",
+      "ad": "FİAT BAYİ TRABZON",
+      "operator": "Wattarya",
+      "adres": "Orta Mahallesi  No:67 Akçaabat / TRABZON",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 41.013048,
+      "boylam": 39.608303,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7417",
+      "ad": "HİLTON OTEL TRABZON",
+      "operator": "Wattarya",
+      "adres": "Orta Mahallesi Barbaros Hayrettin Paşa Caddesi  No:43 Akçaabat / TRABZON",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 41.011743,
+      "boylam": 39.615012,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11056",
+      "ad": "Aquarium Bungalow Tesisleri",
+      "operator": "wat mobilite",
+      "adres": "Koldere Mahallesi Çaykara Caddesi  No:301 Çaykara / TRABZON",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.720734,
+      "boylam": 40.23249,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11057",
+      "ad": "Cansızoğlu Anzer Hotel",
+      "operator": "wat mobilite",
+      "adres": "İrfanlı Mahallesi  No:160 Of / TRABZON",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.937882,
+      "boylam": 40.253195,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11058",
+      "ad": "Hayal Vadisi Restaurant",
+      "operator": "wat mobilite",
+      "adres": "Demirtaş Mahallesi  No:47 Akçaabat / TRABZON",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.976389,
+      "boylam": 39.604984,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11098",
+      "ad": "Çaykara Osman Uygun Sanayi Sitesi",
+      "operator": "wat mobilite",
+      "adres": "Şahinkaya Mah. Mahallesi  No:24 Çaykara / TRABZON",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.737073,
+      "boylam": 40.240908,
+      "yesilEnerji": true,
+      "mekanTuru": "sanayi",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11060",
+      "ad": "İvme Sümela Pervanlar Restaurant",
+      "operator": "wat mobilite",
+      "adres": "Fatih Mahallesi Atatürk Cd. Caddesi Maçka / TRABZON",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.799014,
+      "boylam": 39.618031,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10673",
+      "ad": "Uzunkum Orhan Petrol",
+      "operator": "wat mobilite",
+      "adres": "2 Nolu Beşirli Mahallesi Devlet Sahilyolu Caddesi  No:150 Ortahisar / TRABZON",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.99519,
+      "boylam": 39.6664,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10603",
+      "ad": "Opet Bulutlar",
+      "operator": "wat mobilite",
+      "adres": "Sanayi Mahallesi  No:72 Ortahisar / TRABZON",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.9912,
+      "boylam": 39.7489,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11059",
+      "ad": "Opet Yalın Petrol",
+      "operator": "wat mobilite",
+      "adres": "Yalıncak Mahallesi Rize Caddesi  No:26/301 Ortahisar / TRABZON",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.983904,
+      "boylam": 39.824581,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14395",
+      "ad": "Karadeniz Elektro Market",
+      "operator": "wat mobilite",
+      "adres": "Kutlugün Mahallesi  No:2  Hacı Mehmet Orta Küme Evleri Ortahisar / TRABZON",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.948343,
+      "boylam": 39.742256,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19161",
+      "ad": "Zeplin Ceyhun Turizm",
+      "operator": "ZEPLİN CAR rental",
+      "adres": "Söğütlü Mahallesi Çınar Orta Sokağı Akçaabat / TRABZON",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.007212,
+      "boylam": 39.607765,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.5,
+        "dc": 10.3,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10191",
+      "ad": "SsangYong Şahsuvaroğlu Tesisleri Trabzon",
+      "operator": "POWERŞARJ",
+      "adres": "Söğütlü Mahallesi  No:65 Akçaabat / TRABZON",
+      "ilce": null,
+      "gucKw": 110,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.01369,
+      "boylam": 39.60787,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13021",
+      "ad": "DENİZ YILDIZI RESTORAN",
+      "operator": "VOLTRUN",
+      "adres": "Kaşüstü Mahallesi Muratlı Caddesi 1316 Sokağı  No:76 Yomra / TRABZON",
+      "ilce": null,
+      "gucKw": 90,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.956471,
+      "boylam": 39.938888,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9024",
+      "ad": "Citroen Vardallar, Trabzon",
+      "operator": "eşarj",
+      "adres": "Kaymaklı Mahallesi  No:163  Erzurum Yolu Üzeri Ortahisar / TRABZON",
+      "ilce": null,
+      "gucKw": 90,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.975419,
+      "boylam": 39.748253,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14195",
+      "ad": "Aytemiz, Engin Petrol, Trabzon",
+      "operator": "eşarj",
+      "adres": "Kemaliye Mahallesi Hacı Ziya Habiboğlu Caddesi  No:97 Vakfıkebir / TRABZON",
+      "ilce": null,
+      "gucKw": 90,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.039389,
+      "boylam": 39.280222,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14208",
+      "ad": "Hassoy, Trabzon",
+      "operator": "eşarj",
+      "adres": "Orta Mahallesi  No:75/A Akçaabat / TRABZON",
+      "ilce": null,
+      "gucKw": 90,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.012833,
+      "boylam": 39.609694,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12757",
+      "ad": "Santan Otel Restaurant",
+      "operator": "wat mobilite",
+      "adres": "Yeşilyalı Mahallesi Yeşilyalı Devlet Karayolu Caddesi Caddesi  No:39  Sahil Arsin / TRABZON",
+      "ilce": null,
+      "gucKw": 90,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.962425,
+      "boylam": 39.975782,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12387",
+      "ad": "DİLLİOĞLU DİNLENME TESİSLERİ",
+      "operator": "VOLTRUN",
+      "adres": "Adacık Mahallesi Liman Küme Evleri Sokağı  No:9 Beşikdüzü / TRABZON",
+      "ilce": null,
+      "gucKw": 80,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.0669,
+      "boylam": 39.2144,
+      "yesilEnerji": true,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22594",
+      "ad": "PO-Of Uzungöl Petrol",
+      "operator": "ovolt",
+      "adres": "İrfanlı Mahallesi H.m.b. Ulusoy Caddesi  No:114/A Of / TRABZON",
+      "ilce": null,
+      "gucKw": 80,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.937407,
+      "boylam": 40.27326,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20056",
+      "ad": "BYD PLAZA AYYAPI OTOMOTİV",
+      "operator": "VOLTRUN",
+      "adres": "Yalıncak Mahallesi Trabzon Rize Caddesi  No:0 Ortahisar / TRABZON",
+      "ilce": null,
+      "gucKw": 80,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.97791,
+      "boylam": 39.83158,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23350",
+      "ad": "TRABZON BELEDİYESİ ŞARJ PARK",
+      "operator": "VOLTRUN",
+      "adres": "Cumhuriyet Mahallesi Kuzgundere Caddesi  No:290 Ortahisar / TRABZON",
+      "ilce": null,
+      "gucKw": 80,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 8,
+      "enlem": 41.003344,
+      "boylam": 39.722566,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23947",
+      "ad": "Zeplin Eyof Park",
+      "operator": "ZEPLİN CAR rental",
+      "adres": "Kalkınma Mahallesi  No:Eyof Park Otoparkı Ortahisar / TRABZON",
+      "ilce": null,
+      "gucKw": 80,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.001095,
+      "boylam": 39.760932,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.5,
+        "dc": 10.3,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20564",
+      "ad": "Çağdaş Şarj Tonya",
+      "operator": "POWERŞARJ",
+      "adres": "Orta Mahallesi Senetli 1 Nolu Sokağı Tonya / TRABZON",
+      "ilce": null,
+      "gucKw": 80,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 40.88586,
+      "boylam": 39.29019,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3153",
+      "ad": "MİGROS TRABZON MMM",
+      "operator": "MİGGO",
+      "adres": "İnönü Mahallesi  No:321/1 Ortahisar / TRABZON",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 40.999065,
+      "boylam": 39.700703,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18071",
+      "ad": "Trabzon Cevahir AVM",
+      "operator": "Trugo",
+      "adres": "Cumhuriyet Mahallesi  No:19  Devlet Karayolu Yomra / TRABZON",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.967607,
+      "boylam": 39.837272,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22565",
+      "ad": "UZUNGÖL DC",
+      "operator": "MKS-ŞARJ",
+      "adres": "Uzungöl Mahallesi Çaykara / TRABZON",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 40.617394,
+      "boylam": 40.308348,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17482",
+      "ad": "Rubenis AVM",
+      "operator": "zes",
+      "adres": "Gülbaharhatun Mahallesi İnönü Caddesi  No:14 Ortahisar / TRABZON",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 41.005092,
+      "boylam": 39.716125,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1569",
+      "ad": "Kuhla Boutique Suite",
+      "operator": "zes",
+      "adres": "Kaşüstü Mahallesi Devlet Karayolu Caddesi  No:56 Yomra / TRABZON",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.963757,
+      "boylam": 39.838163,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/848",
+      "ad": "Novotel Trabzon Hotel",
+      "operator": "zes",
+      "adres": "Cumhuriyet Mahallesi Devlet Karayolları Caddesi  Kaş Üstü Beldesi Yomra / TRABZON",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.968922,
+      "boylam": 39.839251,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/851",
+      "ad": "Zorlu Grand Hotel Trabzon",
+      "operator": "zes",
+      "adres": "Kemer Mahallesi Maraş Caddesi  No:9 Ortahisar / TRABZON",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 41.005508,
+      "boylam": 39.729072,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8228",
+      "ad": "Teknokent Trabzon",
+      "operator": "WATTREISE",
+      "adres": "Üniversite Mahallesi Hastane Caddesi  No:33 Ortahisar / TRABZON",
+      "ilce": null,
+      "gucKw": 50,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 40.989,
+      "boylam": 39.7706,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.45,
+        "dc": 11.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7893",
+      "ad": "KONAK PARK OTEL YOMRA",
+      "operator": "VOLTRUN",
+      "adres": "Kaşüstü Mahallesi Devlet Karayolu Caddesi  No:16 /101 Yomra / TRABZON",
+      "ilce": null,
+      "gucKw": 44,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.966256,
+      "boylam": 39.836108,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20130",
+      "ad": "NORTH STAR OTEL",
+      "operator": "VOLTRUN",
+      "adres": "Konaklar Mahallesi Soğanlı Sokağı  No:9/A Ortahisar / TRABZON",
+      "ilce": null,
+      "gucKw": 44,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.99129,
+      "boylam": 39.78011,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20693",
+      "ad": "BİKKA CAFE",
+      "operator": "VOLTRUN",
+      "adres": "Kalkınma Mahallesi Merkez Sokağı  No:1 Ortahisar / TRABZON",
+      "ilce": null,
+      "gucKw": 44,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.9961,
+      "boylam": 39.7626,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18264",
+      "ad": "TUNALAR VOLVO BAYİ",
+      "operator": "Wattarya",
+      "adres": "Sanayi Mahallesi Devlet Karayolu Caddesi  No:64 Ortahisar / TRABZON",
+      "ilce": null,
+      "gucKw": 44,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.997391,
+      "boylam": 39.748157,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14177",
+      "ad": "Aytemiz, Çakıroğlu Tur., Trabzon",
+      "operator": "eşarj",
+      "adres": "Kıyıcık Mahallesi  No:2  Sahil Küme Evleri Of / TRABZON",
+      "ilce": null,
+      "gucKw": 40,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.966278,
+      "boylam": 40.3025,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7871",
+      "ad": "Otojet - Gürdal Petrol",
+      "operator": "Otojet",
+      "adres": "Kemaliye Mahallesi Gülbahar Hatun Caddesi  No:143 Vakfıkebir / TRABZON",
+      "ilce": null,
+      "gucKw": 30,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.04946,
+      "boylam": 39.28491,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5075",
+      "ad": "Kilpa Otel Şarj İstasyonu",
+      "operator": "TÜRKŞARJ",
+      "adres": "Uzungöl Mahallesi Mustafa Kemal Akyüz Caddesi  No:19-21 Çaykara / TRABZON",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.614909,
+      "boylam": 40.312504,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 8.4,
+        "dc": 10.4,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5070",
+      "ad": "Aksular Otel Şarj İstasyonu",
+      "operator": "TÜRKŞARJ",
+      "adres": "Toklu Mahallesi Devlet Sahil Yolu Caddesi  No:371  Uzunkum Ortahisar / TRABZON",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.00079,
+      "boylam": 39.688695,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 8.4,
+        "dc": 10.4,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5072",
+      "ad": "Kilpa Market Of-3 Şarj İstasyonu",
+      "operator": "TÜRKŞARJ",
+      "adres": "Hmb Ulusoy Caddesi  No:10/A Of / TRABZON",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.943007,
+      "boylam": 40.263282,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.4,
+        "dc": 10.4,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19634",
+      "ad": "Trabzonspor Tesisleri Şarj İstasyonu",
+      "operator": "TÜRKŞARJ",
+      "adres": "Üniversite Mahallesi Ahmet Suat Özyazıcı Caddesi  No:31 Ortahisar / TRABZON",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.9998,
+      "boylam": 39.782,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.4,
+        "dc": 10.4,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24413",
+      "ad": "Usta Park Otel Şarj İstasyonu",
+      "operator": "TÜRKŞARJ",
+      "adres": "İskenderpaşa Mahallesi Şh. İbrahim Karaoğlanoğlu Caddesi  No:4 Ortahisar / TRABZON",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.005514,
+      "boylam": 39.732886,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.4,
+        "dc": 10.4,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15118",
+      "ad": "Trabzon Polis Evi",
+      "operator": "Trugo",
+      "adres": "Pelitli Mahallesi Yunusemre Caddesi Ortahisar / TRABZON",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.9886,
+      "boylam": 39.7894,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16020",
+      "ad": "KTÜ Sahil Tesisleri",
+      "operator": "Trugo",
+      "adres": "Üniversite Mahallesi Ahmet Suat Özyazıcı Caddesi  No:23 Merkez / TRABZON",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.0014,
+      "boylam": 39.7769,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16021",
+      "ad": "KTÜ Farabi Hastanesi Kapalı Otoparkı",
+      "operator": "Trugo",
+      "adres": "Üniversite Mahallesi Farabi Caddesi  No:64 Ortahisar / TRABZON",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.9927,
+      "boylam": 39.7693,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18319",
+      "ad": "Macar Taşı Hotel",
+      "operator": "Trugo",
+      "adres": "Öğütlü Mahallesi Kenan Oltan Caddesi  No:67 Maçka / TRABZON",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.8606,
+      "boylam": 39.679,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10043",
+      "ad": "BİLİRİS OTEL",
+      "operator": "AKSA ŞARJ",
+      "adres": "Söğütlü Mahallesi Barbaros Hayrettin Paşa Sokağı  No:17 Akçaabat / TRABZON",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.0125,
+      "boylam": 39.6125,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16491",
+      "ad": "PEERLES VİLLAS HOTEL",
+      "operator": "AKSA ŞARJ",
+      "adres": "Akyazı Mahallesi Özkan Sümer Caddesi  No:53 Yomra / TRABZON",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.002081,
+      "boylam": 39.634677,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12520",
+      "ad": "Radisson Blu Otel Şarj İstasyonu",
+      "operator": "ECOCONNECT",
+      "adres": "Soğuksu Çamlık Caddesi  No:2 Ortahisar / TRABZON",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.996076,
+      "boylam": 39.728164,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/1583",
+      "ad": "AÇIKDENİZ PETROL",
+      "operator": "ovolt",
+      "adres": "Trabzon-rize Yolu Caddesi  Yalıboyu Araklı / TRABZON",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.957483,
+      "boylam": 40.02082,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22431",
+      "ad": "UZUNGÖL AC",
+      "operator": "MKS-ŞARJ",
+      "adres": "Fatih Caddesi Çaykara / TRABZON",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.6197,
+      "boylam": 40.299486,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1934",
+      "ad": "Mövenpick Otel Trabzon",
+      "operator": "zes",
+      "adres": "Yalıncak Mahallesi Yalıncak Rize Caddesi  No:21 /E Ortahisar / TRABZON",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.985927,
+      "boylam": 39.814789,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2651",
+      "ad": "Beyazlı Otomotiv Honda&Nissan",
+      "operator": "zes",
+      "adres": "Pelitli Mahallesi Rize Caddesi  No:178 Ortahisar / TRABZON",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.989297,
+      "boylam": 39.802481,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2652",
+      "ad": "Deniz Yıldızı Köfte Balık",
+      "operator": "zes",
+      "adres": "Yalı Mahallesi Devlet Karayolu Caddesi  No:237 Arsin / TRABZON",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.956268,
+      "boylam": 39.939517,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2657",
+      "ad": "Kaman Resort Otel",
+      "operator": "zes",
+      "adres": "Uzungöl Mahallesi Dursun Ali İhsan Caddesi  No:70 Çaykara / TRABZON",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.617166,
+      "boylam": 40.30965,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2659",
+      "ad": "Şerah Residance",
+      "operator": "zes",
+      "adres": "Uzungöl Mahallesi Fatih Caddesi  No:59 /A Çaykara / TRABZON",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.618199,
+      "boylam": 40.306954,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5011",
+      "ad": "Pazarcık Mountain Otel",
+      "operator": "zes",
+      "adres": "Erikli Mahallesi  No:5/2 Araklı / TRABZON",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.601335,
+      "boylam": 39.954,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5013",
+      "ad": "Çınaraltı Köfte Balık",
+      "operator": "zes",
+      "adres": "Yeni Mahallesi Devlet Sahil Yolu Caddesi  No:90 Ortahisar / TRABZON",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.006871,
+      "boylam": 39.702654,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7126",
+      "ad": "Royal Uzungöl Otel",
+      "operator": "zes",
+      "adres": "Uzungöl Mahallesi Dursun Ali İnan Caddesi  No:91/1 Çaykara / TRABZON",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.617701,
+      "boylam": 40.309824,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/846",
+      "ad": "İnan Kardeşler Hotel Trabzon",
+      "operator": "zes",
+      "adres": "Uzungöl Mahallesi Fatih Caddesi  No:36 Çaykara / TRABZON",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.618515,
+      "boylam": 40.304132,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8847",
+      "ad": "Nihat Usta Akçaabat Köfte Restaurant",
+      "operator": "zes",
+      "adres": "Dürbinar Mahallesi Adnan Menderes Caddesi  No:114/A Akçaabat / TRABZON",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.021693,
+      "boylam": 39.575739,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8848",
+      "ad": "Şahbazoğlu Faroz Et Balık Lokantası",
+      "operator": "zes",
+      "adres": "Yalı Mahallesi Sahil Caddesi  No:104 Ortahisar / TRABZON",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.008134,
+      "boylam": 39.705781,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8872",
+      "ad": "Akpınar Yıldızlı Restaurant",
+      "operator": "zes",
+      "adres": "Yıldızlı Mahallesi Sahil Yolu Caddesi Akçaabat / TRABZON",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.991157,
+      "boylam": 39.609281,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2762",
+      "ad": "ARSEN HOTEL & A.K.C PETROL",
+      "operator": "zes",
+      "adres": "Yeşilyalı Mahallesi Necmettin Karaduman Caddesi  No:1 /4 Arsin / TRABZON",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.959718,
+      "boylam": 39.963216,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7012",
+      "ad": "Golden Inn Airport Trabzon",
+      "operator": "zes",
+      "adres": "Pelitli Mahallesi Süvari Sokağı  No:4 Ortahisar / TRABZON",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.987119,
+      "boylam": 39.802644,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2663",
+      "ad": "Grand Vaves Otel Açık-Kapalı Otopark Trabzon",
+      "operator": "zes",
+      "adres": "Değirmendere Mahallesi  No:44 Ortahisar / TRABZON",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.993583,
+      "boylam": 39.753372,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8855",
+      "ad": "Suvva Restoran",
+      "operator": "zes",
+      "adres": "Akyazı Mahallesi Kılıçarslan Sokağı  No:9 Ortahisar / TRABZON",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.992396,
+      "boylam": 39.649752,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7854",
+      "ad": "The Deck Otel",
+      "operator": "zes",
+      "adres": "Pelitli Mahallesi İpek Sokağı  No:41/1 Ortahisar / TRABZON",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.988296,
+      "boylam": 39.803324,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/843",
+      "ad": "Anemon Kent Trabzon Otel",
+      "operator": "zes",
+      "adres": "Pelitli Mahallesi İpek Sokağı  No:2 Ortahisar / TRABZON",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.990523,
+      "boylam": 39.790965,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2660",
+      "ad": "Ünal Lastik",
+      "operator": "zes",
+      "adres": "Kutlugün Mahallesi  No:9 /1  Hacı Mehmet Orta Küme Evleri Ortahisar / TRABZON",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.950001,
+      "boylam": 39.743964,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2662",
+      "ad": "Altunsoy Bosch Araç Servisi Trabzon",
+      "operator": "zes",
+      "adres": "Kutlugün Mahallesi  No:21 /1/A  Hacı Mehmet Orta Küme Evleri Ortahisar / TRABZON",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.950641,
+      "boylam": 39.744098,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2654",
+      "ad": "Golden Inn Hotel Uzungöl",
+      "operator": "zes",
+      "adres": "Taşkıran Mahallesi  No:7  Haraplı Km Evleri Çaykara / TRABZON",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.66524,
+      "boylam": 40.259065,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17146",
+      "ad": "Telsan İletişim",
+      "operator": "WATTREISE",
+      "adres": "Sanayi Mahallesi Sanayi Çarşisi Caddesi  No:52 Ortahisar / TRABZON",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.99894,
+      "boylam": 39.75116,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.45,
+        "dc": 11.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6354",
+      "ad": "SERA SUR RESTAURANT VE CAFE",
+      "operator": "VOLTRUN",
+      "adres": "Derecik Mahallesi . Caddesi Tütüncüler 1 Sokağı  No:250 Akçaabat / TRABZON",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.97615,
+      "boylam": 39.60635,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13921",
+      "ad": "ELİFİN YERİ",
+      "operator": "VOLTRUN",
+      "adres": "Akoluk Mahallesi Kamışlı Küme Evler Sokağı  No:291 Ortahisar / TRABZON",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.901214,
+      "boylam": 39.672024,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14703",
+      "ad": "YILDIZ LİFE OTEL",
+      "operator": "VOLTRUN",
+      "adres": "Çimenli Mahallesi Yalı Sokağı  No:42/A Ortahisar / TRABZON",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.98725,
+      "boylam": 39.80961,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15106",
+      "ad": "BAYRAMOĞLU HALI SAHA",
+      "operator": "VOLTRUN",
+      "adres": "Karşıyaka Mahallesi Balıklı Sokağı  No:57 Ortahisar / TRABZON",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.97716,
+      "boylam": 39.68325,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13853",
+      "ad": "ST MOTORS",
+      "operator": "VOLTRUN",
+      "adres": "Yaylacık Mahallesi İki Kule A Blok Sokağı  No:9/A Akçaabat / TRABZON",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.016053,
+      "boylam": 39.593008,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16903",
+      "ad": "HARMONY RESTAURANT",
+      "operator": "VOLTRUN",
+      "adres": "Çağlayan Mahallesi Dereboyu Yanlıca Küme Evler Sokağı  No:21 Ortahisar / TRABZON",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.902325,
+      "boylam": 39.676769,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17576",
+      "ad": "GAZİPAŞA OTOPARK",
+      "operator": "VOLTRUN",
+      "adres": "Kemerkaya Mahallesi Balıkpazarı Sokağı  No:14 Ortahisar / TRABZON",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.007554,
+      "boylam": 39.730489,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14696",
+      "ad": "QUESTA OTEL",
+      "operator": "VOLTRUN",
+      "adres": "Konaklar Mahallesi  No:10 Ortahisar / TRABZON",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.991539,
+      "boylam": 39.781791,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18266",
+      "ad": "DUMANOĞLU DÜĞÜN SALONU",
+      "operator": "VOLTRUN",
+      "adres": "Hızırbey Mahallesi Devlet Sahil Yolu Caddesi  No:62/A Ortahisar / TRABZON",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.0085,
+      "boylam": 39.7135,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18228",
+      "ad": "RADISSON BLU TRABZON HOTEL",
+      "operator": "VOLTRUN",
+      "adres": "Boztepe Mahallesi Numan Gül Caddesi Çamlık Sokağı  No:2 Ortahisar / TRABZON",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.99719,
+      "boylam": 39.73036,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12386",
+      "ad": "SKYWELL TRABZON",
+      "operator": "VOLTRUN",
+      "adres": "Kaymaklı Mahallesi  No:125 Ortahisar / TRABZON",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.974134,
+      "boylam": 39.74894,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6493",
+      "ad": "KİLPA MARKET YALINCAK",
+      "operator": "VOLTRUN",
+      "adres": "Yalıncak Mahallesi Rize Caddesi  No:160 Ortahisar / TRABZON",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.976745,
+      "boylam": 39.831508,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17168",
+      "ad": "FOLEYA TATİL KÖYÜ",
+      "operator": "VOLTRUN",
+      "adres": "Kalınçam Mahallesi  No:0  Kalınçam Küme Evler Tonya / TRABZON",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.757842,
+      "boylam": 40.98513,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6176",
+      "ad": "KİLPA MARKET BEŞİRLİ",
+      "operator": "VOLTRUN",
+      "adres": "2 Nolu Beşirli Mahallesi Sahil Caddesi  No:7 Ortahisar / TRABZON",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.99515,
+      "boylam": 39.6693,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6165",
+      "ad": "RUBENİS AVM",
+      "operator": "VOLTRUN",
+      "adres": "Gülbaharhatun Mahallesi İnönü Caddesi  No:14 Ortahisar / TRABZON",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.00489,
+      "boylam": 39.716212,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6159",
+      "ad": "ALESHA SUİTE OTEL",
+      "operator": "VOLTRUN",
+      "adres": "Sancak Mahallesi  Devlet Rize Yolu Üzeri Liman Yomra / TRABZON",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.959411,
+      "boylam": 39.850825,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13150",
+      "ad": "ARMADA CADDE",
+      "operator": "Wattarya",
+      "adres": "Söğütlü Mahallesi Söğütlü Caddesi  No:19 Akçaabat / TRABZON",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 41.008432,
+      "boylam": 39.598708,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10627",
+      "ad": "KARNİVOR STEAKHOUSE RESTAURANT TRABZON",
+      "operator": "Wattarya",
+      "adres": "Yalıncak Mahallesi Rize Caddesi  No:108 Ortahisar / TRABZON",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.974241,
+      "boylam": 39.831447,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8175",
+      "ad": "FORD TRUCKS TRABZON",
+      "operator": "Wattarya",
+      "adres": "Çağlayan Mahallesi  No:19  Saray Düzü Küme Evleri Ortahisar / TRABZON",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.899502,
+      "boylam": 39.716337,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23642",
+      "ad": "Asya Residance",
+      "operator": "Wattarya",
+      "adres": "2 Nolu Beşirli Mahallesi 826 Nolu Sokağı  No:5 Ortahisar / TRABZON",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 40.9902,
+      "boylam": 39.679019,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23643",
+      "ad": "Tuğra Sitesi",
+      "operator": "Wattarya",
+      "adres": "Sancak Mahallesi 1447 Sokağı Yomra / TRABZON",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.957106,
+      "boylam": 39.850585,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24159",
+      "ad": "Seyran Park Sitesi",
+      "operator": "Wattarya",
+      "adres": "Söğütlü Mahallesi Ortaalan Caddesi  No:33 Akçaabat / TRABZON",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.00663,
+      "boylam": 39.603643,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24160",
+      "ad": "Ak City 2 Sitesi",
+      "operator": "Wattarya",
+      "adres": "Soğuksu Mahallesi Erler Sokağı  No:56 Ortahisar / TRABZON",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.984713,
+      "boylam": 39.694228,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14715",
+      "ad": "Bizim Toptan Trabzon",
+      "operator": "wat mobilite",
+      "adres": "Çamlık Sahil Mahallesi Gülbahar Hatun Caddesi  No:8 Vakfıkebir / TRABZON",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.047985,
+      "boylam": 39.247854,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4284",
+      "ad": "B-CHARGE - GÜNGÖR OTO",
+      "operator": "B-CHARGE",
+      "adres": "Yaylacık Mahallesi Düzköy Caddesi Akçaabat / TRABZON",
+      "ilce": null,
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.00463,
+      "boylam": 39.58397,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 11.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1357",
+      "ad": "TOKÇAĞ PETROL",
+      "operator": "ovolt",
+      "adres": "Merkez Mahallesi Muallim Ali Osman Turan Caddesi  No:5 Çarşıbaşı / TRABZON",
+      "ilce": null,
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.082717,
+      "boylam": 39.376283,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8859",
+      "ad": "Maranda Cafe Restaurant",
+      "operator": "zes",
+      "adres": "Yeşilyalı Mahallesi Yeşilyalı Devlet Karayolu Caddesi Arsin / TRABZON",
+      "ilce": null,
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.960287,
+      "boylam": 39.964025,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17959",
+      "ad": "ÇINARALTI KÖFTE BALIK RESTAURANT",
+      "operator": "VOLTRUN",
+      "adres": "Yenimahalle Mahallesi Devlet Sahilyolu Caddesi  No:90 Ortahisar / TRABZON",
+      "ilce": null,
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.007062,
+      "boylam": 39.702756,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12104",
+      "ad": "100.YIL BALIK RESTAURANT",
+      "operator": "VOLTRUN",
+      "adres": "Kalkınma Mahallesi 100.yıl Balıkçı Barınağı Caddesi  No:19 Ortahisar / TRABZON",
+      "ilce": null,
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.003426,
+      "boylam": 39.76446,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10429",
+      "ad": "VALİDE SULTAN SOFRASI",
+      "operator": "VOLTRUN",
+      "adres": "Esiroğlu Mahallesi Öğütlü Küme Evleri Sokağı  No:276/A Maçka / TRABZON",
+      "ilce": null,
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.855155,
+      "boylam": 39.666289,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6156",
+      "ad": "ARAKALE CAFE RESTAURANT",
+      "operator": "VOLTRUN",
+      "adres": "Kalecik Mahallesi Kalecik Kale Altı Caddesi Araklı / TRABZON",
+      "ilce": null,
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.95871,
+      "boylam": 40.03022,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    }
+  ]
+}

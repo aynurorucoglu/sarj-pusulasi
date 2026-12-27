@@ -1,0 +1,1317 @@
+{
+  "kaynak": "EPDK şarj ağı işletmeci kayıtları",
+  "guncellendi": "2026-12-07",
+  "lisans": "Kaynak gösterilerek alıntılanabilir: eŞarjRadar (esarjradar.com)",
+  "il": "Mardin",
+  "sayfa": "https://esarjradar.com/mardin-sarj-istasyonlari/",
+  "toplam": 62,
+  "istasyonlar": [
+    {
+      "epdkNo": "ŞRJ/17886",
+      "ad": "Beşer Mardin - Skoda",
+      "operator": "D-Charge",
+      "adres": "Turgut Özal Mah. Mahallesi Mardin Cad. Caddesi  No:376 Kızıltepe / MARDİN",
+      "ilce": null,
+      "gucKw": 360,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.229749,
+      "boylam": 40.630572,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6192",
+      "ad": "ASTORŞARJ NUSAYBİN AYDINLAR KONAKLAMA TESİSİ",
+      "operator": "ASTOR",
+      "adres": "İpek Yolu Mahallesi İpek Yolu Caddesi  No:51 Nusaybin / MARDİN",
+      "ilce": null,
+      "gucKw": 300,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.09332,
+      "boylam": 41.20136,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22046",
+      "ad": "Antikkent AVM",
+      "operator": "Trugo",
+      "adres": "Diyarbakır Kapı Mahallesi 1. Caddesi  No:331 Artuklu / MARDİN",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.3135,
+      "boylam": 40.7271,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24312",
+      "ad": "ASPLUS NUSAYBİN SEÇ PETROL",
+      "operator": "ASPLUS",
+      "adres": "Akçatarla Mahallesi  Nusaybin Yolu  Akçatarla Köyü Nusaybin / MARDİN",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.09267,
+      "boylam": 41.19929,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23675",
+      "ad": "Shell Eskiyol Mahallesi Nusaybin",
+      "operator": "SHELL",
+      "adres": "Eskiyol Mahallesi  No:2/1  Eskiyol Küme Evleri Nusaybin / MARDİN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.11721,
+      "boylam": 37.10243,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/24405",
+      "ad": "Mardin Antik Kent AVM",
+      "operator": "AOSTECHNOLOGY",
+      "adres": "Diyarbakır Kapı Caddesi Sevgi Sokağı Merkez / MARDİN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.314159,
+      "boylam": 40.728399,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.8,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10363",
+      "ad": "Beşer Mardin - Cupra",
+      "operator": "D-Charge",
+      "adres": "Turgut Özal Mahallesi Mardin Caddesi  No:376 Kızıltepe / MARDİN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.2296,
+      "boylam": 40.630392,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10935",
+      "ad": "Midyat Euroil",
+      "operator": "Trugo",
+      "adres": "Şenköy Mahallesi Midyat / MARDİN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.4617,
+      "boylam": 41.2068,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10936",
+      "ad": "Nusaybin PO",
+      "operator": "Trugo",
+      "adres": "Duruca Mahallesi  No:13/1  Mardin Şırnak Yolu Nusaybin / MARDİN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.086,
+      "boylam": 41.2884,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7956",
+      "ad": "Mardin Ramada Plaza by Wyndham",
+      "operator": "Trugo",
+      "adres": "Yalim Mahallesi Ömerli Caddesi Artuklu / MARDİN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.3263,
+      "boylam": 40.7533,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7957",
+      "ad": "Shell Eski Mardin",
+      "operator": "Trugo",
+      "adres": "Çabuk Mahallesi Artuklu / MARDİN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.3199,
+      "boylam": 40.7305,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6193",
+      "ad": "ASTORŞARJ MARDİAN MALL AVM",
+      "operator": "ASTOR",
+      "adres": "Yenişehir Mahallesi Artuklu / MARDİN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.3227,
+      "boylam": 40.72322,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14979",
+      "ad": "Duhok Saray Restoran",
+      "operator": "AUTOVOLT",
+      "adres": "Eski Yol Mahallesi İpek Yolu Caddesi  No:18 Nusaybin / MARDİN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 37.0981,
+      "boylam": 41.1514,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9,
+        "dc": 10.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20962",
+      "ad": "Opet Nas Petrol Mardin",
+      "operator": "wat mobilite",
+      "adres": "Turgut Özal Mahallesi Mardin Caddesi  No:454 Kızıltepe / MARDİN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.2318,
+      "boylam": 40.6322,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24117",
+      "ad": "Opet Aypet Nusaybin",
+      "operator": "wat mobilite",
+      "adres": "İpekyolu Mahallesi İpekyolu Caddesi  No:27 Nusaybin / MARDİN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.09302,
+      "boylam": 41.19699,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8865",
+      "ad": "MARPET - ARTUKLU",
+      "operator": "MULTI FORCE",
+      "adres": "Yalım Mahallesi Ömerli Caddesi  No:71 Artuklu / MARDİN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.325,
+      "boylam": 40.7472,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.5,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6670",
+      "ad": "Mardin 01 - Yay Otel",
+      "operator": "SOLARGIZE",
+      "adres": "Nur Mahallesi Vali Ozan Caddesi  No:46/a Artuklu / MARDİN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.336693,
+      "boylam": 40.696166,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7147",
+      "ad": "Mardin 02 - Babaoglu Grup",
+      "operator": "SOLARGIZE",
+      "adres": "Yenişehir Mahallesi Kızıltepe Caddesi Sema Apt Sokağı  No:7A Artuklu / MARDİN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.323872,
+      "boylam": 40.716301,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9044",
+      "ad": "MARDİN 04 – MASUMOGLU FABRIKA",
+      "operator": "SOLARGIZE",
+      "adres": "Acırlı Mahallesi Mahallesi Mardin Caddesi Caddesi  No:6B Midyat / MARDİN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 13,
+      "enlem": 37.450964,
+      "boylam": 41.262313,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11965",
+      "ad": "MARDİN 05 – Mardiva Otel",
+      "operator": "SOLARGIZE",
+      "adres": "Nur Mahallesi Vali Ozan Caddesi  No:131 Artuklu / MARDİN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.34678,
+      "boylam": 40.670239,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12046",
+      "ad": "Mardin 06 – Aktif Petrol",
+      "operator": "SOLARGIZE",
+      "adres": "Atatürk Mahallesi Vatan Caddesi  No:30 Kızıltepe / MARDİN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.188863,
+      "boylam": 40.59821,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12164",
+      "ad": "Mardin 07 – Masumoğlu Enerji Mardin Midyat",
+      "operator": "SOLARGIZE",
+      "adres": "Seyitler Mahallesi  No:113/A Midyat / MARDİN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.4189,
+      "boylam": 41.355,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13232",
+      "ad": "Mardin 8 – Köyan Petrol",
+      "operator": "SOLARGIZE",
+      "adres": "13 Mart Mahallesi Vali Ozan Caddesi  No:34 Artuklu / MARDİN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.3215,
+      "boylam": 40.7246,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7635",
+      "ad": "MARDIN 03 - BILEN OTEL",
+      "operator": "SOLARGIZE",
+      "adres": "Savurkapı Mahallesi Yalım Caddesi  No:30c  Meydanbaşı Artuklu / MARDİN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.328511,
+      "boylam": 40.760377,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21485",
+      "ad": "Checkpoint Ceylanlar Grup",
+      "operator": "CheckPoint",
+      "adres": "Kocalar Mahallesi Mardin Caddesi  No:399 Kızıltepe / MARDİN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.257678,
+      "boylam": 40.664761,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 6.49,
+        "dc": 8.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5548",
+      "ad": "YAY GRAND OTEL",
+      "operator": "Fast-Go",
+      "adres": "Nur Mahallesi  Diyarbakır Yolu 1 Km Artuklu / MARDİN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.201292,
+      "boylam": 40.414593,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5814",
+      "ad": "RAMADA OTEL",
+      "operator": "Fast-Go",
+      "adres": "Yalım Mahallesi Ömerli Caddesi  No:31  Midayt Yolu Üzeri 3. Km Artuklu / MARDİN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.3265,
+      "boylam": 40.7531,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11233",
+      "ad": "MESUT PETROL",
+      "operator": "Fast-Go",
+      "adres": "İpek Yolu Caddesi  No:266 Nusaybin / MARDİN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.084775,
+      "boylam": 41.258753,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11234",
+      "ad": "SEÇ PETROL",
+      "operator": "Fast-Go",
+      "adres": "Çatalözü Mahallesi İpek Yolu Caddesi Nusaybin / MARDİN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.0925,
+      "boylam": 41.1992,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22110",
+      "ad": "Mardin Kızıltepe Hyundai Bayii",
+      "operator": "oncharge",
+      "adres": "Turgut Özal Mahallesi Mardin Caddesi Kızıltepe / MARDİN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.230995,
+      "boylam": 40.631695,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10799",
+      "ad": "Mardian, Artuklu - DC",
+      "operator": "Otopriz",
+      "adres": "Yenişehir Mahallesi Vali Ozan Caddesi  No:1/1 Artuklu / MARDİN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.321637,
+      "boylam": 40.723686,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10295",
+      "ad": "Kadoil, Mezopotamya, Mardin",
+      "operator": "eşarj",
+      "adres": "Ofis Mahallesi 1 Caddesi  No:345 Merkez / MARDİN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.256022,
+      "boylam": 40.664233,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15232",
+      "ad": "Movapark AVM, Mardin",
+      "operator": "eşarj",
+      "adres": "Turgut Özal Mahallesi  Mardin Havalimanı Çıkış Yanı Kızıltepe / MARDİN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 37.2359,
+      "boylam": 40.6377,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13079",
+      "ad": "YILDIZLAR DİNLEME TESİSİ",
+      "operator": "KRNENERJİ ŞARJ İSTASYONLARI",
+      "adres": "Alakuş Mahallesi Alakuş Küme Evleri Sokağı Artuklu / MARDİN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.1414,
+      "boylam": 40.866,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.98,
+        "dc": 12.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15459",
+      "ad": "Dayman Hotel",
+      "operator": "AUTOVOLT",
+      "adres": "Cumhuriyet Mahallesi  No:199 Midyat / MARDİN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.4331,
+      "boylam": 41.3662,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9,
+        "dc": 10.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16017",
+      "ad": "Zerey Plaza (Lazer Teknoloji)",
+      "operator": "AUTOVOLT",
+      "adres": "Cumhuriyet Caddesi  No:123/2 Midyat / MARDİN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.4186,
+      "boylam": 41.3564,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9,
+        "dc": 10.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20882",
+      "ad": "Autovolt Ofis",
+      "operator": "AUTOVOLT",
+      "adres": "8 Mart Mahallesi Kore Şehidi Mahmut Aydın Sokağı  No:Antimosya /3C Nusaybin / MARDİN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.087389,
+      "boylam": 41.20022,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9,
+        "dc": 10.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14264",
+      "ad": "Mardin Nas Otomotiv",
+      "operator": "wat mobilite",
+      "adres": "Turgut Özal Mahallesi Mardin Caddesi  No:456 Kızıltepe / MARDİN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.232115,
+      "boylam": 40.63311,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17437",
+      "ad": "Akitu Otel",
+      "operator": "AUTOVOLT",
+      "adres": "Işıklar Mahallesi Mahallesi Otogar Caddesi Caddesi  No:153 Midyat / MARDİN",
+      "ilce": null,
+      "gucKw": 110,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.403936,
+      "boylam": 41.384413,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9,
+        "dc": 10.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19245",
+      "ad": "Otojet - TotalEnergies ESL Petrol",
+      "operator": "Otojet",
+      "adres": "Turgut Özal Mahallesi Mardin Caddesi  No:198 Kızıltepe / MARDİN",
+      "ilce": null,
+      "gucKw": 90,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.2064,
+      "boylam": 40.6085,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10972",
+      "ad": "Asur Imperial Hotel",
+      "operator": "eşarj",
+      "adres": "Yeni Mahallesi Seyfettin Güneş Caddesi  No:58/B Midyat / MARDİN",
+      "ilce": null,
+      "gucKw": 90,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.425889,
+      "boylam": 41.339797,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19720",
+      "ad": "MİGROS MARDİN MM",
+      "operator": "MİGGO",
+      "adres": "Yenişehir Mahallesi Ssk Caddesi  No:1 Artuklu / MARDİN",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.319642,
+      "boylam": 40.725393,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12978",
+      "ad": "AKTAŞ AKARYAKIT",
+      "operator": "Fast-Go",
+      "adres": "Ulucamii Mahallesi  No:123 Midyat / MARDİN",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.4338,
+      "boylam": 40.3294,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12979",
+      "ad": "SOİL KIZILTEPE",
+      "operator": "Fast-Go",
+      "adres": "Atatürk Mahallesi Nusaybin Caddesi Kızıltepe / MARDİN",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.1841,
+      "boylam": 40.6024,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12981",
+      "ad": "MARSES",
+      "operator": "Fast-Go",
+      "adres": "Ortaköy Mahallesi Nusaybin Caddesi  No:14 Artuklu / MARDİN",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.2287,
+      "boylam": 40.7837,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7509",
+      "ad": "Anemon Mardin Otel",
+      "operator": "zes",
+      "adres": "Yenikent Mahallesi 9153 Sokağı  No:11  Mardin Hava Alanı Karşısı Kızıltepe / MARDİN",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.2381,
+      "boylam": 40.63659,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16065",
+      "ad": "Zerey Yapı",
+      "operator": "AUTOVOLT",
+      "adres": "Bahçeli Evler Mahallesi  No:Zerey apt. Midyat / MARDİN",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.4156,
+      "boylam": 41.3512,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9,
+        "dc": 10.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15281",
+      "ad": "Beşer Mardin - Volkswagen",
+      "operator": "D-Charge",
+      "adres": "Turgut Özal Mahallesi Mardin Caddesi  No:376 Kızıltepe / MARDİN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.229701,
+      "boylam": 40.630178,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6057",
+      "ad": "Ramada, Mardin Merkez - AC 1",
+      "operator": "Otopriz",
+      "adres": "Ömerli Caddesi  Yalim Artuklu / MARDİN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.326764,
+      "boylam": 40.753786,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7722",
+      "ad": "Ramada, Mardin Merkez - AC 2",
+      "operator": "Otopriz",
+      "adres": "Ömerli Caddesi Caddesi  Yalim Beldesi Artuklu / MARDİN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.326764,
+      "boylam": 40.753786,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7754",
+      "ad": "MARDIAN MALL",
+      "operator": "ovolt",
+      "adres": "Yenişehir Mahallesi Vali Ozan Caddesi  No:1 Artuklu / MARDİN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.321558,
+      "boylam": 40.723338,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6878",
+      "ad": "Onur Tarım Petrol",
+      "operator": "zes",
+      "adres": "Kahraman Mahallesi  No:45/1  Kahraman Küme Evler Kızıltepe / MARDİN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.191695,
+      "boylam": 40.533586,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/856",
+      "ad": "Mardin Matiat Otel",
+      "operator": "zes",
+      "adres": "Mardin-batman Mahallesi  Mardin-batman Otoyol 4.kmu Midyat / MARDİN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.435733,
+      "boylam": 41.306709,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15667",
+      "ad": "Rest&More By Dedeman Mardin Kızıltepe",
+      "operator": "zes",
+      "adres": "Turgut Özal Mahallesi Mardin Caddesi  No:332 Kızıltepe / MARDİN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.2183,
+      "boylam": 40.6202,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22461",
+      "ad": "Hilton Garden lnn Mardin",
+      "operator": "zes",
+      "adres": "Yenişehir Mahallesi Barış Caddesi  No:29/34 Artuklu / MARDİN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.3185,
+      "boylam": 40.714,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15178",
+      "ad": "AKM Charge - Mardin/Artuklu - 22 kW - 2AC",
+      "operator": "akmcharge",
+      "adres": "Osb Hizmet Destek Alanı Mahallesi 2. Bulvar Caddesi  No:11/b  Gıda Toptancılar Sitesi Artuklu / MARDİN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.268797,
+      "boylam": 40.670487,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15472",
+      "ad": "Piran Orman Ürünleri",
+      "operator": "AUTOVOLT",
+      "adres": "Turgut Özal Mahallesi Mardin Caddesi  No:456 Kızıltepe / MARDİN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.2422,
+      "boylam": 40.6445,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9,
+        "dc": 10.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21121",
+      "ad": "Kervan Konakları A Blok2",
+      "operator": "AUTOVOLT",
+      "adres": "Yalım Mahallesi 102 (hürriyet) Caddesi Artuklu / MARDİN",
+      "ilce": null,
+      "gucKw": 20,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.3226,
+      "boylam": 40.7311,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9,
+        "dc": 10.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18263",
+      "ad": "Mardin yeni Toki 1. Kısım",
+      "operator": "AUTOVOLT",
+      "adres": "Nur Mahallesi 11. Caddesi  No:3.Blok Artuklu / MARDİN",
+      "ilce": null,
+      "gucKw": 19,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.3309,
+      "boylam": 40.6789,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9,
+        "dc": 10.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21120",
+      "ad": "Kervan Konakları A Blok1",
+      "operator": "AUTOVOLT",
+      "adres": "Yalım Mahallesi 102 (hürriyet) Caddesi Artuklu / MARDİN",
+      "ilce": null,
+      "gucKw": 15,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.3226,
+      "boylam": 40.7311,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9,
+        "dc": 10.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15924",
+      "ad": "İzla Pizzeria",
+      "operator": "AUTOVOLT",
+      "adres": "Üçköy Mahallesi Nusaybin / MARDİN",
+      "ilce": null,
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.2647,
+      "boylam": 41.425,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9,
+        "dc": 10.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15983",
+      "ad": "Loran Cafe Restoran",
+      "operator": "AUTOVOLT",
+      "adres": "Beyaz Su Midyat Caddesi Midyat / MARDİN",
+      "ilce": null,
+      "gucKw": 7,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.1914,
+      "boylam": 41.3018,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9,
+        "dc": 10.99,
+        "birim": "TL/kWh"
+      }
+    }
+  ]
+}

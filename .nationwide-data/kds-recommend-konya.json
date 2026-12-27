@@ -1,0 +1,5768 @@
+{
+  "kaynak": "EPDK şarj ağı işletmeci kayıtları",
+  "guncellendi": "2026-12-07",
+  "lisans": "Kaynak gösterilerek alıntılanabilir: eŞarjRadar (esarjradar.com)",
+  "il": "Konya",
+  "sayfa": "https://esarjradar.com/konya-sarj-istasyonlari/",
+  "toplam": 278,
+  "istasyonlar": [
+    {
+      "epdkNo": "ŞRJ/20702",
+      "ad": "ASTORŞARJ KONYA HYUNDAI ÖNTUR",
+      "operator": "ASTOR",
+      "adres": "Fevziçakmak Mahallesi Karatay / KONYA",
+      "ilce": "Karatay",
+      "gucKw": 400,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.916656,
+      "boylam": 32.520206,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21985",
+      "ad": "ASTORŞARJ SELÇUKLU NOVALAND AVM",
+      "operator": "ASTOR",
+      "adres": "Sancak Mahallesi Veysel Karani Caddesi  No:2 Selçuklu / KONYA",
+      "ilce": "Selçuklu",
+      "gucKw": 400,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.948909,
+      "boylam": 32.524622,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24236",
+      "ad": "ASTORŞARJ BEYŞEHİR HASYIL BALATİNİ DİNLENME TESİSİ",
+      "operator": "ASTOR",
+      "adres": "Çetmi Mahallesi Beyşehir / KONYA",
+      "ilce": "Beyşehir",
+      "gucKw": 400,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.475072,
+      "boylam": 31.494384,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13727",
+      "ad": "Yağmur Dinlenme Tesisleri",
+      "operator": "zes",
+      "adres": "Alaylar İki Mahallesi 152334 Sokağı  No:1 Seydişehir / KONYA",
+      "ilce": "Seydişehir",
+      "gucKw": 400,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.436079,
+      "boylam": 31.865253,
+      "yesilEnerji": true,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1178",
+      "ad": "Selçuklu Kongre Merkezi",
+      "operator": "zes",
+      "adres": "Horozluhan Mahallesi Yeni İstanbul Caddesi  No:62 /1 Selçuklu / KONYA",
+      "ilce": "Selçuklu",
+      "gucKw": 400,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.937148,
+      "boylam": 32.51345,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1945",
+      "ad": "Dedeman Konya Hotel & Convention Center",
+      "operator": "zes",
+      "adres": "Esen Mahallesi Yeni Sille Caddesi  No:1 Selçuklu / KONYA",
+      "ilce": "Selçuklu",
+      "gucKw": 400,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 8,
+      "enlem": 37.893483,
+      "boylam": 32.475379,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1947",
+      "ad": "Novaland Outlet Konya Açık Otopark",
+      "operator": "zes",
+      "adres": "Sancak Mahallesi Veysel Karani Caddesi  No:6 Selçuklu / KONYA",
+      "ilce": "Selçuklu",
+      "gucKw": 400,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 11,
+      "enlem": 37.9491,
+      "boylam": 32.524,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22457",
+      "ad": "AKF Grup Sosyal Tesisleri",
+      "operator": "zes",
+      "adres": "Şatır Mahallesi Konya Ereğli Caddesi  No:142 Karatay / KONYA",
+      "ilce": "Karatay",
+      "gucKw": 400,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.848169,
+      "boylam": 32.701473,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6741",
+      "ad": "Demirkapı Dinlenme Tesisleri",
+      "operator": "zes",
+      "adres": "Üstünler Mahallesi Antalya Caddesi  No:1  Konya-antalya Yeni Yolu Üzeri Petrol Ofisi Beyşehir / KONYA",
+      "ilce": "Beyşehir",
+      "gucKw": 400,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 37.576572,
+      "boylam": 31.564042,
+      "yesilEnerji": true,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19481",
+      "ad": "Konmar Konya - Skoda",
+      "operator": "D-Charge",
+      "adres": "Horozluhan Mah. Mahallesi Albayrak Cad. Caddesi  No:3 Selçuklu / KONYA",
+      "ilce": "Selçuklu",
+      "gucKw": 360,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.92468,
+      "boylam": 32.523458,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20562",
+      "ad": "Shell Dikilitaş",
+      "operator": "SHELL",
+      "adres": "Dumlupınar Mahallesi Yeni İstanbul Caddesi  No:71 Selçuklu / KONYA",
+      "ilce": "Selçuklu",
+      "gucKw": 320,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 37.921001,
+      "boylam": 32.50801,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/24410",
+      "ad": "Shell Konya Orta Konak",
+      "operator": "SHELL",
+      "adres": "Ortakonak Mahallesi Aksaray Çevre Yolu Caddesi  No:621 Karatay / KONYA",
+      "ilce": "Karatay",
+      "gucKw": 320,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.9829,
+      "boylam": 32.723,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/18289",
+      "ad": "KARDEŞLER TAVUKÇULUK KONYA",
+      "operator": "i-şarj",
+      "adres": "Bağrıkurt Mahallesi Yeni İstanbul Caddesi  No:368/A Selçuklu / KONYA",
+      "ilce": "Selçuklu",
+      "gucKw": 320,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.08018,
+      "boylam": 32.50883,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.98,
+        "dc": 11.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7332",
+      "ad": "ECON - KARAAGACLILAR TARIM",
+      "operator": "ENERGY CHARGING OPERATOR NETWORK ECON",
+      "adres": "Fetih Mahallesi Saadet Caddesi Dede Korkut Sokağı  No:2/A Karatay / KONYA",
+      "ilce": "Karatay",
+      "gucKw": 300,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.877981,
+      "boylam": 32.551042,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10699",
+      "ad": "ASTORŞARJ EREĞLİ BAŞAK PARK",
+      "operator": "ASTOR",
+      "adres": "Çakmak Mahallesi Konya Ereğli Caddesi  No:2408 /1 Ereğli / KONYA",
+      "ilce": "Ereğli",
+      "gucKw": 300,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.62995,
+      "boylam": 34.29896,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18248",
+      "ad": "Togg Store Konya-2",
+      "operator": "Trugo",
+      "adres": "Emirgazi Mahallesi Adana Çevreyolu Caddesi  No:72 Karatay / KONYA",
+      "ilce": "Karatay",
+      "gucKw": 300,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.88901,
+      "boylam": 32.540503,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6855",
+      "ad": "ASTORŞARJ KONYA ÖZKAYMAK OPEL",
+      "operator": "ASTOR",
+      "adres": "Horozluhan Osb Mahallesi Yeni İstanbul Caddesi  No:28 Selçuklu / KONYA",
+      "ilce": "Selçuklu",
+      "gucKw": 300,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.92619,
+      "boylam": 32.50926,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7811",
+      "ad": "ASTORŞARJ SEYDİŞEHİR METRO TESİSİ",
+      "operator": "ASTOR",
+      "adres": "Taşağıl Mahallesi Taşağıl Caddesi Seydişehir / KONYA",
+      "ilce": "Seydişehir",
+      "gucKw": 300,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.37762,
+      "boylam": 31.86911,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7348",
+      "ad": "ECON - ÇELİKKAYALAR BP",
+      "operator": "ENERGY CHARGING OPERATOR NETWORK ECON",
+      "adres": "İnlice Mahallesi Antalya Çevre Yolu Caddesi  35.km Meram / KONYA",
+      "ilce": "Meram",
+      "gucKw": 240,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.75045,
+      "boylam": 32.10212,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17069",
+      "ad": "DEDEMAN KONYA HOTEL",
+      "operator": "NEVA ŞARJ",
+      "adres": "Esenler Mahallesi Yeni Sille Caddesi  No:1 Selçuklu / KONYA",
+      "ilce": "Selçuklu",
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.8937,
+      "boylam": 32.47544,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17198",
+      "ad": "Konya Seydişehir Günaydın Dinlenme Tesisleri",
+      "operator": "NEVA ŞARJ",
+      "adres": "Karabulak Mahallesi Antalya Çevreyolu Caddesi  Konya Yolu 2.km Seydişehir / KONYA",
+      "ilce": "Seydişehir",
+      "gucKw": 240,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 37.4527,
+      "boylam": 31.863,
+      "yesilEnerji": false,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19679",
+      "ad": "Erol Ceviz Dinlenme Tesisi",
+      "operator": "Trugo",
+      "adres": "Üstünler Mahallesi Antalya Caddesi  No:497 Beyşehir / KONYA",
+      "ilce": "Beyşehir",
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.697914,
+      "boylam": 31.726492,
+      "yesilEnerji": true,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22044",
+      "ad": "İbis Hotel Konya-2",
+      "operator": "Trugo",
+      "adres": "Şeker Mahallesi Çevreyolu Caddesi  No:36 Selçuklu / KONYA",
+      "ilce": "Selçuklu",
+      "gucKw": 240,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.885739,
+      "boylam": 32.460247,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22602",
+      "ad": "Erol Ceviz Dinlenme Tesisi-2",
+      "operator": "Trugo",
+      "adres": "Üstünler Mahallesi Antalya Caddesi  No:497 Beyşehir / KONYA",
+      "ilce": "Beyşehir",
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.624,
+      "boylam": 31.594,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23453",
+      "ad": "AKF Grup Sosyal Tesisleri",
+      "operator": "Trugo",
+      "adres": "Şatır Mahallesi Konya Ereğli Caddesi  No:142/2 Karatay / KONYA",
+      "ilce": "Karatay",
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.848398,
+      "boylam": 32.701273,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20498",
+      "ad": "ASTORŞARJ BEYŞEHİR HUNT GROUP AKARYAKIT",
+      "operator": "ASTOR",
+      "adres": "Çukurağıl Mahallesi Konya Caddesi Beyşehir / KONYA",
+      "ilce": "Beyşehir",
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.9008,
+      "boylam": 31.911427,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19104",
+      "ad": "Enntepe AVM",
+      "operator": "zes",
+      "adres": "Kalenderhane Mahallesi Ankara Caddesi  No:70 Karatay / KONYA",
+      "ilce": "Karatay",
+      "gucKw": 240,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 37.886876,
+      "boylam": 32.50124,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21276",
+      "ad": "Sunpet Umut-Pet",
+      "operator": "wat mobilite",
+      "adres": "Bahçelievler Mahallesi Isparta Çevre Yolu Caddesi  No:3 Beyşehir / KONYA",
+      "ilce": "Beyşehir",
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.711579,
+      "boylam": 31.710577,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21277",
+      "ad": "Opet Saraç Petrol",
+      "operator": "wat mobilite",
+      "adres": "Müftü Mahallesi Beyşehir Caddesi  No:2175 Beyşehir / KONYA",
+      "ilce": "Beyşehir",
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 37.698538,
+      "boylam": 31.726522,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11412",
+      "ad": "TCDD KONYA SELÇUKLU YHT",
+      "operator": "U-ŞARJ",
+      "adres": "Musalla Bağları Mahallesi Kadıoğlu Caddesi  No:1 Selçuklu / KONYA",
+      "ilce": "Selçuklu",
+      "gucKw": 200,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.8992,
+      "boylam": 32.4977,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.29,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13137",
+      "ad": "Yıldıztepe Petrol",
+      "operator": "ovolt",
+      "adres": "Kosova Mahallesi Veysel Karani Caddesi  No:217 Selçuklu / KONYA",
+      "ilce": "Selçuklu",
+      "gucKw": 200,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.998191,
+      "boylam": 32.525969,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18606",
+      "ad": "HUNT GROUP PETROL",
+      "operator": "ovolt",
+      "adres": "Çukurağıl Mah Mahallesi Konya Cad Caddesi Beyşehir / KONYA",
+      "ilce": "Beyşehir",
+      "gucKw": 200,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.900742,
+      "boylam": 31.911274,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7958",
+      "ad": "Shell Konya İstanbul Yolu",
+      "operator": "SHELL",
+      "adres": "Horozluhan Mahallesi Mahallesi Yeni Istanbul Caddesi Caddesi  No:No:234 Selçuklu / KONYA",
+      "ilce": "Selçuklu",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.934061,
+      "boylam": 32.511271,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/20135",
+      "ad": "Shell Tatlıcak Konya",
+      "operator": "SHELL",
+      "adres": "Tatlıcak Mahallesi Konya Ereğli Caddesi  No:123 Karatay / KONYA",
+      "ilce": "Karatay",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.853873,
+      "boylam": 32.665631,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/24267",
+      "ad": "Shell Cihanbeyli Öznam",
+      "operator": "SHELL",
+      "adres": "Gemecik Mahallesi Ankara Caddesi  No:1334 Cihanbeyli / KONYA",
+      "ilce": "Cihanbeyli",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.740108,
+      "boylam": 32.919779,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/10422",
+      "ad": "AYRANCI DİNLENME TESİSLERİ",
+      "operator": "Monokon elektrik",
+      "adres": "Yazıçayır Mah Mahallesi 144034. Cad Caddesi  No:4/1 Kulu / KONYA",
+      "ilce": "Kulu",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.182617,
+      "boylam": 33.129153,
+      "yesilEnerji": false,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 8.5,
+        "dc": 10.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10362",
+      "ad": "Attarlar Konya - Cupra",
+      "operator": "D-Charge",
+      "adres": "Fevzi Çakmak Mahallesi  Aksaray Yolu Köprülü Kavşağı Üzeri Karatay / KONYA",
+      "ilce": "Karatay",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.914851,
+      "boylam": 32.51914,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11985",
+      "ad": "Gökmen Konya - Volkswagen",
+      "operator": "D-Charge",
+      "adres": "Fevzi Çakmak Mahallesi Ankara Caddesi  No:192-194 Karatay / KONYA",
+      "ilce": "Karatay",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.915883,
+      "boylam": 32.519609,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10194",
+      "ad": "Reyhan İş Merkezi",
+      "operator": "tunçmatik",
+      "adres": "Yazır Mahallesi Sultan Caddesi  No:34 Selçuklu / KONYA",
+      "ilce": "Selçuklu",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.957189,
+      "boylam": 32.509663,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8658",
+      "ad": "GRAND MİLLENNİUM KONYA HOTEL",
+      "operator": "EN YAKIT",
+      "adres": "Horozluhanosb Mahallesi Adana Çevreyolu Caddesi  No:11 /1 Selçuklu / KONYA",
+      "ilce": "Selçuklu",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.919273,
+      "boylam": 32.509798,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15260",
+      "ad": "EREĞLİ YÖRESEL PAZAR",
+      "operator": "EN YAKIT",
+      "adres": "Sarı Topallı Mahallesi 93037 Sokağı Ereğli / KONYA",
+      "ilce": "Ereğli",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.563294,
+      "boylam": 33.969128,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15692",
+      "ad": "Seydişehir Beyde Kafe",
+      "operator": "EN YAKIT",
+      "adres": "Değirmenci Mahallesi Antalya Çevre Yolu Caddesi  No:2385/E Seydişehir / KONYA",
+      "ilce": "Seydişehir",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.394871,
+      "boylam": 31.861286,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16680",
+      "ad": "Ramada By Wyndham Karapınar",
+      "operator": "EN YAKIT",
+      "adres": "Ulus Mahallesi Konya Ereğli Caddesi Ereğli / KONYA",
+      "ilce": "Ereğli",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.714312,
+      "boylam": 33.569121,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19812",
+      "ad": "Turkuaz İş Merkezi",
+      "operator": "EN YAKIT",
+      "adres": "Şeyh Şamil Mahallesi Cengizhan Caddesi  No:30 Selçuklu / KONYA",
+      "ilce": "Selçuklu",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.94787,
+      "boylam": 32.499707,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23553",
+      "ad": "Bez-Bil Akaryakıt PO",
+      "operator": "EN YAKIT",
+      "adres": "Büyükkayacık Mahallesi Ankara Caddesi  No:296 Selçuklu / KONYA",
+      "ilce": "Selçuklu",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.992359,
+      "boylam": 32.598692,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13653",
+      "ad": "Otojet - M Oil Dere Petrol",
+      "operator": "Otojet",
+      "adres": "Ağabeyli Mahallesi Ağabeyli Caddesi  No:0 Cihanbeyli / KONYA",
+      "ilce": "Cihanbeyli",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.431,
+      "boylam": 32.8187,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17717",
+      "ad": "Konya Ticaret Merkezi, Karatay - DC, AC 1, AC 2, AC 3",
+      "operator": "Otopriz",
+      "adres": "Fevzi Çakmak Mahallesi Medcezir Caddesi  No:10 Karatay / KONYA",
+      "ilce": "Karatay",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 37.920961,
+      "boylam": 32.538774,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22926",
+      "ad": "AKF Sosyal Tesisleri, Karatay - DC",
+      "operator": "Otopriz",
+      "adres": "Şatır Mahallesi Konya Ereğli Caddesi  No:142 Karatay / KONYA",
+      "ilce": "Karatay",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.848704,
+      "boylam": 32.701617,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4656",
+      "ad": "Ladik Shell İstasyonu",
+      "operator": "Trugo",
+      "adres": "Ladik Mahallesi  Shell Ladik Petrol İstasyonu Sarayönü / KONYA",
+      "ilce": "Sarayönü",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.208711,
+      "boylam": 32.375211,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4679",
+      "ad": "Seydişehir Shell İstasyonu",
+      "operator": "Trugo",
+      "adres": "Ulukapı Mahallesi  Konya Manavgat Yolu Seydişehir / KONYA",
+      "ilce": "Seydişehir",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.40476,
+      "boylam": 31.87081,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7639",
+      "ad": "Shell Yaka",
+      "operator": "Trugo",
+      "adres": "Yaka Mahallesi Beyşehir Caddesi Meram / KONYA",
+      "ilce": "Meram",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.87941,
+      "boylam": 32.43121,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10031",
+      "ad": "Shell Bedir Konya",
+      "operator": "Trugo",
+      "adres": "Bedir Mahallesi Yeni İstanbul Caddesi  No:281 Selçuklu / KONYA",
+      "ilce": "Selçuklu",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.900256,
+      "boylam": 32.489618,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10033",
+      "ad": "Shell Karapınar",
+      "operator": "Trugo",
+      "adres": "Gazi Osman Paşa Mahallesi Konya Ereğli Caddesi  No:330 Karapınar / KONYA",
+      "ilce": "Karapınar",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.713606,
+      "boylam": 33.424913,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10034",
+      "ad": "Shell Cihanbeyli",
+      "operator": "Trugo",
+      "adres": "Karşıyaka Mahallesi Ankara Caddesi  No:1143 Cihanbeyli / KONYA",
+      "ilce": "Cihanbeyli",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.638847,
+      "boylam": 32.925723,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10035",
+      "ad": "Poçan Petrol Aytemiz",
+      "operator": "Trugo",
+      "adres": "Akköy Mahallesi Ankara Caddesi  No:1 Altınekin / KONYA",
+      "ilce": "Altınekin",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.339929,
+      "boylam": 32.780153,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10037",
+      "ad": "Shell Beyşehir",
+      "operator": "Trugo",
+      "adres": "Müftü Mahallesi Beyşehir Caddesi  No:32/A Beyşehir / KONYA",
+      "ilce": "Beyşehir",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.699059,
+      "boylam": 31.729048,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10039",
+      "ad": "Shell Kozağaç",
+      "operator": "Trugo",
+      "adres": "Kozaağaç Mahallesi Kozağaç Caddesi  No:1 Akşehir / KONYA",
+      "ilce": "Akşehir",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.379895,
+      "boylam": 31.420871,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10032",
+      "ad": "Shell Çomaklı",
+      "operator": "Trugo",
+      "adres": "Ali Ulvi Kurucu Mahallesi Karaman Caddesi  No:1 Meram / KONYA",
+      "ilce": "Meram",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.73784,
+      "boylam": 32.549142,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14481",
+      "ad": "Shell Orhangazi-Ereğli",
+      "operator": "Trugo",
+      "adres": "Ziya Gökalp Mahallesi Konya Ereğli Caddesi  No:1995 Ereğli / KONYA",
+      "ilce": "Ereğli",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.527132,
+      "boylam": 34.048648,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14737",
+      "ad": "Akyokuş Kasrı",
+      "operator": "Trugo",
+      "adres": "Köyceğiz Mahallesi Beyşehir Caddesi  No:258 Meram / KONYA",
+      "ilce": "Meram",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.96833,
+      "boylam": 32.42625,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6108",
+      "ad": "Novotel Konya",
+      "operator": "Trugo",
+      "adres": "Şeker Mahallesi Çevreyolu Caddesi  No:38 Selçuklu / KONYA",
+      "ilce": "Selçuklu",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.886281,
+      "boylam": 32.461048,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6109",
+      "ad": "BAYIR DIAMOND OTEL",
+      "operator": "Trugo",
+      "adres": "Musalla Bağları Mahallesi Ahmet Hilmi Nalçacı Caddesi  No:100 Selçuklu / KONYA",
+      "ilce": "Selçuklu",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.8898,
+      "boylam": 32.4966,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6138",
+      "ad": "Akşehir Özel Park Hayat Hastanesi",
+      "operator": "Trugo",
+      "adres": "İstasyon Mahallesi  No:119 Akşehir / KONYA",
+      "ilce": "Akşehir",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.36573,
+      "boylam": 31.43224,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7571",
+      "ad": "Konya M1 AVM",
+      "operator": "Trugo",
+      "adres": "Yazır Mahallesi Doç Dr. Halil Ürün Caddesi 22 Sokağı Selçuklu / KONYA",
+      "ilce": "Selçuklu",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.95103,
+      "boylam": 32.49633,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7610",
+      "ad": "Konya Ereğli Park Site AVM",
+      "operator": "Trugo",
+      "adres": "Sümer Mahallesi Rasim Erel Caddesi Ereğli / KONYA",
+      "ilce": "Ereğli",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.50695,
+      "boylam": 34.04983,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7705",
+      "ad": "Karatay Termal Otel",
+      "operator": "Trugo",
+      "adres": "İsmail Mahallesi 21867 Caddesi Karatay / KONYA",
+      "ilce": "Karatay",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.73246,
+      "boylam": 33.05499,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9998",
+      "ad": "Shell Kule Site",
+      "operator": "Trugo",
+      "adres": "Musalla Bağları Mahallesi Adnan Menderes Caddesi Selçuklu / KONYA",
+      "ilce": "Selçuklu",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.89063,
+      "boylam": 32.4918,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10036",
+      "ad": "Ilgın Ticaret Borsası",
+      "operator": "Trugo",
+      "adres": "Müftü Mahallesi Beyşehir Caddesi  No:32/A Ilgın / KONYA",
+      "ilce": "Ilgın",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.290274,
+      "boylam": 31.919331,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18083",
+      "ad": "Shell Bayındır Konya",
+      "operator": "Trugo",
+      "adres": "Bayındır Mahallesi Beyşehir Caddesi  No:1 Beyşehir / KONYA",
+      "ilce": "Beyşehir",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.717856,
+      "boylam": 31.757091,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18084",
+      "ad": "Pelen Yöresel",
+      "operator": "Trugo",
+      "adres": "Büyükkayacık Mahallesi Ankara Caddesi  No:290/1 Selçuklu / KONYA",
+      "ilce": "Selçuklu",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.984776,
+      "boylam": 32.590759,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19329",
+      "ad": "Konya Mercedes Hasmer Bayi",
+      "operator": "Trugo",
+      "adres": "Fevziçakmak Mahallesi Başak Caddesi  No:95 Karatay / KONYA",
+      "ilce": "Karatay",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.884667,
+      "boylam": 32.543905,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19696",
+      "ad": "Meram Konpark",
+      "operator": "Trugo",
+      "adres": "Köyceğiz Mahallesi Kayışdağ Caddesi Meram / KONYA",
+      "ilce": "Meram",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.854232,
+      "boylam": 32.422846,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18082",
+      "ad": "Togg Store Konya",
+      "operator": "Trugo",
+      "adres": "Emirgazi Mahallesi Adana Çevreyolu Caddesi  No:72 Karatay / KONYA",
+      "ilce": "Karatay",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.888772,
+      "boylam": 32.539631,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10907",
+      "ad": "ANS, Konya",
+      "operator": "eşarj",
+      "adres": "Karşıyaka Mahallesi  No:1127  Ankara Konya Yolu Cihanbeyli / KONYA",
+      "ilce": "Cihanbeyli",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.63125,
+      "boylam": 32.922444,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13179",
+      "ad": "Hasmer Otomotiv, Konya",
+      "operator": "eşarj",
+      "adres": "Fevzi Çakmak Mahallesi Adana Çevre Yolu Caddesi  No:95 Karatay / KONYA",
+      "ilce": "Karatay",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.884472,
+      "boylam": 32.544167,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17818",
+      "ad": "ÖNER GRUP PETROL",
+      "operator": "ovolt",
+      "adres": "Tömek Mahallesi Ankara Caddesi  No:380 Selçuklu / KONYA",
+      "ilce": "Selçuklu",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.056771,
+      "boylam": 32.672089,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20610",
+      "ad": "ASTORŞARJ HASAN KULU ORMAN ÜRÜNLERİ",
+      "operator": "ASTOR",
+      "adres": "Tatlıcak Mahallesi  No:117/C Karatay / KONYA",
+      "ilce": "Karatay",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.854391,
+      "boylam": 32.663934,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6857",
+      "ad": "ASTORŞARJ KONYA ÖZKAYMAK OTEL",
+      "operator": "ASTOR",
+      "adres": "Musalla Bağları Mahallesi Ahmet Hilmi Nalçacı Caddesi  No:92 Selçuklu / KONYA",
+      "ilce": "Selçuklu",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.8886,
+      "boylam": 32.49595,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22389",
+      "ad": "ASTORŞARJ KARATAY AKF GRUP SOSYAL TESİSLERİ",
+      "operator": "ASTOR",
+      "adres": "Şatır Mahallesi Konya Ereğli Caddesi  No:142 Karatay / KONYA",
+      "ilce": "Karatay",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.848616,
+      "boylam": 32.700971,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24406",
+      "ad": "ASTORŞARJ SELÇUKLU BEZ-BİL AKARYAKIT",
+      "operator": "ASTOR",
+      "adres": "Büyükkayacık Mahallesi Ankara Caddesi  No:296 Selçuklu / KONYA",
+      "ilce": "Selçuklu",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.992681,
+      "boylam": 32.598096,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14739",
+      "ad": "Motorcu Otomotiv KİA",
+      "operator": "zes",
+      "adres": "Horozluhan Mahallesi Albayrak Caddesi  No:7 Selçuklu / KONYA",
+      "ilce": "Selçuklu",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.92539,
+      "boylam": 32.522192,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16503",
+      "ad": "TŞOF Kulu",
+      "operator": "zes",
+      "adres": "Karşıyaka Mahallesi Ankara Caddesi  Ankara Konya Karayolu 84. Km Kulu / KONYA",
+      "ilce": "Kulu",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.270201,
+      "boylam": 32.968189,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17891",
+      "ad": "Koçtaş Konya",
+      "operator": "wat mobilite",
+      "adres": "Akıncılar Mahallesi Yeni Sille Caddesi  No:4 Selçuklu / KONYA",
+      "ilce": "Selçuklu",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.895095,
+      "boylam": 32.476669,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12187",
+      "ad": "Opet Apak Petrol",
+      "operator": "wat mobilite",
+      "adres": "Adalet Mahallesi Konya Ereğli Caddesi  No:1041/1 Karapınar / KONYA",
+      "ilce": "Karapınar",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 37.716893,
+      "boylam": 33.488673,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19201",
+      "ad": "Opet Kadınhanı",
+      "operator": "wat mobilite",
+      "adres": "Köylütolu Mahallesi Yeni İstanbul Caddesi  No:91/1 Kadınhanı / KONYA",
+      "ilce": "Kadınhanı",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.2672,
+      "boylam": 32.1071,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24193",
+      "ad": "Zirve Tınaztepe Dinlenme Tesisleri ve Akaryakıt İstasyonu",
+      "operator": "POWERŞARJ",
+      "adres": "Madenli Mahallesi Antalya Çevreyolu Caddesi  No:2523 Seydişehir / KONYA",
+      "ilce": "Seydişehir",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.235686,
+      "boylam": 31.918247,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11455",
+      "ad": "ECON - MERAM CADDE AVM",
+      "operator": "ENERGY CHARGING OPERATOR NETWORK ECON",
+      "adres": "Melikşah Mahallesi Yeni Meram Caddesi  No:54/B Meram / KONYA",
+      "ilce": "Meram",
+      "gucKw": 174,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 12,
+      "enlem": 37.869,
+      "boylam": 32.4691,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18189",
+      "ad": "ECON - SOIL HAYAT AKARYAKIT İSTASYONU",
+      "operator": "ENERGY CHARGING OPERATOR NETWORK ECON",
+      "adres": "Dokuz Mahallesi Yeni İstanbul Caddesi  No:306/A Selçuklu / KONYA",
+      "ilce": "Selçuklu",
+      "gucKw": 160,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.05236,
+      "boylam": 32.51675,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20652",
+      "ad": "Esmira Plaza, Selçuklu - DC",
+      "operator": "Otopriz",
+      "adres": "Musalla Bağları Mahallesi Ruhi Bağdadi Caddesi  No:38/1 Selçuklu / KONYA",
+      "ilce": "Selçuklu",
+      "gucKw": 160,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.890478,
+      "boylam": 32.498653,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24120",
+      "ad": "Paşapark Hotels & Residence Selçuklu - DC",
+      "operator": "Otopriz",
+      "adres": "Feritpaşa Mahallesi Demiryolu Caddesi  No:108/1 Selçuklu / KONYA",
+      "ilce": "Selçuklu",
+      "gucKw": 160,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.8877,
+      "boylam": 32.4881,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6971",
+      "ad": "ASTORŞARJ MİREL HOTEL EREĞLİ",
+      "operator": "ASTOR",
+      "adres": "Selçuklu Mahallesi İnönü(eski) Caddesi  No:35-37 Ereğli / KONYA",
+      "ilce": "Ereğli",
+      "gucKw": 160,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.512239,
+      "boylam": 34.04921,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21132",
+      "ad": "Zeplin Konya Turkuaz Plaza",
+      "operator": "ZEPLİN CAR rental",
+      "adres": "Şeyh Şamil Mahallesi Cengizhan Caddesi  No:30 Selçuklu / KONYA",
+      "ilce": "Selçuklu",
+      "gucKw": 160,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.947669,
+      "boylam": 32.499393,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.5,
+        "dc": 10.3,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2244",
+      "ad": "SAMETET",
+      "operator": "POWERŞARJ",
+      "adres": "Sarıtopallı Mahallesi Ereğli / KONYA",
+      "ilce": "Ereğli",
+      "gucKw": 160,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.54496,
+      "boylam": 33.99226,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23134",
+      "ad": "Akşehir Belediyesi Kültür Merkezi Otoparkı",
+      "operator": "EN YAKIT",
+      "adres": "Nasreddin Hoca Mahallesi  No:1 Akşehir / KONYA",
+      "ilce": "Akşehir",
+      "gucKw": 158,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.356157,
+      "boylam": 31.415346,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12337",
+      "ad": "ECON - SELÇUKER CENTER AVM",
+      "operator": "ENERGY CHARGING OPERATOR NETWORK ECON",
+      "adres": "Parsana Mahallesi Kaletaş Caddesi  No:2/K Selçuklu / KONYA",
+      "ilce": "Selçuklu",
+      "gucKw": 150,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.9485,
+      "boylam": 32.4917,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7346",
+      "ad": "ECON - KULESITE",
+      "operator": "ENERGY CHARGING OPERATOR NETWORK ECON",
+      "adres": "Musalla Bağları Mahallesi Kule Caddesi  No:2/55 Selçuklu / KONYA",
+      "ilce": "Selçuklu",
+      "gucKw": 150,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.890015,
+      "boylam": 32.491701,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5647",
+      "ad": "Otojet - Alp Akaryakıt Konya",
+      "operator": "Otojet",
+      "adres": "Fevzi Paşa Mahallesi Konya Ereğli Caddesi  No:925/A ( Ada: - , Pafta: - , Parsel: - )",
+      "ilce": "Ereğli",
+      "gucKw": 150,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.71301,
+      "boylam": 33.3846,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11591",
+      "ad": "SELÇUKLU ÜNV. TIP FAK. HASTANESİ",
+      "operator": "MULTI FORCE",
+      "adres": "Akademi Mahallesi Yeni İstanbul Caddesi  No:369 Selçuklu / KONYA",
+      "ilce": "Selçuklu",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 38.018889,
+      "boylam": 32.510833,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 10.5,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5136",
+      "ad": "KOS BANKALAR",
+      "operator": "Monokon elektrik",
+      "adres": "Büyükkayacık Mahallesi Evrenköy Caddesi  No:12 Selçuklu / KONYA",
+      "ilce": "Selçuklu",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.9853,
+      "boylam": 32.60254,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.5,
+        "dc": 10.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13210",
+      "ad": "DOĞANHİSAR BELEDİYE BİNASI OTOPARK",
+      "operator": "Monokon elektrik",
+      "adres": "Kuz Mahallesi 84800 Sokağı  No:1 Doğanhisar / KONYA",
+      "ilce": "Doğanhisar",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.143356,
+      "boylam": 31.67517,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 8.5,
+        "dc": 10.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17033",
+      "ad": "FERA COFFEE PELEN MERKEZ ANKARA YOLU",
+      "operator": "Monokon elektrik",
+      "adres": "Büyükkayacıkosb Mahallesi Ankara Caddesi  No:290 Selçuklu / KONYA",
+      "ilce": "Selçuklu",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.984915,
+      "boylam": 32.59048,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.5,
+        "dc": 10.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20018",
+      "ad": "ILGIN BELEDİYESİ TERMAL SU OYUNLARI PARKI",
+      "operator": "Monokon elektrik",
+      "adres": "Ilıca Mahallesi İnönü Caddesi  No:50 Ilgın / KONYA",
+      "ilce": "Ilgın",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 38.279,
+      "boylam": 31.889,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 8.5,
+        "dc": 10.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23321",
+      "ad": "PARK DEDEMAN KONYA",
+      "operator": "Monokon elektrik",
+      "adres": "Hocacihan Mahallesi Şehit Ali Dığrak Caddesi  No:1  Otel Kapalı Otopark Selçuklu / KONYA",
+      "ilce": "Selçuklu",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.8832,
+      "boylam": 32.4308,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.5,
+        "dc": 10.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17642",
+      "ad": "Konya Teknokent",
+      "operator": "Tripy",
+      "adres": "Akademi Mahallesi Gürbulut Caddesi  No:67 Selçuklu / KONYA",
+      "ilce": "Selçuklu",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.0013,
+      "boylam": 32.5076,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 7.8,
+        "dc": 11,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5758",
+      "ad": "Kentplaza AVM",
+      "operator": "Karbon Nötr Konya",
+      "adres": "Bedir Mahallesi Ataseven Caddesi  No:2 Selçuklu / KONYA",
+      "ilce": "Selçuklu",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 37.905932,
+      "boylam": 32.495355,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.39,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17858",
+      "ad": "Faruk Ulular Mühendislik Ltd.Şti.",
+      "operator": "Karbon Nötr Konya",
+      "adres": "Sahibata Mahallesi Taşcami Uzunharmanlar Caddesi  No:23 /1 Meram / KONYA",
+      "ilce": "Meram",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.88639,
+      "boylam": 32.49436,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.39,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4654",
+      "ad": "SELÇUK OTEL",
+      "operator": "AOSTECHNOLOGY",
+      "adres": "Şemsi Tebrizi Mahallesi Kazanlı Sokağı  No:6 Karatay / KONYA",
+      "ilce": "Karatay",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.872925,
+      "boylam": 32.495598,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.8,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13970",
+      "ad": "KIVILCIM BULVAR AVM",
+      "operator": "Q Charge",
+      "adres": "Bosna Hersek Mahallesi Osmanlı Caddesi  No:1 Selçuklu / KONYA",
+      "ilce": "Selçuklu",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.010363,
+      "boylam": 32.520546,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4358",
+      "ad": "Prime",
+      "operator": "getacharge",
+      "adres": "Horozluhan Mahallesi Dr. Sadık Ahmet Caddesi  No:98/A Selçuklu / KONYA",
+      "ilce": "Selçuklu",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.947064,
+      "boylam": 32.521524,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10361",
+      "ad": "Attarlar Konya - Audi",
+      "operator": "D-Charge",
+      "adres": "Fevziçakmak Mahallesi  No:188  Adana Yolu Köprülü Kavşağı Karatay / KONYA",
+      "ilce": "Karatay",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.91511,
+      "boylam": 32.519218,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14048",
+      "ad": "File Alavardı, Meram - DC",
+      "operator": "Otopriz",
+      "adres": "Alavardı Mahallesi Aziz Mahmut Hüdai Caddesi  No:88 Meram / KONYA",
+      "ilce": "Meram",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.875,
+      "boylam": 32.45,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4439",
+      "ad": "Dünyagöz Konya",
+      "operator": "Trugo",
+      "adres": "Bedir Mahallesi Sıvalı Sokağı  No:1 Selçuklu / KONYA",
+      "ilce": "Selçuklu",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.89854,
+      "boylam": 32.48498,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7484",
+      "ad": "Selçuk Üniversitesi",
+      "operator": "Trugo",
+      "adres": "Ardıçlı Mahallesi Hamdullah Suphi Tanrıöver Caddesi Selçuklu / KONYA",
+      "ilce": "Selçuklu",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.024537,
+      "boylam": 32.508075,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19315",
+      "ad": "Günseven Akaryakıt İstasyonu",
+      "operator": "Trugo",
+      "adres": "Akören Mahallesi 134608. Caddesi  No:1 Karapınar / KONYA",
+      "ilce": "Karapınar",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.616392,
+      "boylam": 33.851114,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19328",
+      "ad": "Emin Ercanlar Akaryakıt İstasyonu",
+      "operator": "Trugo",
+      "adres": "Camiiatik Mahallesi Alparslan Türkeş Caddesi  No:1 Ilgın / KONYA",
+      "ilce": "Ilgın",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.288953,
+      "boylam": 31.909598,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19337",
+      "ad": "Ilgın Ticaret Borsası-2",
+      "operator": "Trugo",
+      "adres": "İstasyon Mahallesi 117151 Caddesi  No:1 Ilgın / KONYA",
+      "ilce": "Ilgın",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.290166,
+      "boylam": 31.919266,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21320",
+      "ad": "Grand Hotel Konya",
+      "operator": "Trugo",
+      "adres": "Bosna Hersek Mahallesi Yeni İstanbul Caddesi 231 Sokağı Selçuklu / KONYA",
+      "ilce": "Selçuklu",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.005734,
+      "boylam": 32.51708,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22348",
+      "ad": "Novaland AVM",
+      "operator": "Trugo",
+      "adres": "Sancak Mahallesi Veysel Karani Caddesi Selçuklu / KONYA",
+      "ilce": "Selçuklu",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.949845,
+      "boylam": 32.523714,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4325",
+      "ad": "KALE PAZARLAMA İSTİKBAL",
+      "operator": "Trugo",
+      "adres": "Sancak Mahallesi Yeni İstanbul Caddesi  No:90 Selçuklu / KONYA",
+      "ilce": "Selçuklu",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.94752,
+      "boylam": 32.51361,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23721",
+      "ad": "Cihanbeyli Opet Tuncer Akaryakıt İstasyonu",
+      "operator": "Trugo",
+      "adres": "Karşıyaka Mahallesi Ankara Caddesi  No:1127 Cihanbeyli / KONYA",
+      "ilce": "Cihanbeyli",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.632123,
+      "boylam": 32.923038,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23900",
+      "ad": "Üçeller Akaryakıt İstasyonu",
+      "operator": "Trugo",
+      "adres": "Aziziye Mahallesi 95411 Sokağı Ereğli / KONYA",
+      "ilce": "Ereğli",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.658922,
+      "boylam": 34.341389,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2763",
+      "ad": "Özkaymak Konya Hotel, Konya",
+      "operator": "eşarj",
+      "adres": "Musalla Bağları Mahallesi Ahmet Hilmi Nalçacı Caddesi  No:92 Selçuklu / KONYA",
+      "ilce": "Selçuklu",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.888281,
+      "boylam": 32.495606,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2765",
+      "ad": "Merkon Otomotiv, Konya",
+      "operator": "eşarj",
+      "adres": "Horozluhan Mahallesi Çevreseli Sokağı  No:2 Selçuklu / KONYA",
+      "ilce": "Selçuklu",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.920953,
+      "boylam": 32.522056,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2766",
+      "ad": "Özkaymak Otomotiv, Konya",
+      "operator": "eşarj",
+      "adres": "Horozluhan Mahallesi İstanbul Yolu Caddesi  No:38 Selçuklu / KONYA",
+      "ilce": "Selçuklu",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.925611,
+      "boylam": 32.508889,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2769",
+      "ad": "Reva Nutrition, Konya",
+      "operator": "eşarj",
+      "adres": "Tatlıcak Mahallesi Kavaf Sokağı  No:47 Karatay / KONYA",
+      "ilce": "Karatay",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.867506,
+      "boylam": 32.566978,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10543",
+      "ad": "Özkaymak Krom, Konya",
+      "operator": "eşarj",
+      "adres": "Durunday Mahallesi Dutlu Caddesi  No:32 Meram / KONYA",
+      "ilce": "Meram",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.826642,
+      "boylam": 32.409633,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10574",
+      "ad": "Akbaşlar Tarım, Konya",
+      "operator": "eşarj",
+      "adres": "Kuzucu Mahallesi  Konya Karaman Yolu Üzeri 60.km. Çumra / KONYA",
+      "ilce": "Çumra",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.374167,
+      "boylam": 32.784083,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13173",
+      "ad": "Sekizli Mak. & Vinç Aş., Konya",
+      "operator": "eşarj",
+      "adres": "Fevziçakmak Mahallesi 10650. Caddesi  No:3 Karatay / KONYA",
+      "ilce": "Karatay",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.914531,
+      "boylam": 32.550314,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16155",
+      "ad": "Kaysan Batıkent",
+      "operator": "MYPOWER",
+      "adres": "Yazır Mahallesi Öztopraklar Caddesi  No:13 Selçuklu / KONYA",
+      "ilce": "Selçuklu",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.968887,
+      "boylam": 32.510029,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 11.5,
+        "dc": 13.6,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22243",
+      "ad": "ÖZDEMİR PETROL Opet",
+      "operator": "ovolt",
+      "adres": "Kılınçarslan Mahallesi Çevreyolu Caddesi  No:70 Selçuklu / KONYA",
+      "ilce": "Selçuklu",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.891125,
+      "boylam": 32.470924,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9261",
+      "ad": "GENÇ DEĞİRMEN",
+      "operator": "ovolt",
+      "adres": "Aşağı Pınarbaşı Mahallesi Ankara Caddesi  No:245 Selçuklu / KONYA",
+      "ilce": "Selçuklu",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.010028,
+      "boylam": 32.615703,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22787",
+      "ad": "KONYA SELÇUKPARK",
+      "operator": "gotedygo",
+      "adres": "Selçuk Mahallesi Birinci Caddesi Selçuklu / KONYA",
+      "ilce": "Selçuklu",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 7,
+      "enlem": 37.8806,
+      "boylam": 32.4554,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16809",
+      "ad": "PO Konya Karatay",
+      "operator": "5 şarj",
+      "adres": "Fetih Mahallesi Adana Çevre Yolu Caddesi  No:76 Karatay / KONYA",
+      "ilce": "Karatay",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.887,
+      "boylam": 32.5413,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15644",
+      "ad": "Opet Koçlar",
+      "operator": "wat mobilite",
+      "adres": "İstasyon Mahallesi Yeni İstanbul Caddesi  No:1710 Ilgın / KONYA",
+      "ilce": "Ilgın",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.2876,
+      "boylam": 31.9015,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14271",
+      "ad": "Opet Şeflek",
+      "operator": "wat mobilite",
+      "adres": "Kosova Mahallesi Yeni İstanbul Caddesi  No:118 Selçuklu / KONYA",
+      "ilce": "Selçuklu",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.968,
+      "boylam": 32.5163,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5526",
+      "ad": "AKTAY BETON Otoparkı",
+      "operator": "VOLTGO",
+      "adres": "Talat Paşa Mahallesi Meydanbaşı Caddesi  No:118 Ereğli / KONYA",
+      "ilce": "Ereğli",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.526,
+      "boylam": 34.076,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.4,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5927",
+      "ad": "MFC Petrol Otoparkı",
+      "operator": "VOLTGO",
+      "adres": "Barbaros Mahallesi Anafartalar Caddesi  No:34 Ereğli / KONYA",
+      "ilce": "Ereğli",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.5057,
+      "boylam": 34.0351,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.4,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22580",
+      "ad": "Hadim Belediye Oteli",
+      "operator": "POWERŞARJ",
+      "adres": "Taşpınar Mahallesi 103028 Caddesi  No:28 Hadim / KONYA",
+      "ilce": "Hadim",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.98789,
+      "boylam": 32.46205,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2238",
+      "ad": "ZİRVE DİNLENME TESİSİ",
+      "operator": "POWERŞARJ",
+      "adres": "Madenli Mahallesi Seydişehir / KONYA",
+      "ilce": "Seydişehir",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.23577,
+      "boylam": 31.91855,
+      "yesilEnerji": false,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2233",
+      "ad": "BÜSAN OSB",
+      "operator": "POWERŞARJ",
+      "adres": "Fevzi Çakmak Mahallesi Karatay / KONYA",
+      "ilce": "Karatay",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.919793,
+      "boylam": 32.537139,
+      "yesilEnerji": false,
+      "mekanTuru": "sanayi",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2234",
+      "ad": "ZENGEN DOST CÖMERT",
+      "operator": "POWERŞARJ",
+      "adres": "Zengen Mahallesi Ereğli / KONYA",
+      "ilce": "Ereğli",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.8076,
+      "boylam": 34.21227,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9411",
+      "ad": "Kulu Yenibahar Fırın",
+      "operator": "POWERŞARJ",
+      "adres": "Alparslan Mahallesi Öğretmen Evleri Caddesi Kulu / KONYA",
+      "ilce": "Kulu",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 39.0889,
+      "boylam": 33.07152,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2236",
+      "ad": "COTECH GARAGE",
+      "operator": "POWERŞARJ",
+      "adres": "Fevzi Çakmak Mahallesi Karatay / KONYA",
+      "ilce": "Karatay",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.92538,
+      "boylam": 32.53235,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24194",
+      "ad": "Bozkır Belediyesi Açık Otopark",
+      "operator": "POWERŞARJ",
+      "adres": "Demirasaf Mahallesi Şerife Ülker Caddesi Caddesi  No:4a Bozkır / KONYA",
+      "ilce": "Bozkır",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.189465,
+      "boylam": 32.247328,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10051",
+      "ad": "BEYŞEHİR KÜLTÜR MERKEZİ",
+      "operator": "ŞarjMatik",
+      "adres": "Müftü Mahallesi Beyşehir Caddesi  No:2155 Beyşehir / KONYA",
+      "ilce": "Beyşehir",
+      "gucKw": 90,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.685304,
+      "boylam": 31.728095,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/5899",
+      "ad": "AKADEMİ MERAM HASTANESİ",
+      "operator": "ŞarjMatik",
+      "adres": "Alaverdi Mahallesi Beyşehir Caddesi  No:181 Meram / KONYA",
+      "ilce": "Meram",
+      "gucKw": 90,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 12,
+      "enlem": 37.743022,
+      "boylam": 32.265388,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/4859",
+      "ad": "BUĞDAYLAR PETROL",
+      "operator": "Monokon elektrik",
+      "adres": "Güvercinlik Mahallesi Göktuğ Caddesi Çumra / KONYA",
+      "ilce": "Çumra",
+      "gucKw": 90,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.563821,
+      "boylam": 32.841875,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 8.5,
+        "dc": 10.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20947",
+      "ad": "Mevlana Katlı Otopark",
+      "operator": "Trugo",
+      "adres": "Aziziye Mahallesi Selimiye Caddesi  No:11/1 Karatay / KONYA",
+      "ilce": "Karatay",
+      "gucKw": 90,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.87,
+      "boylam": 32.5022,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18112",
+      "ad": "Ladik Kalkınma Kooperatif, Konya",
+      "operator": "eşarj",
+      "adres": "Ladik Mahallesi Yeni İstanbul Caddesi  No:713 Sarayönü / KONYA",
+      "ilce": "Sarayönü",
+      "gucKw": 90,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.2032,
+      "boylam": 32.401019,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14133",
+      "ad": "ASTORŞARJ DEMİRKAPI DİNLENME TESİSLERİ",
+      "operator": "ASTOR",
+      "adres": "Üstünler Mahallesi Üstünler Caddesi Beyşehir / KONYA",
+      "ilce": "Beyşehir",
+      "gucKw": 90,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.57688,
+      "boylam": 31.56426,
+      "yesilEnerji": false,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23462",
+      "ad": "CW PLUS KONYA",
+      "operator": "CHARGING VEHICLES CV",
+      "adres": "İstiklal Mahallesi Kanal Caddesi  No:260G Karatay / KONYA",
+      "ilce": "Karatay",
+      "gucKw": 90,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.853808,
+      "boylam": 32.549411,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23155",
+      "ad": "Özkan Petrol",
+      "operator": "Elaris Elektrikli Araç Şarj Hizmetleri",
+      "adres": "Fatih Mahallesi Mimar Sinan Caddesi  No:24 Yunak / KONYA",
+      "ilce": "Yunak",
+      "gucKw": 80,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.81177,
+      "boylam": 31.74286,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 10,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20025",
+      "ad": "Hektar Plaza, Karatay - DC",
+      "operator": "Otopriz",
+      "adres": "Sarıyakup Mahallesi Taberdar Caddesi  No:3 Karatay / KONYA",
+      "ilce": "Karatay",
+      "gucKw": 80,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.8633,
+      "boylam": 32.5026,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16109",
+      "ad": "FORUM CENTER AVM OFİS",
+      "operator": "VOLTRUN",
+      "adres": "Malazgirt Mahallesi Eyüpsultan Caddesi  No:UT Selçuklu / KONYA",
+      "ilce": "Selçuklu",
+      "gucKw": 80,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.93675,
+      "boylam": 32.49961,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8991",
+      "ad": "HANLARREST_KONYA_ŞARJMATİK",
+      "operator": "ŞarjMatik",
+      "adres": "Kızılören Mahallesi Beyşehir Caddesi  No:509 Meram / KONYA",
+      "ilce": "Meram",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 37.872568,
+      "boylam": 32.423098,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/11385",
+      "ad": "HUNT GROUP OTOMOTİV SANAYİ VE TİCARET LİMİTED ŞİRKETİ",
+      "operator": "ŞarjMatik",
+      "adres": "Çukurağıl Mahallesi Beyşehir Caddesi  No:990 Beyşehir / KONYA",
+      "ilce": "Beyşehir",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.886486,
+      "boylam": 31.897741,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/10165",
+      "ad": "RAVZA CAMİİ ÖNÜ",
+      "operator": "Monokon elektrik",
+      "adres": "Fevziçakmak Mahallesi Aslım Caddesi  No:72 Karatay / KONYA",
+      "ilce": "Karatay",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.934488,
+      "boylam": 32.573523,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.5,
+        "dc": 10.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3656",
+      "ad": "GÜRBÜZOĞULLARI - SELÇUKLU",
+      "operator": "Monokon elektrik",
+      "adres": "Fevzi Çakmak Mahallesi Hüdai Sokağı  No:4/1 Karatay / KONYA",
+      "ilce": "Karatay",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.919095,
+      "boylam": 32.525209,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.5,
+        "dc": 10.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2790",
+      "ad": "Enelsis Endüstriyel Elektronik Sistemler",
+      "operator": "vilampo",
+      "adres": "Fevziçakmak Mahallesi 10757 Sokağı  No:5/C Karatay / KONYA",
+      "ilce": "Karatay",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 37.93976,
+      "boylam": 32.55973,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.39,
+        "dc": 12.29,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5757",
+      "ad": "Özel Konya Farabi Hastanesi",
+      "operator": "Karbon Nötr Konya",
+      "adres": "Kosova Mahallesi Ebru Sokağı  No:14 Selçuklu / KONYA",
+      "ilce": "Selçuklu",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 37.979279,
+      "boylam": 32.520153,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.39,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8031",
+      "ad": "KOS Bankalar Bölgesi",
+      "operator": "Karbon Nötr Konya",
+      "adres": "Osb D Mahallesi Kırım Caddesi Selçuklu / KONYA",
+      "ilce": "Selçuklu",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.984841,
+      "boylam": 32.602304,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.39,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10684",
+      "ad": "Kızılkaya Ticaret Merkezi",
+      "operator": "Karbon Nötr Konya",
+      "adres": "Şeyh Şamil Mahallesi Doç. Dr. Halil Ürün Caddesi Eylül Sokağı  No:2 Selçuklu / KONYA",
+      "ilce": "Selçuklu",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.94762,
+      "boylam": 32.49721,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.39,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4608",
+      "ad": "Selçuklu Belediyesi Hizmet Binası",
+      "operator": "Karbon Nötr Konya",
+      "adres": "Şeyh Şamil Mahallesi Doç. Dr. Halil Ürün Caddesi  No:19 Selçuklu / KONYA",
+      "ilce": "Selçuklu",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.94667,
+      "boylam": 32.50133,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.39,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4834",
+      "ad": "Bak Bu Gross Market",
+      "operator": "Karbon Nötr Konya",
+      "adres": "Fatih Mahallesi Yeni İstanbul Caddesi  No:24 Selçuklu / KONYA",
+      "ilce": "Selçuklu",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 8,
+      "enlem": 37.90908,
+      "boylam": 32.49937,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.39,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9874",
+      "ad": "Otojet - Altanlar Akaryakıt",
+      "operator": "Otojet",
+      "adres": "Akşemsettin Mahallesi Çevreyolu Caddesi  No:39/A Selçuklu / KONYA",
+      "ilce": "Selçuklu",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.88715,
+      "boylam": 32.46054,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11596",
+      "ad": "Otojet - TotalEnergies Konya Petrol",
+      "operator": "Otojet",
+      "adres": "Fatih Mahallesi Yeni İstanbul Caddesi  No:14 B Selçuklu / KONYA",
+      "ilce": "Selçuklu",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.910238,
+      "boylam": 32.499855,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4046",
+      "ad": "Otojet - Ata Petrol Alaaddin Şubesi",
+      "operator": "Otojet",
+      "adres": "Şemsi Tebrizi Mahallesi Ankara Caddesi  No:18 Karatay / KONYA",
+      "ilce": "Karatay",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.87684,
+      "boylam": 32.49397,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18849",
+      "ad": "Başkent Üniversitesi Hastanesi Konya",
+      "operator": "otoWATT",
+      "adres": "Hocacihan Saray Mahallesi Saray Caddesi  No:1 Selçuklu / KONYA",
+      "ilce": "Selçuklu",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.884565,
+      "boylam": 32.456694,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2920",
+      "ad": "TARTANLAR AVM",
+      "operator": "TORA",
+      "adres": "Sandıklı Mahallesi 19 Mayıs Caddesi 13255 Sokağı  No:3/a /İÇ KAPI NO: 1 Karapınar / KONYA",
+      "ilce": "Karapınar",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.708646,
+      "boylam": 33.541566,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6739",
+      "ad": "AKF Grup – Skywell Bayii – Skyhouse",
+      "operator": "zes",
+      "adres": "Kosova Mahallesi Yeni İstanbul Caddesi  No:224 Selçuklu / KONYA",
+      "ilce": "Selçuklu",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.998942,
+      "boylam": 32.5201,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6740",
+      "ad": "Anemon Otel Konya",
+      "operator": "zes",
+      "adres": "Işıklar Mahallesi Belen Caddesi 2 Sk Sokağı Selçuklu / KONYA",
+      "ilce": "Selçuklu",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.894672,
+      "boylam": 32.481701,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13718",
+      "ad": "Kıvılcım Bulvar AVM",
+      "operator": "zes",
+      "adres": "Bosna Hersek Mahallesi Yasin Caddesi  No:2 Selçuklu / KONYA",
+      "ilce": "Selçuklu",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.010439,
+      "boylam": 32.520715,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18062",
+      "ad": "Sırçalı Hotel",
+      "operator": "zes",
+      "adres": "Sahibata Mahallesi İbni Bibi Caddesi  No:3 Meram / KONYA",
+      "ilce": "Meram",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.868985,
+      "boylam": 32.494704,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1155",
+      "ad": "Hilton Garden lnn Konya",
+      "operator": "zes",
+      "adres": "Aziziye Mahallesi Kışlaönü Sokağı  No:41 Karatay / KONYA",
+      "ilce": "Karatay",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 37.868733,
+      "boylam": 32.512737,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20481",
+      "ad": "M1 Konya AVM",
+      "operator": "zes",
+      "adres": "Yazır Mahallesi Doç.dr.halil Ürün Caddesi  No:22/79 Selçuklu / KONYA",
+      "ilce": "Selçuklu",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.951129,
+      "boylam": 32.495321,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2453",
+      "ad": "Metro Market Konya",
+      "operator": "zes",
+      "adres": "Ulubatlı Hasan Mahallesi Ankara Caddesi  No:14 Karatay / KONYA",
+      "ilce": "Karatay",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 8,
+      "enlem": 37.901152,
+      "boylam": 32.51265,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5308",
+      "ad": "MEDOVA HASTANESİ",
+      "operator": "ENH ŞARJ",
+      "adres": "Şeyh Şamil Mahallesi Dosteli Caddesi  No:52 /11 Selçuklu / KONYA",
+      "ilce": "Selçuklu",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 37.9451,
+      "boylam": 32.5025,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/7986",
+      "ad": "İNCİ ÇİÇEĞİ PASTANESİ DC",
+      "operator": "MYZCO",
+      "adres": "Yazır Mahallesi Öztekinler Sok Caddesi Ulusal Sokağı  No:26 Selçuklu / KONYA",
+      "ilce": "Selçuklu",
+      "gucKw": 30,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.956232,
+      "boylam": 32.501251,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 11.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3661",
+      "ad": "Otojet - Ata Petrol Ortakonak Şubesi",
+      "operator": "Otojet",
+      "adres": "Zivecik Mahallesi Aksaray Çevreyolu Caddesi  No:208/2 Karatay / KONYA",
+      "ilce": "Karatay",
+      "gucKw": 30,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.96945,
+      "boylam": 32.68375,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11194",
+      "ad": "EMAR PETROL YENİSİLLE",
+      "operator": "ŞarjMatik",
+      "adres": "Akıncılar Mahallesi Yenisille Caddesi  No:40 Selçuklu / KONYA",
+      "ilce": "Selçuklu",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.898199,
+      "boylam": 32.4716,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/8560",
+      "ad": "BİTİM İNŞAAT ELEKTRİKLİ ARAÇ ŞARJ İSTASYONU",
+      "operator": "ŞarjMatik",
+      "adres": "Sille Mahallesi Semavi Caddesi  No:87 Selçuklu / KONYA",
+      "ilce": "Selçuklu",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 7,
+      "enlem": 37.918707,
+      "boylam": 32.466558,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/8988",
+      "ad": "ÇAMLICABASIMYAYIN_BEYŞEHİR_ŞARJMATİK",
+      "operator": "ŞarjMatik",
+      "adres": "Ağılönü Mahallesi 41389 Caddesi  No:4 Beyşehir / KONYA",
+      "ilce": "Beyşehir",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 7,
+      "enlem": 37.64172,
+      "boylam": 31.740399,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/12130",
+      "ad": "ÖMEROĞLU KALIP MOBİLYA METAL İNŞ.SAN.VE TİC.LTD.ŞTİ",
+      "operator": "ŞarjMatik",
+      "adres": "Fevzi Çakmak Mahallesi Ayyıldız Caddesi  No:103 Karatay / KONYA",
+      "ilce": "Karatay",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.923104,
+      "boylam": 32.57121,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/7569",
+      "ad": "ARKSAN",
+      "operator": "ŞarjMatik",
+      "adres": "Horozluhan Mahallesi Saraycık Caddesi  No:134 Selçuklu / KONYA",
+      "ilce": "Selçuklu",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.915146,
+      "boylam": 32.509464,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/8959",
+      "ad": "MUAMMER ALTUNAY_KONYA_ŞARJMATİK",
+      "operator": "ŞarjMatik",
+      "adres": "Ateşbaz Veli Mahallesi İkiçayarası Caddesi  No:68 /A1 Meram / KONYA",
+      "ilce": "Meram",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.743022,
+      "boylam": 32.265388,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/7566",
+      "ad": "Ömeroğlu Kalıp",
+      "operator": "ŞarjMatik",
+      "adres": "Fevzi Çakmak Mahallesi Ayyıldız Caddesi  No:103_C A BLOK Karatay / KONYA",
+      "ilce": "Karatay",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.925063,
+      "boylam": 32.57121,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/7321",
+      "ad": "BÜSAN-2",
+      "operator": "ŞarjMatik",
+      "adres": "Fevzi Çakmak Mahallesi 10777 Caddesi  No:1 Karatay / KONYA",
+      "ilce": "Karatay",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.948495,
+      "boylam": 32.579849,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/7331",
+      "ad": "BÜSAN-1",
+      "operator": "ŞarjMatik",
+      "adres": "Fevziçakmak Mahallesi 10644 Caddesi  No:11 Karatay / KONYA",
+      "ilce": "Karatay",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.91676,
+      "boylam": 32.540127,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/5900",
+      "ad": "AKADEMİ KONYA HASTANESİ",
+      "operator": "ŞarjMatik",
+      "adres": "Piperi Mahallesi Furgan Dede Caddesi  No:12 Meram / KONYA",
+      "ilce": "Meram",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.743022,
+      "boylam": 32.265388,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/6610",
+      "ad": "LADİK GÖKKUŞAĞI RESTORANT",
+      "operator": "ŞarjMatik",
+      "adres": "Ladik Mahallesi Yeni İstanbul Caddesi  No:947(1) Sarayönü / KONYA",
+      "ilce": "Sarayönü",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.008237,
+      "boylam": 28.978358,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/20869",
+      "ad": "Erşan Petrol",
+      "operator": "Elaris Elektrikli Araç Şarj Hizmetleri",
+      "adres": "Fatih Mahallesi Mimar Sinan Caddesi  No:1 Yunak / KONYA",
+      "ilce": "Yunak",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.811124,
+      "boylam": 31.738421,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 10,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5209",
+      "ad": "Inno Park Konya Teknoloji Geliştirme Bölgesi",
+      "operator": "Monokon elektrik",
+      "adres": "Büyükkayacık Mahallesi 101. Caddesi  No:2 Selçuklu / KONYA",
+      "ilce": "Selçuklu",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.956376,
+      "boylam": 32.590517,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.5,
+        "dc": 10.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5372",
+      "ad": "GÜNDOĞDU PETR.ÜRÜNLERİ",
+      "operator": "Monokon elektrik",
+      "adres": "Karahüyük Mahallesi Antalya Çevre Yolu Caddesi  No:234 Meram / KONYA",
+      "ilce": "Meram",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.80923,
+      "boylam": 32.429582,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.5,
+        "dc": 10.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6985",
+      "ad": "5 INC MERAM",
+      "operator": "Monokon elektrik",
+      "adres": "Durunday Mahallesi Mahallesi Hacıgiden Sokak Sokağı  No:46 Meram / KONYA",
+      "ilce": "Meram",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.831,
+      "boylam": 32.415,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.5,
+        "dc": 10.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7814",
+      "ad": "ARMAĞAN KOLEJİ - MERAM",
+      "operator": "Monokon elektrik",
+      "adres": "Melikşah Mah Mahallesi Çamburnu Cad. Caddesi  No:10 Meram / KONYA",
+      "ilce": "Meram",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.8701,
+      "boylam": 32.4661,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.5,
+        "dc": 10.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3563",
+      "ad": "CHERRY GARDEN HOTEL - ESTEL TURIZM",
+      "operator": "Monokon elektrik",
+      "adres": "Belceağaç Mahallesi Baraj Caddesi  No:No:124 Ereğli / KONYA",
+      "ilce": "Ereğli",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 37.465668,
+      "boylam": 34.107021,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 8.5,
+        "dc": 10.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5351",
+      "ad": "REFİK KOÇAK PETROL",
+      "operator": "Monokon elektrik",
+      "adres": "Alparslan Mahallesi Anıt Caddesi  No:16 Ereğli / KONYA",
+      "ilce": "Ereğli",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.5173,
+      "boylam": 34.0522,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 8.5,
+        "dc": 10.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3986",
+      "ad": "HAMİT PETROL",
+      "operator": "Monokon elektrik",
+      "adres": "Gevrekli Mahallesi Antalya Çevreyolu Caddesi  No:NO:1705 Seydişehir / KONYA",
+      "ilce": "Seydişehir",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.549073,
+      "boylam": 31.88036,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 8.5,
+        "dc": 10.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5139",
+      "ad": "KOS Cami Yanı",
+      "operator": "Monokon elektrik",
+      "adres": "Büyükkayacık Mahallesi Evrenköy Caddesi  No:12 Selçuklu / KONYA",
+      "ilce": "Selçuklu",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.97341,
+      "boylam": 32.60948,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.5,
+        "dc": 10.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15350",
+      "ad": "MİGROS PIRÖMER EREĞLİ MM",
+      "operator": "MİGGO",
+      "adres": "Pirömer Mahallesi Üçgöz Caddesi  No:34A Ereğli / KONYA",
+      "ilce": "Ereğli",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.509291,
+      "boylam": 34.045723,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7329",
+      "ad": "AYGIN İSTİKBAL",
+      "operator": "enertürk rhg enerji",
+      "adres": "Namık Kemal Mahallesi Konya-ereğli Caddesi  No:1989 Ereğli / KONYA",
+      "ilce": "Ereğli",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.528109,
+      "boylam": 34.04515,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10494",
+      "ad": "ŞENELLER MOBİLYA",
+      "operator": "enertürk rhg enerji",
+      "adres": "Seyran Mahallesi Sanayi Caddesi  No:33 Akşehir / KONYA",
+      "ilce": "Akşehir",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.35418,
+      "boylam": 31.4331,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8159",
+      "ad": "KAMAY MOBİLYA",
+      "operator": "enertürk rhg enerji",
+      "adres": "Musalla Bağları Mahallesi Belh Caddesi  No:21 Selçuklu / KONYA",
+      "ilce": "Selçuklu",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.895083,
+      "boylam": 32.500338,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5617",
+      "ad": "TÜVTÜRK Araç Muayene İstasyonu-Karatay/KONYA",
+      "operator": "TÜVTURK",
+      "adres": "Hacıyusufmescit Mahallesi Adana Çevre Yolu Caddesi  No:77 Karatay / KONYA",
+      "ilce": "Karatay",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.89597,
+      "boylam": 32.53923,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4527",
+      "ad": "Müsiad Merkez Binası",
+      "operator": "Karbon Nötr Konya",
+      "adres": "Havzan Mahallesi Sapanca Sokağı  No:3/A  - Meram / KONYA",
+      "ilce": "Meram",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.86324,
+      "boylam": 32.47487,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.39,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4609",
+      "ad": "Selçuklu Sancak Yüzme Havuzu",
+      "operator": "Karbon Nötr Konya",
+      "adres": "Dikilitaş Mahallesi Veysel Karani Caddesi  No:15 /1 Selçuklu / KONYA",
+      "ilce": "Selçuklu",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.95365,
+      "boylam": 32.522063,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.39,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4610",
+      "ad": "Tropikal Kelebek Bahçesi",
+      "operator": "Karbon Nötr Konya",
+      "adres": "Sille Mahallesi İsmail Kaya Caddesi  No:244 Selçuklu / KONYA",
+      "ilce": "Selçuklu",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.94806,
+      "boylam": 32.46279,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.39,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4836",
+      "ad": "Çetinler Market (Karkent)",
+      "operator": "Karbon Nötr Konya",
+      "adres": "Ulubatlıhasan Mahallesi Kırbaşı Caddesi  No:159/A1 Karatay / KONYA",
+      "ilce": "Karatay",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.89733,
+      "boylam": 32.52622,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.39,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4845",
+      "ad": "Çetinler Market (Ahmet Özcan Cad)",
+      "operator": "Karbon Nötr Konya",
+      "adres": "Uzunharmanlar Mahallesi Dr. Ahmet Özcan Caddesi  No:108/A Meram / KONYA",
+      "ilce": "Meram",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.8524,
+      "boylam": 32.49185,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.39,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5759",
+      "ad": "Odabaşı Tarım",
+      "operator": "Karbon Nötr Konya",
+      "adres": "Tatlıcak Mahallesi  No:101 Karatay / KONYA",
+      "ilce": "Karatay",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.856509,
+      "boylam": 32.641602,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.39,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5760",
+      "ad": "Umman Sadem Usta",
+      "operator": "Karbon Nötr Konya",
+      "adres": "Karahüyük Mahallesi Hatıp Caddesi  No:319/1-2 Meram / KONYA",
+      "ilce": "Meram",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.803319,
+      "boylam": 32.430383,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.39,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6600",
+      "ad": "Okkalar İnşaat",
+      "operator": "Karbon Nötr Konya",
+      "adres": "Aymanas Mahallesi Küçük Aymanas Caddesi  No:53 Meram / KONYA",
+      "ilce": "Meram",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.847777,
+      "boylam": 32.499868,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.39,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8032",
+      "ad": "KOS Hacı Ahmet Sarısaman Camii Bölgesi",
+      "operator": "Karbon Nötr Konya",
+      "adres": "Büyükkayacık Mahallesi Gümüştepe Sokağı Selçuklu / KONYA",
+      "ilce": "Selçuklu",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.973623,
+      "boylam": 32.609234,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.39,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5058",
+      "ad": "Karazoroğlu Dinlenme Tesisi",
+      "operator": "Karbon Nötr Konya",
+      "adres": "Sarıoğlan Mahallesi Bozkır Caddesi  No:62 Bozkır / KONYA",
+      "ilce": "Bozkır",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.21456,
+      "boylam": 32.554255,
+      "yesilEnerji": false,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.39,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5789",
+      "ad": "FECR ELEKTRİK",
+      "operator": "tunçmatik",
+      "adres": "Hasandedemescit Mahallesi Sedirler Caddesi  No:373/B Karatay / KONYA",
+      "ilce": "Karatay",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.888819,
+      "boylam": 32.533264,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13533",
+      "ad": "TCDD KONYA MERAM GAR",
+      "operator": "U-ŞARJ",
+      "adres": "Konevi Mahallesi Açıl Caddesi 1 Sokağı Meram / KONYA",
+      "ilce": "Meram",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.8652,
+      "boylam": 32.476,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.29,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24264",
+      "ad": "Ömeranlı Kulu",
+      "operator": "Trugo",
+      "adres": "Ömeranlı Mahallesi Ankara Caddesi  No:1638 Kulu / KONYA",
+      "ilce": "Kulu",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.9359,
+      "boylam": 32.9989,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20928",
+      "ad": "Japon Kyoto Prkı",
+      "operator": "evbee",
+      "adres": "Kosova Mahallesi Veysel Karani Caddesi  No:131/A Karatay / KONYA",
+      "ilce": "Karatay",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.97847,
+      "boylam": 32.52003,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7452",
+      "ad": "MERAM PORTAKAL",
+      "operator": "EPSIS",
+      "adres": "Havzan Mahallesi Yeni Meram Caddesi  No:39 Meram / KONYA",
+      "ilce": "Meram",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.868564,
+      "boylam": 32.47024,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 10.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12292",
+      "ad": "Karaağaçlılar Tarım Ürünleri 22kW",
+      "operator": "biogreen",
+      "adres": "Fetih Mahallesi Dede Korkut Sokağı  No:2A Karatay / KONYA",
+      "ilce": "Karatay",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.877876,
+      "boylam": 32.55127,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1931",
+      "ad": "Otel Dündar",
+      "operator": "zes",
+      "adres": "Feritpaşa Mahallesi Kerkük Caddesi  No:34 Selçuklu / KONYA",
+      "ilce": "Selçuklu",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.887558,
+      "boylam": 32.489775,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1946",
+      "ad": "Mutlu Oto Servis",
+      "operator": "zes",
+      "adres": "Horozluhan Mahallesi Ulus Sokağı  No:2 Selçuklu / KONYA",
+      "ilce": "Selçuklu",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.934145,
+      "boylam": 32.513394,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1948",
+      "ad": "Yeşil Beyaz Spor Merkezi",
+      "operator": "zes",
+      "adres": "Karaçigan Mahallesi Ali Ulvi Kurucu Caddesi  No:98 Karatay / KONYA",
+      "ilce": "Karatay",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.886461,
+      "boylam": 32.503329,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2700",
+      "ad": "Akşehir Özpark Otel",
+      "operator": "zes",
+      "adres": "Meydan Mahallesi İnönü Caddesi  No:96 Akşehir / KONYA",
+      "ilce": "Akşehir",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.359,
+      "boylam": 31.417737,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2703",
+      "ad": "Şekeroğlu Petrol",
+      "operator": "zes",
+      "adres": "Karataş Mahallesi Mimar Sinan Caddesi  No:6 Yunak / KONYA",
+      "ilce": "Yunak",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.820128,
+      "boylam": 31.781546,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5014",
+      "ad": "Tınaztepe Mağara Dinlenme Tesisleri",
+      "operator": "zes",
+      "adres": "Madenli Mahallesi  Tınaztepe Mağarası Seydişehir / KONYA",
+      "ilce": "Seydişehir",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.248084,
+      "boylam": 31.927248,
+      "yesilEnerji": true,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5015",
+      "ad": "Bera Konya",
+      "operator": "zes",
+      "adres": "Nişantaşı Mahallesi Dr. M. Hulusi Balbay Caddesi  No:9 Selçuklu / KONYA",
+      "ilce": "Selçuklu",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.877805,
+      "boylam": 32.48289,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8268",
+      "ad": "Koyuncular Petrol",
+      "operator": "zes",
+      "adres": "İshakuşağı Mahallesi Yunak Caddesi  No:1842/1 Çeltik / KONYA",
+      "ilce": "Çeltik",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.918574,
+      "boylam": 32.075234,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1145",
+      "ad": "Anemon Hotel Konya",
+      "operator": "zes",
+      "adres": "Işıklar Mahallesi Akifbey Sokağı  No:3 Selçuklu / KONYA",
+      "ilce": "Selçuklu",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.8943,
+      "boylam": 32.4812,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1156",
+      "ad": "Ibis Hotel Konya",
+      "operator": "zes",
+      "adres": "Şeker Mahallesi Çevreyolu Caddesi  No:36 Selçuklu / KONYA",
+      "ilce": "Selçuklu",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.886024,
+      "boylam": 32.460411,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1158",
+      "ad": "Karaaslan Hobi Bahçeleri Konya",
+      "operator": "zes",
+      "adres": "Karaaslan 100. Mahallesi Çizgi Sokağı  No:14 Karatay / KONYA",
+      "ilce": "Karatay",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.815778,
+      "boylam": 32.557048,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1159",
+      "ad": "Karatay Belediye Arkası Kapalı Otopark Konya",
+      "operator": "zes",
+      "adres": "Akçeşme Mahallesi Ufuk Caddesi Karatay / KONYA",
+      "ilce": "Karatay",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.867253,
+      "boylam": 32.503068,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1160",
+      "ad": "Karatay Belediyesi Kapalı Otopark Konya",
+      "operator": "zes",
+      "adres": "Aziziye Mahallesi Köprübaşı Caddesi  No:10 Karatay / KONYA",
+      "ilce": "Karatay",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.873673,
+      "boylam": 32.502365,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1161",
+      "ad": "Karatay Şehir Parkı Konya",
+      "operator": "zes",
+      "adres": "Fetih Mahallesi Tiftikçi Sokağı Karatay / KONYA",
+      "ilce": "Karatay",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.870293,
+      "boylam": 32.549681,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1162",
+      "ad": "Karatay Termal Otel",
+      "operator": "zes",
+      "adres": "İsmail Mahallesi 21867. Sokağı  No:80 /B/A Karatay / KONYA",
+      "ilce": "Karatay",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.733162,
+      "boylam": 33.054768,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1175",
+      "ad": "Ramada Plaza by Wyndham Konya",
+      "operator": "zes",
+      "adres": "Horozluhan Mahallesi Yeni İstanbul Caddesi  No:58 /A Selçuklu / KONYA",
+      "ilce": "Selçuklu",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.935062,
+      "boylam": 32.512011,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1177",
+      "ad": "Selçuklu Kanyon Parkı",
+      "operator": "zes",
+      "adres": "Yazı Mahallesi Cumhur Sokağı Selçuklu / KONYA",
+      "ilce": "Selçuklu",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.958528,
+      "boylam": 32.493477,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1179",
+      "ad": "Selçuklu Tenis Kulübü",
+      "operator": "zes",
+      "adres": "Yazır Mahallesi Fadıl Sokağı  No:12 Selçuklu / KONYA",
+      "ilce": "Selçuklu",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.954754,
+      "boylam": 32.495797,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1180",
+      "ad": "Sille Baraj Parkı",
+      "operator": "zes",
+      "adres": "Sulutaş Mahallesi  Sille Baraj  Sulutaş Selçuklu / KONYA",
+      "ilce": "Selçuklu",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.931045,
+      "boylam": 32.402361,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1182",
+      "ad": "Spark Hotel Residence",
+      "operator": "zes",
+      "adres": "Bosna Hersek Mahallesi Osmanlı Caddesi  No:1 /H Selçuklu / KONYA",
+      "ilce": "Selçuklu",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.010207,
+      "boylam": 32.520855,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1183",
+      "ad": "Şems Kapalı Otopark Konya",
+      "operator": "zes",
+      "adres": "Şemsitebrizi Mahallesi 19 Mayıs Sokağı Selçuklu / KONYA",
+      "ilce": "Selçuklu",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.874725,
+      "boylam": 32.495961,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1184",
+      "ad": "TP Kağnıbeli Petrol Konya",
+      "operator": "zes",
+      "adres": "Eğribayat Mahallesi  No:502 Selçuklu / KONYA",
+      "ilce": "Selçuklu",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.110372,
+      "boylam": 32.733483,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1185",
+      "ad": "TP Karapınar Nakipoğlu Petrol Konya",
+      "operator": "zes",
+      "adres": "Fatih Mahallesi Zafer Caddesi  No:124 Karapınar / KONYA",
+      "ilce": "Karapınar",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.72858,
+      "boylam": 33.552056,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8825",
+      "ad": "Saraypark TP",
+      "operator": "zes",
+      "adres": "Zengen Mahallesi Aksaray Çevre Yolu Caddesi  No:147 Ereğli / KONYA",
+      "ilce": "Ereğli",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.85924,
+      "boylam": 34.16634,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10444",
+      "ad": "Novaland Outlet Konya Kapalı Otopark",
+      "operator": "zes",
+      "adres": "Sancak Mahallesi Veysel Karani Caddesi  No:6 Selçuklu / KONYA",
+      "ilce": "Selçuklu",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.94839,
+      "boylam": 32.5255,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10828",
+      "ad": "Garp Otel Akşehir Konya",
+      "operator": "zes",
+      "adres": "Eskikale Mahallesi Tabakhamam Caddesi  No:55 Akşehir / KONYA",
+      "ilce": "Akşehir",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.356231,
+      "boylam": 31.409019,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19474",
+      "ad": "Enntepe AVM Kapalı Otopark",
+      "operator": "zes",
+      "adres": "Kalenderhane Mahallesi Ankara Caddesi  No:70 Karatay / KONYA",
+      "ilce": "Karatay",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.886876,
+      "boylam": 32.50124,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6085",
+      "ad": "ÇELİKKAYALAR SELÇUKLU AVM KONYA",
+      "operator": "i-şarj",
+      "adres": "Dumlupınar Mahallesi Lale Caddesi  No:81 Selçuklu / KONYA",
+      "ilce": "Selçuklu",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.92801,
+      "boylam": 32.50824,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.98,
+        "dc": 11.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15295",
+      "ad": "FORUM PLAZA AVM",
+      "operator": "VOLTRUN",
+      "adres": "Horozlu Mahallesi İsfehan Caddesi  No:2/A Selçuklu / KONYA",
+      "ilce": "Selçuklu",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.90981,
+      "boylam": 32.50433,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1650",
+      "ad": "KONYA FORUM AVM",
+      "operator": "VOLTRUN",
+      "adres": "Bosna Hersek Mahallesi Osmanlı Caddesi  No:4171 Selçuklu / KONYA",
+      "ilce": "Selçuklu",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.009534,
+      "boylam": 32.521343,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1651",
+      "ad": "KONYA FORUM KAMPÜS AVM",
+      "operator": "VOLTRUN",
+      "adres": "Bosna Hersek Mahallesi İstanbul Caddesi Çetiner Sokağı  No:248/A-E Selçuklu / KONYA",
+      "ilce": "Selçuklu",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.016503,
+      "boylam": 32.517788,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1649",
+      "ad": "KONYA SELÇUKER CENTER",
+      "operator": "VOLTRUN",
+      "adres": "Parsana Mahallesi Zümrütova Sokağı  No:1/1 Selçuklu / KONYA",
+      "ilce": "Selçuklu",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.948631,
+      "boylam": 32.491521,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6100",
+      "ad": "BİTİM ANTİKA#BLUE ENERJİ#",
+      "operator": "ŞarjMatik",
+      "adres": "Erenköy Mahallesi Dildar Caddesi  No:3 Selçuklu / KONYA",
+      "ilce": "Selçuklu",
+      "gucKw": 20,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.91872,
+      "boylam": 32.467134,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/4843",
+      "ad": "Çetinler Market (Fetih Cad)",
+      "operator": "Karbon Nötr Konya",
+      "adres": "Doğuş Mahallesi Fetih Caddesi  No:256/A Karatay / KONYA",
+      "ilce": "Karatay",
+      "gucKw": 20,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.86208,
+      "boylam": 32.52456,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.39,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6596",
+      "ad": "Öztürkler Mobilya",
+      "operator": "Karbon Nötr Konya",
+      "adres": "Karşıyaka Mahallesi Halil Kadiroğlu Caddesi  No:4 Cihanbeyli / KONYA",
+      "ilce": "Cihanbeyli",
+      "gucKw": 20,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.655153,
+      "boylam": 32.918043,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.39,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19900",
+      "ad": "Çarşı Meram İş Merkezleri",
+      "operator": "biogreen",
+      "adres": "Yenişehir Mahallesi Gazze Caddesi  No:33 Meram / KONYA",
+      "ilce": "Meram",
+      "gucKw": 18,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.854,
+      "boylam": 32.472,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8233",
+      "ad": "Sümer Otel",
+      "operator": "Obişarj",
+      "adres": "Sümerbank Cad. Caddesi  No:19 Ereğli / KONYA",
+      "ilce": "Ereğli",
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.50573,
+      "boylam": 34.053684,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 15.95,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8987",
+      "ad": "NİSANYAĞMURLARI_EREĞLİ_ŞARJMATİK",
+      "operator": "ŞarjMatik",
+      "adres": "Toros Mahallesi 94470 Caddesi  No:3 /1 Ereğli / KONYA",
+      "ilce": "Ereğli",
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 11,
+      "enlem": 37.472372,
+      "boylam": 34.033333,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/9437",
+      "ad": "TURAV EXPORT GRUP_ŞARJMATİK",
+      "operator": "ŞarjMatik",
+      "adres": "Sarıköy Mahallesi Beyşehir Caddesi  No:1573 Beyşehir / KONYA",
+      "ilce": "Beyşehir",
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.795921,
+      "boylam": 31.805712,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/3677",
+      "ad": "MURAT BUĞDAY PETROL",
+      "operator": "Monokon elektrik",
+      "adres": "Çaybaşı Mahallesi Alparslan Türkeş Caddesi  No:136 Çumra / KONYA",
+      "ilce": "Çumra",
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.563022,
+      "boylam": 32.793673,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 8.5,
+        "dc": 10.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5353",
+      "ad": "FLORYA WEDDİNG DÜĞÜN SALONU",
+      "operator": "Monokon elektrik",
+      "adres": "Kosova Mahallesi Güneş Caddesi  No:1 Selçuklu / KONYA",
+      "ilce": "Selçuklu",
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.98329,
+      "boylam": 32.52033,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.5,
+        "dc": 10.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9460",
+      "ad": "KAHVEHAN PREMİUM",
+      "operator": "Monokon elektrik",
+      "adres": "Durunday Mah. Mahallesi Yeni Meram Cad Caddesi  No:2 Meram / KONYA",
+      "ilce": "Meram",
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.8526,
+      "boylam": 32.4221,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.5,
+        "dc": 10.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21147",
+      "ad": "İSTANBUL PASTANESİ",
+      "operator": "Monokon elektrik",
+      "adres": "Şeyhşamil Mahallesi Dr Halil Ürün Caddesi  No:27/A Selçuklu / KONYA",
+      "ilce": "Selçuklu",
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.947886,
+      "boylam": 32.495173,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.5,
+        "dc": 10.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7343",
+      "ad": "İLHANOĞULLARI",
+      "operator": "enertürk rhg enerji",
+      "adres": "Armağan Mahallesi Hoca Fakıh Caddesi  No:33 Meram / KONYA",
+      "ilce": "Meram",
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.872186,
+      "boylam": 32.468699,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14338",
+      "ad": "SEYRİ KONYA OTEL",
+      "operator": "ŞARJEN",
+      "adres": "Malazgirt Mahallesi Eyüp Sultan Caddesi  No:6 Selçuklu / KONYA",
+      "ilce": "Selçuklu",
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.936619,
+      "boylam": 32.501449,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 8.95,
+        "dc": 10.95,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8867",
+      "ad": "Sakyatan 1",
+      "operator": "zes",
+      "adres": "Sakyatan Mahallesi Konya Ereğli Caddesi  No:211 Karatay / KONYA",
+      "ilce": "Karatay",
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.838307,
+      "boylam": 32.783136,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14730",
+      "ad": "Başak Petrol",
+      "operator": "zes",
+      "adres": "Acıkuyu Mahallesi Ankara Caddesi  No:1491 Kulu / KONYA",
+      "ilce": "Kulu",
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.843582,
+      "boylam": 32.954997,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6086",
+      "ad": "ÇELİKKAYALAR ŞEHİT TOPEL ŞUBE KONYA",
+      "operator": "i-şarj",
+      "adres": "Şeker Mahallesi Demiryolu Caddesi  No:7-B Selçuklu / KONYA",
+      "ilce": "Selçuklu",
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.87648,
+      "boylam": 32.4784,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.98,
+        "dc": 11.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21940",
+      "ad": "Konya – Karatay - Cadde Prime Otoparkı",
+      "operator": "VOLTGO",
+      "adres": "İstiklal Mahallesi Şehit Fevzi Altınayak Caddesi  No:6/AD Karatay / KONYA",
+      "ilce": "Karatay",
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 37.855099,
+      "boylam": 32.550233,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.4,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23703",
+      "ad": "Konya – Karatay - Cadde Prime Otoparkı",
+      "operator": "VOLTGO",
+      "adres": "İstiklal Mahallesi Şehit Fevzi Altınayak Caddesi  No:6/AD Karatay / KONYA",
+      "ilce": "Karatay",
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 37.855099,
+      "boylam": 32.550233,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.4,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8985",
+      "ad": "EMAR İNŞAAT_YENİSİLLE_ŞARJMATİK",
+      "operator": "ŞarjMatik",
+      "adres": "Akıncılar Mahallesi Yeni Sille Caddesi  No:40 Selçuklu / KONYA",
+      "ilce": "Selçuklu",
+      "gucKw": 7.4,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.898199,
+      "boylam": 32.4716,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/5248",
+      "ad": "ADALET PLAZA(4) #BLUE ENERJİ#",
+      "operator": "ŞarjMatik",
+      "adres": "Akabe Mahallesi Şehit Furkan Doğan Caddesi  No:9  Adalet Plaza Karatay / KONYA",
+      "ilce": "Karatay",
+      "gucKw": 7.4,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.866278,
+      "boylam": 32.542652,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/5246",
+      "ad": "ADALET PLAZA(3) #BLEU ENERJİ#",
+      "operator": "ŞarjMatik",
+      "adres": "Akabe Mahallesi Şehit Furkan Doğan Caddesi  No:13  Adalet Plaza Karatay / KONYA",
+      "ilce": "Karatay",
+      "gucKw": 7.4,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.823211,
+      "boylam": 32.988831,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/5245",
+      "ad": "ADALET PLAZA(1) #BLUE ENERJİ#",
+      "operator": "ŞarjMatik",
+      "adres": "Akabe Mahallesi Şehit Furkan Doğan Caddesi  No:11  Adalet Plaza Karatay / KONYA",
+      "ilce": "Karatay",
+      "gucKw": 7.4,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.823211,
+      "boylam": 32.988831,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/8218",
+      "ad": "ŞERAFETTİN ÜNSAL",
+      "operator": "ŞarjMatik",
+      "adres": "Sancak Mahallesi Semavi Caddesi Türkler Sokağı  No:6/B Selçuklu / KONYA",
+      "ilce": "Selçuklu",
+      "gucKw": 7.4,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.914136,
+      "boylam": 32.454072,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/7590",
+      "ad": "FLZ OTO LASTİK",
+      "operator": "Monokon elektrik",
+      "adres": "Horozluhan Mah Mahallesi Selçuklu Cad. Caddesi  No:58 Selçuklu / KONYA",
+      "ilce": "Selçuklu",
+      "gucKw": 7,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.941143,
+      "boylam": 32.515338,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.5,
+        "dc": 10.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9607",
+      "ad": "TRELCO",
+      "operator": "Monokon elektrik",
+      "adres": "Fevzi Çakmak Mahallesi Aslım Caddesi  No:69E Karatay / KONYA",
+      "ilce": "Karatay",
+      "gucKw": 7,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.9317,
+      "boylam": 32.5685,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.5,
+        "dc": 10.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9445",
+      "ad": "BEYŞEHİR BELEDİYE AKARYAKIT_ŞARJMATİK",
+      "operator": "ŞarjMatik",
+      "adres": "Hamidiye Mahallesi Atatürk Caddesi  No:170 Beyşehir / KONYA",
+      "ilce": "Beyşehir",
+      "gucKw": 5,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.677956,
+      "boylam": 31.745192,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": null
+    }
+  ]
+}

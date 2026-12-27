@@ -1,0 +1,1735 @@
+{
+  "kaynak": "EPDK şarj ağı işletmeci kayıtları",
+  "guncellendi": "2026-12-07",
+  "lisans": "Kaynak gösterilerek alıntılanabilir: eŞarjRadar (esarjradar.com)",
+  "il": "Ordu",
+  "sayfa": "https://esarjradar.com/ordu-sarj-istasyonlari/",
+  "toplam": 82,
+  "istasyonlar": [
+    {
+      "epdkNo": "ŞRJ/13499",
+      "ad": "Neva Ordu - Skoda",
+      "operator": "D-Charge",
+      "adres": "Cumhuriyet Mahallesi  No:75 Altınordu / ORDU",
+      "ilce": null,
+      "gucKw": 360,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.977666,
+      "boylam": 37.946724,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19907",
+      "ad": "Ordu Marino Port AVM",
+      "operator": "oncharge",
+      "adres": "Ürümbey Mahallesi Kumsal Sokağı  No:LY-Park/Büfe-6 Gülyalı / ORDU",
+      "ilce": null,
+      "gucKw": 200,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.967684,
+      "boylam": 38.059292,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22543",
+      "ad": "Shell Yüceler-Ünye",
+      "operator": "SHELL",
+      "adres": "Orta Mahalle Mahallesi  No:86 Ünye / ORDU",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.10599,
+      "boylam": 37.381795,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/4813",
+      "ad": "Zeplin Ordu",
+      "operator": "ZEPLİN CAR rental",
+      "adres": "Ürünbey Mahallesi Ordu Caddesi  No:529 Gülyalı / ORDU",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.966566,
+      "boylam": 38.060399,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.5,
+        "dc": 10.3,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15377",
+      "ad": "Fatih Ordu - Volkswagen",
+      "operator": "D-Charge",
+      "adres": "Eski Kızılcakese Mahallesi  No:23/1  Yalı Mevkii  Eski Kızılcakese Köyü Ünye / ORDU",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 41.085842,
+      "boylam": 37.413642,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21980",
+      "ad": "Otojet - TotalEnergies Uygun Petrol",
+      "operator": "Otojet",
+      "adres": "Göbü Mahallesi Aşağı Alan Sokağı  No:7/2 Ünye / ORDU",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 41.12914,
+      "boylam": 37.22117,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20845",
+      "ad": "Hünkar Restaurant, Fatsa - DC",
+      "operator": "Otopriz",
+      "adres": "Dolunay Mahallesi Sahil Yolu Caddesi  No:209 Fatsa / ORDU",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.05448,
+      "boylam": 37.478396,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3720",
+      "ad": "Shell Ünye Karşıyaka",
+      "operator": "Trugo",
+      "adres": "Karşıyaka Mahallesi Kabayel Sokağı  No:7 Ünye / ORDU",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 41.114936,
+      "boylam": 37.272478,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7215",
+      "ad": "Ordu 3M Migros",
+      "operator": "Trugo",
+      "adres": "Bahçelievler Mahallesi Atatürk Caddesi  No:253 Merkez / ORDU",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.978398,
+      "boylam": 37.899443,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15098",
+      "ad": "Özel Çakırtepe Hastanesi",
+      "operator": "Trugo",
+      "adres": "Atatürk Mahallesi Tepeyolu Sokağı  No:43 Ünye / ORDU",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 41.139583,
+      "boylam": 37.2819,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20608",
+      "ad": "ASTORŞARJ ORDU HYUNDAİ ATEŞ",
+      "operator": "ASTOR",
+      "adres": "Karapınar Mahallesi 1127 Sokağı  No:OG-1/TİC Altınordu / ORDU",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.975345,
+      "boylam": 37.923179,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19908",
+      "ad": "Ordu Büyükşehir Panorama Tesisleri",
+      "operator": "oncharge",
+      "adres": "Durugöl Mahallesi  Ordu Orkent Stadyum Karşısı Altınordu / ORDU",
+      "ilce": null,
+      "gucKw": 160,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.983511,
+      "boylam": 37.925184,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20922",
+      "ad": "Waveside Hotel",
+      "operator": "Trugo",
+      "adres": "Güzelyalı Mahallesi Altınordu / ORDU",
+      "ilce": null,
+      "gucKw": 160,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 41.0071,
+      "boylam": 37.8696,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19142",
+      "ad": "Shell Ordu Otogar",
+      "operator": "SHELL",
+      "adres": "Karşıyaka Mahallesi Çelebioğlu Caddesi  No:134 Altınordu / ORDU",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.966613,
+      "boylam": 37.907331,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/18509",
+      "ad": "Ünye Belediyesi Batıpark Millet Bahçesi, Ünye - DC 1, AC",
+      "operator": "Otopriz",
+      "adres": "Gölevi Mahallesi Devlet Sahil Yolu Caddesi Ünye / ORDU",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 41.144293,
+      "boylam": 37.234362,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18510",
+      "ad": "Ünye Belediyesi Batıpark Millet Bahçesi, Ünye - DC 2",
+      "operator": "Otopriz",
+      "adres": "Gölevi Mahallesi Devlet Sahil Yolu Caddesi Ünye / ORDU",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.144293,
+      "boylam": 37.234362,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18511",
+      "ad": "Ünye Belediyesi 15 Temmuz Demokrasi Meydanı, Ünye - DC, AC",
+      "operator": "Otopriz",
+      "adres": "Kaledere Mahallesi Akkuş-niksar Caddesi  No:50/1 Ünye / ORDU",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 41.125857,
+      "boylam": 37.284264,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18507",
+      "ad": "Ünye Belediyesi Asarkaya Otoparkı, Ünye - DC, AC",
+      "operator": "Otopriz",
+      "adres": "Cevizdere Mahallesi Beşlioğlu Sokağı Ünye / ORDU",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 41.093438,
+      "boylam": 37.34656,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20714",
+      "ad": "Ayzek Otel, Altınordu - DC",
+      "operator": "Otopriz",
+      "adres": "Cumhuriyet Mahallesi 1392 Sokağı  No:12 Altınordu / ORDU",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.976147,
+      "boylam": 37.952419,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23235",
+      "ad": "Ünye Belediyesi Göl Evi Kafe, Ünye - DC, AC",
+      "operator": "Otopriz",
+      "adres": "Gölevi Mahallesi Samsun Ordu Yolu Caddesi Ünye / ORDU",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 41.145,
+      "boylam": 37.24741,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12586",
+      "ad": "MAVİAY RESTAURANT VE AKARYAKIT",
+      "operator": "VOLTRUN",
+      "adres": "Güvercinlik Mahallesi Mazhar Yerebasmaz Caddesi  No:157 Fatsa / ORDU",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.026574,
+      "boylam": 37.563993,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17944",
+      "ad": "Ordu Akkuş Devlet Hastanesi",
+      "operator": "Trugo",
+      "adres": "Çaldere Mahallesi Menteşe Sokağı Akkuş / ORDU",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.805046,
+      "boylam": 37.013019,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17945",
+      "ad": "Fatsa Devlet Hastanesi",
+      "operator": "Trugo",
+      "adres": "Evkaf Mahallesi  No:5  Hastane Yolu Fatsa / ORDU",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.035925,
+      "boylam": 37.478422,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17946",
+      "ad": "Gürgentepe Devlet Hastanesi",
+      "operator": "Trugo",
+      "adres": "Döşek Mahallesi Hastane Sokağı Gürgentepe / ORDU",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.78772,
+      "boylam": 37.602874,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17948",
+      "ad": "Ordu Devlet Hastanesi",
+      "operator": "Trugo",
+      "adres": "Şahincili Mahallesi Dr. Fahrettin Önsel Caddesi Altınordu / ORDU",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.97047,
+      "boylam": 37.886562,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17950",
+      "ad": "Ünye Devlet Hastanesi",
+      "operator": "Trugo",
+      "adres": "Yüceler Mahallesi Kayalar Caddesi  No:3 Ünye / ORDU",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.107253,
+      "boylam": 37.355795,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17951",
+      "ad": "Ulubey Devlet Hastanesi",
+      "operator": "Trugo",
+      "adres": "Karakoca Mahallesi 1 Nisan Caddesi  No:127 Ulubey / ORDU",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.86745,
+      "boylam": 37.756806,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17569",
+      "ad": "Ünye Coşkan Akaryakıt İstasyonu",
+      "operator": "Trugo",
+      "adres": "Cevizdere Mahallesi  Samsun-ordu Yolu Ünye / ORDU",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.108889,
+      "boylam": 37.352778,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21669",
+      "ad": "Çamlıköşk Sosyal Tesisleri",
+      "operator": "Trugo",
+      "adres": "Kiraz Limanı Mahallesi  Belde Otel Merkez / ORDU",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.0021,
+      "boylam": 37.872436,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23516",
+      "ad": "Ordu Merkez Otogar",
+      "operator": "Trugo",
+      "adres": "Karşıyaka Mahallesi Altınordu / ORDU",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.959875,
+      "boylam": 37.903254,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24040",
+      "ad": "Ordu BBLD Çamlık Otopark",
+      "operator": "Trugo",
+      "adres": "Atatürk Mahallesi Ünye / ORDU",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.1431,
+      "boylam": 37.2904,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24333",
+      "ad": "Ordu BBLD Ünye Terminal Otopark",
+      "operator": "Trugo",
+      "adres": "Nuriye Mahallesi Ünye / ORDU",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.1161,
+      "boylam": 37.3112,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24335",
+      "ad": "Ordu BBLD Karşıyaka Tenis Kortu",
+      "operator": "Trugo",
+      "adres": "Karşıyaka Mahallesi Altınordu / ORDU",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.9708,
+      "boylam": 37.9204,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3307",
+      "ad": "Medical Park Ordu Hastanesi",
+      "operator": "eşarj",
+      "adres": "Akyazı Mahallesi Şht. Ali Gaffar Okkan Caddesi  No:9 Altınordu / ORDU",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.978522,
+      "boylam": 37.905761,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9028",
+      "ad": "Hampton by Hilton Ordu",
+      "operator": "eşarj",
+      "adres": "Akyazı Mahallesi Yavuz Sultan Selim Caddesi  No:35-59 Altınordu / ORDU",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.983194,
+      "boylam": 37.914611,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10814",
+      "ad": "Honda Plaza Ateş, Ordu",
+      "operator": "eşarj",
+      "adres": "Karapınar Mahallesi  No:520 Altınordu / ORDU",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.975417,
+      "boylam": 37.921389,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10820",
+      "ad": "Carrefoursa, Ordu",
+      "operator": "eşarj",
+      "adres": "Yeni Mahallesi  No:34 Altınordu / ORDU",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.982,
+      "boylam": 37.888444,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12276",
+      "ad": "Ham-Pet Petrol",
+      "operator": "GREEN SCIENCE",
+      "adres": "Çatalpınar Mahallesi Merkez Mücavir Sokağı  No:13 Ünye / ORDU",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.1094,
+      "boylam": 37.2539,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 7.7,
+        "dc": 9.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12278",
+      "ad": "Konak Kahvaltı",
+      "operator": "GREEN SCIENCE",
+      "adres": "Yenipaşa Mahallesi 1.sokak Sokağı  No:45/A Fatsa / ORDU",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.0221,
+      "boylam": 37.5457,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 7.7,
+        "dc": 9.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12279",
+      "ad": "Anafor Otel",
+      "operator": "GREEN SCIENCE",
+      "adres": "Kacalı Mahallesi Plaj Sokağı  No:14 Perşembe / ORDU",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.0583,
+      "boylam": 37.7796,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 7.7,
+        "dc": 9.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12274",
+      "ad": "Tepealtı Balık Restaurant",
+      "operator": "GREEN SCIENCE",
+      "adres": "Tepealtı Mahallesi  No:243/3 Gülyalı / ORDU",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.9715,
+      "boylam": 38.0383,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 7.7,
+        "dc": 9.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8169",
+      "ad": "FİAT BAYİ ORDU",
+      "operator": "Wattarya",
+      "adres": "Cumhuriyet Mahallesi  No:122 Altınordu / ORDU",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 40.976804,
+      "boylam": 37.955591,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12194",
+      "ad": "Opet Feyzioğlu",
+      "operator": "wat mobilite",
+      "adres": "Yenipazar Mahallesi Asfalt Caddesi  No:50 Fatsa / ORDU",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.022152,
+      "boylam": 37.546151,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12197",
+      "ad": "Opet Güngör Kardeşler Ordu",
+      "operator": "wat mobilite",
+      "adres": "Gülyalı Mahallesi Gülyalı Caddesi Gülyalı / ORDU",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.964762,
+      "boylam": 38.071976,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12199",
+      "ad": "Opet Karamolla",
+      "operator": "wat mobilite",
+      "adres": "Ayazlı Mahallesi Kumru Korgan Asfaltı Caddesi Fatsa / ORDU",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.015284,
+      "boylam": 37.471666,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12656",
+      "ad": "Resume Çiğköfte Ordu",
+      "operator": "wat mobilite",
+      "adres": "Karşıyaka Mahallesi 2069 Sokağı Altınordu / ORDU",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.956989,
+      "boylam": 37.902797,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12758",
+      "ad": "Opet Orpin Petrol",
+      "operator": "wat mobilite",
+      "adres": "Karşıyaka Mahallesi  No:388 Altınordu / ORDU",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.975942,
+      "boylam": 37.906756,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12762",
+      "ad": "Kalafatlar Orsan",
+      "operator": "wat mobilite",
+      "adres": "şahincili Mahallesi 633 Sokağı  No:1 Merkez / ORDU",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.95956,
+      "boylam": 37.896999,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12954",
+      "ad": "Ford Altaş",
+      "operator": "wat mobilite",
+      "adres": "Cumhuriyet Mahallesi  No:102 Merkez / ORDU",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.976882,
+      "boylam": 37.951875,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13027",
+      "ad": "ORDU VALİLİĞİ",
+      "operator": "POWER ELEKTRONİK SANAYİ VE TİCARET LİMİTED ŞİRKETİ",
+      "adres": "Karşıyaka Mahallesi  No:336  1161 Altınordu / ORDU",
+      "ilce": null,
+      "gucKw": 90,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.975405,
+      "boylam": 37.901861,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 11.5,
+        "dc": 16.25,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17173",
+      "ad": "MİGROS ORDU MMM",
+      "operator": "MİGGO",
+      "adres": "Bahçelievler Mahallesi  No:253/104 Altınordu / ORDU",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.978635,
+      "boylam": 37.899235,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9844",
+      "ad": "Otojet - Yanıklar Petrol",
+      "operator": "Otojet",
+      "adres": "Gölevi Mahallesi Devlet Sahil Yolu Caddesi  No:360 Ünye / ORDU",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 41.14528,
+      "boylam": 37.25565,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/945",
+      "ad": "Fatsa City AVM",
+      "operator": "zes",
+      "adres": "Mustafa Kemal Paşa Mahallesi Hükümet Caddesi  No:11 Fatsa / ORDU",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.031612,
+      "boylam": 37.499426,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1642",
+      "ad": "Hünkar Restoran",
+      "operator": "zes",
+      "adres": "Dolunay Mahallesi Sahil Yolu Caddesi  No:209 Fatsa / ORDU",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.054424,
+      "boylam": 37.478421,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21874",
+      "ad": "Gölköy Belediyesi Otoparkı",
+      "operator": "oncharge",
+      "adres": "Kuşluvan Mahallesi Gölköy / ORDU",
+      "ilce": null,
+      "gucKw": 40,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 40.688092,
+      "boylam": 37.617725,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7600",
+      "ad": "Otojet - Derin Deniz Otel",
+      "operator": "Otojet",
+      "adres": "Yenipazar Mahallesi Mazhar Yerebatmaz Caddesi  No:67/1 Fatsa / ORDU",
+      "ilce": null,
+      "gucKw": 30,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.02429,
+      "boylam": 37.55375,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2907",
+      "ad": "Atakale Restaurant",
+      "operator": "Elaris Elektrikli Araç Şarj Hizmetleri",
+      "adres": "Atatürk Mahallesi Pelitlik Sokağı Ünye / ORDU",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.13894,
+      "boylam": 37.288394,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 10,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5441",
+      "ad": "MİGROS ORDU MMM",
+      "operator": "MİGGO",
+      "adres": "Bahçelievler Mahallesi  No:253 Altınordu / ORDU",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.97864,
+      "boylam": 37.899235,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5624",
+      "ad": "TÜVTÜRK Araç Muayene İstasyonu-Merkez/ORDU",
+      "operator": "TÜVTURK",
+      "adres": "Karapınar Mahallesi  No:4/A /4/1  Okulyanı Küme Evleri Altınordu / ORDU",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.95198,
+      "boylam": 37.92987,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21873",
+      "ad": "Ordu Mesudiye Belediyesi",
+      "operator": "oncharge",
+      "adres": "Merkez Mahallesi  Kışla Mesudiye / ORDU",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 40.460544,
+      "boylam": 37.776677,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15114",
+      "ad": "Kumru Belediyesi Otoparkı",
+      "operator": "GEL DOL",
+      "adres": "Samur Mahallesi Kumru / ORDU",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.872442,
+      "boylam": 37.261601,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18508",
+      "ad": "Ünye Belediyesi Binicilik Tesisleri, Ünye - AC",
+      "operator": "Otopriz",
+      "adres": "Kaladere Mahallesi Belediye Caddesi Ünye / ORDU",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.130021,
+      "boylam": 37.287328,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18678",
+      "ad": "Ünye Belediyesi Hizmet Binası Otoparkı, Ünye - AC",
+      "operator": "Otopriz",
+      "adres": "Kaladere Mahallesi Belediye Caddesi Ünye / ORDU",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.130021,
+      "boylam": 37.287328,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22722",
+      "ad": "Çambaşı Kayak Merkezi",
+      "operator": "ovolt",
+      "adres": "Gümüşdere Mahallesi  Kabalak Küme Evler Kabadüz / ORDU",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.635262,
+      "boylam": 37.939814,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/154",
+      "ad": "KÖY OTOMOTİV RENAULT",
+      "operator": "ovolt",
+      "adres": "Cumhuriyet Mahallesi  No:56 Altınordu / ORDU",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.976851,
+      "boylam": 37.944029,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10421",
+      "ad": "HAMARAT PETROL",
+      "operator": "ovolt",
+      "adres": "Yunus Emre Mahallesi Akkuş Niksar Caddesi  No:349/A Ünye / ORDU",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.116505,
+      "boylam": 37.265445,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13063",
+      "ad": "Bölükbaş Petrol",
+      "operator": "ovolt",
+      "adres": "Göller Mahallesi Petrol Yanı Kümeevleri Sokağı  No:13/B Gürgentepe / ORDU",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.805707,
+      "boylam": 37.612624,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1643",
+      "ad": "Mavi Ay Otel",
+      "operator": "zes",
+      "adres": "Güvercinlik Mahallesi Asfalt Caddesi  No:157 Fatsa / ORDU",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.026653,
+      "boylam": 37.563858,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2741",
+      "ad": "Aktuğ Elegance Otel",
+      "operator": "zes",
+      "adres": "Akyazı Mahallesi Sabahnur Malatyalı Oğlu Caddesi  No:2 Altınordu / ORDU",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.98353,
+      "boylam": 37.920072,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2743",
+      "ad": "Grand Ayzek Otel",
+      "operator": "zes",
+      "adres": "Cumhuriyet Mahallesi 1392. Sokağı  No:12 Altınordu / ORDU",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.976294,
+      "boylam": 37.952072,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2744",
+      "ad": "Yalçın Hotel",
+      "operator": "zes",
+      "adres": "Kumrukorgan Mahallesi  Kumruorgan Yolu Üzeri 1.km Fatsa / ORDU",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.021972,
+      "boylam": 37.47839,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2747",
+      "ad": "Anemon Ordu Hotel",
+      "operator": "zes",
+      "adres": "Taşbaşı Mahallesi  No:59 Altınordu / ORDU",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.996301,
+      "boylam": 37.875606,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8830",
+      "ad": "Beni Luxury Resort Katyora Hotel",
+      "operator": "zes",
+      "adres": "Yüceler Mahallesi Aşağıorta Sokağı  No:12 Ünye / ORDU",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.101236,
+      "boylam": 37.397519,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10222",
+      "ad": "Pikola Otel",
+      "operator": "zes",
+      "adres": "Turnasuyu Mahallesi Yalı Sokağı  No:89 Gülyalı / ORDU",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.980074,
+      "boylam": 37.988979,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13858",
+      "ad": "RADISSON BLU ORDU HOTEL",
+      "operator": "VOLTRUN",
+      "adres": "Nizamettin Mahallesi Boztepe Küme Evleri 27. Sokağı  No:54/1 Altınordu / ORDU",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.988762,
+      "boylam": 37.857291,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8543",
+      "ad": "THE WYSPY HOTEL ORDU",
+      "operator": "VOLTRUN",
+      "adres": "Düz Mahallesi Süleyman Felek Cad Caddesi  No:31/101 Altınordu / ORDU",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.987293,
+      "boylam": 37.876579,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7885",
+      "ad": "GRAND TESK OTEL",
+      "operator": "VOLTRUN",
+      "adres": "Şirinevler Mahallesi  No:330 Altınordu / ORDU",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.977222,
+      "boylam": 37.899788,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6162",
+      "ad": "YASON BLUE HOTEL",
+      "operator": "VOLTRUN",
+      "adres": "Çaytepe Mahallesi Yason Sokağı Perşembe / ORDU",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.128169,
+      "boylam": 37.6817,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9746",
+      "ad": "KOZZA RESTAURANT",
+      "operator": "VOLTRUN",
+      "adres": "Orhaniye Mahallesi Deveci Caddesi  No:34 Altınordu / ORDU",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.991814,
+      "boylam": 37.856259,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16295",
+      "ad": "Wyndham Garden Cambasi Otel",
+      "operator": "wat mobilite",
+      "adres": "Musakırık Mahallesi Kabalak Küme Evleri Sokağı  No:OG/1 Kabadüz / ORDU",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.636269,
+      "boylam": 37.942998,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1372",
+      "ad": "YAŞAROĞLU OPET",
+      "operator": "ovolt",
+      "adres": "Meşebükü Mahallesi Aybastı Caddesi  No:52/A Fatsa / ORDU",
+      "ilce": null,
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.007691,
+      "boylam": 37.510205,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7547",
+      "ad": "OTEL HASAN BEY GRANDE",
+      "operator": "VOLTRUN",
+      "adres": "Gölevi Mahallesi Devlet Sahil Yolu Caddesi  No:374 Ünye / ORDU",
+      "ilce": null,
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.145757,
+      "boylam": 37.254086,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    }
+  ]
+}

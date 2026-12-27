@@ -1,0 +1,1533 @@
+{
+  "kaynak": "EPDK şarj ağı işletmeci kayıtları",
+  "guncellendi": "2026-12-07",
+  "lisans": "Kaynak gösterilerek alıntılanabilir: eŞarjRadar (esarjradar.com)",
+  "il": "Hatay",
+  "sayfa": "https://esarjradar.com/hatay-sarj-istasyonlari/",
+  "toplam": 72,
+  "istasyonlar": [
+    {
+      "epdkNo": "ŞRJ/13647",
+      "ad": "Gümüş İskenderun - Skoda",
+      "operator": "D-Charge",
+      "adres": "İssuma Mahallesi Sokullu Mehmet Paşa Caddesi  No:19A Belen / HATAY",
+      "ilce": null,
+      "gucKw": 360,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 36.537805,
+      "boylam": 36.148573,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20816",
+      "ad": "Gümüş Antakya - Volkswagen",
+      "operator": "D-Charge",
+      "adres": "Derince Mahallesi Akpa Sokağı  No:25 Antakya / HATAY",
+      "ilce": null,
+      "gucKw": 360,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 36.304376,
+      "boylam": 36.200531,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11636",
+      "ad": "Primemall İskenderun 300 kW",
+      "operator": "MINUS ENERGY",
+      "adres": "Numune Mahallesi Eyyüp Sultan Sokağı  No:1 İskenderun / HATAY",
+      "ilce": null,
+      "gucKw": 300,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 36.574847,
+      "boylam": 36.16191,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.2,
+        "dc": 9.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11944",
+      "ad": "SINAV KOLEJİ HATAY",
+      "operator": "EN YAKIT",
+      "adres": "Çekmece Mahallesi Çevreyolu Sokağı  No:13/1 Defne / HATAY",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.2144,
+      "boylam": 36.1241,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9953",
+      "ad": "İSSOS OTEL İSKENDERUN",
+      "operator": "EN YAKIT",
+      "adres": "Büyükdere Mahallesi Arsuz Yolu Üzeri 12.km Caddesi  Pirinçlik  Merkez İskenderun / HATAY",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.53401,
+      "boylam": 36.042649,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15424",
+      "ad": "Artes Hotel",
+      "operator": "EN YAKIT",
+      "adres": "Subaşı Mahallesi Topardıç Sokağı  No:2 Defne / HATAY",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.191446,
+      "boylam": 36.119689,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15425",
+      "ad": "Dalgaç Künefe",
+      "operator": "EN YAKIT",
+      "adres": "Derince Mahallesi Atatürk 54 Sokağı  No:3 Antakya / HATAY",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.313126,
+      "boylam": 36.201305,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21378",
+      "ad": "Sibela Süpermarket, Antakya - DC, AC",
+      "operator": "Otopriz",
+      "adres": "Dikmece Mahallesi Eski İskenderun Yolu 1 Sokağı  No:13/2 Antakya / HATAY",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 36.262707,
+      "boylam": 36.182076,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9393",
+      "ad": "Dörtyol Ticaret Ve Sanayi Odası",
+      "operator": "Trugo",
+      "adres": "Numune Evler Mahallesi Abdi İpekçi Sokağı  No:8 Dörtyol / HATAY",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.83245,
+      "boylam": 36.22297,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18295",
+      "ad": "İskenderun Belediyesi Ziraat Park",
+      "operator": "Trugo",
+      "adres": "Sakarya Mahallesi 277. Sokağı  No:77 İskenderun / HATAY",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.581696,
+      "boylam": 36.188029,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19622",
+      "ad": "Shell Samandağ Yolu",
+      "operator": "Trugo",
+      "adres": "Subaşı Mahallesi Samandağ Caddesi  No:59/1 Samandağ / HATAY",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.186987,
+      "boylam": 36.122564,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12930",
+      "ad": "Aytemiz, Hamza Akaryakıt, Hatay",
+      "operator": "eşarj",
+      "adres": "Gazi Mahallesi Çevreyolu Caddesi  No:30/1 Kırıkhan / HATAY",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.506639,
+      "boylam": 36.374611,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14477",
+      "ad": "Hatay Hyundai Arslanoğlu",
+      "operator": "wat mobilite",
+      "adres": "İssume Mahallesi İskenderun Anayolu 1 Sokak Caddesi  No:41/0 Belen / HATAY",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.53291,
+      "boylam": 36.157255,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20203",
+      "ad": "TED İskenderun Koleji, Arsuz - DC",
+      "operator": "Otopriz",
+      "adres": "Karaağaç Övündük Mahallesi Nisan Sokağı  No:2/A Arsuz / HATAY",
+      "ilce": null,
+      "gucKw": 160,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.56178,
+      "boylam": 36.138973,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21190",
+      "ad": "Çağan Petrol Akaryakıt İstasyonu",
+      "operator": "Trugo",
+      "adres": "İssume Mahallesi Sokullu Mehmet Paşa Sokağı Belen / HATAY",
+      "ilce": null,
+      "gucKw": 160,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.5306,
+      "boylam": 36.1524,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21225",
+      "ad": "Arsuz Devlet Hastanesi",
+      "operator": "Trugo",
+      "adres": "Arpaçiftlik Mahallesi Siteler Sokağı  No:58 Arsuz / HATAY",
+      "ilce": null,
+      "gucKw": 160,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 36.4032,
+      "boylam": 35.87623,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21227",
+      "ad": "Erzin Devlet Hastanesi",
+      "operator": "Trugo",
+      "adres": "Başlamış Mahallesi 1936 Sokağı  No:2 Erzin / HATAY",
+      "ilce": null,
+      "gucKw": 160,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 36.94912,
+      "boylam": 36.246412,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21228",
+      "ad": "Dörtyol Devlet Hastanesi",
+      "operator": "Trugo",
+      "adres": "Numune Evler Mahallesi Ş. Akın Uçar Sokağı Dörtyol / HATAY",
+      "ilce": null,
+      "gucKw": 160,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 36.82783,
+      "boylam": 36.216286,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21318",
+      "ad": "Payas Devlet Hastanesi",
+      "operator": "Trugo",
+      "adres": "Yenişehir Mahallesi Server Tonilli Sokağı  No:1 Payas / HATAY",
+      "ilce": null,
+      "gucKw": 160,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 36.76431,
+      "boylam": 36.21368,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21319",
+      "ad": "İskenderun Toki Devlet Hastanesi",
+      "operator": "Trugo",
+      "adres": "Cebike Mahallesi Düğün Yurdu Sokağı İskenderun / HATAY",
+      "ilce": null,
+      "gucKw": 160,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 36.5602,
+      "boylam": 36.194443,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22045",
+      "ad": "Kırıkhan Devlet Hastanesi",
+      "operator": "Trugo",
+      "adres": "Mimarsinan Mahallesi İsmail Turan Caddesi  No:40 Kırıkhan / HATAY",
+      "ilce": null,
+      "gucKw": 160,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 36.488379,
+      "boylam": 36.33612,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22255",
+      "ad": "Hatay Eğitim ve Araştırma Hastanesi",
+      "operator": "Trugo",
+      "adres": "Ekinci Mahallesi Ssk Sokağı  No:1 Antakya / HATAY",
+      "ilce": null,
+      "gucKw": 160,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 36.250548,
+      "boylam": 36.157814,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22527",
+      "ad": "Altınözü Devlet Hastanesi",
+      "operator": "Trugo",
+      "adres": "Fatikli Mahallesi Hastane Sokağı Altınözü / HATAY",
+      "ilce": null,
+      "gucKw": 160,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 36.11944,
+      "boylam": 36.24302,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22528",
+      "ad": "Defne Devlet Hastanesi",
+      "operator": "Trugo",
+      "adres": "Bostancık Mahallesi Değirmenyolu Sokağı  No:1 Defne / HATAY",
+      "ilce": null,
+      "gucKw": 160,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 36.161198,
+      "boylam": 36.125451,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23756",
+      "ad": "İskenderun OSB Müdürlüğü",
+      "operator": "Trugo",
+      "adres": "Sarıseki Mahallesi  No:1 İskenderun / HATAY",
+      "ilce": null,
+      "gucKw": 160,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.6879,
+      "boylam": 36.2101,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24071",
+      "ad": "Samandağ Devlet Hastanesi",
+      "operator": "Trugo",
+      "adres": "Koşualanı Mahallesi 254. Sokağı  No:3 Samandağ / HATAY",
+      "ilce": null,
+      "gucKw": 160,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 36.08945,
+      "boylam": 36.00896,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5056",
+      "ad": "EMMOĞLU BAKLAVA",
+      "operator": "EN YAKIT",
+      "adres": "Serinyol Mahallesi E5 Karayolu Caddesi  No:115 /1 Antakya / HATAY",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.350362,
+      "boylam": 36.213737,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13617",
+      "ad": "TED Koleji, Dörtyol - DC",
+      "operator": "Otopriz",
+      "adres": "Çaylı Mahallesi 209 Nolu Sokağı  No:20 Dörtyol / HATAY",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.850887,
+      "boylam": 36.208609,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20426",
+      "ad": "Primemall AVM İskenderun",
+      "operator": "Trugo",
+      "adres": "Pınarbaşı Mahallesi Dr. Sadık Ahmet Sokağı  No:84/1 İskenderun / HATAY",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.575009,
+      "boylam": 36.162718,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11693",
+      "ad": "İskenderun Şehir Kulübü",
+      "operator": "Trugo",
+      "adres": "Karaağaç Övündük Mahallesi Uğur  Mumcu (mustafa Kemal) Sokağı  No:223 Arsuz / HATAY",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.564997,
+      "boylam": 36.116729,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7304",
+      "ad": "Anıl Otomotiv, Hatay",
+      "operator": "eşarj",
+      "adres": "Mustafa Kemal Mahallesi 575. Sokağı  No:18 İskenderun / HATAY",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.570333,
+      "boylam": 36.157008,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10400",
+      "ad": "Arslanoğlu, İskenderun, Hatay",
+      "operator": "eşarj",
+      "adres": "İssume Mahallesi  Karapelit Belen / HATAY",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.534981,
+      "boylam": 36.146794,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10852",
+      "ad": "Mızraklı Oto, Hatay",
+      "operator": "eşarj",
+      "adres": "Sarımazı Mahallesi Sokullu Mehmet Paşa Caddesi  No:46 /5  İskenderun Antakya Yolu Belen / HATAY",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.202585,
+      "boylam": 36.160404,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15973",
+      "ad": "Anıl Otomotiv Arsuz",
+      "operator": "eşarj",
+      "adres": "Karaağaç Cumhuriyet Mahallesi 830. Sokağı  No:1 Arsuz / HATAY",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.412274,
+      "boylam": 35.890322,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15368",
+      "ad": "Ford Ovalı Antakya",
+      "operator": "wat mobilite",
+      "adres": "Güzelburç Mahallesi İskenderun Yolu Sokağı  No:146/0 Antakya / HATAY",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.256445,
+      "boylam": 36.179756,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15522",
+      "ad": "Ford Ovalı İskenderun",
+      "operator": "wat mobilite",
+      "adres": "İsmet İnönü Mahallesi İbrahim Karaoğlanoğlu Sokağı  No:38 İskenderun / HATAY",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.569544,
+      "boylam": 36.157814,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15785",
+      "ad": "Asil Arçelik Hatay",
+      "operator": "wat mobilite",
+      "adres": "Alaybeyli Mahallesi Çevre Yolu Sokağı  No:29 Kırıkhan / HATAY",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 36.529131,
+      "boylam": 36.379051,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19064",
+      "ad": "EKA-PARKFORBESAWM",
+      "operator": "EKA ENERJİ",
+      "adres": "Süleymaniye Mahallesi  No:97/2 İskenderun / HATAY",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.5928,
+      "boylam": 36.1599,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.49,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21166",
+      "ad": "AREMSISOTEL",
+      "operator": "EKA ENERJİ",
+      "adres": "Karaağaç Övündük Mahallesi Tmo Sokağı  No:18 Arsuz / HATAY",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 36.5746,
+      "boylam": 36.1309,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 8.49,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9574",
+      "ad": "Sem Usta Restaurant Otoparkı (Arsuz)",
+      "operator": "VOLTGO",
+      "adres": "Madenli Mahallesi İskender Sayek Caddesi  No:163 Arsuz / HATAY",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.475682,
+      "boylam": 35.985038,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.4,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9760",
+      "ad": "Grand Boğaziçi Otel (Defne) Otoparkı",
+      "operator": "VOLTGO",
+      "adres": "Harbiye Mahallesi Ürgen Sokağı  No:4 Defne / HATAY",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.130717,
+      "boylam": 36.14391,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.4,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11451",
+      "ad": "Reyhanlı Tokdemir Petrol Otoparkı",
+      "operator": "VOLTGO",
+      "adres": "Gültepe Mahallesi Tayfur Sökmen Caddesi  No:1 Reyhanlı / HATAY",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.280987,
+      "boylam": 36.568014,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.4,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11506",
+      "ad": "İskenderun Düğünyurdu TOKİ Çarşı",
+      "operator": "VOLTGO",
+      "adres": "Cebike Mahallesi Düğünyurdu17 Sokağı  No:1 İskenderun / HATAY",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.561332,
+      "boylam": 36.1985,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.4,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11623",
+      "ad": "Hatay-Defne-Yaman Otel Otoparkı",
+      "operator": "VOLTGO",
+      "adres": "Harbiye Mahallesi Yamanlar Sokağı  No:1 Defne / HATAY",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.178708,
+      "boylam": 36.147984,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.4,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11796",
+      "ad": "Hatay-Topboğazı-BP Petrol Otoparkı",
+      "operator": "VOLTGO",
+      "adres": "Çakallı Mahallesi E5 Karayolu Sokağı  No:30 Belen / HATAY",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.44435,
+      "boylam": 36.28355,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.4,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11875",
+      "ad": "Hatay-Antakya-Öksüzler Kuruyemiş Otoparkı",
+      "operator": "VOLTGO",
+      "adres": "Büyükdalyan Mahallesi E5 Karayolu Sokağı  No:1/1 Antakya / HATAY",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.286717,
+      "boylam": 36.194411,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.4,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19802",
+      "ad": "Hatay-Antakya - Gastronomi Çarşısı",
+      "operator": "VOLTGO",
+      "adres": "Odabaşı Mahallesi  Bucak Merkez Antakya / HATAY",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.22954,
+      "boylam": 36.16831,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.4,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19804",
+      "ad": "Hatay-Defne - Kültür Sanat Çarşısı",
+      "operator": "VOLTGO",
+      "adres": "Çekmece Mahallesi 543. Sokağı  Bucak Merkez Defne / HATAY",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.2084,
+      "boylam": 36.12177,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.4,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7134",
+      "ad": "HATAY VİTEM MUTFAK",
+      "operator": "POWERŞARJ",
+      "adres": "Açıkdere Mah Mahallesi Mobilyacılar Sitesi Sokağı Antakya / HATAY",
+      "ilce": null,
+      "gucKw": 100,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.219339,
+      "boylam": 36.259766,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17528",
+      "ad": "B-CHARGE – ÖZTOPRAKLAR HATAY",
+      "operator": "B-CHARGE",
+      "adres": "Odabaşı Mahallesi Atatürk 10. Sok. Sokağı  No:118/1  İskenderun Yolu Üzeri 2.km Antakya / HATAY",
+      "ilce": null,
+      "gucKw": 90,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.23641,
+      "boylam": 36.16984,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 11.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14193",
+      "ad": "İssos Otel, Hatay",
+      "operator": "eşarj",
+      "adres": "Büyükdere Mahallesi  Arsuz Yolu Üzeri 12. Km İskenderun / HATAY",
+      "ilce": null,
+      "gucKw": 90,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.533758,
+      "boylam": 36.042011,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8050",
+      "ad": "Diva Turka Otel",
+      "operator": "POWERŞARJ",
+      "adres": "Kara Hüseyinli Mah Mahallesi  No:77 İskenderun / HATAY",
+      "ilce": null,
+      "gucKw": 90,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.54746,
+      "boylam": 36.07615,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20029",
+      "ad": "Tarhan Petrol, İskenderun - DC",
+      "operator": "Otopriz",
+      "adres": "Çay Mahallesi 5 Temmuz Sokağı  No:1/0  Merkez İskenderun / HATAY",
+      "ilce": null,
+      "gucKw": 80,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.589845,
+      "boylam": 36.172959,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10530",
+      "ad": "Primemall İskenderun AVM",
+      "operator": "zes",
+      "adres": "Numune Mahallesi Eyyüp Sultan Sokağı  No:1 İskenderun / HATAY",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.574847,
+      "boylam": 36.16191,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1194",
+      "ad": "Anemon Iskenderun Hotel",
+      "operator": "zes",
+      "adres": "Nardüzü Mahallesi 216. Sokağı  No:17 İskenderun / HATAY",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 36.545,
+      "boylam": 36.1439,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15788",
+      "ad": "Pamuk Park AVM",
+      "operator": "wat mobilite",
+      "adres": "Gazi Mahallesi Alpaslan Türkeş Sokağı  No:33 Kırıkhan / HATAY",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.499739,
+      "boylam": 36.367316,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22211",
+      "ad": "Hatay-Kırıkhan- Vardılar Go Petrol",
+      "operator": "VOLTGO",
+      "adres": "Alsancak Mahallesi Çevreyolu Sokağı  No:99A/  Merkez Bucak Kırıkhan / HATAY",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.4864,
+      "boylam": 36.3663,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.4,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23901",
+      "ad": "Koop Market Dikmece",
+      "operator": "Trugo",
+      "adres": "Dikmece Mahallesi 7028 Caddesi  No:2/21 Antakya / HATAY",
+      "ilce": null,
+      "gucKw": 40,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.276653,
+      "boylam": 36.170753,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10403",
+      "ad": "Propratik (Sümbül Ticaret), Hatay",
+      "operator": "eşarj",
+      "adres": "Yeşilköy Kurtuluş Mahallesi E-5 Karayolu Caddesi  No:238 Dörtyol / HATAY",
+      "ilce": null,
+      "gucKw": 30,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 36.852772,
+      "boylam": 36.176386,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13851",
+      "ad": "Gümüş İskenderun - Volkswagen",
+      "operator": "D-Charge",
+      "adres": "İssume Mahallesi Sokullu Mehmet Paşa Sokağı  No:19A Belen / HATAY",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 36.53767,
+      "boylam": 36.148109,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22344",
+      "ad": "Çağan Petrol Akaryakıt İstasyonu",
+      "operator": "Trugo",
+      "adres": "İssume Mahallesi Sokullu Mehmet Paşa Sokağı  No:12A Belen / HATAY",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 36.5306,
+      "boylam": 36.1524,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22837",
+      "ad": "Hatay İl Sağlık Müdürlüğü Personel Otoparkı",
+      "operator": "Trugo",
+      "adres": "Altınçay Mahallesi Mehmet Kafadar Caddesi  No:69 Antakya / HATAY",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 36.214639,
+      "boylam": 36.136411,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9489",
+      "ad": "ODİN OTEL",
+      "operator": "AKSA ŞARJ",
+      "adres": "Tülek Mahallesi Yazı Sokağı  No:98  Merkez Arsuz / HATAY",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 36.366,
+      "boylam": 35.8462,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14201",
+      "ad": "GGG OTOMOTİV TAŞIMACILIK SANAYİ VE TİCARET ANONİM ŞİRKETİ, Hatay",
+      "operator": "eşarj",
+      "adres": "Hürriyet Mahallesi  No:282  Hürriyet Küme Evleri Erzin / HATAY",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 36.952728,
+      "boylam": 36.127508,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2714",
+      "ad": "Hattuşa Vacation Thermal Club Erzin",
+      "operator": "zes",
+      "adres": "Başlamış Mahallesi İçmeler Sokağı  No:7 Erzin / HATAY",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.950441,
+      "boylam": 36.250012,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7105",
+      "ad": "Arslanoğlu Otomotiv Hyundai",
+      "operator": "zes",
+      "adres": "İssume Mahallesi Antakya Yolu Üzeri 7. Km Caddesi  Karapelit  İssume Belen / HATAY",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.535148,
+      "boylam": 36.147006,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7462",
+      "ad": "Kocayusuf Restaurant",
+      "operator": "zes",
+      "adres": "Derebahçe Mahallesi Girne Sokağı  No:94 Belen / HATAY",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.495893,
+      "boylam": 36.1883,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2000",
+      "ad": "Tekno Yapı Elektrikli Araç Şarj İstasyonu /AC 22 kW",
+      "operator": "CHARGING VEHICLES CV",
+      "adres": "Başlamış Mahallesi İçmeler Sokağı  No:5 Erzin / HATAY",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 36.9521,
+      "boylam": 36.2373,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9135",
+      "ad": "İSSOS OTEL ARSUZ",
+      "operator": "VOLTRUN",
+      "adres": "Büyükdere Mahallesi Arsuz  Yolu Üzeri 12. Km Pirinçlik Mevkii Sokağı İskenderun / HATAY",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 36.534049,
+      "boylam": 36.042618,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19116",
+      "ad": "EKMEKÇİ MAKİNE",
+      "operator": "VOLTRUN",
+      "adres": "Derince Mahallesi Paymar Sokağı  No:14 Antakya / HATAY",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.30685,
+      "boylam": 36.209865,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7106",
+      "ad": "HAKİM PETROL#BLUE ENERJİ#",
+      "operator": "ŞarjMatik",
+      "adres": "Armutlu Mahallesi  No:26 Defne / HATAY",
+      "ilce": null,
+      "gucKw": 14.8,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 36.193786,
+      "boylam": 36.149428,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/21095",
+      "ad": "ISKENDERUNBLDY",
+      "operator": "EKA ENERJİ",
+      "adres": "Çay Mahallesi Raif Paşa Caddesi  No:6E İskenderun / HATAY",
+      "ilce": null,
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 36.5896,
+      "boylam": 36.1735,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.49,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    }
+  ]
+}

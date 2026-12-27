@@ -1,0 +1,1209 @@
+{
+  "kaynak": "EPDK şarj ağı işletmeci kayıtları",
+  "guncellendi": "2026-12-07",
+  "lisans": "Kaynak gösterilerek alıntılanabilir: eŞarjRadar (esarjradar.com)",
+  "il": "Van",
+  "sayfa": "https://esarjradar.com/van-sarj-istasyonlari/",
+  "toplam": 57,
+  "istasyonlar": [
+    {
+      "epdkNo": "ŞRJ/16346",
+      "ad": "Arden Van - Skoda",
+      "operator": "D-Charge",
+      "adres": "Yeni Mahallesi Sahil Caddesi  No:79 Edremit / VAN",
+      "ilce": null,
+      "gucKw": 360,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.432392,
+      "boylam": 43.309454,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15376",
+      "ad": "Sardur Van - Volkswagen",
+      "operator": "D-Charge",
+      "adres": "Süphan Mahallesi Havaalanı Kavşağı, 5. Km Caddesi İpekyolu / VAN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 38.47366,
+      "boylam": 43.353004,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3757",
+      "ad": "Shell Cumhuriyet",
+      "operator": "Trugo",
+      "adres": "Cevdetpaşa Mahallesi  Shell Eren Petrol İpekyolu / VAN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.4828,
+      "boylam": 43.3908,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3758",
+      "ad": "Shell Üniversite",
+      "operator": "Trugo",
+      "adres": "Şemsibey Mahallesi  Erciş Yolu Üzeri Tuşba / VAN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.5558,
+      "boylam": 43.3173,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5484",
+      "ad": "Başkale Sunpet İstasyonu",
+      "operator": "Trugo",
+      "adres": "Yolmaçayır Mahallesi  Gedikova Petrol Başkale / VAN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.141982,
+      "boylam": 44.060379,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5485",
+      "ad": "Gevaş Turkish Oil",
+      "operator": "Trugo",
+      "adres": "Aladüz Mahallesi Aladüz Sokağı  No:10  Turkish Oil Tesisi Gevaş / VAN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.321001,
+      "boylam": 43.18345,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6942",
+      "ad": "Güzel Merkez Petrol",
+      "operator": "Trugo",
+      "adres": "Şehit Kıvanç Cesur Mahallesi  No:4/1 Çaldıran / VAN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.137971,
+      "boylam": 43.909072,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7730",
+      "ad": "Erciş Total Energies",
+      "operator": "Trugo",
+      "adres": "Aşağışıklı Mahallesi Erciş / VAN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.04799,
+      "boylam": 43.34715,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7823",
+      "ad": "İpekyolu Shell",
+      "operator": "Trugo",
+      "adres": "Yeni Mahallesi Sahil Caddesi  No:71 Edremit / VAN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.4296,
+      "boylam": 43.3041,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6408",
+      "ad": "Shell Tuşba",
+      "operator": "Trugo",
+      "adres": "Abdurrahmangazi Mahallesi  Shell İstasyonu Tuşba / VAN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.520057,
+      "boylam": 43.36287,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23723",
+      "ad": "ASTORŞARJ VAN HYUNDAI AHSEN",
+      "operator": "ASTOR",
+      "adres": "Hatuniye Mahallesi İpekyolu / VAN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.483997,
+      "boylam": 43.362743,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12683",
+      "ad": "ADAKAN PLAZA",
+      "operator": "EN YAKIT",
+      "adres": "Süphan Mahallesi Edremit / VAN",
+      "ilce": null,
+      "gucKw": 150,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.467909,
+      "boylam": 43.347147,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10949",
+      "ad": "Otojet - My Yaşarlar",
+      "operator": "Otojet",
+      "adres": "Hatuniye Mahallesi  No:96 İpekyolu / VAN",
+      "ilce": null,
+      "gucKw": 150,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.4924,
+      "boylam": 43.3701,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5456",
+      "ad": "Akdamar, Gevaş - DC",
+      "operator": "Otopriz",
+      "adres": "Halime Hatun Kümbeti Mahallesi Tatvan Karayolu 40 Km Caddesi Gevaş / VAN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.313071,
+      "boylam": 43.115463,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5458",
+      "ad": "Ümran, Tuşba - DC",
+      "operator": "Otopriz",
+      "adres": "Abdurrahman Gazi Mahallesi Tuşba Belediyesi Yanı Caddesi  No:65030 / 39A Tuşba / VAN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.520464,
+      "boylam": 43.363,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5507",
+      "ad": "7 Kıta Yanar Petrol, Erciş - DC",
+      "operator": "Otopriz",
+      "adres": "Sahil Kent Mahallesi Erciş Sahil Yolu Caddesi  No:17 Erciş / VAN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.015189,
+      "boylam": 43.330171,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5529",
+      "ad": "Van-Pet Petrol, Gürpınar - DC",
+      "operator": "Otopriz",
+      "adres": "Koyunyatağı Mahallesi Van-hakkari Yolu Caddesi Gürpınar / VAN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.344387,
+      "boylam": 43.432048,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5530",
+      "ad": "Çavuştepe Petrol, Gürpınar - DC",
+      "operator": "Otopriz",
+      "adres": "Çavuştepe Mahallesi  No:65900 Gürpınar / VAN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.348039,
+      "boylam": 43.440791,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6401",
+      "ad": "Gözegir Petrol, Gevaş - DC",
+      "operator": "Otopriz",
+      "adres": "Tatvan -van Karayolu Mahallesi Gevaş / VAN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.303772,
+      "boylam": 43.134773,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6402",
+      "ad": "Edens, Edremit - DC",
+      "operator": "Otopriz",
+      "adres": "Süphan Mahallesi İpekyolu Caddesi Yayla 4 Sokağı Edremit / VAN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.454389,
+      "boylam": 43.333321,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5504",
+      "ad": "Kandahar Petrol, Muradiye - DC",
+      "operator": "Otopriz",
+      "adres": "Van Doğu Beyazıt Yolu Mahallesi  No:101 Muradiye / VAN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.004316,
+      "boylam": 43.750159,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5448",
+      "ad": "2A Gross İki Nisan, İpekyolu - DC",
+      "operator": "Otopriz",
+      "adres": "Cumhuriyet Mahallesi  No:40 İpekyolu / VAN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.492926,
+      "boylam": 43.386307,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5457",
+      "ad": "Castrol, Tuşba - DC",
+      "operator": "Otopriz",
+      "adres": "Seyrantepe Mahallesi Sanayi Sitesi 11.blok Caddesi 46. Sokağı  No:65040 / 1A Tuşba / VAN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.534457,
+      "boylam": 43.350745,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5506",
+      "ad": "Arden, Edremit - DC",
+      "operator": "Otopriz",
+      "adres": "Yeni Mahallesi Sahil Caddesi  No:79 Edremit / VAN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.43223,
+      "boylam": 43.309454,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5505",
+      "ad": "2A Gross Hatuniye, İpekyolu - DC",
+      "operator": "Otopriz",
+      "adres": "Hatuniye Mahallesi  No:65410 İpekyolu / VAN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.485148,
+      "boylam": 43.363747,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8215",
+      "ad": "İncivan Petrol",
+      "operator": "GREEN SCIENCE",
+      "adres": "Çavuştepe Mahallesi Çavuştepe Sokağı  No:169 Gürpınar / VAN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.3594,
+      "boylam": 43.4691,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 7.7,
+        "dc": 9.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8453",
+      "ad": "Erçek Petrol",
+      "operator": "GREEN SCIENCE",
+      "adres": "Erçek Mahallesi Mustafa Kemal Caddesi  No:3 İpekyolu / VAN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.646783,
+      "boylam": 43.646873,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 7.7,
+        "dc": 9.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8452",
+      "ad": "Gölkent Petrol",
+      "operator": "GREEN SCIENCE",
+      "adres": ". Mahallesi . Caddesi  No:1  Yeşilova Küme Evleri  Dürükkaş Muradiye / VAN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.959837,
+      "boylam": 43.688922,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 7.7,
+        "dc": 9.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11961",
+      "ad": "Balpet - Canik Petrol",
+      "operator": "GREEN SCIENCE",
+      "adres": "Canik Mahallesi  No:376 /Canik Petrol Tuşba / VAN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.862946,
+      "boylam": 43.446972,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 7.7,
+        "dc": 9.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19288",
+      "ad": "Mirbey Petrol",
+      "operator": "solinved",
+      "adres": "Hamurkesen Mahallesi Hamurkesen Sokağı  No:43 Gürpınar / VAN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.3624,
+      "boylam": 43.632194,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18503",
+      "ad": "MİGROS VAN MMM",
+      "operator": "MİGGO",
+      "adres": "Selimbey Mahallesi  No:24 İpekyolu / VAN",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.502104,
+      "boylam": 43.372685,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8663",
+      "ad": "KERVAN PETROL - POWER ELEKTRONİK ŞARJ İSTASYONU",
+      "operator": "POWER ELEKTRONİK SANAYİ VE TİCARET LİMİTED ŞİRKETİ",
+      "adres": "Seyrantepe Mahallesi  No:134 Tuşba / VAN",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.750472,
+      "boylam": 43.352907,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 11.5,
+        "dc": 16.25,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10754",
+      "ad": "FORD AKKÖPRÜLÜ DC",
+      "operator": "Greendrive",
+      "adres": "Şabaniye Mahallesi İpekyolu Caddesi Hacı Durağı Sokağı  No:177 Edremit / VAN",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.481883,
+      "boylam": 43.361468,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 6,
+        "dc": 9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10756",
+      "ad": "AKKÖPRÜLÜ FORD PLAZA",
+      "operator": "Greendrive",
+      "adres": "Şabaniye Mahallesi İpelyolu Caddesi Hacı Durağı Sokağı  No:177 Edremit / VAN",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 17,
+      "enlem": 38.481583,
+      "boylam": 43.362667,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 6,
+        "dc": 9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3688",
+      "ad": "Jautis Otomotiv, Van",
+      "operator": "eşarj",
+      "adres": "Hatuniye Mahallesi  No:202/1 İpekyolu / VAN",
+      "ilce": null,
+      "gucKw": 30,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.481005,
+      "boylam": 43.35969,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5633",
+      "ad": "TÜVTÜRK Araç Muayene İstasyonu-Merkez/VAN",
+      "operator": "TÜVTURK",
+      "adres": "İskele Mahallesi  No:205 Tuşba / VAN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.55849,
+      "boylam": 43.31281,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4646",
+      "ad": "B-CHARGE - MEHMET USTA",
+      "operator": "B-CHARGE",
+      "adres": "Bahçivan Mahallesi 3002 Sokağı  No:12 İpekyolu / VAN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.49875,
+      "boylam": 43.38358,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 11.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3689",
+      "ad": "Sevimli Oto, Van",
+      "operator": "eşarj",
+      "adres": "Hatuniye Mahallesi Sevimli Sokağı  No:1 İpekyolu / VAN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.480333,
+      "boylam": 43.358944,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2211",
+      "ad": "DOUBLE TREE BY HİLTON VAN",
+      "operator": "zes",
+      "adres": "İpekyolu Caddesi  No:8 İpekyolu / VAN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.445188,
+      "boylam": 43.323813,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2731",
+      "ad": "Mires Petrol",
+      "operator": "zes",
+      "adres": "Beyüzümü Mahallesi Sinan Sokağı  No:4 Tuşba / VAN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.530332,
+      "boylam": 43.392121,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2732",
+      "ad": "Özeraylar Petrol",
+      "operator": "zes",
+      "adres": "Eminpaşa Mahallesi  No:366 Edremit / VAN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.457758,
+      "boylam": 43.335444,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13383",
+      "ad": "ORİENT HOTEL VAN",
+      "operator": "VOLTRUN",
+      "adres": "Pınarbaşı Mahallesi 65050 Sokağı Gevaş / VAN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.308275,
+      "boylam": 43.049332,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6224",
+      "ad": "ZIRHLIOĞLU MEGA MARKET",
+      "operator": "VOLTRUN",
+      "adres": "İstasyon Mahallesi . Caddesi  No:50 Tuşba / VAN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.51838,
+      "boylam": 43.367981,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23916",
+      "ad": "VAN EDREMİT 1. ETAP",
+      "operator": "gotedygo",
+      "adres": "Erenkent Mahallesi Erenkent 46. Sk Sokağı  No:9 Edremit / VAN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.406422,
+      "boylam": 43.247088,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23955",
+      "ad": "VAN EDREMİT 6. ETAP",
+      "operator": "gotedygo",
+      "adres": "Erenkent Mahallesi Erenkent 32. Sokağı  No:13 Edremit / VAN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.413173,
+      "boylam": 43.251777,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23959",
+      "ad": "VAN EDREMİT 12. ETAP",
+      "operator": "gotedygo",
+      "adres": "Erenkent Mahallesi Erenkent 5. Sokağı  No:1 Edremit / VAN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.413173,
+      "boylam": 43.251777,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24322",
+      "ad": "VAN EDREMİT 3. ETAP",
+      "operator": "gotedygo",
+      "adres": "Erenkent Mahallesi Erenkent 56. Sokağı  No:4 Edremit / VAN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.406543,
+      "boylam": 43.252487,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24358",
+      "ad": "VAN EDREMİT 13. ETAP",
+      "operator": "gotedygo",
+      "adres": "Erenkent Mahallesi Erenkent 10. Sokağı  No:6 Edremit / VAN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.410069,
+      "boylam": 43.260393,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24404",
+      "ad": "VAN EDREMİT 14. ETAP",
+      "operator": "gotedygo",
+      "adres": "Erenkent Mahallesi Erenkent 61. Sokağı  No:1 Edremit / VAN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.410424,
+      "boylam": 43.256646,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21418",
+      "ad": "Mirbey Petrol AC",
+      "operator": "solinved",
+      "adres": "Hamurkesen Mahallesi Hamurkesen Sokağı Gürpınar / VAN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.36254,
+      "boylam": 43.632384,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23625",
+      "ad": "Sarin Sitesi",
+      "operator": "solinved",
+      "adres": "Hatuniye Mahallesi Yüksel 2 Sokağı  No:27 İpekyolu / VAN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 38.4932,
+      "boylam": 43.359,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24072",
+      "ad": "Orsay Tower",
+      "operator": "solinved",
+      "adres": "İstasyon Mahallesi  No:76 Tuşba / VAN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.5206,
+      "boylam": 43.3659,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10781",
+      "ad": "BUĞDAYLAR OTO AC",
+      "operator": "Greendrive",
+      "adres": "Halilağa Mahallesi İpelyolu Caddesi  No:72  Stadyum Karşısı İpekyolu / VAN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.495735,
+      "boylam": 43.371403,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 6,
+        "dc": 9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10812",
+      "ad": "AYDINLAR OTO AC",
+      "operator": "Greendrive",
+      "adres": "Şemsibey Mahallesi  No:400  Erciş Yolu Üzeri 8. Km Tüv Karşısı Tuşba / VAN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.557595,
+      "boylam": 43.314915,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 6,
+        "dc": 9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10881",
+      "ad": "URARTU HAN AC",
+      "operator": "Greendrive",
+      "adres": "Bahçıvan Mahallesi Meçhul Asker Sokağı  No:11 İpekyolu / VAN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.498788,
+      "boylam": 43.386931,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 6,
+        "dc": 9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10880",
+      "ad": "AKKÖPRÜLÜ 2.EL AC",
+      "operator": "Greendrive",
+      "adres": "Şabaniye Mahallesi İpekyolu Caddesi Hacı Durağı Sokağı  No:179  Ford Plaza Edremit / VAN",
+      "ilce": null,
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.481927,
+      "boylam": 43.3615,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 6,
+        "dc": 9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5415",
+      "ad": "Renault Yasarlar Otomotiv",
+      "operator": "GREEN SCIENCE",
+      "adres": "Abdurrahman Gazi Mahallesi  No:6500 Tuşba / VAN",
+      "ilce": null,
+      "gucKw": 7,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.52234,
+      "boylam": 43.36044,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 7.7,
+        "dc": 9.9,
+        "birim": "TL/kWh"
+      }
+    }
+  ]
+}

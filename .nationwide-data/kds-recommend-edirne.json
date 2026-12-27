@@ -1,0 +1,1810 @@
+{
+  "kaynak": "EPDK şarj ağı işletmeci kayıtları",
+  "guncellendi": "2026-12-07",
+  "lisans": "Kaynak gösterilerek alıntılanabilir: eŞarjRadar (esarjradar.com)",
+  "il": "Edirne",
+  "sayfa": "https://esarjradar.com/edirne-sarj-istasyonlari/",
+  "toplam": 86,
+  "istasyonlar": [
+    {
+      "epdkNo": "ŞRJ/14575",
+      "ad": "İpsala Sınır Kapısı Türkiye Çıkışı",
+      "operator": "zes",
+      "adres": "Köprü Mahallesi  Sınır Kapısı İpsala / EDİRNE",
+      "ilce": null,
+      "gucKw": 400,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.93277,
+      "boylam": 26.329846,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14733",
+      "ad": "İpsala Sınır Kapısı Türkiye Girişi",
+      "operator": "zes",
+      "adres": "Köprü Mahallesi  Sınır Kapısı İpsala / EDİRNE",
+      "ilce": null,
+      "gucKw": 400,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.93277,
+      "boylam": 26.329846,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15675",
+      "ad": "Umat İbrahim Girgin Gümrük Araç Parkı",
+      "operator": "zes",
+      "adres": "Bayrambey Mahallesi  No:10/8  Gümrük İpsala / EDİRNE",
+      "ilce": null,
+      "gucKw": 400,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 8,
+      "enlem": 40.922411,
+      "boylam": 26.348591,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17770",
+      "ad": "Londra Inn Hotel",
+      "operator": "zes",
+      "adres": "Kemal Mahallesi  No:360/2  Edirne - Kapıkule Yolu Merkez / EDİRNE",
+      "ilce": null,
+      "gucKw": 400,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 41.713676,
+      "boylam": 26.369504,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15301",
+      "ad": "Algurlar Edirne - Skoda",
+      "operator": "D-Charge",
+      "adres": "Kocasinan Mahallesi  No:67 Merkez / EDİRNE",
+      "ilce": null,
+      "gucKw": 360,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 41.623792,
+      "boylam": 26.626647,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19597",
+      "ad": "Keşan Edirne",
+      "operator": "TESLA",
+      "adres": "İspat Camii Mahallesi  No:14 /1 Keşan / EDİRNE",
+      "ilce": null,
+      "gucKw": 250,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 8,
+      "enlem": 40.874323,
+      "boylam": 26.641967,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/3014",
+      "ad": "Edirne Hilly Hotel",
+      "operator": "TESLA",
+      "adres": "Şükrüpaşa Mahallesi Kıyık Caddesi  No:254 Merkez / EDİRNE",
+      "ilce": null,
+      "gucKw": 250,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 10,
+      "enlem": 41.680279,
+      "boylam": 26.58225,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/11429",
+      "ad": "Mercan Keşan - Volkswagen",
+      "operator": "D-Charge",
+      "adres": "Yenimuhacır Mahallesi İstanbul Yolu 3.km Caddesi Keşan / EDİRNE",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 40.875253,
+      "boylam": 26.66251,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24354",
+      "ad": "Sümer Akaryakıt",
+      "operator": "GIOEV",
+      "adres": "Yenice Çiftlik Mahallesi  Keşan Keşan / EDİRNE",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.875406,
+      "boylam": 26.563562,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9911",
+      "ad": "KİRİŞHANE",
+      "operator": "EN YAKIT",
+      "adres": "İstasyon Mahallesi  No:205 Merkez / EDİRNE",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.656087,
+      "boylam": 26.585248,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13117",
+      "ad": "Otojet - Baycanlar Petrol",
+      "operator": "Otojet",
+      "adres": "Merkez Mahallesi Hamzabeyli Gümrük Caddesi  No:2 Lalapaşa / EDİRNE",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.826063,
+      "boylam": 26.718053,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18028",
+      "ad": "Bendis AVM, Keşan - DC",
+      "operator": "Otopriz",
+      "adres": "Aşağızaferiye Mahallesi İstekler Caddesi  No:A Blok - 6A Keşan / EDİRNE",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.83683,
+      "boylam": 26.626017,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10729",
+      "ad": "Edirne Margi AVM",
+      "operator": "Trugo",
+      "adres": "1. Murat Mahallesi Talatpaşa Caddesi  No:22/A Merkez / EDİRNE",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 41.6615,
+      "boylam": 26.5822,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10807",
+      "ad": "Londra Inn Hotel",
+      "operator": "Trugo",
+      "adres": "Kemal Mahallesi  No:360/2  Kapıkule Yolu Üzeri Merkez / EDİRNE",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.7136,
+      "boylam": 26.3693,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13873",
+      "ad": "Edirne Ramada Otel",
+      "operator": "Trugo",
+      "adres": "Koca Sinan Mahallesi E5 Karayolu Caddesi  No:211 Merkez / EDİRNE",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 41.6197,
+      "boylam": 26.6326,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10049",
+      "ad": "Edirne Çavuş Bey",
+      "operator": "Trugo",
+      "adres": "Çavuşbey Mahallesi Hükümet Aralığı Sokağı Merkez / EDİRNE",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.679814,
+      "boylam": 26.550949,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14675",
+      "ad": "Shell Keşan Girişi",
+      "operator": "Trugo",
+      "adres": "Cumhuriyet Mahallesi  Tekirdağ İpsala Yolu Keşan / EDİRNE",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.8752,
+      "boylam": 26.6549,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4389",
+      "ad": "B-CHARGE - LONDRA CAMPING",
+      "operator": "B-CHARGE",
+      "adres": "Köyün Kendisi Mahallesi Kapıkule Yolu Caddesi Merkez / EDİRNE",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.71411,
+      "boylam": 26.37007,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 11.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12665",
+      "ad": "Aytemiz, Polatcan, Keşan",
+      "operator": "eşarj",
+      "adres": "İspat Cami Mahallesi Londra Caddesi  No:80 Keşan / EDİRNE",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.8749,
+      "boylam": 26.6415,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21630",
+      "ad": "ASTORŞARJ ENEZ ESERLER GIDA",
+      "operator": "ASTOR",
+      "adres": "Gaziömerbey Mahallesi Atatürk 8 Sokağı  No:2 Enez / EDİRNE",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.697685,
+      "boylam": 26.074078,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24512",
+      "ad": "ASTORŞARJ KIRCASALİH BELEDİYESİ",
+      "operator": "ASTOR",
+      "adres": "Cumhuriyet Mahallesi Uzunköprü / EDİRNE",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.391938,
+      "boylam": 26.800146,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11116",
+      "ad": "Susesi Petrol",
+      "operator": "zes",
+      "adres": "Kocasinan Mahallesi E-5 Karayolu Caddesi  No:54 Merkez / EDİRNE",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.626619,
+      "boylam": 26.624138,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11115",
+      "ad": "Torunlar Dinlenme Tesisi",
+      "operator": "zes",
+      "adres": "Cumhuriyet Mahallesi Mimar Sinan Caddesi  No:54 Keşan / EDİRNE",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.874111,
+      "boylam": 26.672966,
+      "yesilEnerji": true,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14559",
+      "ad": "Ağadayı Tesisleri",
+      "operator": "zes",
+      "adres": "Aşağızaferiye Mahallesi  Saray Avluları Efes Yolu Üzeri Keşan / EDİRNE",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.856043,
+      "boylam": 26.621592,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1042",
+      "ad": "Rys Hotel & Restaurant Edirne",
+      "operator": "zes",
+      "adres": "1.murat Mahallesi Talatpaşa Caddesi  No:82 /A Merkez / EDİRNE",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.66598,
+      "boylam": 26.574686,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13616",
+      "ad": "Eurokule AVM",
+      "operator": "wat mobilite",
+      "adres": "Kapıkule-edirne E5 Üzeri Caddesi  No:42 Merkez / EDİRNE",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 41.703764,
+      "boylam": 26.402469,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14520",
+      "ad": "PO Edirne (Hasha Turizm)",
+      "operator": "5 şarj",
+      "adres": "Kemal Köy Mahallesi Kapıkule Yolu Caddesi  No:58 Merkez / EDİRNE",
+      "ilce": null,
+      "gucKw": 160,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.711967,
+      "boylam": 26.375779,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22116",
+      "ad": "Keşan Özbingöl Plastik",
+      "operator": "ŞARJLAN",
+      "adres": "Cumhuriyet Mahallesi İstanbul Yolu Caddesi  No:79  Yenimuhacır Beldesi Keşan / EDİRNE",
+      "ilce": null,
+      "gucKw": 160,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 40.875041,
+      "boylam": 26.676435,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9276",
+      "ad": "Otojet - Alibey Petrol",
+      "operator": "Otojet",
+      "adres": "1. Murat Mahallesi  No:234/1 Merkez / EDİRNE",
+      "ilce": null,
+      "gucKw": 150,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.666356,
+      "boylam": 26.574001,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19080",
+      "ad": "PO Keşan-Kale Madencilik",
+      "operator": "5 şarj",
+      "adres": "İstasyon Mahallesi Şehit Astsb.ömer Halisdemir Caddesi Keşan / EDİRNE",
+      "ilce": null,
+      "gucKw": 150,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.875861,
+      "boylam": 26.607292,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13015",
+      "ad": "Edirne Ulusoy Dinlenme Tesisleri",
+      "operator": "wat mobilite",
+      "adres": "Kapıkule Yolu Üzeri Mahallesi Merkez / EDİRNE",
+      "ilce": null,
+      "gucKw": 150,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.708394,
+      "boylam": 26.38768,
+      "yesilEnerji": true,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16290",
+      "ad": "Opet Edirne Petrol",
+      "operator": "wat mobilite",
+      "adres": "Koca Sinan Mahallesi E-5 Karayolu Cad Caddesi Merkez / EDİRNE",
+      "ilce": null,
+      "gucKw": 150,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.637298,
+      "boylam": 26.608702,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8017",
+      "ad": "Shell Edirne Şükrüpaşa",
+      "operator": "SHELL",
+      "adres": "Şükrüpaşa Mahallesi Abdi İpekçi Caddesi  No:26 Merkez / EDİRNE",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.65909,
+      "boylam": 26.603288,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/3453",
+      "ad": "KİPA AVM KEŞAN",
+      "operator": "MİGGO",
+      "adres": "İspat Cami Mahallesi Londra Asfaltı Caddesi  No:78 Keşan / EDİRNE",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 40.874149,
+      "boylam": 26.637326,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18506",
+      "ad": "ERASTA EDİRNE AVM",
+      "operator": "Fast-Go",
+      "adres": "Abdurrahman Mahallesi Talat Paşa Caddesi Merkez / EDİRNE",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 41.66645,
+      "boylam": 26.571603,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10446",
+      "ad": "Mercan Edirne - Audi",
+      "operator": "D-Charge",
+      "adres": "Havsa Yolu Caddesi  Kırklareli Kavşağı 7.km  İskender Merkez / EDİRNE",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.622087,
+      "boylam": 26.632119,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9584",
+      "ad": "ENERJİ PETROL-EDİRNE SAZLIDERE",
+      "operator": "energy enerjik",
+      "adres": "Kocasinan Mahallesi E-5 Karayolu Caddesi Merkez / EDİRNE",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.59304,
+      "boylam": 26.68927,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 8.5,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22574",
+      "ad": "Edirne Barosu, Merkez - DC",
+      "operator": "Otopriz",
+      "adres": "İstasyon Mahallesi Hakim Çağlar Işık Caddesi  No:4 Merkez / EDİRNE",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.664107,
+      "boylam": 26.572346,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21668",
+      "ad": "Total Energies Hamzabeyli",
+      "operator": "Trugo",
+      "adres": "Merkez Mahallesi Hamzabeyli Gümrük Yolu Caddesi  No:2 Lalapaşa / EDİRNE",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.826,
+      "boylam": 26.7179,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24249",
+      "ad": "Subaşı Belediyesi",
+      "operator": "Trugo",
+      "adres": "İzzetpaşa Mahallesi  Subaşı Belediyesi Meriç / EDİRNE",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 41.1436,
+      "boylam": 26.3752,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21088",
+      "ad": "ASTORŞARJ LALAPAŞA RMG AKARYAKIT",
+      "operator": "ASTOR",
+      "adres": "Hanlıyenice Mahallesi  No:162 Lalapaşa / EDİRNE",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.86471,
+      "boylam": 26.703604,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2414",
+      "ad": "Keşan Kipa AVM",
+      "operator": "zes",
+      "adres": "İspat Cami Mahallesi Akıncı Sokağı  No:1A Keşan / EDİRNE",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.874819,
+      "boylam": 26.636711,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13602",
+      "ad": "PO Edirne (Kar-pet)",
+      "operator": "5 şarj",
+      "adres": "Abdurrahman Mahallesi  No:239/1 Meriç / EDİRNE",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.667894,
+      "boylam": 26.570829,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5125",
+      "ad": "Opet Kale Madencilik",
+      "operator": "wat mobilite",
+      "adres": "Cumhuriyet Mahallesi  No:30 Keşan / EDİRNE",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.874875,
+      "boylam": 26.662796,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10667",
+      "ad": "Erasta Avm Edirne",
+      "operator": "wat mobilite",
+      "adres": "Abdurrahman. Mahallesi  No:235 Merkez / EDİRNE",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.66648,
+      "boylam": 26.57116,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12188",
+      "ad": "Bendis AVM",
+      "operator": "wat mobilite",
+      "adres": "Aşağı Zaferiye. Mahallesi İstek Caddesi  No:6 Keşan / EDİRNE",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.836894,
+      "boylam": 26.626159,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20514",
+      "ad": "ASTORŞARJ İPSALA UYGAR GRUP AKARYAKIT",
+      "operator": "ASTOR",
+      "adres": "Paşaköy Mahallesi İpsala / EDİRNE",
+      "ilce": null,
+      "gucKw": 100,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.85637,
+      "boylam": 26.32087,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3652",
+      "ad": "Otojet -Kalelim Petrol",
+      "operator": "Otojet",
+      "adres": "Dere Mahallesi Kümeevleri Edirne Bayırı Caddesi  No:19/1 ( Ada: - , Pafta: - , Parsel: - )",
+      "ilce": null,
+      "gucKw": 90,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.405307,
+      "boylam": 27.323554,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5095",
+      "ad": "Otojet -  Serin Beton",
+      "operator": "Otojet",
+      "adres": "Cumhuriyet Mahallesi İstanbul Yolu Caddesi  No:41  Yenimuhacir Keşan / EDİRNE",
+      "ilce": null,
+      "gucKw": 90,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.873413,
+      "boylam": 26.689355,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5681",
+      "ad": "Otojet - Gökçetepe Tabiat Parkı",
+      "operator": "Otojet",
+      "adres": "Gökçetepe Köyü Sahili Mahallesi  No:201  Zeytindere Keşan / EDİRNE",
+      "ilce": null,
+      "gucKw": 90,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 40.6383,
+      "boylam": 26.61125,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13490",
+      "ad": "Otojet - Kermanoğulları Petrol",
+      "operator": "Otojet",
+      "adres": "Atatürk Mahallesi Dsi Kümevler Caddesi  No:77 A İpsala / EDİRNE",
+      "ilce": null,
+      "gucKw": 90,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.898558,
+      "boylam": 26.385741,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11312",
+      "ad": "Otojet - TotalEnergies Er-bal Akaryakıt",
+      "operator": "Otojet",
+      "adres": "Aşağızaferiye Mahallesi  No:60 C Keşan / EDİRNE",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 40.850181,
+      "boylam": 26.622118,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14564",
+      "ad": "Bendis AVM Edirne",
+      "operator": "zes",
+      "adres": "Aşağı Zaferiye Mahallesi İstek Caddesi  No:6 Keşan / EDİRNE",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.836733,
+      "boylam": 26.625924,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13485",
+      "ad": "WEST DOOR HOTEL",
+      "operator": "wat mobilite",
+      "adres": "Sabuni Mahallesi Sabuni Sokağı Merkez / EDİRNE",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.674478,
+      "boylam": 26.555343,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14210",
+      "ad": "Kadoil, Vektör Petrol, Edirne",
+      "operator": "eşarj",
+      "adres": "Cumhuriyet Mahallesi Girne Caddesi  No:46  Kırcasalih Bld Uzunköprü / EDİRNE",
+      "ilce": null,
+      "gucKw": 30,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.403944,
+      "boylam": 26.812556,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4332",
+      "ad": "Petrol Ofisi - Kapıkule Yolu",
+      "operator": "e-POwer",
+      "adres": "Kapıkule Mahallesi Kapıkule Yolu Sokağı  No:58/2-1  Kemal Merkez / EDİRNE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.711742,
+      "boylam": 26.375462,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 8.49,
+        "dc": 10.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4329",
+      "ad": "Petrol Ofisi - Kayapa",
+      "operator": "e-POwer",
+      "adres": "Kayapa Küme Evleri Mahallesi  No:85/1  Kayapa Küme Evleri  Kayapa Merkez / EDİRNE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.787608,
+      "boylam": 26.686532,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 8.49,
+        "dc": 10.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4334",
+      "ad": "Petrol Ofisi - Keşan",
+      "operator": "e-POwer",
+      "adres": "İstasyon Mahallesi  No:4 Keşan / EDİRNE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.875489,
+      "boylam": 26.60708,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 8.49,
+        "dc": 10.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20145",
+      "ad": "Türk Telekom Santral Binası (Edirne İstasyon)",
+      "operator": "E4 ŞARJ",
+      "adres": "İstasyon Mahallesi İstasyon Caddesi  No:3 Merkez / EDİRNE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.657173,
+      "boylam": 26.583088,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5604",
+      "ad": "TÜVTÜRK Araç Muayene İstasyonu-Merkez/EDİRNE",
+      "operator": "TÜVTURK",
+      "adres": "Kocasinan Mahallesi E-5 Karayolu Caddesi  No:53 /1  Demirkapı Merkez / EDİRNE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.62616,
+      "boylam": 26.62238,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7775",
+      "ad": "ŞÜKRÜPAŞA",
+      "operator": "onLIFE",
+      "adres": "Şükrüpaşa Mahallesi 222 Sokağı  No:1A/37 Merkez / EDİRNE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.673611,
+      "boylam": 26.584166,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14436",
+      "ad": "Mercan Edirne - Volkswagen",
+      "operator": "D-Charge",
+      "adres": "Koca Sinan Mahallesi E5 Karayolu Caddesi  No:34 Merkez / EDİRNE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.621911,
+      "boylam": 26.631114,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16237",
+      "ad": "İpsala Park Otel",
+      "operator": "tunçmatik",
+      "adres": "Bayrambey Mahallesi Enez Caddesi  No:186/3 İpsala / EDİRNE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.910274,
+      "boylam": 26.376134,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9378",
+      "ad": "ENERJİ PETROL-HAVSA",
+      "operator": "energy enerjik",
+      "adres": "Cumhuriyet Mahallesi E-5k Karayolu Caddesi  No:20 Havsa / EDİRNE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.57041,
+      "boylam": 26.831654,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 8.5,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9382",
+      "ad": "ENERJİ PETROL-OTOGAR",
+      "operator": "energy enerjik",
+      "adres": "Kocasinan Mahallesi E-5 Karayolu Caddesi  No:68 Merkez / EDİRNE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.629739,
+      "boylam": 26.620239,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 8.5,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9384",
+      "ad": "ENERJİ PETROL-YENİMUHACIR",
+      "operator": "energy enerjik",
+      "adres": "Cumhuriyet Mahallesi İstanbul Yolu Caddesi Keşan / EDİRNE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.87501,
+      "boylam": 26.67763,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 8.5,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9385",
+      "ad": "ENERJİ PETROL-KORUDAĞ",
+      "operator": "energy enerjik",
+      "adres": "Mahmutköy Küme Evleri Mahallesi  No:235A  Mahmutköy Keşan / EDİRNE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.75208,
+      "boylam": 26.71452,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 8.5,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14151",
+      "ad": "Görgülü, Keşan - AC 1, AC 2",
+      "operator": "Otopriz",
+      "adres": "İspat Cami Mahallesi Trafik Sokak Sokağı Keşan / EDİRNE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.870932,
+      "boylam": 26.627678,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18930",
+      "ad": "Güvenal Prestige Konakları, Keşan - AC 1, AC 2, AC 3, AC 4",
+      "operator": "Otopriz",
+      "adres": "Yeni Mahallesi Hali Edip Adıvar Caddesi Keşan / EDİRNE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.84181,
+      "boylam": 26.65274,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22326",
+      "ad": "Aras Petrol Dinlenme Tesisi, Uzunköprü - AC 1, AC 2",
+      "operator": "Otopriz",
+      "adres": "Cumhuriyet Mahallesi Keşan Yolu Caddesi  No:10/A Uzunköprü / EDİRNE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.212027,
+      "boylam": 26.679915,
+      "yesilEnerji": false,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1598",
+      "ad": "BioGreen: Adresin Hotel - 22 kW AC",
+      "operator": "biogreen",
+      "adres": "Kocasinan Mahallesi Dr. Doğan Cihan Caddesi  No:5 Merkez / EDİRNE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.652796,
+      "boylam": 26.600113,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1833",
+      "ad": "BioGreen: The Rest Port Otel - 22 kW AC",
+      "operator": "biogreen",
+      "adres": "İstasyon Mahallesi Açelya Sokağı  No:4 Merkez / EDİRNE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.656306,
+      "boylam": 26.580222,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12008",
+      "ad": "BioGreen: Tuna Otopark",
+      "operator": "biogreen",
+      "adres": "Babademirtaş Mahallesi Çamaşırcılar Sokağı  No:8 Merkez / EDİRNE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.677968,
+      "boylam": 26.555168,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14686",
+      "ad": "EDİRNE HOTEL PALACE",
+      "operator": "POWER ELEKTRONİK SANAYİ VE TİCARET LİMİTED ŞİRKETİ",
+      "adres": "Sabuni Mahallesi Vavlı Camii Sokağı  No:4 Merkez / EDİRNE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.674525,
+      "boylam": 26.55708,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 11.5,
+        "dc": 16.25,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6764",
+      "ad": "Nehir Hotel",
+      "operator": "zes",
+      "adres": "İspat Cami Mahallesi Sevcan Sokağı  No:6A/1 Keşan / EDİRNE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.8748,
+      "boylam": 26.6443,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1039",
+      "ad": "Erasta AVM Edirne",
+      "operator": "zes",
+      "adres": "Abdurrahman Mahallesi Talatpaşa Caddesi  No:59 Merkez / EDİRNE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.666789,
+      "boylam": 26.570998,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1041",
+      "ad": "Lalezar Restorant",
+      "operator": "zes",
+      "adres": "Akaraağaç Mahallesi Lozan Caddesi  No:6 Merkez / EDİRNE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.662256,
+      "boylam": 26.548245,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1043",
+      "ad": "Şimşek Otel Edirne",
+      "operator": "zes",
+      "adres": "Babademirtaş Mahallesi Çubukcular Sokağı  No:1 Merkez / EDİRNE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.636783,
+      "boylam": 26.609535,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8706",
+      "ad": "Edirne Ticaret ve Sanayi Odası",
+      "operator": "zes",
+      "adres": "1. Murat Mahallesi Talat Paşa Caddesi  No:80 Merkez / EDİRNE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.665852,
+      "boylam": 26.574602,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8811",
+      "ad": "Sece Mimarlık",
+      "operator": "zes",
+      "adres": "Kocasinan Mahallesi E-5 Karayolu Caddesi  No:27 Merkez / EDİRNE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.621275,
+      "boylam": 26.630119,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10830",
+      "ad": "Edirne Oto Renault",
+      "operator": "zes",
+      "adres": "Kocasinan Mahallesi  No:127/2 Merkez / EDİRNE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.61592,
+      "boylam": 26.638668,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8810",
+      "ad": "Erdoğanlar Akaryakıt",
+      "operator": "zes",
+      "adres": "Abdurrahim Mahallesi  No:186 Enez / EDİRNE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.647819,
+      "boylam": 26.280891,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6763",
+      "ad": "Marisstone Hotel",
+      "operator": "zes",
+      "adres": "Gökçetepe Mahallesi  Zeytindere Keşan / EDİRNE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.631384,
+      "boylam": 26.596095,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1037",
+      "ad": "Arda Bağcılık Edirne",
+      "operator": "zes",
+      "adres": "Küçükdöllük Köyü Mahallesi  Hayrak Merkez / EDİRNE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.750115,
+      "boylam": 26.655103,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9130",
+      "ad": "CAVİT DUVAN PRESTİGE HOTEL",
+      "operator": "VOLTRUN",
+      "adres": "İstasyon Mahallesi Şehit Emniyet Müdürü Ertan Nezihi Turan Caddesi  No:50-1 Merkez / EDİRNE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.664066,
+      "boylam": 26.57213,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14059",
+      "ad": "Meriç Metal Edirne",
+      "operator": "wat mobilite",
+      "adres": "İstasyon Mahallesi Sanayi Sitesi Caddesi 16 Sokağı  No:13 Merkez / EDİRNE",
+      "ilce": null,
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.66015,
+      "boylam": 26.573709,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    }
+  ]
+}

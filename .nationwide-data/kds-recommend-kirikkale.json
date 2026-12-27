@@ -1,0 +1,871 @@
+{
+  "kaynak": "EPDK şarj ağı işletmeci kayıtları",
+  "guncellendi": "2026-12-07",
+  "lisans": "Kaynak gösterilerek alıntılanabilir: eŞarjRadar (esarjradar.com)",
+  "il": "Kırıkkale",
+  "sayfa": "https://esarjradar.com/kirikkale-sarj-istasyonlari/",
+  "toplam": 41,
+  "istasyonlar": [
+    {
+      "epdkNo": "ŞRJ/23693",
+      "ad": "ASTORŞARJ KIRIKKALE ÇİTLEKÇİ",
+      "operator": "ASTOR",
+      "adres": "Hacıbalı Köyü Mahallesi Yahşihan / KIRIKKALE",
+      "ilce": null,
+      "gucKw": 400,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 16,
+      "enlem": 39.918615,
+      "boylam": 33.432249,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5968",
+      "ad": "ASTORŞARJ KIRIKKALE EYPARK",
+      "operator": "ASTOR",
+      "adres": "Doğanlık Mahallesi Şehit Kd.bçvş.ömer Halis Demir Sokağı Yahşihan / KIRIKKALE",
+      "ilce": null,
+      "gucKw": 300,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.870576,
+      "boylam": 33.44779,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7953",
+      "ad": "Kırıkkale Çitlekçi  Ankara Yönü",
+      "operator": "Trugo",
+      "adres": "Yenişehir Mahallesi Ankara Caddesi Yahşihan / KIRIKKALE",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.917578,
+      "boylam": 33.432582,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10925",
+      "ad": "Shell Kırıkkale Yahşihan",
+      "operator": "Trugo",
+      "adres": "Erenler Mahallesi  Ankara Kırıkkale Yolu Yahşihan / KIRIKKALE",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.863424,
+      "boylam": 33.469512,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5914",
+      "ad": "Kırıkkale Ulubatlı Hasan Caddesi",
+      "operator": "Trugo",
+      "adres": "Fabrikalar Mahallesi Ulubatlı Hasan Caddesi  No:39 Merkez / KIRIKKALE",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.838737,
+      "boylam": 33.495692,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24163",
+      "ad": "Kırıkkale Podium AVM",
+      "operator": "Trugo",
+      "adres": "Bayraktepe Mahallesi Bağdat Sokağı  No:2 Yahşihan / KIRIKKALE",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 39.856177,
+      "boylam": 33.482242,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9013",
+      "ad": "Hacı İbrahimoğulları, Kırıkkale",
+      "operator": "eşarj",
+      "adres": "Doğanlık Mahallesi Tahsin Durlu Caddesi  No:33 Yahşihan / KIRIKKALE",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.878,
+      "boylam": 33.440314,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10303",
+      "ad": "Eypark Akaryakıt, Kırıkkale",
+      "operator": "eşarj",
+      "adres": "Doğanlık Mahallesi Kıdemli Başçavuş Ömer Halisdemir Caddesi  No:5/1 Yahşihan / KIRIKKALE",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.870278,
+      "boylam": 33.448444,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20325",
+      "ad": "KIRIKKALE KESKİN QPLUS",
+      "operator": "ovolt",
+      "adres": "Bozkurt Mahallesi Kayseri Yolu Caddesi  No:5/2 Keskin / KIRIKKALE",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.666196,
+      "boylam": 33.613967,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20483",
+      "ad": "ASTORŞARJ KESKİN Q PLUS AKARYAKIT",
+      "operator": "ASTOR",
+      "adres": "Bozkurt Mahallesi  No:5/2 Keskin / KIRIKKALE",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.6667,
+      "boylam": 33.6137,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5969",
+      "ad": "ASTORŞARJ KIRIKKALE ÇİTLEKÇİ",
+      "operator": "ASTOR",
+      "adres": "Köyönü Mevkii Mahallesi Yahşihan / KIRIKKALE",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.839783,
+      "boylam": 33.508878,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13724",
+      "ad": "TŞOF Kırıkkale",
+      "operator": "zes",
+      "adres": "Yeni Mahallesi  No:13  Kırıkkale Çorum Yozgat Yolu Balışeyh / KIRIKKALE",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.939126,
+      "boylam": 33.864927,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14134",
+      "ad": "Meydan AVM",
+      "operator": "EVC CHARGE",
+      "adres": "Fabrikalar Mahallesi 27 Sokağı  No:3 Merkez / KIRIKKALE",
+      "ilce": null,
+      "gucKw": 160,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.841082,
+      "boylam": 33.504181,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.79,
+        "dc": 13.79,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3636",
+      "ad": "Otojet - Öz Yıldırımlar Petrol",
+      "operator": "Otojet",
+      "adres": "Yeşilöz Mahallesi Cumhuriyet Sokağı  No:A. APT 13/A  Yeşilöz  Irmak Yahşihan / KIRIKKALE",
+      "ilce": null,
+      "gucKw": 150,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.935082,
+      "boylam": 33.40108,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18481",
+      "ad": "Kırıkkale Türk Petrolleri",
+      "operator": "getacharge",
+      "adres": "Osmangazi Mahallesi  No:639/C Merkez / KIRIKKALE",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.846319,
+      "boylam": 33.551914,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24425",
+      "ad": "Kalepark Avm",
+      "operator": "EN YAKIT",
+      "adres": "Hacıbey Mahallesi Ömer Halis Demir Caddesi  No:50 Yahşihan / KIRIKKALE",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.864685,
+      "boylam": 33.466815,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6398",
+      "ad": "Vinpet, Balışeyh - DC",
+      "operator": "Otopriz",
+      "adres": "Toki Mahallesi Mahallesi Samsun Caddesi Caddesi  No:175 Balışeyh / KIRIKKALE",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.910064,
+      "boylam": 33.718863,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6665",
+      "ad": "Uğur Petrol, Delice - DC",
+      "operator": "Otopriz",
+      "adres": "Sakarya Mahallesi Ankara Caddesi  No:92F  Çerikli Kasabası Delice / KIRIKKALE",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.894162,
+      "boylam": 33.999113,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6663",
+      "ad": "Yıldızlar, Kırıkkale Merkez - DC",
+      "operator": "Otopriz",
+      "adres": "Ankara Karayolu 1.km Mahallesi  İl Jandarma Komutanlığı Yanı Lukoil Merkez / KIRIKKALE",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.860652,
+      "boylam": 33.480763,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6667",
+      "ad": "Aktürk, Yahşihan - DC",
+      "operator": "Otopriz",
+      "adres": "Erenler Mahallesi Ankara Caddesi  No:1 Yahşihan / KIRIKKALE",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.864261,
+      "boylam": 33.458614,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9620",
+      "ad": "Mertay, Kırıkkale Merkez - DC",
+      "operator": "Otopriz",
+      "adres": "- Caddesi  No:176  Yukarı Mahmutlar Merkez / KIRIKKALE",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.867259,
+      "boylam": 33.635723,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7781",
+      "ad": "Üçyıldız Kardeşler, Kırıkkale Merkez - DC",
+      "operator": "Otopriz",
+      "adres": "Sanayi Mahallesi  No:435/1 Merkez / KIRIKKALE",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.840111,
+      "boylam": 33.525082,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7780",
+      "ad": "Cengiz Petrol, Balışeyh - DC",
+      "operator": "Otopriz",
+      "adres": "Toki Mahallesi Samsun Caddesi  No:175 Balışeyh / KIRIKKALE",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.914604,
+      "boylam": 33.738631,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13194",
+      "ad": "Eypark Dinlenme Tesisi",
+      "operator": "Trugo",
+      "adres": "Doğanlık Mahallesi Şehit Kd.bçvş.ömer Halis Demir Caddesi  No:65 Yahşihan / KIRIKKALE",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.869858,
+      "boylam": 33.448363,
+      "yesilEnerji": true,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15941",
+      "ad": "Kırıkkale Tepe Tesisi",
+      "operator": "Trugo",
+      "adres": "Işıklar Mahallesi  No:45/1/1  Özbek Küme Evleri Balışeyh / KIRIKKALE",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.877283,
+      "boylam": 33.661695,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18928",
+      "ad": "Karakeçili Belediyesi",
+      "operator": "Trugo",
+      "adres": "Şehit Alpaslan Yazıcı Mahallesi Karakeçili / KIRIKKALE",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.5887,
+      "boylam": 33.39135,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22022",
+      "ad": "Kırıkkale Cebecioğlu Petrol",
+      "operator": "Trugo",
+      "adres": "Çalıöz Mahallesi Kayseri Yolu Caddesi Merkez / KIRIKKALE",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.850578,
+      "boylam": 33.483419,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8624",
+      "ad": "Enerjisa Başkent Elektrik Dağıtım O.M., Kırıkkale",
+      "operator": "eşarj",
+      "adres": "Yenimahalle Mahallesi Hasan Polatkan Caddesi  No:58 Merkez / KIRIKKALE",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.831229,
+      "boylam": 33.495477,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10622",
+      "ad": "Kadoil, Elvan Çakır, Kırıkkale",
+      "operator": "eşarj",
+      "adres": "Yeşilvadi Mahallesi Bağdat Caddesi  No:5 Yahşihan / KIRIKKALE",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.832679,
+      "boylam": 33.484699,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10974",
+      "ad": "Özel Yaşam Hastanesi, Kırıkkale",
+      "operator": "eşarj",
+      "adres": "Ovacık Mahallesi  No:122 Merkez / KIRIKKALE",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.850028,
+      "boylam": 33.503083,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10663",
+      "ad": "Çitlekçi Kırıkkale",
+      "operator": "wat mobilite",
+      "adres": "Yenişehir Mahallesi Ankara Caddesi  No:0  Hacıbalı Köyü Yahşihan / KIRIKKALE",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.91761,
+      "boylam": 33.43263,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10664",
+      "ad": "Opet Eypet",
+      "operator": "wat mobilite",
+      "adres": "Doğanlık Mahallesi Kbç. Ömer Halisdemir Caddesi  No:5/1 Yahşihan / KIRIKKALE",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.87076,
+      "boylam": 33.44685,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10666",
+      "ad": "Tekdemirler Bellona",
+      "operator": "wat mobilite",
+      "adres": "Kimeski Mahallesi  No:781 Merkez / KIRIKKALE",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.85629,
+      "boylam": 33.58545,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10669",
+      "ad": "Selenler Gross Market",
+      "operator": "wat mobilite",
+      "adres": "Osmangazi. Mahallesi 1670. Sokağı  No:12 Merkez / KIRIKKALE",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.846,
+      "boylam": 33.547709,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12613",
+      "ad": "NİL GAZ KIRIKKALE",
+      "operator": "powerpay by metropolcard",
+      "adres": "Sağlık Mahallesi 271 Sokağı  No:8  Hacılar Köyü Merkez / KIRIKKALE",
+      "ilce": null,
+      "gucKw": 80,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.744028,
+      "boylam": 33.444975,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 11.29,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3876",
+      "ad": "Petrol Ofisi - Kılıçlar Köyü Seyitali",
+      "operator": "e-POwer",
+      "adres": "Seyitali Mahallesi 67 Sokağı  Seyitali  Kılıçlar Köyü Yahşihan / KIRIKKALE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.924411,
+      "boylam": 33.375511,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 8.49,
+        "dc": 10.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20187",
+      "ad": "Türk Telekom Kırıkkale Ofisi",
+      "operator": "E4 ŞARJ",
+      "adres": "Fabrikalar Mahallesi Fevzi Çakmak Sokağı  No:3 Merkez / KIRIKKALE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.83925,
+      "boylam": 33.50489,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5615",
+      "ad": "TÜVTÜRK Araç Muayene İstasyonu-Yahşihan/KIRIKKALE",
+      "operator": "TÜVTURK",
+      "adres": "Seyitali Mahallesi Seyitali Sokağı  No:51  Kılıçlar Yahşihan / KIRIKKALE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.92526,
+      "boylam": 33.37796,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/815",
+      "ad": "Kırıkkale Podium AVM Kapalı Otopark",
+      "operator": "zes",
+      "adres": "Bayraktepe Mahallesi Bağdat Caddesi  No:2 Yahşihan / KIRIKKALE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 39.85528,
+      "boylam": 33.482613,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2786",
+      "ad": "Vinpet Akaryakıt Termo",
+      "operator": "zes",
+      "adres": "Yeni Mahallesi Samsun Caddesi  No:77 Balışeyh / KIRIKKALE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.910583,
+      "boylam": 33.721679,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6475",
+      "ad": "CARMINE HOTEL",
+      "operator": "VOLTRUN",
+      "adres": "Fabirakalar Mahallesi . Caddesi 7 Sokağı  No:3 Merkez / KIRIKKALE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.839783,
+      "boylam": 33.508878,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    }
+  ]
+}

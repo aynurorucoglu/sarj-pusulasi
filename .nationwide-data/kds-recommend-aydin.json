@@ -1,0 +1,4473 @@
+{
+  "kaynak": "EPDK şarj ağı işletmeci kayıtları",
+  "guncellendi": "2026-12-07",
+  "lisans": "Kaynak gösterilerek alıntılanabilir: eŞarjRadar (esarjradar.com)",
+  "il": "Aydın",
+  "sayfa": "https://esarjradar.com/aydin-sarj-istasyonlari/",
+  "toplam": 213,
+  "istasyonlar": [
+    {
+      "epdkNo": "ŞRJ/22887",
+      "ad": "ASTORŞARJ SÖKE CAPELLO AVM",
+      "operator": "ASTOR",
+      "adres": "Gölbent Mahallesi Söke / AYDIN",
+      "ilce": null,
+      "gucKw": 400,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 8,
+      "enlem": 37.68261,
+      "boylam": 27.380526,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19980",
+      "ad": "Aydın Denizli Otoyolu 7.km Denizli Yönü",
+      "operator": "zes",
+      "adres": "Feler Şahnalı Mahallesi Şahnalı Sokağı  No:1 Efeler / AYDIN",
+      "ilce": null,
+      "gucKw": 400,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.796366,
+      "boylam": 27.940252,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20350",
+      "ad": "Aydın Denizli Otoyolu 7.km Aydın Yönü",
+      "operator": "zes",
+      "adres": "Feler Şahnalı Mahallesi Şahnalı Sokağı  No:1  Fernas Oht. 7. Km Kuzey Efeler / AYDIN",
+      "ilce": null,
+      "gucKw": 400,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.796366,
+      "boylam": 27.940252,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7849",
+      "ad": "Novada Söke",
+      "operator": "zes",
+      "adres": "Atatürk Mahallesi Aydın Caddesi  No:216 Söke / AYDIN",
+      "ilce": null,
+      "gucKw": 400,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 14,
+      "enlem": 37.768233,
+      "boylam": 27.426224,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14740",
+      "ad": "OPS Mall",
+      "operator": "zes",
+      "adres": "Çeştepe Mahallesi  No:107 Efeler / AYDIN",
+      "ilce": null,
+      "gucKw": 400,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 26,
+      "enlem": 37.799535,
+      "boylam": 27.840409,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22734",
+      "ad": "Kuşadası AVM Ön Otopark",
+      "operator": "zes",
+      "adres": "Yavansu Mahallesi Karaova Sokağı  No:8/7-1 Kuşadası / AYDIN",
+      "ilce": null,
+      "gucKw": 400,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 8,
+      "enlem": 37.809823,
+      "boylam": 27.278522,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23322",
+      "ad": "Lena Aydın - DC",
+      "operator": "D-Charge",
+      "adres": "Ovaeymir Mah Mahallesi Çine Cad Caddesi  No:4 Merkez / AYDIN",
+      "ilce": null,
+      "gucKw": 360,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.811607,
+      "boylam": 27.838775,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20124",
+      "ad": "Otojet - TotalEnergies Argavlı",
+      "operator": "Otojet",
+      "adres": "Argavlı Mahallesi  No:14 Söke / AYDIN",
+      "ilce": null,
+      "gucKw": 360,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.820229,
+      "boylam": 27.487761,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22861",
+      "ad": "Otojet - TotalEnergies Moralı",
+      "operator": "Otojet",
+      "adres": "Argavlı Mahallesi  No:14 Söke / AYDIN",
+      "ilce": null,
+      "gucKw": 360,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 8,
+      "enlem": 37.831973,
+      "boylam": 27.509679,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14162",
+      "ad": "Mehmet Zengin, Aydın",
+      "operator": "eşarj",
+      "adres": "Sarıoğlu Mahallesi  No:184 Çine / AYDIN",
+      "ilce": null,
+      "gucKw": 360,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.603417,
+      "boylam": 28.060194,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20544",
+      "ad": "ASTORŞARJ ÇİNE DİNÇLER AKARYAKIT",
+      "operator": "ASTOR",
+      "adres": "Bucak Mahallesi Çine / AYDIN",
+      "ilce": null,
+      "gucKw": 360,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.670992,
+      "boylam": 28.016234,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2486",
+      "ad": "GIOev - Aydın - Acarlar",
+      "operator": "GIOEV",
+      "adres": "Argavlı Mahallesi İzmir Söke Yolu Sokağı  No:57  Kör Kuyu Söke / AYDIN",
+      "ilce": null,
+      "gucKw": 300,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.831324,
+      "boylam": 27.505094,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9209",
+      "ad": "ASTORŞARJ AYDIN ÇİNE SEL MADENCİLİK",
+      "operator": "ASTOR",
+      "adres": "Ünlüce Mahallesi Ova Sokağı  No:1 Çine / AYDIN",
+      "ilce": null,
+      "gucKw": 300,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.66549,
+      "boylam": 28.01812,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17147",
+      "ad": "Söke Aydın",
+      "operator": "TESLA",
+      "adres": "İzmir Söke Yolu Caddesi  Sazlı Söke / AYDIN",
+      "ilce": null,
+      "gucKw": 250,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 16,
+      "enlem": 37.79847,
+      "boylam": 27.46956,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/19645",
+      "ad": "Özce Akaryakıt İstasyonu",
+      "operator": "Trugo",
+      "adres": "Sazlı Mahallesi  No:9  İzmir Söke Yolu Söke / AYDIN",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 12,
+      "enlem": 37.7986,
+      "boylam": 27.4695,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19965",
+      "ad": "Beks Premium Otel",
+      "operator": "Trugo",
+      "adres": "Yavansu Mahallesi Kuşadası / AYDIN",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.818939,
+      "boylam": 27.266909,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20618",
+      "ad": "SULTAN ÇÖP ŞİŞ",
+      "operator": "AKSA ŞARJ",
+      "adres": "Moralı Mahallesi  İzmir Söke Karayolu Germencik / AYDIN",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.833097,
+      "boylam": 27.515677,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21587",
+      "ad": "ARICILAR PETROL OPET",
+      "operator": "ovolt",
+      "adres": "Yenidoğan Mahallesi  No:63/A Söke / AYDIN",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.72417,
+      "boylam": 27.391787,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21625",
+      "ad": "KORUMAR HOTEL",
+      "operator": "GERİLİM ENERJİ",
+      "adres": "Türkmen Mahallesi Gazi Beğendi Sokağı  No:21 Kuşadası / AYDIN",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.878834,
+      "boylam": 27.265338,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 8.9,
+        "dc": 10.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16569",
+      "ad": "SÖKE OUTLET VİMTAŞ",
+      "operator": "VOLTRUN",
+      "adres": "Cumhuriyet Mahallesi Sarmaşık Sokağı  No:21 Söke / AYDIN",
+      "ilce": null,
+      "gucKw": 200,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.691158,
+      "boylam": 27.381045,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11615",
+      "ad": "SÖKE NOVADA AVM",
+      "operator": "E-mod Mobil Şarj İstasyonu",
+      "adres": "Atatürk Mahallesi 21 Sokağı  No:13 Söke / AYDIN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.7685,
+      "boylam": 27.4254,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 11.11,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24304",
+      "ad": "Shell Söke Yenikent",
+      "operator": "SHELL",
+      "adres": "Yenikent Mahallesi İsmet İnönü Caddesi  No:98 Söke / AYDIN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.7617,
+      "boylam": 27.381776,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/1993",
+      "ad": "CAPELLO AVM",
+      "operator": "EN YAKIT",
+      "adres": "Gölbent Mahallesi Gölbent Sokağı  No:126 Söke / AYDIN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.682595,
+      "boylam": 27.38042,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4673",
+      "ad": "CAPELLO AVM 2",
+      "operator": "EN YAKIT",
+      "adres": "Gölbent Mahallesi Gölbent Sokağı  No:126 Söke / AYDIN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.682732,
+      "boylam": 27.380601,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10087",
+      "ad": "PRİVA ALIŞVERİŞ VE YAŞAM MERKEZİ & RECİDENCE",
+      "operator": "EN YAKIT",
+      "adres": "Türkmen Mahallesi  No:107/A-1 Kuşadası / AYDIN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.874056,
+      "boylam": 27.272475,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15691",
+      "ad": "Ototay Atay Shell-Efeler",
+      "operator": "EN YAKIT",
+      "adres": "Ovaevmir Mahallesi Çine Caddesi  No:36 Efeler / AYDIN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.808941,
+      "boylam": 27.838728,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16673",
+      "ad": "Aydın-Denizli Otoyolu Efeler (Denizli Yönü)",
+      "operator": "EN YAKIT",
+      "adres": "Şahnalı Mahallesi 7032 Sokağı  No:106 Efeler / AYDIN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.796531,
+      "boylam": 27.940671,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16674",
+      "ad": "Aydın-Denizli Otoyolu Efeler (Aydın Yönü)",
+      "operator": "EN YAKIT",
+      "adres": "Şahnalı Mahallesi 7032 Sokağı  No:106 Efeler / AYDIN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.798214,
+      "boylam": 27.938908,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10644",
+      "ad": "YALÇINLAR CAM SÖKE",
+      "operator": "EN YAKIT",
+      "adres": "Sazlı Mahallesi  No:7  Dağdibi Söke / AYDIN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.797621,
+      "boylam": 27.46928,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18115",
+      "ad": "Akkuş Neo Avm",
+      "operator": "EN YAKIT",
+      "adres": "Değirmendere Mahallesi  No:216 Kuşadası / AYDIN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.814869,
+      "boylam": 27.277106,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16197",
+      "ad": "Otojet - Didim Ülkerler AVM",
+      "operator": "Otojet",
+      "adres": "Efeler Mahallesi Didim / AYDIN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.365153,
+      "boylam": 27.270534,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10006",
+      "ad": "Shell Sarıkemer Doğu",
+      "operator": "Trugo",
+      "adres": "Sarıkemer Mahallesi  No:319  Milas Söke Yolu Söke / AYDIN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.5632,
+      "boylam": 27.3543,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10007",
+      "ad": "Shell Akçakonak",
+      "operator": "Trugo",
+      "adres": "Akçakonak Mahallesi  No:118  Milas Karayolu Söke / AYDIN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.691,
+      "boylam": 27.3811,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10008",
+      "ad": "Shell Kuştur",
+      "operator": "Trugo",
+      "adres": "Bayraklıdede Mahallesi Kuşadası / AYDIN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.8919,
+      "boylam": 27.2733,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5851",
+      "ad": "Aydın Valilik",
+      "operator": "Trugo",
+      "adres": "Köprülü Veysipaşa Mahallesi  Aydın Valiliği Efeler / AYDIN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.85316,
+      "boylam": 27.84422,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8495",
+      "ad": "Aydın Auto King",
+      "operator": "Trugo",
+      "adres": "Zeybek Mahallesi 1565 Sokağı Merkez / AYDIN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.8465,
+      "boylam": 27.81,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16985",
+      "ad": "Migros Kuşadası",
+      "operator": "Trugo",
+      "adres": "Kadınlar Denizi Mahallesi 587. Sokağı  No:2 Kuşadası / AYDIN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.8319,
+      "boylam": 27.2565,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5853",
+      "ad": "Söke Ticaret Borsası",
+      "operator": "Trugo",
+      "adres": "Konak Mahallesi Yıldırım Sokağı  No:22 Söke / AYDIN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.75406,
+      "boylam": 27.416729,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19797",
+      "ad": "Akkuş Neo AVM",
+      "operator": "eşarj",
+      "adres": "Değirmendere Mahallesi  No:216 Kuşadası / AYDIN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.814923,
+      "boylam": 27.276453,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23461",
+      "ad": "ÖZ YALÇINLAR OPET",
+      "operator": "ovolt",
+      "adres": "Mursallı Mahallesi İzmir Mursallı Caddesi  No:7 Germencik / AYDIN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.855211,
+      "boylam": 27.554185,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17928",
+      "ad": "ASTORŞARJ KUŞADASI ADA NEWDAY OTEL",
+      "operator": "ASTOR",
+      "adres": "Kadınlar Denizli Mahallesi Kadınlar Denizi Caddesi Kuşadası / AYDIN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.848499,
+      "boylam": 27.24497,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14566",
+      "ad": "Capello Avm",
+      "operator": "zes",
+      "adres": "Gölbent Mahallesi Gölbent Caddesi  No:126 Söke / AYDIN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.682555,
+      "boylam": 27.380621,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14965",
+      "ad": "Mehmet Zengin",
+      "operator": "zes",
+      "adres": "Evciler Mahallesi Merkez Sokağı  No:896 Çine / AYDIN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.603371,
+      "boylam": 28.06008,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4141",
+      "ad": "Bamboo Nazilli AVM",
+      "operator": "zes",
+      "adres": "İsabeyli Mahallesi 11. Caddesi  No:34-3/C Nazilli / AYDIN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 8,
+      "enlem": 37.897811,
+      "boylam": 28.278837,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13995",
+      "ad": "Kaltun Opet Çine",
+      "operator": "zes",
+      "adres": "Çaltı Mahallesi  Opet Benzin İstasyonu Çine / AYDIN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.645847,
+      "boylam": 28.029448,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7459",
+      "ad": "D-Marin Didim",
+      "operator": "zes",
+      "adres": "Çamlık Mahallesi Paşa Caddesi  No:4 Didim / AYDIN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.340593,
+      "boylam": 27.26186,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18160",
+      "ad": "Neo Akkuş AVM",
+      "operator": "zes",
+      "adres": "Değirmendere Mahallesi  No:165 Kuşadası / AYDIN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.814942,
+      "boylam": 27.277572,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17955",
+      "ad": "Modalife Söke",
+      "operator": "5 şarj",
+      "adres": "Yenidoğan Atatürk Mahallesi Cumhuriyet Caddesi  No:294 Söke / AYDIN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.709127,
+      "boylam": 27.384747,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17927",
+      "ad": "Akkuş Neo AVM",
+      "operator": "wat mobilite",
+      "adres": "Değirmendere, Mahallesi  No:165A Kuşadası / AYDIN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.854219,
+      "boylam": 27.264096,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15589",
+      "ad": "Novada Outlet Söke",
+      "operator": "wat mobilite",
+      "adres": "Atatürk Mahallesi 21. Sokağı  No:13 Söke / AYDIN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.767341,
+      "boylam": 27.425978,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19215",
+      "ad": "Efeler Servis Alanı Aydın Yönü",
+      "operator": "wat mobilite",
+      "adres": "Şahnalı Mahallesi  Aydın Denizliotoyolu Efeler / AYDIN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.797994,
+      "boylam": 27.938123,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19216",
+      "ad": "Efeler Servis Alanı Denizli Yönü",
+      "operator": "wat mobilite",
+      "adres": "Şahnalı Mahallesi Efeler / AYDIN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.797056,
+      "boylam": 27.941155,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24118",
+      "ad": "Otokoç 2. EL Aydın Bayi",
+      "operator": "wat mobilite",
+      "adres": "Ovaeymir Mahallesi 241 Sokağı  No:178  Muğla Kara Yolu Üzeri Efeler / AYDIN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.795828,
+      "boylam": 27.83915,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7574",
+      "ad": "O’Garden Restaurant",
+      "operator": "Teknus",
+      "adres": "Bayraklıdede Mahallesi Bahçeçik Boğazı Yolu Sokağı  No:43 Kuşadası / AYDIN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.891234,
+      "boylam": 27.287662,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/3490",
+      "ad": "Otojet - Yalçın Tarım Petrol",
+      "operator": "Otojet",
+      "adres": "Ovaköy Mahallesi Aydın Caddesi  No:7 Köşk / AYDIN",
+      "ilce": null,
+      "gucKw": 150,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.855047,
+      "boylam": 28.026031,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3355",
+      "ad": "Otojet -  Özaydın Petrol",
+      "operator": "Otojet",
+      "adres": "Yeşil Mahallesi Nazilli / AYDIN",
+      "ilce": null,
+      "gucKw": 150,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.919389,
+      "boylam": 28.344726,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20462",
+      "ad": "Çine Marsias Kadınları Ü.M.",
+      "operator": "ŞARJON",
+      "adres": "Yeni Mahallesi  No:192 Çine / AYDIN",
+      "ilce": null,
+      "gucKw": 150,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.603703,
+      "boylam": 28.059383,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13675",
+      "ad": "PO Efeler (Pamukkale)",
+      "operator": "5 şarj",
+      "adres": "Adnan Menderes Mahallesi  No:27 Efeler / AYDIN",
+      "ilce": null,
+      "gucKw": 133,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.828263,
+      "boylam": 27.84322,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9163",
+      "ad": "Tusan Beach Resort Hotel DC",
+      "operator": "TÜRKŞARJ",
+      "adres": "Bayraklıdede Mahallesi Kuştur Önü Yolu Caddesi  No:19 Kuşadası / AYDIN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.90689,
+      "boylam": 27.271062,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 8.4,
+        "dc": 10.4,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17714",
+      "ad": "6 EYLÜL ZEYTİN",
+      "operator": "E-mod Mobil Şarj İstasyonu",
+      "adres": "Akyeniköy Mahallesi Aksakallılar Caddesi  No:223 Didim / AYDIN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.484,
+      "boylam": 27.3771,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 11.11,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5697",
+      "ad": "Pirim Gıda Kuşadası Otoparkı",
+      "operator": "PİRİM GIDA VE MEŞRUBAT SAN. ve TİC. LTD. ŞTİ.",
+      "adres": "Karaova Mahallesi Davutlar Yolu Caddesi  No:16 Kuşadası / AYDIN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.7967,
+      "boylam": 27.2814,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.49,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6104",
+      "ad": "Cuma Pazarı Ziraat Bankası Otoparkı",
+      "operator": "PİRİM GIDA VE MEŞRUBAT SAN. ve TİC. LTD. ŞTİ.",
+      "adres": "Cumhuriyet Mahallesi Mustafa Varan Sokağı Kuşadası / AYDIN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.858917,
+      "boylam": 27.26502,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.49,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6105",
+      "ad": "Ege Mahallesi Muhtarlık Binası Önü-1",
+      "operator": "PİRİM GIDA VE MEŞRUBAT SAN. ve TİC. LTD. ŞTİ.",
+      "adres": "Ege Mahallesi 424 Sokağı Kuşadası / AYDIN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.865984,
+      "boylam": 27.274045,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.49,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10183",
+      "ad": "Değirmen Eko Park Otoparkı",
+      "operator": "PİRİM GIDA VE MEŞRUBAT SAN. ve TİC. LTD. ŞTİ.",
+      "adres": "Caferli Mahallesi Atatürk(davutlar) Caddesi  No:178 Kuşadası / AYDIN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.7588,
+      "boylam": 27.2897,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.49,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21028",
+      "ad": "Pirim Gıda Kuşadası Otoparkı 2",
+      "operator": "PİRİM GIDA VE MEŞRUBAT SAN. ve TİC. LTD. ŞTİ.",
+      "adres": "Karaova Mahallesi Davutlar Yolu Caddesi  No:72 Kuşadası / AYDIN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.7981,
+      "boylam": 27.2835,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.49,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4892",
+      "ad": "CAPELLO",
+      "operator": "360° ENERJİ",
+      "adres": "Gölbent Mahallesi Gölbent Sokağı  No:126 Söke / AYDIN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.682161,
+      "boylam": 27.380321,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 11.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23059",
+      "ad": "GSM CHARGE Coşan Traktör Şarj İstasyonu",
+      "operator": "GSM CHARGE",
+      "adres": "Yenicamii Mahallesi 800. Sokağı  No:1 Söke / AYDIN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.757718,
+      "boylam": 27.420499,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21870",
+      "ad": "Lena Aydın - Skoda",
+      "operator": "D-Charge",
+      "adres": "Kuyulu Mah. Mahallesi 5003 Sk Sokağı  No:1 Efeler / AYDIN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.848781,
+      "boylam": 27.781522,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20747",
+      "ad": "Hamit Göçtü İş Merkezi, Kuşadası - DC",
+      "operator": "Otopriz",
+      "adres": "Davutlar Mahallesi Kuşadası / AYDIN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.773686,
+      "boylam": 27.275311,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24019",
+      "ad": "ADÜ TEKNOKENT",
+      "operator": "TORA",
+      "adres": "Zafer Mahallesi  Adü Teknokent Efeler / AYDIN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 9,
+      "enlem": 37.857142,
+      "boylam": 27.859239,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22764",
+      "ad": "Pehlivanoğlu Alinda",
+      "operator": "ŞARJON",
+      "adres": "Girne Mahallesi Efeler / AYDIN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.85168,
+      "boylam": 27.82201,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18774",
+      "ad": "Nazilli Bamboo AVM",
+      "operator": "Trugo",
+      "adres": "İsabeyli Mahallesi  No:34/1 Nazilli / AYDIN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.8984,
+      "boylam": 28.2784,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22873",
+      "ad": "Aydın Arkeoloji Müzesi",
+      "operator": "Trugo",
+      "adres": "Ilıcabaşı Mahallesi Efeler / AYDIN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.846179,
+      "boylam": 27.862099,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2543",
+      "ad": "Külleci Otomotiv, Aydın",
+      "operator": "eşarj",
+      "adres": "Zeybek Mahallesi  No:121 Efeler / AYDIN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.846092,
+      "boylam": 27.818151,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2544",
+      "ad": "Otopratik, Efeler, Aydın",
+      "operator": "eşarj",
+      "adres": "Ata Mahallesi 1. Caddesi  No:2 Efeler / AYDIN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.846,
+      "boylam": 27.865806,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6444",
+      "ad": "Artan Suites Tatil Evler, Aydın",
+      "operator": "eşarj",
+      "adres": "Güzelçamlı Mahallesi Oteller Caddesi  No:13 Kuşadası / AYDIN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.715517,
+      "boylam": 27.21824,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6452",
+      "ad": "Opet, Kaltun Petrol, Aydın",
+      "operator": "eşarj",
+      "adres": "Çaltı Mahallesi  No:732  Muğla Aydın Karayolu Çine / AYDIN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.645639,
+      "boylam": 28.029556,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6455",
+      "ad": "Koyuncu Kia, Aydın",
+      "operator": "eşarj",
+      "adres": "Fevzipaşa Mahallesi Aydın Caddesi  No:181 Söke / AYDIN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.769181,
+      "boylam": 27.425656,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9021",
+      "ad": "Otopratik (Otomar Necdet Bahar), Aydın",
+      "operator": "eşarj",
+      "adres": "Cumhuriyet Mahallesi Akeller Caddesi  No:6 Söke / AYDIN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.734222,
+      "boylam": 27.401306,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10902",
+      "ad": "Ortaklar Organize Sanayi Bölgesi, Aydın",
+      "operator": "eşarj",
+      "adres": "Gümüşyeniköy Mahallesi  No:10 Germencik / AYDIN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.863333,
+      "boylam": 27.501583,
+      "yesilEnerji": true,
+      "mekanTuru": "sanayi",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17586",
+      "ad": "Aydın Organize Sanayi Bölgesi",
+      "operator": "eşarj",
+      "adres": "Umurlu Mahallesi  Organize Sanayi Bölgesi Efeler / AYDIN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.858667,
+      "boylam": 27.982,
+      "yesilEnerji": true,
+      "mekanTuru": "sanayi",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22558",
+      "ad": "6 Eylül Zeytin",
+      "operator": "eşarj",
+      "adres": "Milas Söke Yolu Mahallesi  Ak - Yen İköy, Didim / AYDIN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.482967,
+      "boylam": 27.377289,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21836",
+      "ad": "Maxeria Blue Didyma Hotel",
+      "operator": "varr TM",
+      "adres": "Akbük Mahallesi 5649 Sokağı  No:10 Didim / AYDIN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.417445,
+      "boylam": 27.417096,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10098",
+      "ad": "CAPELLO AVM",
+      "operator": "HIZZLAN Charge N'Drive",
+      "adres": "Gölbent Mahallesi  Milas Söke Yolu 09200 Söke / AYDIN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.682461,
+      "boylam": 27.381019,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10105",
+      "ad": "PETROL OFİSİ YENİCE LİMON PETROL",
+      "operator": "HIZZLAN Charge N'Drive",
+      "adres": "Yenice Mahallesi Atatürk Caddesi  09370 Karacasu Karacasu / AYDIN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.819322,
+      "boylam": 28.570929,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11149",
+      "ad": "AQASIS DE LUXE RESORT&SPA",
+      "operator": "HIZZLAN Charge N'Drive",
+      "adres": "Çamlıca Mahallesi Üç Mevsim Caddesi  No:50 Didim / AYDIN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.34699,
+      "boylam": 27.238204,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11187",
+      "ad": "AYTEMİZ SULTANHİSAR MEANDROS DİNLENME TESİSLERİ",
+      "operator": "HIZZLAN Charge N'Drive",
+      "adres": "Salavatlı Mahallesi  Çifte Kahveler Sultanhisar / AYDIN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.867252,
+      "boylam": 28.117631,
+      "yesilEnerji": false,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11804",
+      "ad": "ÖMER PRIME HOLIDAY RESORT",
+      "operator": "HIZZLAN Charge N'Drive",
+      "adres": "Yavansu Mahallesi  No:160 Kuşadası / AYDIN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.82582,
+      "boylam": 27.25935,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12114",
+      "ad": "SABUNCULAR TARIM",
+      "operator": "HIZZLAN Charge N'Drive",
+      "adres": "Yağcılar Mahallesi  No:57 Çine / AYDIN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.577241,
+      "boylam": 28.05821,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12228",
+      "ad": "EGEM PETROL TP",
+      "operator": "HIZZLAN Charge N'Drive",
+      "adres": "Ortaklar Mahallesi  No:33 Germencik / AYDIN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.883535,
+      "boylam": 27.504357,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12259",
+      "ad": "KALTUN MADENCİLİK ÇİNE",
+      "operator": "HIZZLAN Charge N'Drive",
+      "adres": "Yolboyu Mahallesi 1150 Sokağı  No:1 Çine / AYDIN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.640545,
+      "boylam": 28.035598,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11916",
+      "ad": "FLORA CADDE AVM",
+      "operator": "HIZZLAN Charge N'Drive",
+      "adres": "Değirmendere Mahallesi 840 Sokağı  No:2/1 Kuşadası / AYDIN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.810986,
+      "boylam": 27.282236,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19191",
+      "ad": "ÖR KOOP KAHVALTIEVİ NAZİLLİ",
+      "operator": "CTG ELEKTRİK ANONİM ŞİRKETİ",
+      "adres": "Bereketli Mahallesi Bereketli Sokağı  No:476 Nazilli / AYDIN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.9111,
+      "boylam": 28.405,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/607",
+      "ad": "Mürv'et Restoran",
+      "operator": "zes",
+      "adres": "Hıdırbeyli Mahallesi Aydın-izmir Asfalt Caddesi  No:41 /1 Germencik / AYDIN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.875607,
+      "boylam": 27.560836,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10527",
+      "ad": "Parktürk Aydın",
+      "operator": "zes",
+      "adres": "Güzelhisar Mahallesi 35 Sokağı  No:5/A  Kent Meydanı Otoparkı Merkez / AYDIN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.846258,
+      "boylam": 27.844564,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4564",
+      "ad": "CV Charging-İstek Kuşadası Okulları/DC 120 kW+AC 44kW",
+      "operator": "CHARGING VEHICLES CV",
+      "adres": "Değirmendere Mahallesi Ahmet Pınarı Caddesi  No:8 Kuşadası / AYDIN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.817072,
+      "boylam": 27.276867,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19587",
+      "ad": "PO ŞARJ İSTASYONU",
+      "operator": "ORBİT ENERJİ HAB. TEK. SAN. VE TİC. A.Ş.",
+      "adres": "Tekin Mahallesi Musallı Caddesi  No:75 Germencik / AYDIN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.842,
+      "boylam": 27.5407,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.6,
+        "dc": 13.69,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13673",
+      "ad": "PO Efeler (Yüceler)",
+      "operator": "5 şarj",
+      "adres": "Ata Mahallesi  No:74 Efeler / AYDIN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.844567,
+      "boylam": 27.862666,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16277",
+      "ad": "PO Efeler (Akarsu)",
+      "operator": "5 şarj",
+      "adres": "Ovaeymir Mahallesi Çine Caddesi  No:63 Efeler / AYDIN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.793814,
+      "boylam": 27.838742,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14092",
+      "ad": "Koçtaş Kuşadası",
+      "operator": "wat mobilite",
+      "adres": "Kadınlar Denizi Mahallesi  No:28 Kuşadası / AYDIN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.847976,
+      "boylam": 27.259161,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21636",
+      "ad": "Setur Marina Kuşadası",
+      "operator": "wat mobilite",
+      "adres": "Türkmen Mahallesi  No:1 Kuşadası / AYDIN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 13,
+      "enlem": 37.870365,
+      "boylam": 27.263932,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21159",
+      "ad": "Si Hotel",
+      "operator": "solinved",
+      "adres": "İkiçeşmelik Mahallesi  No:72 Kuşadası / AYDIN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.854782,
+      "boylam": 27.282897,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17903",
+      "ad": "The Holiday Resort Hotel",
+      "operator": "varr TM",
+      "adres": "Fevzipaşa Mahallesi 4206 Sokağı  No:2 Didim / AYDIN",
+      "ilce": null,
+      "gucKw": 100,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 37.412542,
+      "boylam": 27.38956,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10146",
+      "ad": "PİGALE BEACH RESORT",
+      "operator": "HIZZLAN Charge N'Drive",
+      "adres": "Bayraklıdede Mahallesi  No:19 Kuşadası / AYDIN",
+      "ilce": null,
+      "gucKw": 100,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.895166,
+      "boylam": 27.273323,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2264",
+      "ad": "UFRESH SHOP",
+      "operator": "EN YAKIT",
+      "adres": "Devlet Kara Yolu Caddesi  Yeni Sanayi Nazilli / AYDIN",
+      "ilce": null,
+      "gucKw": 90,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.90408,
+      "boylam": 28.3001,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6451",
+      "ad": "Opet, Kaltun Petrol (Yolboyu), Aydın",
+      "operator": "eşarj",
+      "adres": "Yolboyu Mahallesi Merkez Sokağı  No:242 Çine / AYDIN",
+      "ilce": null,
+      "gucKw": 90,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.638139,
+      "boylam": 28.034222,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16607",
+      "ad": "Tarihi Sarıoğlu Lokantası 1953",
+      "operator": "otoWATT",
+      "adres": "Ovaeymir Mahallesi Aydın Muğla Yolu Caddesi  No:9 Merkez / AYDIN",
+      "ilce": null,
+      "gucKw": 80,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.816917,
+      "boylam": 27.838455,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22904",
+      "ad": "Palmin Otel",
+      "operator": "otoWATT",
+      "adres": "Kadınlar Denizi Mahallesi Boyalık Sokağı  No:44/3 Kuşadası / AYDIN",
+      "ilce": null,
+      "gucKw": 80,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.839819,
+      "boylam": 27.247085,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23268",
+      "ad": "Tria Park DC",
+      "operator": "otoWATT",
+      "adres": "Mimar Sinan Mahallesi  No:26 Efeler / AYDIN",
+      "ilce": null,
+      "gucKw": 80,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.848593,
+      "boylam": 27.818112,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17565",
+      "ad": "Aydın Forum AVM",
+      "operator": "Trugo",
+      "adres": "Orta Mahallesi  No:1 Merkez / AYDIN",
+      "ilce": null,
+      "gucKw": 80,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.845841,
+      "boylam": 27.860825,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21314",
+      "ad": "Forum Aydın AVM",
+      "operator": "Plug&drive",
+      "adres": "Orta Merkez Mahallesi  No:1 Efeler / AYDIN",
+      "ilce": null,
+      "gucKw": 80,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.847222,
+      "boylam": 27.860144,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17341",
+      "ad": "MAIA Luxury Beach Hotel",
+      "operator": "varr TM",
+      "adres": "Güzelçamlı Mahallesi Oteller Caddesi  No:63 Kuşadası / AYDIN",
+      "ilce": null,
+      "gucKw": 80,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.715881,
+      "boylam": 27.218399,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17678",
+      "ad": "MİGROS AYDIN ÇEVREYOLU MM",
+      "operator": "MİGGO",
+      "adres": "Adnan Menderes Mahallesi  No:35 Efeler / AYDIN",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.83007,
+      "boylam": 27.844373,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22578",
+      "ad": "ANG Akaryakıt, Nazilli - DC, AC",
+      "operator": "Otopriz",
+      "adres": "Yeni Sanayi Mahallesi 32 Sokağı  No:6 Nazilli / AYDIN",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.897305,
+      "boylam": 28.319238,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17796",
+      "ad": "Golftaş Unique",
+      "operator": "otoWATT",
+      "adres": "Kemalpaşa Mahallesi 1560 Sokağı  No:191/1 Söke / AYDIN",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.75824,
+      "boylam": 27.342902,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18078",
+      "ad": "Kuşadası Küçük Sanayi Sitesi",
+      "operator": "otoWATT",
+      "adres": "Değirmendere Mahallesi  No:7716 Kuşadası / AYDIN",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.838916,
+      "boylam": 27.260169,
+      "yesilEnerji": true,
+      "mekanTuru": "sanayi",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19672",
+      "ad": "Zafer Otoparkı",
+      "operator": "otoWATT",
+      "adres": "Zafer Mahallesi  No:55 Efeler / AYDIN",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.849833,
+      "boylam": 27.846914,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19680",
+      "ad": "Kurtuluş Otoparkı",
+      "operator": "otoWATT",
+      "adres": "Kurtuluş Mahallesi Süleyman Seba Caddesi Efeler / AYDIN",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.838842,
+      "boylam": 27.842956,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17870",
+      "ad": "FORUM AYDIN",
+      "operator": "TORA",
+      "adres": "Orta Mahallesi  No:1 Merkez / AYDIN",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "CHAdeMO",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.84699,
+      "boylam": 27.860311,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17777",
+      "ad": "BADEMCİ OPET",
+      "operator": "ovolt",
+      "adres": "Yeniköy Köyü Ortaklar Karayolu Mahallesi Argavlı Sokağı  No:3 Söke / AYDIN",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.830691,
+      "boylam": 27.500038,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17630",
+      "ad": "EFEMAK PETROL",
+      "operator": "ovolt",
+      "adres": "Çeştepe Mahallesi  No:99 Merkez / AYDIN",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.802137,
+      "boylam": 27.839505,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4140",
+      "ad": "Metro Market Kuşadası",
+      "operator": "zes",
+      "adres": "Değirmendere Mahallesi  No:55 Kuşadası / AYDIN",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.843808,
+      "boylam": 27.260756,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8305",
+      "ad": "Aydın Kipa AVM",
+      "operator": "zes",
+      "adres": "Cumhuriyet Mahallesi  No:1 Efeler / AYDIN",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.846851,
+      "boylam": 27.83964,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/582",
+      "ad": "Anemon Hotel Aydın",
+      "operator": "zes",
+      "adres": "Ilıcabaşı Mah Mahallesi 323. Sokağı  No:12 Merkez / AYDIN",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.845651,
+      "boylam": 27.874464,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2569",
+      "ad": "Charisma De Lux Hotel Kuşadası",
+      "operator": "zes",
+      "adres": "Türkmen Mahallesi Gazi Beğendi Sokağı  No:7 Kuşadası / AYDIN",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.875026,
+      "boylam": 27.265193,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6340",
+      "ad": "Maxeria Blue Didyma Hotel",
+      "operator": "zes",
+      "adres": "Akbük Mahallesi 5649 Sokağı  No:10 Didim / AYDIN",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 37.417418,
+      "boylam": 27.417192,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13712",
+      "ad": "Anda Barut Collection",
+      "operator": "zes",
+      "adres": "Altınkum Mahallesi 354 Sokağı  No:2 Didim / AYDIN",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.372371,
+      "boylam": 27.328279,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/594",
+      "ad": "Kuşadası AVM Arka Otopark",
+      "operator": "zes",
+      "adres": "Yavansu Mahallesi Karaova Sokağı  No:8 /7-1 Kuşadası / AYDIN",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.808154,
+      "boylam": 27.277897,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17458",
+      "ad": "DoubleTree by DoubleTree by Hilton Hotel Kuşadası",
+      "operator": "zes",
+      "adres": "Türkmen Mahallesi  No:1  Yat Limanı Karşısı Kuşadası / AYDIN",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.870638,
+      "boylam": 27.265308,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21254",
+      "ad": "Zeplin Marbel Otel",
+      "operator": "ZEPLİN CAR rental",
+      "adres": "İkiçeşmelik Mahallesi  Kıtaş Adalıoğlu Kuşadası / AYDIN",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.84814,
+      "boylam": 27.261601,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 8.5,
+        "dc": 10.3,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18796",
+      "ad": "Neopol Hotel Deluxe",
+      "operator": "solinved",
+      "adres": "Hacıfeyzullah Mahallesi Yılancı Burnu Sokağı Kuşadası / AYDIN",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.857892,
+      "boylam": 27.250247,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14158",
+      "ad": "Mavi Restaurant & Bistro",
+      "operator": "varr TM",
+      "adres": "Hisar Mahallesi Fener Caddesi  No:10/A Didim / AYDIN",
+      "ilce": null,
+      "gucKw": 50,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.37897,
+      "boylam": 27.24713,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6947",
+      "ad": "Otojet - Irmaktaş Petrol",
+      "operator": "Otojet",
+      "adres": "Kocagür Mahallesi  No:128 Efeler / AYDIN",
+      "ilce": null,
+      "gucKw": 30,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.84522,
+      "boylam": 27.896811,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10958",
+      "ad": "Carrefoursa, Garaj, Kuşadası, Aydın",
+      "operator": "eşarj",
+      "adres": "Hacıfeyzullah Mahallesi Şht. Üst Tğmn. Cemalettin Yılmaz Caddesi  No:25 Kuşadası / AYDIN",
+      "ilce": null,
+      "gucKw": 30,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.850556,
+      "boylam": 27.259306,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9162",
+      "ad": "Tusan Beach Resort Hotel AC",
+      "operator": "TÜRKŞARJ",
+      "adres": "Bayraklıdede Mahallesi Kuştur Önü Yolu Caddesi  No:19 Kuşadası / AYDIN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.906746,
+      "boylam": 27.270414,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 8.4,
+        "dc": 10.4,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4033",
+      "ad": "Çınarlı Mühendislik Şarj İstasyonu",
+      "operator": "TÜRKŞARJ",
+      "adres": "Ata Mahallesi  No:18/A Efeler / AYDIN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.838369,
+      "boylam": 27.873606,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.4,
+        "dc": 10.4,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8956",
+      "ad": "ÇINARIM EĞİTİM HİZMETLERİ_SÖKE_ŞARJMATİK",
+      "operator": "ŞarjMatik",
+      "adres": "Yenikent Mahallesi Elit Sokağı  No:1 Söke / AYDIN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.762697,
+      "boylam": 27.370461,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/10058",
+      "ad": "ÇINARIM EĞİTİM HİZMETLERİ SÖKE",
+      "operator": "ŞarjMatik",
+      "adres": "Yenikent Mahallesi  No:3A /1 Söke / AYDIN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.762667,
+      "boylam": 27.370612,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/23302",
+      "ad": "Yakamoz Evleri",
+      "operator": "Elaris Elektrikli Araç Şarj Hizmetleri",
+      "adres": "Akbük Mahallesi 5002 Sokağı Didim / AYDIN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 37.414892,
+      "boylam": 27.434292,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 10,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4020",
+      "ad": "Petrol Ofisi - Denizli Karayolu Kenarı Gencelli Koyu",
+      "operator": "e-POwer",
+      "adres": "Gencelli Mahallesi Gencelli Sokağı  No:526/1 Kuyucak / AYDIN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.949321,
+      "boylam": 28.680499,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 8.49,
+        "dc": 10.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4338",
+      "ad": "Petrol Ofisi - Gölbent Mah.",
+      "operator": "e-POwer",
+      "adres": "Gölbent Mahallesi Gölbent Sokağı  No:146 Söke / AYDIN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.681537,
+      "boylam": 27.380684,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 8.49,
+        "dc": 10.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3034",
+      "ad": "5M MİGROS AYDIN (KİPA AVM)",
+      "operator": "MİGGO",
+      "adres": "Merkez Mahallesi  No:1 Efeler / AYDIN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.847355,
+      "boylam": 27.839887,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11282",
+      "ad": "MİGROS DİDİM MMM",
+      "operator": "MİGGO",
+      "adres": "Efeler Mahallesi Devekıran Caddesi  No:50 Didim / AYDIN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.373451,
+      "boylam": 27.265506,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11456",
+      "ad": "MİGROS NAZİLLİ MM",
+      "operator": "MİGGO",
+      "adres": "Yeni Sanayi Mahallesi  No:75 Nazilli / AYDIN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.907598,
+      "boylam": 28.314357,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17531",
+      "ad": "MİGROS AYDIN MM",
+      "operator": "MİGGO",
+      "adres": "Adnan Menderes Mahallesi Mahallesi  No:No:5 Efeler / AYDIN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.837183,
+      "boylam": 27.84611,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20131",
+      "ad": "MiGROS AKBÜK M",
+      "operator": "MİGGO",
+      "adres": "Akbük Mahallesi 5500 Sokağı  No:13 Didim / AYDIN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.390573,
+      "boylam": 27.433086,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6112",
+      "ad": "Kirazlı Yolu Şok Market Önü",
+      "operator": "PİRİM GIDA VE MEŞRUBAT SAN. ve TİC. LTD. ŞTİ.",
+      "adres": "İkiçeşmelik Mahallesi Kirazlı Yolu Caddesi Kuşadası / AYDIN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.845458,
+      "boylam": 27.263144,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.49,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6113",
+      "ad": "Kirazlı Yolu A101 Market Önü",
+      "operator": "PİRİM GIDA VE MEŞRUBAT SAN. ve TİC. LTD. ŞTİ.",
+      "adres": "İkiçeşmelik Mahallesi Kirazlı Yolu Caddesi Kuşadası / AYDIN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.845083,
+      "boylam": 27.263313,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.49,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6114",
+      "ad": "Gazibeğendi Cafeterya Otoparkı",
+      "operator": "PİRİM GIDA VE MEŞRUBAT SAN. ve TİC. LTD. ŞTİ.",
+      "adres": "Türkmen Mahallesi Kuşadası / AYDIN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.877732,
+      "boylam": 27.267604,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.49,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6115",
+      "ad": "Akkuş Parkı Önü",
+      "operator": "PİRİM GIDA VE MEŞRUBAT SAN. ve TİC. LTD. ŞTİ.",
+      "adres": "Ege Mahallesi Derya Sokağı Kuşadası / AYDIN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.864561,
+      "boylam": 27.277722,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.49,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6118",
+      "ad": "Asansör Restorant Otoparkı-1",
+      "operator": "PİRİM GIDA VE MEŞRUBAT SAN. ve TİC. LTD. ŞTİ.",
+      "adres": "Türkmen Mahallesi Kuşadası / AYDIN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.882447,
+      "boylam": 27.267151,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.49,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6119",
+      "ad": "Asansör Restorant Otoparkı-2",
+      "operator": "PİRİM GIDA VE MEŞRUBAT SAN. ve TİC. LTD. ŞTİ.",
+      "adres": "Türkmen Mahallesi Kuşadası / AYDIN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.882452,
+      "boylam": 27.267199,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.49,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6120",
+      "ad": "Ada Camping Arya Tesisleri Otoparkı-1",
+      "operator": "PİRİM GIDA VE MEŞRUBAT SAN. ve TİC. LTD. ŞTİ.",
+      "adres": "Davutlar Mahallesi Adnan Kahveci Caddesi Kuşadası / AYDIN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.741758,
+      "boylam": 27.251681,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.49,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6121",
+      "ad": "Ada Camping Arya Tesisleri Otoparkı-2",
+      "operator": "PİRİM GIDA VE MEŞRUBAT SAN. ve TİC. LTD. ŞTİ.",
+      "adres": "Davutlar Mahallesi Adnan Kahveci Caddesi Kuşadası / AYDIN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.741814,
+      "boylam": 27.251749,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.49,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6122",
+      "ad": "Güzelçamlı Arya Değirmen Parkı Önü-1",
+      "operator": "PİRİM GIDA VE MEŞRUBAT SAN. ve TİC. LTD. ŞTİ.",
+      "adres": "Güzelçamlı Mahallesi Menekşe Caddesi Kuşadası / AYDIN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.71869,
+      "boylam": 27.225786,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.49,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6123",
+      "ad": "Güzelçamlı Arya Değirmen Parkı Önü-2",
+      "operator": "PİRİM GIDA VE MEŞRUBAT SAN. ve TİC. LTD. ŞTİ.",
+      "adres": "Güzelçamlı Mahallesi Menekşe Caddesi Kuşadası / AYDIN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.718703,
+      "boylam": 27.225856,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.49,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6124",
+      "ad": "Kadınlardenizi Yolu Migros Otoparkı-1",
+      "operator": "PİRİM GIDA VE MEŞRUBAT SAN. ve TİC. LTD. ŞTİ.",
+      "adres": "Kadınlar Denizi Mahallesi Kadınlar Denizi Caddesi Kuşadası / AYDIN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.85099,
+      "boylam": 27.248508,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.49,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6125",
+      "ad": "Kadınlardenizi Yolu Migros Otoparkı-2",
+      "operator": "PİRİM GIDA VE MEŞRUBAT SAN. ve TİC. LTD. ŞTİ.",
+      "adres": "Kadınlar Denizi Mahallesi Kadınlar Denizi Caddesi Kuşadası / AYDIN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.850891,
+      "boylam": 27.248659,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.49,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6126",
+      "ad": "Özgecan Aslan Parkı-1",
+      "operator": "PİRİM GIDA VE MEŞRUBAT SAN. ve TİC. LTD. ŞTİ.",
+      "adres": "Hacıfeyzullah Mahallesi Ş.er S. Altınkaynak 3. Sokağı Kuşadası / AYDIN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.848418,
+      "boylam": 27.257064,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.49,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6127",
+      "ad": "Özgecan Aslan Parkı-2",
+      "operator": "PİRİM GIDA VE MEŞRUBAT SAN. ve TİC. LTD. ŞTİ.",
+      "adres": "Hacıfeyzullah Mahallesi Ş.er S. Altınkaynak 3. Sokağı Kuşadası / AYDIN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.848425,
+      "boylam": 27.2571,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.49,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6686",
+      "ad": "Altınsaray Otel Otoparkı",
+      "operator": "PİRİM GIDA VE MEŞRUBAT SAN. ve TİC. LTD. ŞTİ.",
+      "adres": "Kadınlardenizi Mahallesi Mahmut Esat Bozkurt Caddesi  No:42 Kuşadası / AYDIN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.8569,
+      "boylam": 27.2476,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 8.49,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6116",
+      "ad": "Garaj Karşısı 3M Migros Önü-1",
+      "operator": "PİRİM GIDA VE MEŞRUBAT SAN. ve TİC. LTD. ŞTİ.",
+      "adres": "Hacıfeyzullah Mahallesi Kuşadası / AYDIN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.847227,
+      "boylam": 27.259524,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.49,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6117",
+      "ad": "Garaj Karşısı 3M Migros Önü-2",
+      "operator": "PİRİM GIDA VE MEŞRUBAT SAN. ve TİC. LTD. ŞTİ.",
+      "adres": "Hacıfeyzullah Mahallesi Kuşadası / AYDIN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.847362,
+      "boylam": 27.259479,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.49,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6106",
+      "ad": "Ege Mahallesi Muhtarlık Binası Önü-2",
+      "operator": "PİRİM GIDA VE MEŞRUBAT SAN. ve TİC. LTD. ŞTİ.",
+      "adres": "Ege Mahallesi 424 Sokağı Kuşadası / AYDIN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.866,
+      "boylam": 27.274095,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.49,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6103",
+      "ad": "Tarık Akan Parkı Yanı",
+      "operator": "PİRİM GIDA VE MEŞRUBAT SAN. ve TİC. LTD. ŞTİ.",
+      "adres": "Ege Mahallesi 419 Sokağı Kuşadası / AYDIN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.866145,
+      "boylam": 27.27516,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.49,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5595",
+      "ad": "TÜVTÜRK Araç Muayene İstasyonu-Söke/AYDIN",
+      "operator": "TÜVTURK",
+      "adres": "Yenicami Mahallesi Akeller Caddesi  No:120 Söke / AYDIN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.75872,
+      "boylam": 27.42082,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8912",
+      "ad": "Kuşadası Bahçeşehir Koleji",
+      "operator": "solarşarj",
+      "adres": "İkiçeşmelik Mahallesi Kirazlı Yolu Caddesi  No:85 Kuşadası / AYDIN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.838745,
+      "boylam": 27.297096,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.89,
+        "dc": 13.89,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4356",
+      "ad": "Kuştur Club",
+      "operator": "getacharge",
+      "adres": "Bayraklıdere Mahallesi Kuştur Önü Yolu Caddesi Kuşadası / AYDIN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.897066,
+      "boylam": 27.273876,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4753",
+      "ad": "Seven For Life",
+      "operator": "getacharge",
+      "adres": "Davutlar Mahallesi Menderes Caddesi  No:195 Kuşadası / AYDIN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.726393,
+      "boylam": 27.265186,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16075",
+      "ad": "Lena Aydın - Volkswagen",
+      "operator": "D-Charge",
+      "adres": "Ovaeymir Mahallesi Çine Caddesi  No:4 Merkez / AYDIN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.811606,
+      "boylam": 27.838643,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22631",
+      "ad": "Maya World Didyma Otel",
+      "operator": "tunçmatik",
+      "adres": "Fevzipaşa Mahallesi Avantaj Caddesi 4208. Sokağı  No:30 Didim / AYDIN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.413123,
+      "boylam": 27.392614,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3361",
+      "ad": "Otojet - Erpet Petrol",
+      "operator": "Otojet",
+      "adres": "Gölbent Mahallesi Gölbent Sokağı  No:145 Söke / AYDIN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.634453,
+      "boylam": 27.370712,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4285",
+      "ad": "Meşhur Altındağ Aspava",
+      "operator": "otoWATT",
+      "adres": "Ata Mahallesi  No:58 Merkez / AYDIN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.842782,
+      "boylam": 27.858814,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10954",
+      "ad": "Mavi Restaurant ve Cafe, Aydın",
+      "operator": "eşarj",
+      "adres": "Hisar Mahallesi Hisar Caddesi  No:10/A Didim / AYDIN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.378944,
+      "boylam": 27.247278,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4760",
+      "ad": "Fantasia Hotel Şarj İstasyonu",
+      "operator": "ECOCONNECT",
+      "adres": "Yavansu Mahallesi  No:156 Kuşadası / AYDIN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.819184,
+      "boylam": 27.268413,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/5065",
+      "ad": "Sealight Resort Şarj İstasyonu",
+      "operator": "ECOCONNECT",
+      "adres": "Yavansu Mahallesi  No:44  Cennet Evler Sitesi Küme Evleri Kuşadası / AYDIN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.834668,
+      "boylam": 27.241492,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/20148",
+      "ad": "Meryem Ana Hotel",
+      "operator": "varr TM",
+      "adres": "Çamlık Mahallesi Ege Caddesi  No:22 Didim / AYDIN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.354539,
+      "boylam": 27.270041,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24369",
+      "ad": "T.C. Karacasu Hükümet Konağı",
+      "operator": "ovolt",
+      "adres": "Yaylalı Mahallesi Cemal Paşa Caddesi Karacasu / AYDIN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.730727,
+      "boylam": 28.605915,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17929",
+      "ad": "ASTORŞARJ DİDİM DUJA  OTEL",
+      "operator": "ASTOR",
+      "adres": "Altınkum Mahallesi 240 Sokağı  No:13/2 Didim / AYDIN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.35387,
+      "boylam": 27.326452,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1744",
+      "ad": "Aguasis De Luxe Resort Otel Didim",
+      "operator": "zes",
+      "adres": "Çamlık Mahallesi Üç Mevsim Caddesi  No:77 /A Didim / AYDIN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.346777,
+      "boylam": 27.238129,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1745",
+      "ad": "ALİ ALHAN ET LOKANTASI",
+      "operator": "zes",
+      "adres": "Erbeyli Mahallesi Asfalt Kenarı Caddesi  No:5 /1/1 İncirliova / AYDIN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.862245,
+      "boylam": 27.679455,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5042",
+      "ad": "Comfort Ada Class Otel",
+      "operator": "zes",
+      "adres": "Türkmen Mahallesi  No:42/7 Kuşadası / AYDIN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.878871,
+      "boylam": 27.269146,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5043",
+      "ad": "Livia Otel",
+      "operator": "zes",
+      "adres": "Sabri Mumcu Caddesi  No:18 Kuşadası / AYDIN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.8538,
+      "boylam": 27.25771,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5045",
+      "ad": "Atlantique Holiday Club",
+      "operator": "zes",
+      "adres": "Karaova Mahallesi  No:22 Kuşadası / AYDIN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.79952,
+      "boylam": 27.272495,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5047",
+      "ad": "Laur Hotels Experience&Elegance",
+      "operator": "zes",
+      "adres": "Çamlık Mahallesi Aytepe Caddesi  No:23/A Didim / AYDIN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.345957,
+      "boylam": 27.264039,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6328",
+      "ad": "Flora Garden Ephesus Otel",
+      "operator": "zes",
+      "adres": "Davutlar Mahallesi Adnan Kahveci Caddesi  No:73 Kuşadası / AYDIN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.755156,
+      "boylam": 27.258999,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6704",
+      "ad": "Lucas Otel",
+      "operator": "zes",
+      "adres": "Mersindere Mahallesi 3669 Sokağı  No:4/A Didim / AYDIN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.41212,
+      "boylam": 27.221349,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8306",
+      "ad": "Batıhan Otel",
+      "operator": "zes",
+      "adres": "Yavansu Mahallesi  No:2  Karacakoca Plaj Kümesi Kuşadası / AYDIN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 7,
+      "enlem": 37.808959,
+      "boylam": 27.272383,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8307",
+      "ad": "Batıhan Vadi",
+      "operator": "zes",
+      "adres": "Bayraklı Dede Mahallesi Bahçecik Sokağı  No:43 Kuşadası / AYDIN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 10,
+      "enlem": 37.88999,
+      "boylam": 27.288762,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/586",
+      "ad": "Didim Kipa",
+      "operator": "zes",
+      "adres": "Cumhuriyet Mahallesi  No:180 Didim / AYDIN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.381509,
+      "boylam": 27.289578,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/587",
+      "ad": "Didim Migros",
+      "operator": "zes",
+      "adres": "Cumhuriyet Mahallesi  No:180 Didim / AYDIN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.373442,
+      "boylam": 27.264742,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/590",
+      "ad": "Ephesia Resort Hotel Kuşadası",
+      "operator": "zes",
+      "adres": "Yavansu Mahallesi Karaova Plajı Sokağı  No:4 Kuşadası / AYDIN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.809029,
+      "boylam": 27.271467,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/611",
+      "ad": "Park Türk Aydın",
+      "operator": "zes",
+      "adres": "Güzelhisar Mahallesi 35. Sokağı  No:5 /A Efeler / AYDIN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.846114,
+      "boylam": 27.844516,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/615",
+      "ad": "TP Egem Oto Petrol",
+      "operator": "zes",
+      "adres": "Ortaklar Mahallesi  No:58 Germencik / AYDIN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.883347,
+      "boylam": 27.504402,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/616",
+      "ad": "Unique Life Style Hotel Aydın",
+      "operator": "zes",
+      "adres": "Yavansu Mahallesi  No:120 Kuşadası / AYDIN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.824806,
+      "boylam": 27.260826,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10511",
+      "ad": "Palmwings Kuşadası Otel",
+      "operator": "zes",
+      "adres": "Davutlar Mahallesi Adnan Kahveci Caddesi  No:87 Kuşadası / AYDIN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.759239,
+      "boylam": 27.260436,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10836",
+      "ad": "Venosa Otel",
+      "operator": "zes",
+      "adres": "Altınkum Mahallesi 241 Sokağı Didim / AYDIN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.350864,
+      "boylam": 27.328446,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1751",
+      "ad": "Dört Renk Okulları",
+      "operator": "zes",
+      "adres": "Dallıca Mahallesi Merkez Sokağı  No:522 Nazilli / AYDIN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.903175,
+      "boylam": 28.293364,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1757",
+      "ad": "Pine Bay Otel",
+      "operator": "zes",
+      "adres": "Bayraklıtepe Mahallesi  Camii Limanı Kuşadası / AYDIN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.911917,
+      "boylam": 27.265994,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/589",
+      "ad": "Ephesia Holiday Beach Club",
+      "operator": "zes",
+      "adres": "Yavansu Mahallesi Orhangazi Sokağı  No:52 /1 Kuşadası / AYDIN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.814409,
+      "boylam": 27.27045,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/592",
+      "ad": "Korumar Hotels Kuşadası",
+      "operator": "zes",
+      "adres": "Türkmen, Hotel De Luxe, Korumar Mahallesi  No:13 Kuşadası / AYDIN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.878345,
+      "boylam": 27.265358,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23356",
+      "ad": "Akra Didim Resort & Spa",
+      "operator": "zes",
+      "adres": "Altınkum Mahallesi Aşık Veysel Caddesi Didim / AYDIN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 37.380479,
+      "boylam": 27.330345,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8193",
+      "ad": "PRİVE HOTEL DİDİM",
+      "operator": "i-şarj",
+      "adres": "Mavişehir Mahallesi Kıray Caddesi  No:16 Didim / AYDIN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.3931,
+      "boylam": 27.21978,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.98,
+        "dc": 11.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5874",
+      "ad": "ANADOLU HOTELS DİDİM CLUB İŞLETMESİ",
+      "operator": "i-şarj",
+      "adres": "Altınkum Mah Mahallesi Mehtap Cad Caddesi 94.sokak Sokağı  No:21/A Didim / AYDIN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.35599,
+      "boylam": 27.29358,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.98,
+        "dc": 11.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4568",
+      "ad": "CV Charging-Hazar Akaryakıt/AC 22 kW",
+      "operator": "CHARGING VEHICLES CV",
+      "adres": "Caferli Mahallesi  No:148 Kuşadası / AYDIN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.768772,
+      "boylam": 27.336959,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3322",
+      "ad": "MAVİ RESTAURANT & BİSTRO",
+      "operator": "VOLTRUN",
+      "adres": "Hisar Mahallesi Fener Caddesi 2836 Sokağı  No:10/A Didim / AYDIN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.378999,
+      "boylam": 27.247235,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8538",
+      "ad": "SUHAN SEAPORT OTEL",
+      "operator": "VOLTRUN",
+      "adres": "Türkmen Mahallesi 2 Sokağı  No:14 Kuşadası / AYDIN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.87263,
+      "boylam": 27.266348,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3324",
+      "ad": "GREEN GOLD HOTEL",
+      "operator": "VOLTRUN",
+      "adres": "Güzelçamlı Mahallesi Milli Park Caddesi  No:53 Kuşadası / AYDIN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.714396,
+      "boylam": 27.21974,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14724",
+      "ad": "Paloma Marina Beach",
+      "operator": "wat mobilite",
+      "adres": "Türkmen Mahallesi  No:96 Kuşadası / AYDIN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.868838,
+      "boylam": 27.264539,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3294",
+      "ad": "KAYA GARDEN",
+      "operator": "TORA",
+      "adres": "Evciler Mahallesi  No:35 Çine / AYDIN",
+      "ilce": null,
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.591171,
+      "boylam": 28.059833,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9885",
+      "ad": "ASİLER PETROL SHELL DİDİM",
+      "operator": "i-şarj",
+      "adres": "Hisar Mahallesi  No:350 Didim / AYDIN",
+      "ilce": null,
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.38848,
+      "boylam": 27.25069,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.98,
+        "dc": 11.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19687",
+      "ad": "PO ŞARJ İSTASYONU",
+      "operator": "ORBİT ENERJİ HAB. TEK. SAN. VE TİC. A.Ş.",
+      "adres": "Tekin Mahallesi Musallı Caddesi  No:75 Germencik / AYDIN",
+      "ilce": null,
+      "gucKw": 10,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.842,
+      "boylam": 27.5407,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.6,
+        "dc": 13.69,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9449",
+      "ad": "AYŞEGÜL ASAROĞLU SAZALAN_ŞARJMATİK",
+      "operator": "ŞarjMatik",
+      "adres": "Güzelçamlı Mahallesi Anafartalar Caddesi  No:47 Kuşadası / AYDIN",
+      "ilce": null,
+      "gucKw": 3.7,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.734819,
+      "boylam": 27.2555,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    }
+  ]
+}

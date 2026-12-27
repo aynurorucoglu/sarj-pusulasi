@@ -1,0 +1,2947 @@
+{
+  "kaynak": "EPDK şarj ağı işletmeci kayıtları",
+  "guncellendi": "2026-12-07",
+  "lisans": "Kaynak gösterilerek alıntılanabilir: eŞarjRadar (esarjradar.com)",
+  "il": "Eskişehir",
+  "sayfa": "https://esarjradar.com/eskisehir-sarj-istasyonlari/",
+  "toplam": 140,
+  "istasyonlar": [
+    {
+      "epdkNo": "ŞRJ/8",
+      "ad": "TŞOF Sivrihisar DC",
+      "operator": "zes",
+      "adres": "Kurşunlu Mahallesi  Ankara-eskişehir Yolu 134. Km Sivrihisar / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 720,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 12,
+      "enlem": 39.437496,
+      "boylam": 31.559413,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23182",
+      "ad": "ASTORŞARJ ODUNPAZARI CİTY PARK AVM",
+      "operator": "ASTOR",
+      "adres": "71 Evler Mahallesi Odunpazarı / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 400,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.754504,
+      "boylam": 30.587067,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16043",
+      "ad": "Gülnar Dinlenme Tesisleri",
+      "operator": "zes",
+      "adres": "Gülçayır Mahallesi Gülçayır Sokağı  No:72 Sivrihisar / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 400,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.245385,
+      "boylam": 31.401429,
+      "yesilEnerji": true,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21043",
+      "ad": "Özdilek Eskişehir AVM",
+      "operator": "zes",
+      "adres": "Hoşnudiye Mahallesi Doğruer Sokağı  No:1 Tepebaşı / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 400,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.784461,
+      "boylam": 30.497555,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23290",
+      "ad": "City Park AVM Eskişehir",
+      "operator": "zes",
+      "adres": "71 Evler Mahallesi  No:122  Çevre Yolu Odunpazarı / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 400,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.754344,
+      "boylam": 30.587215,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13201",
+      "ad": "Banaz Eskişehir - Skoda",
+      "operator": "D-Charge",
+      "adres": "Zincirlikuyu Mahallesi Çevreyolu Caddesi  No:574 Tepebaşı / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 360,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.796936,
+      "boylam": 30.450181,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22784",
+      "ad": "Shell Ihlamurkent",
+      "operator": "SHELL",
+      "adres": "Ihlamurkent Mahallesi Yaşar Kemal Sokağı  No:2/1 Odunpazarı / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 320,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.733062,
+      "boylam": 30.556456,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/19770",
+      "ad": "Dedepark Otel",
+      "operator": "EN YAKIT",
+      "adres": "Yenibağlar Mahallesi  No:132  Dedepark Otel Tepebaşı / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 320,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.78479,
+      "boylam": 30.502411,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21551",
+      "ad": "Ramada Plaza By Wyndham Otel",
+      "operator": "EN YAKIT",
+      "adres": "Hoşnudiye Mahallesi Şahin Caddesi  No:7 Tepebaşı / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 320,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.783469,
+      "boylam": 30.497267,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9355",
+      "ad": "Başkent Mola Tesisleri",
+      "operator": "Trugo",
+      "adres": "Böğürtlen Mahallesi  Eski Tempo Tesisleri Karşısı Sivrihisar / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 300,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.443526,
+      "boylam": 31.567689,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3644",
+      "ad": "ASTORŞARJ BAŞKENT MOLA PARK",
+      "operator": "ASTOR",
+      "adres": "Kurşunlu Mahallesi Efendi Pınarı Sokağı  No:2 Sivrihisar / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 300,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.44397,
+      "boylam": 31.56787,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7812",
+      "ad": "ASTORŞARJ CAN OSMAN DİNLENME TESİSİ",
+      "operator": "ASTOR",
+      "adres": "Kurşunlu Mahallesi Sivrihisar / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 300,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.43983,
+      "boylam": 31.56364,
+      "yesilEnerji": false,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20552",
+      "ad": "Sivrihisar Eskişehir",
+      "operator": "TESLA",
+      "adres": "Kurşunlu Mahallesi Sivrihisar / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 250,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 8,
+      "enlem": 39.445084,
+      "boylam": 31.568809,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/11567",
+      "ad": "Sivrihisar Can Osman Dinlenme Tesisleri",
+      "operator": "NEVA ŞARJ",
+      "adres": "Kurşunlu Mahallesi  Ankara Eskişehir Yolu Sivrihisar / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.44001,
+      "boylam": 31.564159,
+      "yesilEnerji": false,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19140",
+      "ad": "Shell Nasreddin Hoca",
+      "operator": "Trugo",
+      "adres": "Nasrettin Hoca Mahallesi Atatürk Caddesi  No:97 Sivrihisar / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.5369,
+      "boylam": 31.6745,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24320",
+      "ad": "City Park AVM",
+      "operator": "Trugo",
+      "adres": "71 Evler Mahallesi  No:122  Çevre Yolu Odunpazarı / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.7845,
+      "boylam": 30.5868,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21747",
+      "ad": "BENA KAHVE",
+      "operator": "AKSA ŞARJ",
+      "adres": "Kurşunlu Merkez Mahallesi  Kanlıkavak Sivrihisar / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.439794,
+      "boylam": 31.565478,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24452",
+      "ad": "ESKİŞEHİR FUAR KONGRE MERKEZİ",
+      "operator": "AKSA ŞARJ",
+      "adres": "71 Evler Mahallesi  No:114/2  Çevre Yolu Meydanı Kongre Binası Odunpazarı / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.753664,
+      "boylam": 30.594194,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22575",
+      "ad": "Eskişehir Espet Petrol Ofisi Akaryakıt İstasyonu",
+      "operator": "evbee",
+      "adres": "Yukarısöğütönü Mahallesi  No:790 Tepebaşı / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 39.8032,
+      "boylam": 30.4067,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19654",
+      "ad": "PO Sivrihisar-Özkaradeniz",
+      "operator": "5 şarj",
+      "adres": "Böğürtlen Mahallesi Böğürtlen Sokağı  No:110/1 Sivrihisar / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.479937,
+      "boylam": 31.595951,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11406",
+      "ad": "TCDD ESKİŞEHİR YHT OTOPARK",
+      "operator": "U-ŞARJ",
+      "adres": "Hoşnudiye Belediyesi Mah. Mahallesi İstasyon Caddesi Caddesi  No:1 Tepebaşı / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 200,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.778956,
+      "boylam": 30.507184,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.29,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21434",
+      "ad": "TÜRASAŞ ESKİŞEHİR OTOPARK",
+      "operator": "U-ŞARJ",
+      "adres": "Hoşnudiye Mahallesi Ahmet Kanatlı Caddesi  No:6 /1 Tepebaşı / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 200,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.774819,
+      "boylam": 30.498532,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.29,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23544",
+      "ad": "Shell 71 Evler",
+      "operator": "SHELL",
+      "adres": "71 Evler Mahallesi  No:126  Çevre Yolu Odunpazarı / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.754541,
+      "boylam": 30.586412,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/11443",
+      "ad": "SÖR OTEL",
+      "operator": "ŞS ŞARJSTOP Güvenli Şarj Noktası",
+      "adres": "Yenibağlar Mahallesi Üniversite Caddesi  No:77 Tepebaşı / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.78854,
+      "boylam": 30.506261,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 14.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20207",
+      "ad": "Asil Eskişehir - Cupra",
+      "operator": "D-Charge",
+      "adres": "Zincirlikuyu Mah. Mahallesi  No:642/1 Tepebaşı / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 39.801645,
+      "boylam": 30.432422,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2096",
+      "ad": "BAŞKENT CANDAŞ TESİSLERİ",
+      "operator": "EN YAKIT",
+      "adres": "Kurşunlu Mahallesi Efendi Pınarı Mevkii Caddesi Sivrihisar / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.444526,
+      "boylam": 31.568956,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8117",
+      "ad": "ROTA PARKİNG DİNLENME TESISLERİ 2",
+      "operator": "EN YAKIT",
+      "adres": "Koltan Mahallesi Koltan Sokağı  No:54 Sivrihisar / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.535889,
+      "boylam": 31.65241,
+      "yesilEnerji": false,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8125",
+      "ad": "ROTA PARKİNG DİNLENME TESISLERİ 1",
+      "operator": "EN YAKIT",
+      "adres": "Koltan Mahallesi Koltan Sokağı  No:54 Sivrihisar / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.535848,
+      "boylam": 31.652404,
+      "yesilEnerji": false,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21770",
+      "ad": "Çetaş Otomotiv Hyundai Eskişehir",
+      "operator": "EN YAKIT",
+      "adres": "Gündoğdu Mahallesi Sancaklı Sokağı  No:1 Odunpazarı / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.761692,
+      "boylam": 30.57143,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15449",
+      "ad": "Vega AVM, Eskişehir - DC",
+      "operator": "Otopriz",
+      "adres": "Çamlıca Mahallesi 1.gülperi Sokağı Tepebaşı / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.7817,
+      "boylam": 30.4795,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5753",
+      "ad": "Eskişehir Öğretmenevi",
+      "operator": "Trugo",
+      "adres": "Akarbaşı Mahallesi Odunpazarı / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.76594,
+      "boylam": 30.511716,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5856",
+      "ad": "Vehbi Koç Kültür Merkezi",
+      "operator": "Trugo",
+      "adres": "71 Evler Mahallesi Odunpazarı / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.7533,
+      "boylam": 30.5938,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7559",
+      "ad": "Köfteci Yusuf Batıkent",
+      "operator": "Trugo",
+      "adres": "Batıkent Mahallesi Liman Caddesi  No:3 Tepebaşı / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 7,
+      "enlem": 39.788725,
+      "boylam": 30.472803,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15867",
+      "ad": "Shell Mamuca",
+      "operator": "Trugo",
+      "adres": "Emek Mahallesi  No:7  Ankara Asfaltı Odunpazarı / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.754,
+      "boylam": 30.5858,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15735",
+      "ad": "Baksan Kocabey",
+      "operator": "Trugo",
+      "adres": "Ulunönder Mahallesi 3070. Sokağı Tepebaşı / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.781932,
+      "boylam": 30.471857,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17813",
+      "ad": "Shell Eskişehir Batıkent",
+      "operator": "Trugo",
+      "adres": "Batıkent Mahallesi Tepebaşı / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.80803,
+      "boylam": 30.405876,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20925",
+      "ad": "Shell Yıldıztepe",
+      "operator": "Trugo",
+      "adres": "Büyükdere Mahallesi  No:190 Odunpazarı / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.7566,
+      "boylam": 30.4912,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24313",
+      "ad": "OPET DÖRTEL PETROL",
+      "operator": "ovolt",
+      "adres": "Çankaya Mahallesi Organize Sanayi 1. Cad. (küçük Organize Sanayi) Caddesi  No:5 Odunpazarı / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.739042,
+      "boylam": 30.628537,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21991",
+      "ad": "ASTORŞARJ TEPEBAŞI ENTON BETON",
+      "operator": "ASTOR",
+      "adres": "Nemli Mahallesi Tepebaşı / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.723658,
+      "boylam": 30.250935,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3578",
+      "ad": "ASTORŞARJ ESKİŞEHİR KOÇTAŞ",
+      "operator": "ASTOR",
+      "adres": "Uluönder Mahallesi Erzurum Kongresi Caddesi  No:A-B Nlok Tepebaşı / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 39.786518,
+      "boylam": 30.478439,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/298",
+      "ad": "Çini Bahçe Restoran",
+      "operator": "zes",
+      "adres": "Elmalı Mahallesi Ankara Yolu 3. Km. Caddesi Sivrihisar / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 39.442462,
+      "boylam": 31.567993,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10065",
+      "ad": "Tekpark Yaşam Merkezi",
+      "operator": "zes",
+      "adres": "Matıkent Mahallesi Geven Sokağı  No:1 Tepebaşı / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.792916,
+      "boylam": 30.457808,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16502",
+      "ad": "Tekpark Yaşam Merkezi 2",
+      "operator": "zes",
+      "adres": "Batıkent Mahallesi Geven Sokağı  No:1 Tepebaşı / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.792916,
+      "boylam": 30.457808,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10789",
+      "ad": "Teknik Oto Eskişehir",
+      "operator": "5 şarj",
+      "adres": "Eskişehir Yolu 13.km Caddesi  Kesikbaş Mevkii Tepebaşı / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 39.824087,
+      "boylam": 30.351357,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13119",
+      "ad": "CAN OSMAN DİNLENME TESİSLERİ",
+      "operator": "wat mobilite",
+      "adres": "Elmalı Mahallesi  Ağaçarası Sivrihisar / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.439865,
+      "boylam": 31.564127,
+      "yesilEnerji": true,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10211",
+      "ad": "Vehbi Koç Kongre Merkezi",
+      "operator": "wat mobilite",
+      "adres": "71 Evler. Mahallesi Odunpazarı / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.753477,
+      "boylam": 30.594337,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4080",
+      "ad": "ASTORŞARJ VEGA OUTLET AVM",
+      "operator": "ASTOR",
+      "adres": "Çamlıca Mahallesi Gülperi Sokağı  No:1 Tepebaşı / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 160,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 39.78217,
+      "boylam": 30.47906,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7832",
+      "ad": "Capella Park",
+      "operator": "zes",
+      "adres": "Büyükdere Mahallesi Akçaağaç Sokağı  No:4 Odunpazarı / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 160,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.75073,
+      "boylam": 30.496758,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1349",
+      "ad": "Tasigo Hotel Eskişehir",
+      "operator": "zes",
+      "adres": "Dede Mahallesi Haktanır Sokağı  No:4 Odunpazarı / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 160,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 39.758602,
+      "boylam": 30.523559,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18255",
+      "ad": "Jetpet Akaryakıt Şarj İstasyonu",
+      "operator": "ORBİT ENERJİ HAB. TEK. SAN. VE TİC. A.Ş.",
+      "adres": "Sivrihisar Afyon Karayolu Mahallesi 13.km. Caddesi  Aşağı Kepen Sivrihisar / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 160,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.3502,
+      "boylam": 31.4692,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 8.6,
+        "dc": 13.69,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9720",
+      "ad": "DÜŞMEZLER",
+      "operator": "Rst ChargePoint",
+      "adres": "Yenice Mahallesi  Pancar Kantarı Küme Evleri Sivrihisar / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.44197,
+      "boylam": 31.514364,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 5.9,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9721",
+      "ad": "META",
+      "operator": "Rst ChargePoint",
+      "adres": "Doğanca Mahallesi Mahmudiye / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.553329,
+      "boylam": 31.016924,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 5.9,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9722",
+      "ad": "NASRETTİN HOCA",
+      "operator": "Rst ChargePoint",
+      "adres": "Nasrettin Hoca Mahallesi  Budaközü Sivrihisar / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.535801,
+      "boylam": 31.664702,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 5.9,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9723",
+      "ad": "ORHAN KARDEŞLER",
+      "operator": "Rst ChargePoint",
+      "adres": "Hamidiye Mahallesi  Taşlıgeçit Mahmudiye / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.579423,
+      "boylam": 30.917209,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 5.9,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9724",
+      "ad": "ROTA",
+      "operator": "Rst ChargePoint",
+      "adres": "Koltan Mahallesi  E90 Karayolu Sivrihisar / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.535846,
+      "boylam": 31.652408,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 5.9,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10392",
+      "ad": "Asil Eskişehir - Audi",
+      "operator": "D-Charge",
+      "adres": "Zincirlikuyu Mahallesi  No:642/b Tepebaşı / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.801846,
+      "boylam": 30.431619,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18404",
+      "ad": "Vega Outlet AVM",
+      "operator": "Trugo",
+      "adres": "Çamlıca Mahallesi 1. Gülperi Caddesi Tepebaşı / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.7816,
+      "boylam": 30.4789,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2016",
+      "ad": "Espark AVM, Eskişehir (2)",
+      "operator": "eşarj",
+      "adres": "Eskibağlar Mahallesi  No:21 Tepebaşı / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.783093,
+      "boylam": 30.510943,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6003",
+      "ad": "Yensis Enerji, Eskişehir",
+      "operator": "eşarj",
+      "adres": "Yetmişbeşinci Yıl Mahallesi 1. Caddesi  No:31  Emko Sanayi Sitesi Odunpazarı / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.741193,
+      "boylam": 30.622089,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18196",
+      "ad": "Sınırlı Sorumlu Teksan Sanayi",
+      "operator": "eşarj",
+      "adres": "75. Yıl Mahallesi 1. Caddesi Odunpazarı / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.7392,
+      "boylam": 30.628,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24442",
+      "ad": "Mypower - Doruk Fırın, Aşağı Söğütönü-Eskişehir",
+      "operator": "MYPOWER",
+      "adres": "Aşağı Söğütönü Mahallesi  No:116 Tepebaşı / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.807571,
+      "boylam": 30.442275,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 11.5,
+        "dc": 13.6,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20037",
+      "ad": "GÜLNAR OPET",
+      "operator": "ovolt",
+      "adres": "Gülçayır Mahallesi Gülçayır Sokağı  No:72/2 Sivrihisar / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.245764,
+      "boylam": 31.402401,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5709",
+      "ad": "CV-Charging-Yensis Enerji",
+      "operator": "CHARGING VEHICLES CV",
+      "adres": "75.yıl Mahallesi 1. Caddesi  No:31 Odunpazarı / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.741388,
+      "boylam": 30.622037,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3208",
+      "ad": "CV Charging- Questa Termal&Spa Hotel/DC 120 kW + DC 120 kW",
+      "operator": "CHARGING VEHICLES CV",
+      "adres": "Orhangazi Mahallesi  No:308  Kütahya Yolu Mey. Odunpazarı / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.745964,
+      "boylam": 30.444123,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14619",
+      "ad": "PO Eskişehir (Tepebaşı)",
+      "operator": "5 şarj",
+      "adres": "Uluönder Mahallesi  No:535 Tepebaşı / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.7865,
+      "boylam": 30.4758,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10735",
+      "ad": "Tasigo Otel",
+      "operator": "wat mobilite",
+      "adres": "Dede Mahallesi Odunpazarı / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.758278,
+      "boylam": 30.524149,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11229",
+      "ad": "Tilia City AVM",
+      "operator": "wat mobilite",
+      "adres": "Ihlamurkent, Mahallesi Kartopu Cd. Caddesi  No:75 Odunpazarı / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.741025,
+      "boylam": 30.530942,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12193",
+      "ad": "Eldem Beko",
+      "operator": "wat mobilite",
+      "adres": "Uluönder. Mahallesi  No:2.Blok:D Tepebaşı / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.782432,
+      "boylam": 30.47825,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13118",
+      "ad": "OPET ESKİŞEHİR PETROL",
+      "operator": "wat mobilite",
+      "adres": "Şirintepe Mahallesi İsmet İnönü 2 Caddesi  No:66 Tepebaşı / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.790576,
+      "boylam": 30.480443,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13051",
+      "ad": "PARK WEST AVM",
+      "operator": "wat mobilite",
+      "adres": "Batıkent Mahallesi Prof.dr Nusret Fişek Sokağı  No:4 Tepebaşı / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.790536,
+      "boylam": 30.449619,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15084",
+      "ad": "Opet Gülnar",
+      "operator": "wat mobilite",
+      "adres": "Gülçayır Mahallesi Sivrihisar / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.245874,
+      "boylam": 31.40135,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6586",
+      "ad": "Otojet - Anadolu Üniversitesi",
+      "operator": "Otojet",
+      "adres": "Yeşiltepe Mahallesi İsmet İnönü-2 Caddesi  No:2/1  Merkez Tepebaşı / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 90,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 39.790236,
+      "boylam": 30.500567,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11100",
+      "ad": "Madame Tadya Otel",
+      "operator": "wat mobilite",
+      "adres": "Hoşnudiye Mahallesi Mahallesi Safiyet Sokak Sokağı  No:55 Tepebaşı / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 90,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.778076,
+      "boylam": 30.509331,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19973",
+      "ad": "Türk Telekom Tepebaşı Ofisi",
+      "operator": "E4 ŞARJ",
+      "adres": "Uluönder Mahallesi Rauf Orbay Caddesi  No:10 Tepebaşı / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 39.787788,
+      "boylam": 30.491556,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18595",
+      "ad": "Eskişehir Dutlu Sokak File",
+      "operator": "Trugo",
+      "adres": "Batıkent Mahallesi  No:31/A Tepebaşı / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.7945,
+      "boylam": 30.4484,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14954",
+      "ad": "Anadolu Teknopark",
+      "operator": "Trugo",
+      "adres": "Yeşiltepe Mahallesi  No:2/57 Tepebaşı / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.795423,
+      "boylam": 30.496816,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/397",
+      "ad": "Espark AVM, Eskişehir",
+      "operator": "eşarj",
+      "adres": "Eskibağlar Mahallesi  No:21 Tepebaşı / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "CHAdeMO",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 39.782945,
+      "boylam": 30.510891,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17024",
+      "ad": "ESOGÜ Rektörlük",
+      "operator": "evbee",
+      "adres": "Büyükdere Mahallesi Odunpazarı / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.750558,
+      "boylam": 30.4844,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13037",
+      "ad": "Anadolu Teknopark Eskişehir",
+      "operator": "evbee",
+      "adres": "Yeşiltepe Mahallesi  No:57 /2 Tepebaşı / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.795367,
+      "boylam": 30.496886,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1346",
+      "ad": "Ramada Encore by Wyndham Eskişehir",
+      "operator": "zes",
+      "adres": "Yenibağlar Mahallesi Türkaslan Sokağı  No:22 Tepebaşı / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.788524,
+      "boylam": 30.506245,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6519",
+      "ad": "Delta Petrol",
+      "operator": "zes",
+      "adres": "Büyükdere Mahallesi  No:190 Odunpazarı / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.756735,
+      "boylam": 30.491084,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1344",
+      "ad": "Park West Yaşam Merkezi",
+      "operator": "zes",
+      "adres": "Batıkent Mahallesi Prof.dr.nusret Fişek Caddesi  No:4 Tepebaşı / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.790798,
+      "boylam": 30.449764,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9896",
+      "ad": "Twenty Six Eskişehir",
+      "operator": "zes",
+      "adres": "Batıkent Mahallesi Kapıkule Sokağı  No:1 Tepebaşı / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.796396,
+      "boylam": 30.441696,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11500",
+      "ad": "Birsen Kebap Pide",
+      "operator": "zes",
+      "adres": "Bahçelievler Mahallesi Prof. Dr. Orhan Oğuz Caddesi  No:113 Tepebaşı / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.793928,
+      "boylam": 30.514206,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7364",
+      "ad": "Eskişehir Ticaret Borsası",
+      "operator": "zes",
+      "adres": "Gündoğdu Mahallesi Borsa Caddesi  No:21 Odunpazarı / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.768928,
+      "boylam": 30.561993,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1337",
+      "ad": "İbis Hotel Eskişehir",
+      "operator": "zes",
+      "adres": "Honudiye Mahallesi Siloönü Sokağı  No:5 Tepebaşı / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.780609,
+      "boylam": 30.513492,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13765",
+      "ad": "Çizgi Ötesi AVM",
+      "operator": "zes",
+      "adres": "Vadişehir Mahallesi Nilüfer Caddesi 14/a Sokağı Odunpazarı / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.738609,
+      "boylam": 30.526345,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1352",
+      "ad": "THE MERLOT HOTEL",
+      "operator": "zes",
+      "adres": "Hoşnudiye Mahallesi 734. Sokağı  No:2 Tepebaşı / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.782771,
+      "boylam": 30.499023,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2751",
+      "ad": "Tilia City AVM",
+      "operator": "zes",
+      "adres": "Ihlamurkent Mahallesi Kartopu Caddesi  No:75 Odunpazarı / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.740774,
+      "boylam": 30.53146,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18236",
+      "ad": "Söğütönü Migros",
+      "operator": "zes",
+      "adres": "Aşağısöğütönü Mahallesi 1598 Sokağı  No:5 Tepebaşı / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.800107,
+      "boylam": 30.453376,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20542",
+      "ad": "Zeydanlar Residance",
+      "operator": "zes",
+      "adres": "Hoşnudiye Mahallesi Şahin Caddesi  No:17 Tepebaşı / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.784039,
+      "boylam": 30.500498,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1353",
+      "ad": "Vega Outlet Eskişehir",
+      "operator": "zes",
+      "adres": "Çamlıca Mahallesi 1.gülperi Sokağı Tepebaşı / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.780879,
+      "boylam": 30.477743,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6525",
+      "ad": "Metro Market Eskişehir",
+      "operator": "zes",
+      "adres": "Uluönder Mahallesi Erzurum Kongresi Caddesi  No:10 Tepebaşı / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.786856,
+      "boylam": 30.478661,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17034",
+      "ad": "Acıbadem Hastanesi-Eskişehir",
+      "operator": "SHELL",
+      "adres": "Hoşnudiye Mahallesi  No:19 Tepebaşı / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.784917,
+      "boylam": 30.495234,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/15280",
+      "ad": "Asil Eskişehir - Volkswagen",
+      "operator": "D-Charge",
+      "adres": "Zincirlikuyu Mahallesi  No:642/B Tepebaşı / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.80162,
+      "boylam": 30.43207,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14679",
+      "ad": "Bosch Car Service Hybrid",
+      "operator": "Trugo",
+      "adres": "Uluönder Mahallesi  No:18  101. Blok Küme Evleri Tepebaşı / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.7835,
+      "boylam": 30.4774,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24444",
+      "ad": "GARPARK OTOPARK HİZMELERİ",
+      "operator": "AKSA ŞARJ",
+      "adres": "Hoşnudiye Mahallesi Sağın Sokağı  No:57 Tepebaşı / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 39.778752,
+      "boylam": 30.509496,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17025",
+      "ad": "ESOGÜ Otel",
+      "operator": "evbee",
+      "adres": "Büyükdere Mahallesi Odunpazarı / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.74933,
+      "boylam": 30.482537,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17026",
+      "ad": "ESOGÜ Yüzme Havuzu",
+      "operator": "evbee",
+      "adres": "Büyükdere Mahallesi Odunpazarı / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.750544,
+      "boylam": 30.476731,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1523",
+      "ad": "Nasrettin Hoca Dinlenme Tesisleri",
+      "operator": "zes",
+      "adres": "Nasrettin Hoca Mahallesi Atatürk Sokağı  No:114 /A Sivrihisar / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.535522,
+      "boylam": 31.662464,
+      "yesilEnerji": true,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1524",
+      "ad": "Rota Parking",
+      "operator": "zes",
+      "adres": "Koltan Mahallesi Koltan Sokağı  No:54 Sivrihisar / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.53569,
+      "boylam": 31.654052,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2750",
+      "ad": "Aytemiz Reyyan Petrol",
+      "operator": "zes",
+      "adres": "Hisar Mahallesi  No:684  Bursa Karayolu Tepebaşı / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.845431,
+      "boylam": 30.280811,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2752",
+      "ad": "Türkiş Akaryakıt İstasyonu",
+      "operator": "zes",
+      "adres": "İspetpaşa Mahallesi  No:2  Kızılyol Ayağı İnönü / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.819881,
+      "boylam": 30.184344,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5017",
+      "ad": "Soyiç Otel",
+      "operator": "zes",
+      "adres": "Yunus Emre Caddesi  No:95 Odunpazarı / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.774185,
+      "boylam": 30.523502,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/292",
+      "ad": "Alpu Belediyesi Eskişehir",
+      "operator": "zes",
+      "adres": "Fevzipaşa Mahallesi Kurtuluş Caddesi  No:5 Alpu / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.767173,
+      "boylam": 30.959245,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/301",
+      "ad": "Erden Akaryakıt",
+      "operator": "zes",
+      "adres": "Köprübaşı Mahallesi Eskişehir Yolu Caddesi  No:10 Beylikova / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.682613,
+      "boylam": 31.204221,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/310",
+      "ad": "Han Belediyesi",
+      "operator": "zes",
+      "adres": "Hüsrevpaşa Mahallesi Cumhuriyet Meydanı Caddesi  No:1 Han / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.158893,
+      "boylam": 30.863689,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/318",
+      "ad": "Mahmudiye Belediyesi",
+      "operator": "zes",
+      "adres": "Orta Mahallesi Eskişehir Caddesi  No:124 Mahmudiye / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.499668,
+      "boylam": 30.983327,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/323",
+      "ad": "Mayıslar Petrol",
+      "operator": "zes",
+      "adres": "Mayıslar Mahallesi Mayıslar Caddesi  No:25 Sarıcakaya / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.038246,
+      "boylam": 30.663778,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/324",
+      "ad": "Mihalıççık Belediyesi",
+      "operator": "zes",
+      "adres": "Camikebir Mahallesi Cumhuriyet Caddesi  No:40 Mihalıççık / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.865993,
+      "boylam": 31.49578,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/329",
+      "ad": "Seyitgazi Belediyesi",
+      "operator": "zes",
+      "adres": "İkiçeşme Mahallesi Afyon Caddesi  No:49 Seyitgazi / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.445678,
+      "boylam": 30.694421,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/330",
+      "ad": "Seyitgazi Belediyesi Petrol",
+      "operator": "zes",
+      "adres": "Kırka Mahallesi Mustafa Kemal Caddesi  No:117 Seyitgazi / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.29293,
+      "boylam": 30.527641,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1321",
+      "ad": "Capella Otel Eskişehir",
+      "operator": "zes",
+      "adres": "Yenibağlar Mahallesi Hacı Hüsnü Sokağı  No:64 Tepebaşı / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.78313,
+      "boylam": 30.506528,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1325",
+      "ad": "Eskişehir Sarar",
+      "operator": "zes",
+      "adres": "Aşağısöğütönü Mahallesi  No:634  Bursa Eskişehir Yolu Tepebaşı / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.800075,
+      "boylam": 30.435955,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1326",
+      "ad": "Eskişehir Anemon Otel",
+      "operator": "zes",
+      "adres": "Çamlıca Mahallesi Mustafa Paşa Sokağı  No:61 Tepebaşı / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.781898,
+      "boylam": 30.476917,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1327",
+      "ad": "Eskişehir Binicilik Kulübü",
+      "operator": "zes",
+      "adres": "Yeniakçayır Mahallesi  No:550 Tepebaşı / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.740791,
+      "boylam": 30.393259,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1328",
+      "ad": "Eskişehir Fuar ve Kongre Merkezi Açık Otopark",
+      "operator": "zes",
+      "adres": "71 Evler Mahallesi  No:114 /2 Odunpazarı / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.752738,
+      "boylam": 30.595333,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1330",
+      "ad": "Espark AVM",
+      "operator": "zes",
+      "adres": "Eskibağlar Mahallesi  No:21 Tepebaşı / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.782344,
+      "boylam": 30.510314,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1331",
+      "ad": "Ette Osmanlı Tesisleri - 1",
+      "operator": "zes",
+      "adres": "Yahnikapan Mahallesi  No:546  Yahnikapan Odunpazarı / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.627044,
+      "boylam": 30.822542,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1334",
+      "ad": "Hava Müzesi",
+      "operator": "zes",
+      "adres": "Yeni  Bağlar Mahallesi Uludağ Sokağı  No:10 Tepebaşı / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.78664,
+      "boylam": 30.500579,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1335",
+      "ad": "Hilton Garden Inn Eskişehir",
+      "operator": "zes",
+      "adres": "Honudiye Mahallesi 734. Sokağı  No:8 Tepebaşı / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.78482,
+      "boylam": 30.500091,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1340",
+      "ad": "Park Dedeman Eskişehir",
+      "operator": "zes",
+      "adres": "Büyükdere Mahallesi Bayraktepe Sokağı  No:4 Tepebaşı / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.759067,
+      "boylam": 30.499399,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1341",
+      "ad": "Park Plus Otopark",
+      "operator": "zes",
+      "adres": "Eskibağlar Mahallesi Ulugün Sokağı  No:7 Tepebaşı / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.78165,
+      "boylam": 30.512092,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1343",
+      "ad": "Park Türk Vardar",
+      "operator": "zes",
+      "adres": "Arifiye Mahallesi Belediye Sokağı  No:8 /4 Odunpazarı / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.772171,
+      "boylam": 30.51831,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1345",
+      "ad": "Park Türk Kemalpaşa",
+      "operator": "zes",
+      "adres": "Mustafa Kemal Mahallesi Cengiz Sokağı Tepebaşı / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.777397,
+      "boylam": 30.523061,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1348",
+      "ad": "Smartcar Araç Servisi",
+      "operator": "zes",
+      "adres": "Uluönder Mahallesi  No:96 /B/8 Tepebaşı / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.781974,
+      "boylam": 30.470613,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1428",
+      "ad": "Yılmazlar Galeri",
+      "operator": "zes",
+      "adres": "75.yıl Mahallesi Van Sokağı  No:2  Emko Sanayi Sitesi Odunpazarı / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.735073,
+      "boylam": 30.621907,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1430",
+      "ad": "Liman Güvenal Gaz Toprak Kardeşler Mahmudiye Petrol",
+      "operator": "zes",
+      "adres": "Doğanca Mahallesi  No:122  Doğanca Küme Evleri Mahmudiye / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.553547,
+      "boylam": 31.015911,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1338",
+      "ad": "Oepsaş Eskişehir",
+      "operator": "zes",
+      "adres": "Yenibağlar Mahallesi Eti Caddesi  No:28 A /2 Tepebaşı / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.785499,
+      "boylam": 30.501699,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1332",
+      "ad": "Ette Osmanlı Tesisleri - 2",
+      "operator": "zes",
+      "adres": "Hamidiye Mahallesi  No:667 Mahmudiye / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.587615,
+      "boylam": 30.898373,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/302",
+      "ad": "Eskişehir Günyüzü Belediyesi",
+      "operator": "zes",
+      "adres": "Özler Mahallesi İrfan Sokağı Günyüzü / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.384048,
+      "boylam": 31.809375,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1347",
+      "ad": "Sever Petrol",
+      "operator": "zes",
+      "adres": "Hamidiye Mahallesi Hamidiye Sokağı  No:6 /D Mahmudiye / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.584564,
+      "boylam": 30.900886,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/333",
+      "ad": "Sivrihisar Ulu Cami",
+      "operator": "zes",
+      "adres": "Kubbeli Mahallesi Unkapanı Caddesi  No:1 Sivrihisar / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.451953,
+      "boylam": 31.537021,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17695",
+      "ad": "Dorya Residance Eskişehir",
+      "operator": "zes",
+      "adres": "Hoşnudiye Mahallesi Ayşen Sokağı  No:26/28 Tepebaşı / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.783076,
+      "boylam": 30.494694,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21154",
+      "ad": "Yenişehir Konakları",
+      "operator": "zes",
+      "adres": "Boyacıoğlu Mahallesi Aydın Begiter Caddesi Tepebaşı / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.786098,
+      "boylam": 30.403435,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9964",
+      "ad": "TWENTYSİX DAVET SALONLARI",
+      "operator": "VOLTRUN",
+      "adres": "Batıkent Mahallesi Harbiye Sokağı  No:62 Tepebaşı / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.791595,
+      "boylam": 30.457214,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17957",
+      "ad": "Anadolu Teknopark Eskişehir",
+      "operator": "evbee",
+      "adres": "Yeşiltepe Mahallesi  No:57 /2 Tepebaşı / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.795468,
+      "boylam": 30.497003,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9140",
+      "ad": "ROKKA GARDEN DÜĞÜN SALONU",
+      "operator": "VOLTRUN",
+      "adres": "Orhangazi Mahallesi Kütahya Yolu Caddesi  No:280 Odunpazarı / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.74627,
+      "boylam": 30.450456,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19699",
+      "ad": "Mihalıççık Belediye Başkanlığı",
+      "operator": "Teknus",
+      "adres": "Camikebir Mahallesi Yunusemre Caddesi  No:48 Mihalıççık / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.8621,
+      "boylam": 31.494,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/11738",
+      "ad": "Zeplin Eskişehir",
+      "operator": "ZEPLİN CAR rental",
+      "adres": "Akarbaşı Mahallesi Harmanyolu Sokağı  No:6/A Odunpazarı / ESKİŞEHİR",
+      "ilce": null,
+      "gucKw": 7,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.765578,
+      "boylam": 30.51807,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.5,
+        "dc": 10.3,
+        "birim": "TL/kWh"
+      }
+    }
+  ]
+}

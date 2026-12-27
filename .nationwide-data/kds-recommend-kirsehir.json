@@ -1,0 +1,528 @@
+{
+  "kaynak": "EPDK şarj ağı işletmeci kayıtları",
+  "guncellendi": "2026-12-07",
+  "lisans": "Kaynak gösterilerek alıntılanabilir: eŞarjRadar (esarjradar.com)",
+  "il": "Kırşehir",
+  "sayfa": "https://esarjradar.com/kirsehir-sarj-istasyonlari/",
+  "toplam": 25,
+  "istasyonlar": [
+    {
+      "epdkNo": "ŞRJ/22930",
+      "ad": "ASTORŞARJ MUCUR ÇAĞLAYANLAR AKARYAKIT",
+      "operator": "ASTOR",
+      "adres": "Solaklı Mahallesi Mucur / KIRŞEHİR",
+      "ilce": null,
+      "gucKw": 400,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.066999,
+      "boylam": 34.369942,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18915",
+      "ad": "Kırşehir Çağlayanlar Opet Akaryakıt İstasyonu",
+      "operator": "Trugo",
+      "adres": "Osmangazi Mahallesi 2. Caddesi  No:10  Ankara Kayseri Asfaltı Mucur / KIRŞEHİR",
+      "ilce": null,
+      "gucKw": 300,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.065583,
+      "boylam": 34.36161,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21592",
+      "ad": "Mucur Kırşehir",
+      "operator": "TESLA",
+      "adres": "Solaklı Mahallesi Ankara Kayseri Asfaltı Caddesi  No:34 /3 Mucur / KIRŞEHİR",
+      "ilce": null,
+      "gucKw": 250,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 8,
+      "enlem": 39.066951,
+      "boylam": 34.37018,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/23149",
+      "ad": "Shell Mucur",
+      "operator": "SHELL",
+      "adres": "Yenice Mahallesi Duran Erdoğan Sokağı  No:51 Mucur / KIRŞEHİR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.0578,
+      "boylam": 34.4031,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/20099",
+      "ad": "Erdallar Otomotiv, Kırşehir Merkez - DC",
+      "operator": "Otopriz",
+      "adres": "Kındam Mahallesi 1784 Caddesi  No:2 Merkez / KIRŞEHİR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.113992,
+      "boylam": 34.19558,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20654",
+      "ad": "Turanlar AVM, Kırşehir Merkez - DC 1, DC 2",
+      "operator": "Otopriz",
+      "adres": "Kındam Mahallesi Ankara Kayseri Caddesi  No:26/3 Merkez / KIRŞEHİR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.134668,
+      "boylam": 34.186621,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20796",
+      "ad": "DC BİG TERMAL",
+      "operator": "MYCHARGE",
+      "adres": "Bağbaşı Mahallesi Termal Caddesi  No:1 Merkez / KIRŞEHİR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.131424,
+      "boylam": 34.128738,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 10.65,
+        "dc": 15,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6110",
+      "ad": "Çağlayanlar Renault Bayi",
+      "operator": "Trugo",
+      "adres": "Kındam Mahallesi Ankara-kayseri Caddesi  No:8 Merkez / KIRŞEHİR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.120677,
+      "boylam": 34.196458,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15829",
+      "ad": "Çağlayanlar Un Fabrikası",
+      "operator": "Trugo",
+      "adres": "Yeni Mahallesi Yeni Caddesi  No:43 Mucur / KIRŞEHİR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.054375,
+      "boylam": 34.432693,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14600",
+      "ad": "TŞOF Kırşehir",
+      "operator": "zes",
+      "adres": "Yeni Mahallesi Kayseri Caddesi  No:1 Merkez / KIRŞEHİR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.311375,
+      "boylam": 34.089531,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18367",
+      "ad": "Opet Çağlayanlar",
+      "operator": "wat mobilite",
+      "adres": "Solaklı Mah. Mahallesi Ankara Kayseri Asfaltı7 Caddesi  Kayseri Kırşehir Yolu Mucur / KIRŞEHİR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.066818,
+      "boylam": 34.369596,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15771",
+      "ad": "Doğan Buyruk, Kırşehir - DC",
+      "operator": "Otopriz",
+      "adres": "Güldiken Mahallesi Ortaköy Caddesi  No:82 Merkez / KIRŞEHİR",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.0868,
+      "boylam": 34.162,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2764",
+      "ad": "Çağlayanlar Oto, Kırşehir",
+      "operator": "eşarj",
+      "adres": "Kındam Mahallesi Ankara-kayseri Caddesi  No:8 Merkez / KIRŞEHİR",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.120247,
+      "boylam": 34.196106,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17439",
+      "ad": "Kırşehir Ahi Evran Üniversitesi",
+      "operator": "ovolt",
+      "adres": "Bağbaşı Mah Mahallesi Şht.necdet Yağız Caddesi  No:100 Merkez / KIRŞEHİR",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.143023,
+      "boylam": 34.12478,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20485",
+      "ad": "ASTORŞARJ KIRŞEHİR HYUNDAİ ÇAĞ",
+      "operator": "ASTOR",
+      "adres": "Kındam Mahallesi  No:6/1 Merkez / KIRŞEHİR",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.120174,
+      "boylam": 34.196379,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10546",
+      "ad": "Aytemiz ,Yücesan Petrol, Kırşehir",
+      "operator": "eşarj",
+      "adres": "Solaklı Mahallesi Fevzi Çakmak Caddesi  No:3 Mucur / KIRŞEHİR",
+      "ilce": null,
+      "gucKw": 90,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.066278,
+      "boylam": 34.371,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2702",
+      "ad": "Grand Terme Otel",
+      "operator": "zes",
+      "adres": "Kuşdili Mahallesi 1334. Sokağı  No:4 Merkez / KIRŞEHİR",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.135705,
+      "boylam": 34.150763,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20153",
+      "ad": "DC BİG TERMAL OTEL",
+      "operator": "MYCHARGE",
+      "adres": "Bağbaşı Mahallesi Termal Caddesi  No:1 Merkez / KIRŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.130842,
+      "boylam": 34.128276,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 10.65,
+        "dc": 15,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7701",
+      "ad": "Beydağ Otel",
+      "operator": "zes",
+      "adres": "Ziyarettepe Mahallesi Zirai Donatım Caddesi  No:33 Kaman / KIRŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.368409,
+      "boylam": 33.70809,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2701",
+      "ad": "Can Kapadokya Dinlenme Tesisleri",
+      "operator": "zes",
+      "adres": "Şaturoğlu Mahallesi Ankara-kayseri Asfaltı Caddesi  No:291 Merkez / KIRŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.063869,
+      "boylam": 34.39226,
+      "yesilEnerji": true,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6803",
+      "ad": "LEBLEBİCİLER MOBİLYA",
+      "operator": "enertürk rhg enerji",
+      "adres": "Akara-kayseri Asfaltı Mahallesi 2. Sokağı  No:10 Mucur / KIRŞEHİR",
+      "ilce": null,
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.06609,
+      "boylam": 34.360855,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8148",
+      "ad": "ÖZKÖROĞLU MOBİLYA",
+      "operator": "enertürk rhg enerji",
+      "adres": "Ahi Evran Mahallesi 646 Sokağı  No:13 Merkez / KIRŞEHİR",
+      "ilce": null,
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.167144,
+      "boylam": 34.151488,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8864",
+      "ad": "Özmeda Petrol Kırşehir",
+      "operator": "zes",
+      "adres": "Saraylar Mahallesi Ankara Caddesi  No:12 Merkez / KIRŞEHİR",
+      "ilce": null,
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.204741,
+      "boylam": 34.146434,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7687",
+      "ad": "BOLU ET MANGAL",
+      "operator": "VOLTRUN",
+      "adres": "Kervansaray Mahallesi Ankara Kayseri Caddesi  No:84 Merkez / KIRŞEHİR",
+      "ilce": null,
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.162387,
+      "boylam": 34.158143,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6209",
+      "ad": "TEMUR TERMAL OTEL",
+      "operator": "VOLTRUN",
+      "adres": "Kuşdilli Mahallesi Yıldırım Beyazıt Caddesi  No:5 Merkez / KIRŞEHİR",
+      "ilce": null,
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.13444,
+      "boylam": 34.149954,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    }
+  ]
+}

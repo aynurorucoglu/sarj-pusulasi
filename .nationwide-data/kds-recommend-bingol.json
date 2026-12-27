@@ -1,0 +1,410 @@
+{
+  "kaynak": "EPDK şarj ağı işletmeci kayıtları",
+  "guncellendi": "2026-12-07",
+  "lisans": "Kaynak gösterilerek alıntılanabilir: eŞarjRadar (esarjradar.com)",
+  "il": "Bingöl",
+  "sayfa": "https://esarjradar.com/bingol-sarj-istasyonlari/",
+  "toplam": 19,
+  "istasyonlar": [
+    {
+      "epdkNo": "ŞRJ/11912",
+      "ad": "Bingöl Ticaret Ve Sanayi Odası",
+      "operator": "Trugo",
+      "adres": "Simani Mahallesi  No:167 Merkez / BİNGÖL",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.9079,
+      "boylam": 40.5555,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14817",
+      "ad": "Serhad Akaryakıt İstasyonu",
+      "operator": "Trugo",
+      "adres": "Kanitaht Mahallesi  Karlıova Erzurum Yolu Karlıova / BİNGÖL",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.300987,
+      "boylam": 41.020679,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11159",
+      "ad": "Bingöl Kalium Avm",
+      "operator": "Trugo",
+      "adres": "Selahaddin-i Eyyubi Mahallesi Aydınlık Caddesi Merkez / BİNGÖL",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.899,
+      "boylam": 40.4914,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23711",
+      "ad": "Miliamall AVM, Bingöl Merkez - DC",
+      "operator": "Otopriz",
+      "adres": "İnönü Mahallesi Genç Caddesi  No:78 Merkez / BİNGÖL",
+      "ilce": null,
+      "gucKw": 160,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.886567,
+      "boylam": 40.495662,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9736",
+      "ad": "33 ŞEHİTLİK ANITI",
+      "operator": "Rst ChargePoint",
+      "adres": "Çevrimpınarı Mahallesi  Çevrimpınarı Merkez / BİNGÖL",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.9312,
+      "boylam": 40.3559,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 5.9,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9737",
+      "ad": "BERHAN PETROL",
+      "operator": "Rst ChargePoint",
+      "adres": "Kültür Mahallesi Merkez / BİNGÖL",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.883,
+      "boylam": 40.5191,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 5.9,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10631",
+      "ad": "GRAND BERTİ OTEL",
+      "operator": "EN YAKIT",
+      "adres": "Elazığ Muş Yolu Caddesi 105/a Sokağı Merkez / BİNGÖL",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.901639,
+      "boylam": 40.526141,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12653",
+      "ad": "Opet Ova Yakıt",
+      "operator": "wat mobilite",
+      "adres": "İçmeler Mahallesi  No:55 /1  Merkez / BİNGÖL",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.852826,
+      "boylam": 40.544561,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12659",
+      "ad": "Opet Serhad Petrol",
+      "operator": "wat mobilite",
+      "adres": "Yeşilova Mahallesi  No:382 Solhan / BİNGÖL",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.958655,
+      "boylam": 41.036218,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19790",
+      "ad": "GENÇ MİLLET BAHÇESİ",
+      "operator": "AKSA ŞARJ",
+      "adres": "Kültür Mahallesi Bingöl Caddesi Genç / BİNGÖL",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 38.752041,
+      "boylam": 40.534158,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2679",
+      "ad": "KALIUM AVM",
+      "operator": "zes",
+      "adres": "Şehit Mustafa Gündoğdu Mahallesi Akdeniz Caddesi  No:1 Merkez / BİNGÖL",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.899021,
+      "boylam": 40.491625,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14197",
+      "ad": "Kadoil (Öz Genç), Bingöl",
+      "operator": "eşarj",
+      "adres": "Yoldaşan Mahallesi Merkez / BİNGÖL",
+      "ilce": null,
+      "gucKw": 30,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.751189,
+      "boylam": 40.539981,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9220",
+      "ad": "BİNGÖL VALİLİK BİNASI",
+      "operator": "MULTI FORCE",
+      "adres": "İnönü Mahallesi Genç Caddesi  No:24 Merkez / BİNGÖL",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.884809,
+      "boylam": 40.49882,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 10.5,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9025",
+      "ad": "BİNGÖL İL ÖZEL İDARESİ",
+      "operator": "MULTI FORCE",
+      "adres": "Saray Mahallesi Elazığ-muş Karayolu Caddesi Merkez / BİNGÖL",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.894853,
+      "boylam": 40.50904,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.5,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9218",
+      "ad": "BİNGÖL VALİLİK KONAĞI",
+      "operator": "MULTI FORCE",
+      "adres": "Karşıyaka Mahallesi İbni Sina Caddesi  No:1 Merkez / BİNGÖL",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.89208,
+      "boylam": 40.50467,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 10.5,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5599",
+      "ad": "TÜVTÜRK Araç Muayene İstasyonu-Merkez/BİNGÖL",
+      "operator": "TÜVTURK",
+      "adres": "Simani Mahallesi Kemer Sokağı  No:2 Merkez / BİNGÖL",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.90925,
+      "boylam": 40.53656,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/537",
+      "ad": "YADO DİNLENME TESİSLERİ",
+      "operator": "AKSA ŞARJ",
+      "adres": "Yukarı Küme Evleri Caddesi  No:1  Yukarı Mevki  Bilaloğlu Merkez / BİNGÖL",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.9164,
+      "boylam": 40.4135,
+      "yesilEnerji": true,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10417",
+      "ad": "MILIAMALL AVM",
+      "operator": "AKSA ŞARJ",
+      "adres": "İnönü Mahallesi Genç Caddesi  No:78 Merkez / BİNGÖL",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.8865,
+      "boylam": 40.4956,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/866",
+      "ad": "Grand Berti Otel Bingöl",
+      "operator": "zes",
+      "adres": "Kaleönü Saray Mahallesi Elazığ Muş Yolu Caddesi  No:103 Merkez / BİNGÖL",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.901901,
+      "boylam": 40.526238,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    }
+  ]
+}

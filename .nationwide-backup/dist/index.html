@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Şarj İstasyonu Bul | Şarj Ağı Planlama</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="anonymous"><link rel="stylesheet" href="style.css">
+<script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="anonymous"></script>
+<script defer src="driver-data.js"></script><script defer src="driver.js"></script></head>
+<body><header><div class="bar"><a class="brand" href="index.html"><span>ϟ</span> Şarj Ağı Planlama</a><nav aria-label="Uygulama bölümleri"><a href="index.html" aria-current="page">İstasyon bul</a><a id="admin-link" href="province.html">Yönetim paneli</a></nav></div></header>
+<main>
+<section class="intro"><h1>Sana uygun şarj istasyonunu bul</h1><p>Konumuna göre yakın ve ekonomik istasyonları karşılaştır.</p></section>
+<section class="city-picker"><h2>İl seç</h2><nav id="driver-cities" aria-label="İller"></nav></section>
+<div class="layout driver-layout">
+<section class="panel"><div class="panelhead"><div><h2 id="driver-map-title">Şarj istasyonu haritası</h2><p id="driver-count"></p></div><button id="driver-fit" type="button" disabled>İli göster</button></div>
+<div id="driver-map" class="interactive-map" role="region" aria-label="Mevcut şarj istasyonları haritası"></div><div class="legend"><span><i></i> Şarj istasyonu</span><span><i class="selected"></i> Seçilen istasyon</span><span><i class="origin-dot"></i> Başlangıç</span></div>
+</section>
+<aside class="panel controls"><h2>İstasyon önerisi</h2>
+<div class="buttons"><button id="driver-location" type="button">Konumumu kullan</button><button id="driver-pick" aria-pressed="false" type="button" disabled>Haritadan seç</button></div>
+<label for="driver-socket">Aracının soket tipi</label><select id="driver-socket"><option>CCS2</option><option>Type2</option><option>CHAdeMO</option></select>
+<details><summary>Toplam ücreti hesapla</summary><label for="driver-energy">Almak istediğin enerji (kWh)</label><input id="driver-energy" type="number" min="0.1" max="250" step="any" placeholder="Örn. 30"><p id="driver-energy-note" class="muted" role="status"></p></details>
+<details><summary>Gelişmiş filtreler</summary><label for="driver-power">İstasyonda kayıtlı asgari güç (kW)</label><select id="driver-power"><option value="0">Tümü</option><option>22</option><option>50</option><option>150</option></select></details>
+<label for="driver-priority">Önceliğin</label><select id="driver-priority"><option value="balanced">Fiyat ve mesafe dengeli</option><option value="cost">En düşük tahmini şarj ücreti</option><option value="nearest">En yakın istasyon</option></select>
+<button class="primary" id="driver-road" type="button" disabled>Yol bilgisiyle karşılaştır</button>
+<section class="driver-recommendation" id="driver-recommendation" aria-labelledby="driver-recommended-heading" hidden>
+<h3 id="driver-recommended-heading">Önerilen istasyon</h3>
+<strong id="driver-recommended-name"></strong>
+<p id="driver-recommended-reason"></p>
+<p id="driver-comparison"></p>
+<a id="driver-directions" target="_blank" rel="noopener noreferrer">Yol tarifi al ↗</a>
+</section>
+<p id="driver-status" role="status">Başlangıç noktası seçtiğinizde en yakın istasyonlar sıralanır.</p><ul id="driver-results"></ul>
+<p class="muted driver-note">Yol hesabı, başlangıç koordinatını OSRM’ye gönderir ve en yakın kayıt dahil en fazla 16 adayı sürüş mesafesiyle karşılaştırır.</p>
+</aside>
+</div>
+<section class="panel results"><h2>İstasyon bilgisi</h2><p id="driver-source-note"></p><p class="muted">Tahmini ücret, seçilen enerji miktarı ile veri setindeki AC/DC tarifesinin çarpımıdır. Güncel fiyatı, canlı müsaitliği ve giriş koşullarını işletmecinin uygulamasından kontrol edin. Güç, istasyonun kayıtlı azami değeridir.</p><a id="driver-source" href="https://www.esarjradar.com/veri/">İl veri seti ↗</a> · <a href="https://www.epdk.gov.tr/Detay/Icerik/1-3428/enerji-donusumu%40tr">EPDK Şarj@TR ↗</a></section>
+</main><footer>Şarj Ağı Planlama <span>Karar Destek Sistemleri ders projesi</span></footer></body></html>

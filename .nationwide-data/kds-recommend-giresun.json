@@ -1,0 +1,1226 @@
+{
+  "kaynak": "EPDK şarj ağı işletmeci kayıtları",
+  "guncellendi": "2026-12-07",
+  "lisans": "Kaynak gösterilerek alıntılanabilir: eŞarjRadar (esarjradar.com)",
+  "il": "Giresun",
+  "sayfa": "https://esarjradar.com/giresun-sarj-istasyonlari/",
+  "toplam": 58,
+  "istasyonlar": [
+    {
+      "epdkNo": "ŞRJ/20944",
+      "ad": "Altun Gıda Satış Mağazası-2",
+      "operator": "Trugo",
+      "adres": "Karademir Mahallesi Sahil Yolu Caddesi  No:37/1  Soğuksu Tirebolu / GİRESUN",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.0221,
+      "boylam": 38.8946,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19193",
+      "ad": "AYTEMİZ - USTA PİDE",
+      "operator": "VOLTRUN",
+      "adres": "Karakoç Mahallesi  No:14  Hanyanı Keşap / GİRESUN",
+      "ilce": null,
+      "gucKw": 200,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.9236,
+      "boylam": 38.54878,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22368",
+      "ad": "Shell Giresun",
+      "operator": "SHELL",
+      "adres": "Aksu Mahallesi  No:220 Merkez / GİRESUN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.91045,
+      "boylam": 38.4305,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/13586",
+      "ad": "Fatih Giresun - Volkswagen",
+      "operator": "D-Charge",
+      "adres": "Pazarsuyu Mahallesi Ordu Giresun Yolu Caddesi  No:1 A/A  Çardaktepe Bulancak / GİRESUN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 40.945114,
+      "boylam": 38.168613,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15431",
+      "ad": "Otojet - TotalEnergies Baybaş Petrol",
+      "operator": "Otojet",
+      "adres": "Tepeköy Mahallesi Kümeevleri Sokağı  No:15  Kulak Keşap / GİRESUN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.926535,
+      "boylam": 38.5537,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16053",
+      "ad": "Giresun Ulaşım - DC 1, DC 2",
+      "operator": "Otopriz",
+      "adres": "Gedikkaya Mahallesi Ali Usta Caddesi  No:64 Merkez / GİRESUN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.911093,
+      "boylam": 38.427208,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10038",
+      "ad": "Altun Gıda Satış Mağazası",
+      "operator": "Trugo",
+      "adres": "Karademir Mahallesi Trabzon Sahil Yolu Caddesi  No:37/1  Soğuksu Tirebolu / GİRESUN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.0222,
+      "boylam": 38.8945,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10189",
+      "ad": "Shell Giresun Bulancak Sahil",
+      "operator": "Trugo",
+      "adres": "Güzelyalı Mahallesi Şantiye Caddesi  No:28 Bulancak / GİRESUN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.9401,
+      "boylam": 38.1833,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5543",
+      "ad": "Giresun Botanik Bahçe",
+      "operator": "Trugo",
+      "adres": "Gemilerçekeği Mahallesi  Botanik Bahçesi Merkez / GİRESUN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.91524,
+      "boylam": 38.402345,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18783",
+      "ad": "Mavi Yeşil Restaurant",
+      "operator": "Trugo",
+      "adres": "Gölağzı Mahallesi  No:25  Düzköy Tirebolu / GİRESUN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.9709,
+      "boylam": 38.7493,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18784",
+      "ad": "A Plaza",
+      "operator": "Trugo",
+      "adres": "Teyyaredüzü Mahallesi Yeşilkent Sokağı  No:1 Merkez / GİRESUN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.914,
+      "boylam": 38.3385,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22021",
+      "ad": "Doğankent Belediye Otoparkı",
+      "operator": "Trugo",
+      "adres": "Sadaklı Mahallesi Harşit Caddesi  No:14 Doğankent / GİRESUN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.81,
+      "boylam": 38.9158,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22800",
+      "ad": "Opet Torunoğulları",
+      "operator": "wat mobilite",
+      "adres": "Karadeniz Sahil Yolu Mahallesi  No:23 Tirebolu / GİRESUN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.010529,
+      "boylam": 38.851531,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14536",
+      "ad": "Giresun Ada Hastanesi-Vale Şarj",
+      "operator": "VALE",
+      "adres": "Aydınlar Mahallesi Şht. Emre Mert Sokağı  No:52/A Merkez / GİRESUN",
+      "ilce": null,
+      "gucKw": 160,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.912746,
+      "boylam": 38.444487,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 11.49,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21301",
+      "ad": "Giresun Ada Hastanesi, Merkez - DC",
+      "operator": "Otopriz",
+      "adres": "Aydınlar Mahallesi  No:248 Merkez / GİRESUN",
+      "ilce": null,
+      "gucKw": 160,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.913513,
+      "boylam": 38.444317,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22679",
+      "ad": "BULANCAK MİLLET BAHÇESİ",
+      "operator": "AKSA ŞARJ",
+      "adres": "Sanayii Mahallesi Atatürk Caddesi Bulancak / GİRESUN",
+      "ilce": null,
+      "gucKw": 160,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.938331,
+      "boylam": 38.200141,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20022",
+      "ad": "Karakoç Petrol, Keşap - DC",
+      "operator": "Otopriz",
+      "adres": "Karakoç Mahallesi  No:14  Hanyanı  Karakoç Keşap / GİRESUN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.9236,
+      "boylam": 38.54878,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13080",
+      "ad": "Şebinkarahisar Hare Petrol",
+      "operator": "Trugo",
+      "adres": "Fatih Mahallesi Giresun Caddesi  No:10 Şebinkarahisar / GİRESUN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.298955,
+      "boylam": 38.433346,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24070",
+      "ad": "Giresun Eğitim ve Araştırma Hastanesi",
+      "operator": "Trugo",
+      "adres": "Aksu Mahallesi Mehmet İzmen Caddesi Merkez / GİRESUN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.898,
+      "boylam": 38.437,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24174",
+      "ad": "Prof. Dr. A. İlhan Özdemir Devlet Hastanesi",
+      "operator": "Trugo",
+      "adres": "Teyyaredüzü Mahallesi  No:323 Merkez / GİRESUN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.9082,
+      "boylam": 38.3491,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24319",
+      "ad": "Piraziz Devlet Hastanesi",
+      "operator": "Trugo",
+      "adres": "Yeni Mahallesi 256. Sokağı  No:13  Çayırağzı Piraziz / GİRESUN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.9508,
+      "boylam": 38.1309,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24325",
+      "ad": "Giresun Fizik Tedavi ve Rehabilitasyon Merkezi",
+      "operator": "Trugo",
+      "adres": "Teyyaredüzü Mahallesi  No:325 Merkez / GİRESUN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.9078,
+      "boylam": 38.3484,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24326",
+      "ad": "Bulancak Devlet Hastanesi",
+      "operator": "Trugo",
+      "adres": "İsmet Paşa Mahallesi Hamdi Uzunalioğlu Caddesi Bulancak / GİRESUN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.9397,
+      "boylam": 38.2443,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24327",
+      "ad": "Dereli Devlet Hastanesi",
+      "operator": "Trugo",
+      "adres": "Kuşluhan Mahallesi Hürriyet Caddesi Dereli / GİRESUN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.7241,
+      "boylam": 38.4632,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24390",
+      "ad": "Görele Opr. Dr. Ergun Özdemir Devlet Hastanesi",
+      "operator": "Trugo",
+      "adres": "Bozcaali Mahallesi  No:198 Görele / GİRESUN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 41.0376,
+      "boylam": 38.9796,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24391",
+      "ad": "Şebinkarahisar Devlet Hastanesi",
+      "operator": "Trugo",
+      "adres": "Bülbül Mahallesi Ara Güler Caddesi Şebinkarahisar / GİRESUN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.2992,
+      "boylam": 38.4264,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24422",
+      "ad": "Giresun Espiye Devlet Hastanesi",
+      "operator": "Trugo",
+      "adres": "Adabük Mahallesi Yavuz Sultan Selim Caddesi  No:9 Espiye / GİRESUN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.962,
+      "boylam": 38.7412,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7157",
+      "ad": "Ayatoure Otel, Giresun",
+      "operator": "eşarj",
+      "adres": "Sanayi Mahallesi Aktepe Sokağı  No:2/3 Bulancak / GİRESUN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 40.937587,
+      "boylam": 38.197299,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14186",
+      "ad": "Aytemiz, Uzmanlar Petrol, Giresun",
+      "operator": "eşarj",
+      "adres": "Gedikkaya Mahallesi Gedikkaya Caddesi  No:81 Merkez / GİRESUN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.907889,
+      "boylam": 38.409194,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12405",
+      "ad": "Termo Petrol",
+      "operator": "GREEN SCIENCE",
+      "adres": "Gümüşçay Mahallesi Sahil Caddesi  No:43/A Eynesil / GİRESUN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.060561,
+      "boylam": 39.13621,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 7.7,
+        "dc": 9.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12406",
+      "ad": "Başoglu Otel",
+      "operator": "GREEN SCIENCE",
+      "adres": "Ballıca Mahallesi Barbaros H.paşa Caddesi  No:31 Eynesil / GİRESUN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.9377,
+      "boylam": 38.21432,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 7.7,
+        "dc": 9.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8107",
+      "ad": "Giresunlu Hacı Usta’nın Yeri",
+      "operator": "GREEN SCIENCE",
+      "adres": "Küme Evleri Mahallesi  No:4/A  Kılıçlı Köyü Kesikağızlar Mevkii Keşap / GİRESUN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.932882,
+      "boylam": 38.56738,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 7.7,
+        "dc": 9.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10659",
+      "ad": "Opet Karadere",
+      "operator": "wat mobilite",
+      "adres": "Adabük. Mahallesi  No:54 Espiye / GİRESUN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.95341,
+      "boylam": 38.7227,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12189",
+      "ad": "Cinağanın Yeri",
+      "operator": "wat mobilite",
+      "adres": "Güzelyalı Mahallesi Bulancak / GİRESUN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.933522,
+      "boylam": 38.568485,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12650",
+      "ad": "Opet Güngör Kardeşler Giresun",
+      "operator": "wat mobilite",
+      "adres": "Aksu Mahallesi Pazar Caddesi  No:No:114 Merkez / GİRESUN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.900957,
+      "boylam": 38.438842,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12963",
+      "ad": "Bulancak Belediyesi Sosyal Tesisleri",
+      "operator": "wat mobilite",
+      "adres": "Bahçelievler Mahallesi Merkez / GİRESUN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.937992,
+      "boylam": 38.200984,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8542",
+      "ad": "GAYASİS OTEL",
+      "operator": "AKSA ŞARJ",
+      "adres": "Beyli Mahallesi Beyli Küme Evleri Sokağı  No:10/1 Görele / GİRESUN",
+      "ilce": null,
+      "gucKw": 80,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.0433,
+      "boylam": 39.074,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2653",
+      "ad": "G-City AVM",
+      "operator": "zes",
+      "adres": "Fevziçakmak Mahallesi Orhan Yılmaz Caddesi  No:81 Merkez / GİRESUN",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.913597,
+      "boylam": 38.383197,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17383",
+      "ad": "YKD AKARYAKIT",
+      "operator": "ovolt",
+      "adres": "Gaziler Mahallesi  No:28 Merkez / GİRESUN",
+      "ilce": null,
+      "gucKw": 50,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.919305,
+      "boylam": 38.324901,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18812",
+      "ad": "SAZBEYİ PETROL OPET",
+      "operator": "ovolt",
+      "adres": "Hacısiyam Mahallesi  No:77 Merkez / GİRESUN",
+      "ilce": null,
+      "gucKw": 50,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.913472,
+      "boylam": 38.376939,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6161",
+      "ad": "ASTERİA GARDEN OTEL",
+      "operator": "VOLTRUN",
+      "adres": ". Mahallesi . Caddesi Köy Sokağı  No:19/1  Uzunkum Sahil Mevkii Keşap / GİRESUN",
+      "ilce": null,
+      "gucKw": 44,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.91792,
+      "boylam": 38.47081,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6414",
+      "ad": "Opet, Hancılar Petrol, Giresun",
+      "operator": "eşarj",
+      "adres": "Bülbül Mahallesi  No:32/A  Bayhasan Köyü Şebinkarahisar / GİRESUN",
+      "ilce": null,
+      "gucKw": 30,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.288133,
+      "boylam": 38.402103,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24393",
+      "ad": "Güce Belediyesi",
+      "operator": "Elaris Elektrikli Araç Şarj Hizmetleri",
+      "adres": "Güce Mahallesi Belediye Sokağı  No:1 Güce / GİRESUN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.894,
+      "boylam": 38.8085,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 10,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4339",
+      "ad": "Petrol Ofisi - Adabük",
+      "operator": "e-POwer",
+      "adres": "Adabük Mahallesi  No:4 Espiye / GİRESUN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.951036,
+      "boylam": 38.717745,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 8.49,
+        "dc": 10.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9954",
+      "ad": "BULANCAK MİLLET BAHÇESİ",
+      "operator": "TORA",
+      "adres": "Bahçelievler Mahallesi Barbaros Hayrettin Paşa Caddesi Bulancak / GİRESUN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 40.937679,
+      "boylam": 38.200859,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23661",
+      "ad": "BULANCAK BELEDİYESİ KAPALI OTOPARKI",
+      "operator": "TORA",
+      "adres": "Bulancak Mahallesi  No:1  Cumhuriyet Meydanı Bulancak / GİRESUN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.937683,
+      "boylam": 38.23146,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2280",
+      "ad": "GİRESUN SABAH CENTER AVM",
+      "operator": "AKSA ŞARJ",
+      "adres": "Çıtlakkale Mahallesi İnönü Caddesi  No:112 Merkez / GİRESUN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.90846,
+      "boylam": 38.37049,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7250",
+      "ad": "RAMADA BY WYNDHAM GİRESUN PİRAZİZ",
+      "operator": "AKSA ŞARJ",
+      "adres": "Maden Mahallesi Küçük Ev Sokağı  No:20 Piraziz / GİRESUN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.9503,
+      "boylam": 38.1484,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3434",
+      "ad": "KARPET PETROL",
+      "operator": "ovolt",
+      "adres": "Korliman Mahallesi Mehmet Bayrak Caddesi  No:2 Tirebolu / GİRESUN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.006058,
+      "boylam": 38.83992,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2656",
+      "ad": "Efendi Restaurant",
+      "operator": "zes",
+      "adres": "Yalı Mahallesi  No:80 Merkez / GİRESUN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.927899,
+      "boylam": 38.310743,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2658",
+      "ad": "My Sunset Beach Hotel",
+      "operator": "zes",
+      "adres": "Düzköyü Mahallesi  No:25  Gölağzı Tirebolu / GİRESUN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 40.970997,
+      "boylam": 38.752051,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2664",
+      "ad": "La Quinta by Wyndham Giresun",
+      "operator": "zes",
+      "adres": "Gedikkaya Mahallesi Ada Sokağı  No:14 Merkez / GİRESUN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.915874,
+      "boylam": 38.420478,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5010",
+      "ad": "Pentahor Hotel",
+      "operator": "zes",
+      "adres": "Maden Mahallesi Eski Giresun Caddesi  No:19 Piraziz / GİRESUN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.953315,
+      "boylam": 38.149236,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1495",
+      "ad": "Bal Otel",
+      "operator": "zes",
+      "adres": "Doğanca Mahallesi  No:94 /A  Sahil  Doğanca Tirebolu / GİRESUN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.972828,
+      "boylam": 38.756486,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8813",
+      "ad": "TP HRS Akaryakıt",
+      "operator": "zes",
+      "adres": "Güzelyalı Mahallesi Güzelyalı Caddesi Bulancak / GİRESUN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.937625,
+      "boylam": 38.189501,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6357",
+      "ad": "YILGIN OTEL",
+      "operator": "VOLTRUN",
+      "adres": ". Mahallesi . Caddesi  No:9/A  Büküaltı Tirebolu / GİRESUN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.99033,
+      "boylam": 38.78047,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16537",
+      "ad": "Gaffaro Hotel",
+      "operator": "wat mobilite",
+      "adres": "Küme Evler Mahallesi  No:2/1  Bükaltı Mevkii  Yılgın Tirebolu / GİRESUN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.992404,
+      "boylam": 38.787959,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13852",
+      "ad": "FERHAT ÖNAL PETROL",
+      "operator": "VOLTRUN",
+      "adres": "Esentepe Mahallesi  No:90 Espiye / GİRESUN",
+      "ilce": null,
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.948236,
+      "boylam": 38.701724,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    }
+  ]
+}

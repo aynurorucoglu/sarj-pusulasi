@@ -1,0 +1,3612 @@
+{
+  "kaynak": "EPDK şarj ağı işletmeci kayıtları",
+  "guncellendi": "2026-12-07",
+  "lisans": "Kaynak gösterilerek alıntılanabilir: eŞarjRadar (esarjradar.com)",
+  "il": "Samsun",
+  "sayfa": "https://esarjradar.com/samsun-sarj-istasyonlari/",
+  "toplam": 171,
+  "istasyonlar": [
+    {
+      "epdkNo": "ŞRJ/10224",
+      "ad": "Payidar Restoran",
+      "operator": "zes",
+      "adres": "Yalı Mahallesi Çamlık Caddesi  No:1/B Terme / SAMSUN",
+      "ilce": null,
+      "gucKw": 400,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 41.206413,
+      "boylam": 37.000776,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7227",
+      "ad": "55-ATAKUM-BÜYÜKKOLPINAR-KULE",
+      "operator": "LUMİCLE",
+      "adres": "Büyükkolpınar Mahallesi Alaçam Caddesi  No:163  Gökdelen Kule Atakum / SAMSUN",
+      "ilce": null,
+      "gucKw": 360,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 41.311374,
+      "boylam": 36.277396,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16137",
+      "ad": "Asal Samsun - Skoda",
+      "operator": "D-Charge",
+      "adres": "Toybelen Mahallesi  No:214 İlkadım / SAMSUN",
+      "ilce": null,
+      "gucKw": 360,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 41.29279,
+      "boylam": 36.245028,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3243",
+      "ad": "GIOev - Samsun - İlkadım",
+      "operator": "GIOEV",
+      "adres": "Derecik Mahallesi Anadolu Bulv. Caddesi  No:132/A İlkadım / SAMSUN",
+      "ilce": null,
+      "gucKw": 300,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.291511,
+      "boylam": 36.273679,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3215",
+      "ad": "ASTORŞARJ LOVELET AVM",
+      "operator": "ASTOR",
+      "adres": "Toptepe Mahallesi Hacı Mansur Sokağı  No:3/D /34 Canik / SAMSUN",
+      "ilce": null,
+      "gucKw": 300,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.265228,
+      "boylam": 36.379465,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20554",
+      "ad": "Tekkeköy Samsun",
+      "operator": "TESLA",
+      "adres": "Kerimbey Mahallesi Işık Sokağı  No:2 Tekkeköy / SAMSUN",
+      "ilce": null,
+      "gucKw": 250,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 8,
+      "enlem": 41.224891,
+      "boylam": 36.430738,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/19150",
+      "ad": "Konak Dinlenme Tesisleri",
+      "operator": "Trugo",
+      "adres": "Yenice Mahallesi Afet Evleri Sokağı  No:118 Havza / SAMSUN",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.9974,
+      "boylam": 35.7618,
+      "yesilEnerji": true,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20456",
+      "ad": "Aytemiz Kayan Akaryakıt İstasyonu",
+      "operator": "Trugo",
+      "adres": "Bekdigin Mahallesi Ankara Caddesi  No:15 Havza / SAMSUN",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 41.001616,
+      "boylam": 35.809092,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20457",
+      "ad": "Konak Dinlenme Tesisleri-2",
+      "operator": "Trugo",
+      "adres": "Yenice Mahallesi Afet Evleri Sokağı  No:118 Havza / SAMSUN",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.997433,
+      "boylam": 35.761863,
+      "yesilEnerji": true,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20609",
+      "ad": "ASTORŞARJ BAFRA DEĞİRMENCİ AKARYAKIT",
+      "operator": "ASTOR",
+      "adres": "Tütüncüler Mahallesi Bafra / SAMSUN",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.530086,
+      "boylam": 35.951132,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18343",
+      "ad": "DEVGROSS AVM ATAKUM",
+      "operator": "VOLTRUN",
+      "adres": "Büyükkolpınar Mahallesi  No:19-1 Atakum / SAMSUN",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 41.310515,
+      "boylam": 36.301191,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11414",
+      "ad": "TCDD SAMSUN GAR",
+      "operator": "U-ŞARJ",
+      "adres": "Istasyon Mahallesi Fuar Caddesi  No:123/A İlkadım / SAMSUN",
+      "ilce": null,
+      "gucKw": 200,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 41.2855,
+      "boylam": 36.343,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.29,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14644",
+      "ad": "TELLİOĞLU METAL",
+      "operator": "VOLTRUN",
+      "adres": "Çay Mahallesi Çamlık Caddesi  No:0G-47 Terme / SAMSUN",
+      "ilce": null,
+      "gucKw": 200,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.210602,
+      "boylam": 36.989377,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9470",
+      "ad": "Delta Park AVM",
+      "operator": "oncharge",
+      "adres": "Orta Mahallesi Bulvar Caddesi Çarşamba / SAMSUN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.202175,
+      "boylam": 36.730186,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10197",
+      "ad": "Lovelet Outlet AVM",
+      "operator": "oncharge",
+      "adres": "Toptepe Mahallesi Hacı Mansur Sokağı Canik / SAMSUN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.265374,
+      "boylam": 36.379855,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12705",
+      "ad": "Sheraton Grand Samsun Hotel",
+      "operator": "oncharge",
+      "adres": "Liman Mahallesi  No:55 İlkadım / SAMSUN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.312163,
+      "boylam": 36.336837,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12821",
+      "ad": "Akçaa Batlı Köfte",
+      "operator": "oncharge",
+      "adres": "Gazi Mahallesi Mesut Birinci Caddesi  No:33 Canik / SAMSUN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 41.270916,
+      "boylam": 36.351956,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6461",
+      "ad": "LOVELET OUTLET AVM",
+      "operator": "EN YAKIT",
+      "adres": "Toptepe Mahallesi Hacı Mansur Sokağı  No:3/D /34 Canik / SAMSUN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.265555,
+      "boylam": 36.379732,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8654",
+      "ad": "OKUMUŞ PARK & MOTEL",
+      "operator": "EN YAKIT",
+      "adres": "Samsun Ordu Karayolu 61.km Caddesi  Miliç Terme / SAMSUN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.170145,
+      "boylam": 37.056201,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11082",
+      "ad": "NORAPARK AVM",
+      "operator": "EN YAKIT",
+      "adres": "Emirefendi Mahallesi Şht Pyd Er Alettin Koçak Caddesi  No:1 Bafra / SAMSUN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.556752,
+      "boylam": 35.91006,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14328",
+      "ad": "Green Sanat, Atakum - DC, AC",
+      "operator": "Otopriz",
+      "adres": "Denizevleri Mahallesi Mahallesi Atakum / SAMSUN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 41.328514,
+      "boylam": 36.30725,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18268",
+      "ad": "İkizler Petrol, Alaçam - DC",
+      "operator": "Otopriz",
+      "adres": "Gökçeboğaz Mahallesi 55800 Sokağı Alaçam / SAMSUN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.613393,
+      "boylam": 35.637314,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3721",
+      "ad": "Shell Derecik",
+      "operator": "Trugo",
+      "adres": "Toybelen Mahallesi  No:136 İlkadım / SAMSUN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 41.291751,
+      "boylam": 36.271821,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3722",
+      "ad": "Shell Sungurlu-Çarşamba",
+      "operator": "Trugo",
+      "adres": "Sungurlu Mahallesi Yeni Samsun Caddesi  Shell İstasyonu Çarşamba / SAMSUN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 41.20395,
+      "boylam": 36.717461,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3723",
+      "ad": "Shell Alaçam",
+      "operator": "Trugo",
+      "adres": "Yakacık Mahallesi 1.cad. Caddesi  No:34 Alaçam / SAMSUN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.614658,
+      "boylam": 35.629453,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3724",
+      "ad": "Shell Bafra",
+      "operator": "Trugo",
+      "adres": "Emirefendi Mahallesi Fidan Sokağı  No:3 Bafra / SAMSUN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.556681,
+      "boylam": 35.905267,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4126",
+      "ad": "Shell Atakum Samsun",
+      "operator": "Trugo",
+      "adres": "Körfez Mahallesi  No:30 Atakum / SAMSUN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 41.358885,
+      "boylam": 36.235163,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8144",
+      "ad": "Togg Store Samsun",
+      "operator": "Trugo",
+      "adres": "Cumhuriyet Mahallesi Tekkeköy / SAMSUN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.223268,
+      "boylam": 36.442915,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9347",
+      "ad": "Shell Kayadibi",
+      "operator": "Trugo",
+      "adres": "Asarağaç Mahallesi  No:10/2 Tekkeköy / SAMSUN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.250278,
+      "boylam": 36.390079,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8149",
+      "ad": "Lovelet AVM",
+      "operator": "Trugo",
+      "adres": "Toptepe Mahallesi Hacı Mansur Sokağı  No:3 Canik / SAMSUN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.265302,
+      "boylam": 36.379423,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7211",
+      "ad": "Samsun Ticaret ve Sanayi Odası",
+      "operator": "Trugo",
+      "adres": "Yenimahalle Mahallesi  No:120 Canik / SAMSUN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.268258,
+      "boylam": 36.356579,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15095",
+      "ad": "Shell Kayadibi-2",
+      "operator": "Trugo",
+      "adres": "Asarağaç Mahallesi  No:10/2 Tekkeköy / SAMSUN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.2502,
+      "boylam": 36.39,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18405",
+      "ad": "Opet Torunoğulları",
+      "operator": "Trugo",
+      "adres": "Ahulu Mahallesi  No:613 İlkadım / SAMSUN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 41.2872,
+      "boylam": 36.2022,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12718",
+      "ad": "Günsan Petrol Çarşamba",
+      "operator": "Trugo",
+      "adres": "Aşağı Turgutlu Mahallesi Aşağı Turgutlu Sokağı  No:64 Çarşamba / SAMSUN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.219352,
+      "boylam": 36.636036,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12768",
+      "ad": "Usluoğlu Toybelen",
+      "operator": "Trugo",
+      "adres": "Toybelen Mahallesi  No:246 İlkadım / SAMSUN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.292549,
+      "boylam": 36.233546,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10742",
+      "ad": "Usluoğlu Atakum",
+      "operator": "Trugo",
+      "adres": "Mimarsinan Mahallesi  No:16 Atakum / SAMSUN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.330026,
+      "boylam": 36.28204,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12721",
+      "ad": "Soğancı Park Dinlenme Tesisi",
+      "operator": "Trugo",
+      "adres": "Cumhuriyet Mahallesi Samsun Caddesi  No:293 Terme / SAMSUN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.213185,
+      "boylam": 36.944088,
+      "yesilEnerji": true,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24170",
+      "ad": "Köfteci Hasan Usta",
+      "operator": "Trugo",
+      "adres": "Bekdiğin Mahallesi  Karayolu Üzeri 13.km Havza / SAMSUN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 12,
+      "enlem": 41.0007,
+      "boylam": 35.8093,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2531",
+      "ad": "VM Medical Park,Samsun",
+      "operator": "eşarj",
+      "adres": "Mimar Sinan Mahallesi  No:17 Atakum / SAMSUN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.333308,
+      "boylam": 36.272183,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6651",
+      "ad": "Yaşar Makine Metal, Samsun",
+      "operator": "eşarj",
+      "adres": "Toybelen Mahallesi 1809. Caddesi  No:2 İlkadım / SAMSUN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.297558,
+      "boylam": 36.229994,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12932",
+      "ad": "Kamer Otomotiv, Samsun",
+      "operator": "eşarj",
+      "adres": "İstiklal Mahallesi 185 Sokağı Tekkeköy / SAMSUN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.238,
+      "boylam": 36.410722,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5954",
+      "ad": "Samsun Piazza",
+      "operator": "RÖNESANS CHARGER",
+      "adres": "Yeni Mahallesi Çarşamba Caddesi  No:52 Canik / SAMSUN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 41.277729,
+      "boylam": 36.352464,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18621",
+      "ad": "SAMSUN GOLF KULÜBÜ",
+      "operator": "CTG ELEKTRİK ANONİM ŞİRKETİ",
+      "adres": "Denizevler Mahallesi Adnan Menderes Caddesi  No:4 Atakum / SAMSUN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 41.32762,
+      "boylam": 36.30755,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/948",
+      "ad": "Samsu Börek Samsun",
+      "operator": "zes",
+      "adres": "Düvecik Mahallesi 428. Caddesi  No:11 /1 Canik / SAMSUN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.256444,
+      "boylam": 36.32852,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/956",
+      "ad": "Yeşilyurt AVM Açık Otopark",
+      "operator": "zes",
+      "adres": "Mimar Sinan Mahallesi  No:114 Atakum / SAMSUN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 41.330758,
+      "boylam": 36.291561,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12385",
+      "ad": "Orhan Acar Petrol Bekdiğin",
+      "operator": "zes",
+      "adres": "Bekdiğin Mahallesi  No:1 Havza / SAMSUN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 10,
+      "enlem": 40.99764,
+      "boylam": 35.780496,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14325",
+      "ad": "Kosifler Oto Samsun",
+      "operator": "5 şarj",
+      "adres": "Cumhuriyet Mahallesi  No:380 Atakum / SAMSUN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 41.223677,
+      "boylam": 36.443041,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22681",
+      "ad": "Opet AHL Petrol",
+      "operator": "wat mobilite",
+      "adres": "Büyükoyumca Mahallesi 1812/3 Sokağı Atakum / SAMSUN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 41.099169,
+      "boylam": 30.720488,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7212",
+      "ad": "Samsun Lojistik Merkezi",
+      "operator": "Teknus",
+      "adres": "Aşağıçinik Mahallesi Tekkeköy / SAMSUN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.205538,
+      "boylam": 36.484472,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/17592",
+      "ad": "Şekerci Otomotiv",
+      "operator": "Trugo",
+      "adres": "Bahçelievler Mahallesi Samsun Caddesi  No:9 Vezirköprü / SAMSUN",
+      "ilce": null,
+      "gucKw": 160,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.142044,
+      "boylam": 35.470173,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2815",
+      "ad": "RAMADA PLAZA BY WYNDHAM SAMSUN",
+      "operator": "EN YAKIT",
+      "adres": "Rıhtım Mahallesi  No:3 İlkadım / SAMSUN",
+      "ilce": null,
+      "gucKw": 150,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.302686,
+      "boylam": 36.332255,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3447",
+      "ad": "Otojet - Aziz Atik Otomotiv",
+      "operator": "Otojet",
+      "adres": "İstiklal Mahallesi 205 Sokağı Tekkeköy / SAMSUN",
+      "ilce": null,
+      "gucKw": 150,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.236571,
+      "boylam": 36.413356,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6659",
+      "ad": "Otojet - Lovelet AVM",
+      "operator": "Otojet",
+      "adres": "Tophane Mahallesi Hacı Mansur Caddesi  No:3 D Canik / SAMSUN",
+      "ilce": null,
+      "gucKw": 150,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.26551,
+      "boylam": 36.37985,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18801",
+      "ad": "PO Samsun-FKM Lojistik",
+      "operator": "5 şarj",
+      "adres": "Irmak Sırtı Mahallesi Merkez Sokağı  No:66 Çarşamba / SAMSUN",
+      "ilce": null,
+      "gucKw": 150,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 41.2237,
+      "boylam": 36.559,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19641",
+      "ad": "PO Atakum-Yeni Yüceloğlu",
+      "operator": "5 şarj",
+      "adres": "Denizevleri Mahallesi  No:158 Atakum / SAMSUN",
+      "ilce": null,
+      "gucKw": 150,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.331,
+      "boylam": 36.2096,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23375",
+      "ad": "PO Çarşamba-Toramanlar",
+      "operator": "5 şarj",
+      "adres": "Helvacı Ali Mahallesi Mahallesi Yeni Samsun Caddesi Caddesi  No:95 Çarşamba / SAMSUN",
+      "ilce": null,
+      "gucKw": 150,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.2086,
+      "boylam": 36.7471,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3329",
+      "ad": "55-ÇARŞAMBA-IRMAKSIRTI-ARI",
+      "operator": "LUMİCLE",
+      "adres": "Dikbıyık Mahallesi Samsun Ordu Karayolu Caddesi  No:1  Kavlağan  Irmaksırtı Çarşamba / SAMSUN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.230599,
+      "boylam": 36.580162,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15514",
+      "ad": "SAMSUN MASKOLO SUNPET DC",
+      "operator": "Q Charge",
+      "adres": "Kurtuluş Mahallesi Polat Sokağı  No:2/1 Tekkeköy / SAMSUN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.219953,
+      "boylam": 36.452063,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6745",
+      "ad": "Golf Kulübü",
+      "operator": "oncharge",
+      "adres": "Denizevleri Mahallesi  No:4 Atakum / SAMSUN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.327626,
+      "boylam": 36.307569,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6752",
+      "ad": "BPET Çarşamba",
+      "operator": "oncharge",
+      "adres": "Helvacalı Mahallesi Yeni Samsun Caddesi  No:250 Çarşamba / SAMSUN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.21237,
+      "boylam": 36.763967,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11799",
+      "ad": "Özsamsun Petrol",
+      "operator": "oncharge",
+      "adres": "Kirazlık Mahallesi  No:2 Tekkeköy / SAMSUN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.251785,
+      "boylam": 36.38781,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12719",
+      "ad": "Kadhırga Hotel",
+      "operator": "oncharge",
+      "adres": "Çakırlar Yalı Mahallesi  No:16 Atakum / SAMSUN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.416258,
+      "boylam": 36.173615,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12773",
+      "ad": "Lovely Butik Hotel",
+      "operator": "oncharge",
+      "adres": "Kozköy Mahallesi 314. Sokağı  No:9 Yakakent / SAMSUN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.626942,
+      "boylam": 35.545623,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12797",
+      "ad": "Eflin Petrol",
+      "operator": "oncharge",
+      "adres": "Yaşar Doğu Mahallesi Kemal Kabataş Caddesi  No:146 Kavak / SAMSUN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.068535,
+      "boylam": 36.012837,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12807",
+      "ad": "Gönül Bahçem",
+      "operator": "oncharge",
+      "adres": "Sakarlı Cumhuriyet Mahallesi Terme Ünye Caddesi  No:256/A Terme / SAMSUN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.150819,
+      "boylam": 37.118054,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12853",
+      "ad": "Kurupelit Atakum Körfez",
+      "operator": "oncharge",
+      "adres": "Büyükoyumca Mahallesi  Halısaha Yanı Atakum / SAMSUN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.372113,
+      "boylam": 36.230369,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12770",
+      "ad": "Soğancı Center",
+      "operator": "oncharge",
+      "adres": "Kirazlık Mahallesi  No:69/4 Tekkeköy / SAMSUN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.244653,
+      "boylam": 36.400278,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12722",
+      "ad": "Total Energies Bafra",
+      "operator": "oncharge",
+      "adres": "Çilhane Mahallesi Bafra / SAMSUN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.565972,
+      "boylam": 35.884735,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9482",
+      "ad": "Otojet - Gülhan Petrol",
+      "operator": "Otojet",
+      "adres": "Körfez Mahallesi  No:125 Atakum / SAMSUN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.26686,
+      "boylam": 36.229106,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15340",
+      "ad": "Gönül Bahçem, Terme - DC",
+      "operator": "Otopriz",
+      "adres": "Gökçeağaç Mahallesi Mahallesi Terme / SAMSUN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.150957,
+      "boylam": 37.117896,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4449",
+      "ad": "Köfteci Hasan Usta",
+      "operator": "Trugo",
+      "adres": "Samsun Karayolu Caddesi  Bekdeğin Havza / SAMSUN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.00153,
+      "boylam": 35.80823,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22605",
+      "ad": "BİM Terme",
+      "operator": "Trugo",
+      "adres": "Sakarlı Mahallesi  No:79/1 Terme / SAMSUN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.1541,
+      "boylam": 37.1065,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2429",
+      "ad": "Taybe Akaryakıt, Samsun",
+      "operator": "eşarj",
+      "adres": "Engiz Mahallesi  No:88 19 Mayıs / SAMSUN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.487244,
+      "boylam": 36.090189,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3308",
+      "ad": "Toyota Plaza Derindere Koçak, Samsun",
+      "operator": "eşarj",
+      "adres": "Şabanoğlu Mahallesi  No:282 Tekkeköy / SAMSUN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.231336,
+      "boylam": 36.419472,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7493",
+      "ad": "Otopratik (Baki Oto), Atatürk Blv, Samsun",
+      "operator": "eşarj",
+      "adres": "Derecik Mahallesi  No:6 İlkadım / SAMSUN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 41.293175,
+      "boylam": 36.289206,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2532",
+      "ad": "Liv Hospital, Samsun",
+      "operator": "eşarj",
+      "adres": "Hançeri Mahallesi 608 Sokağı  No:2 İlkadım / SAMSUN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.300928,
+      "boylam": 36.330283,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22804",
+      "ad": "YÖRESEL ÜRÜNLER PAZARI",
+      "operator": "MEHMETÇİK ENERJİ GRUBU",
+      "adres": "Beylerce Mahallesi 2016 Sokağı  No:1 /1 Çarşamba / SAMSUN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 41.2108,
+      "boylam": 36.68297,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 10.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23241",
+      "ad": "Samulaş Büyük Cami Otoparkı",
+      "operator": "varr TM",
+      "adres": "Pazar Mahallesi  Büyük Cami Altı İlkadım / SAMSUN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.2945,
+      "boylam": 36.33305,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24287",
+      "ad": "Sevgi Cafe",
+      "operator": "varr TM",
+      "adres": "İstasyon Mahallesi  Sevgi Parkı Liman İçi İlkadım / SAMSUN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 41.285321,
+      "boylam": 36.345482,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23259",
+      "ad": "ORHAN ACAR ATAKUM Opet",
+      "operator": "ovolt",
+      "adres": "Yeni Mahallesi İsmet İnönü Caddesi  No:127-131 Atakum / SAMSUN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.346878,
+      "boylam": 36.241432,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15191",
+      "ad": "AKM Charge - Samsun Bafra - AC22+DC120",
+      "operator": "akmcharge",
+      "adres": "Koğa Mahallesi Samsun Caddesi  No:162  Akmercan Delta Bölge Müdürlük Binası Bafra / SAMSUN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 41.55577,
+      "boylam": 35.913842,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8598",
+      "ad": "CV Charging-North Point Hotel",
+      "operator": "CHARGING VEHICLES CV",
+      "adres": "Kale Mahallesi  No:156  North Point Hotel İlkadım / SAMSUN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 41.292453,
+      "boylam": 36.334396,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17361",
+      "ad": "BORKONUT CENTER",
+      "operator": "VOLTRUN",
+      "adres": "Kılıçdede Mahallesi Kastamonu Sokağı  No:6 İlkadım / SAMSUN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 41.2768,
+      "boylam": 36.348,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20493",
+      "ad": "ORAN OTOPARK",
+      "operator": "VOLTRUN",
+      "adres": "Bahçelievler Mahallesi Fevzi Çakmak Sokağı  No:12 İlkadım / SAMSUN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.276944,
+      "boylam": 36.342543,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24027",
+      "ad": "SALIPAZARI MEVLÜT USTA RESTORAN",
+      "operator": "GREEN SCIENCE",
+      "adres": "Tepealtı Mahallesi Demirli Sokağı  No:55 Salıpazarı / SAMSUN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.1201,
+      "boylam": 36.7878,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 7.7,
+        "dc": 9.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16047",
+      "ad": "TUNALAR KİA SAMSUN BAYİ",
+      "operator": "Wattarya",
+      "adres": "Şabanoğlu Mahallesi  No:181 Tekkeköy / SAMSUN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 41.232464,
+      "boylam": 36.421183,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18524",
+      "ad": "19 Mayıs Üniversitesi Omtel Otel",
+      "operator": "wat mobilite",
+      "adres": "Körfez Caddesi Atakum / SAMSUN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.378719,
+      "boylam": 36.219903,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18487",
+      "ad": "19 Mayıs Üniversitesi Hastanesi Kapalı Otopark",
+      "operator": "wat mobilite",
+      "adres": "Körfez Mahallesi  No:55270 Atakum / SAMSUN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 41.370088,
+      "boylam": 36.211254,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14253",
+      "ad": "Koçtaş Samsun",
+      "operator": "wat mobilite",
+      "adres": "Soğuksu Mahallesi 404 Sokağı  No:4/A Canik / SAMSUN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.263239,
+      "boylam": 36.349152,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22103",
+      "ad": "Zeplin Samsun Ceyhun Turizm",
+      "operator": "ZEPLİN CAR rental",
+      "adres": "Çınarlık Mahallesi Çarşamba / SAMSUN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.24237,
+      "boylam": 36.54074,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.5,
+        "dc": 10.3,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7298",
+      "ad": "Propratik (Baki Oto), Samsun",
+      "operator": "eşarj",
+      "adres": "Toybelen Mahallesi  No:216  Samsun-ankara Karayolu 14.km İlkadım / SAMSUN",
+      "ilce": null,
+      "gucKw": 90,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.292872,
+      "boylam": 36.244,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17444",
+      "ad": "Zeplin 5S Otomotiv",
+      "operator": "ZEPLİN CAR rental",
+      "adres": "Şabanoğlu Mahallesi 1884 Sokağı  No:1 Tekkeköy / SAMSUN",
+      "ilce": null,
+      "gucKw": 90,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.2279,
+      "boylam": 36.4267,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.5,
+        "dc": 10.3,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18765",
+      "ad": "CEY YEMEK PETROL",
+      "operator": "ovolt",
+      "adres": "Melik Mahallesi  No:566 /1  Mıdıllı Restorant Cafe Çarşamba / SAMSUN",
+      "ilce": null,
+      "gucKw": 80,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.21828,
+      "boylam": 36.642139,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17175",
+      "ad": "MİGROS TÜRK - İŞ SAMSUN MMM",
+      "operator": "MİGGO",
+      "adres": "Mimar Sinan Mahallesi  No:33 Atakum / SAMSUN",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.331123,
+      "boylam": 36.270267,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15109",
+      "ad": "Yeşilyurt AVM",
+      "operator": "GEL DOL",
+      "adres": "Denizevler Mahallesi  No:Yeşilyurt Avm Yanı  55200 Atakum / SAMSUN",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 41.33103,
+      "boylam": 36.2919,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16214",
+      "ad": "Asal Petrol",
+      "operator": "ovolt",
+      "adres": "Denizevleri Mahallesi  No:94 Atakum / SAMSUN",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.328428,
+      "boylam": 36.297062,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1475",
+      "ad": "RAMİS GENÇ PETROL",
+      "operator": "ovolt",
+      "adres": "Fevzi Çakmak Mahallesi Samsun Caddesi  No:264 Bafra / SAMSUN",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.550389,
+      "boylam": 35.925679,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2456",
+      "ad": "Metro Market Samsun",
+      "operator": "zes",
+      "adres": "Gazi Mahallesi Muhammet İkbal Caddesi  No:47 /38 Canik / SAMSUN",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.264326,
+      "boylam": 36.348509,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8296",
+      "ad": "Anemon Otel Samsun",
+      "operator": "zes",
+      "adres": "Yeni Mahallesi Çarşamba Caddesi  No:52 Canik / SAMSUN",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.276177,
+      "boylam": 36.35539,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7238",
+      "ad": "Samsun Citymall AVM",
+      "operator": "zes",
+      "adres": "Mimar Sinan Mahallesi  No:220 Atakum / SAMSUN",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 41.336044,
+      "boylam": 36.273357,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5073",
+      "ad": "Sheraton Grand Samsun Otel",
+      "operator": "zes",
+      "adres": "Liman Mahallesi İlkadım / SAMSUN",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.312317,
+      "boylam": 36.336945,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7129",
+      "ad": "Taşocak Sahil Restaurant",
+      "operator": "zes",
+      "adres": "Marsinan Mahallesi  No:251 Atakum / SAMSUN",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.337166,
+      "boylam": 36.273564,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/955",
+      "ad": "Yelken Spor Kulübü",
+      "operator": "zes",
+      "adres": "Cedit Mahallesi  No:67 İlkadım / SAMSUN",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.319409,
+      "boylam": 36.33399,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/947",
+      "ad": "Park lnn By Radisson Samsun",
+      "operator": "zes",
+      "adres": "Cumhuriyet Mahallesi Değirmenci Sokağı  No:4 Tekkeköy / SAMSUN",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 41.227322,
+      "boylam": 36.450309,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20534",
+      "ad": "Mahal İş Merkezi",
+      "operator": "zes",
+      "adres": "Mevlana Mahallesi 794 Sokağı  No:26C Atakum / SAMSUN",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.312958,
+      "boylam": 36.279008,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17474",
+      "ad": "NoraPark AVM",
+      "operator": "zes",
+      "adres": "Emirefendi Mahallesi Şht. Pyd. Er Alettin Koçak Sokağı  No:1 Bafra / SAMSUN",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.55718,
+      "boylam": 35.909779,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24537",
+      "ad": "An İnşaat Acar Petrol Kavak",
+      "operator": "zes",
+      "adres": "19 Mayıs Mahallesi Başaran Sokağı  No:3-1 Kavak / SAMSUN",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.07024,
+      "boylam": 36.030337,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24543",
+      "ad": "Orhan Acar Petrol",
+      "operator": "zes",
+      "adres": "Yenimahalle Mahallesi 3074 Sokağı  No:1 Atakum / SAMSUN",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.346873,
+      "boylam": 36.241307,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15652",
+      "ad": "İLKADIM AKM OTOPARK",
+      "operator": "QC QUIKŞARJ",
+      "adres": "Pazar Mahallesi Fuar Caddesi  Akm Yanı İlkadım / SAMSUN",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.29534,
+      "boylam": 36.334286,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15636",
+      "ad": "ÇOBANLI İSKELESİ KARŞISI OTOPARK",
+      "operator": "QC QUIKŞARJ",
+      "adres": "Cumhuriyet Mahallesi  Çobanlı İskelesi Karşısı Otopark Atakum / SAMSUN",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.34237,
+      "boylam": 36.261079,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/526",
+      "ad": "Mengerler, Samsun",
+      "operator": "eşarj",
+      "adres": "Cumhuriyet Mahallesi Samsun Ordu Caddesi  No:142 Tekkeköy / SAMSUN",
+      "ilce": null,
+      "gucKw": 50,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.224627,
+      "boylam": 36.448663,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7883",
+      "ad": "DEVGROSS MARKET",
+      "operator": "VOLTRUN",
+      "adres": "Soğuksu Mahallesi 404 Sokağı  No:4 /1 Canik / SAMSUN",
+      "ilce": null,
+      "gucKw": 44,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 41.263663,
+      "boylam": 36.350342,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21793",
+      "ad": "6. Bölge Samsun Eczacı Odası",
+      "operator": "oncharge",
+      "adres": "Derebahçe Mahallesi Çamlıdere Sokağı  No:10 İlkadım / SAMSUN",
+      "ilce": null,
+      "gucKw": 40,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.263553,
+      "boylam": 36.339044,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4045",
+      "ad": "Otojet - Erol Giritli Akaryakıt",
+      "operator": "Otojet",
+      "adres": "Yenimahalle Çarşamba Mahallesi  No:60 Canik / SAMSUN",
+      "ilce": null,
+      "gucKw": 30,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.276123,
+      "boylam": 36.356102,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16374",
+      "ad": "Otopratik, Köseoğlu, Samsun",
+      "operator": "eşarj",
+      "adres": "Altınkaya Mahallesi Altınkaya Caddesi  No:71 Bafra / SAMSUN",
+      "ilce": null,
+      "gucKw": 30,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.564083,
+      "boylam": 35.888444,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17625",
+      "ad": "PETON PETROL",
+      "operator": "ovolt",
+      "adres": "Kışla Mahallesi  No:58 İlkadım / SAMSUN",
+      "ilce": null,
+      "gucKw": 30,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.261081,
+      "boylam": 36.315178,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17626",
+      "ad": "ONPET ONUR PETROL",
+      "operator": "ovolt",
+      "adres": "Çatalarmut Mahallesi  No:164 İlkadım / SAMSUN",
+      "ilce": null,
+      "gucKw": 30,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.286001,
+      "boylam": 36.305736,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3903",
+      "ad": "Petrol Ofisi - Semişli Mevkii Dereler",
+      "operator": "e-POwer",
+      "adres": "Dereler Mahallesi  No:52  Semişli Canik / SAMSUN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.253,
+      "boylam": 36.31213,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 8.49,
+        "dc": 10.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5626",
+      "ad": "TÜVTÜRK Araç Muayene İstasyonu-Bafra/SAMSUN",
+      "operator": "TÜVTURK",
+      "adres": "Gaziosmanpaşa Mahallesi İstasyon Sokağı  No:23 Bafra / SAMSUN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.57646,
+      "boylam": 35.91173,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7779",
+      "ad": "VP-Daric Otel Samsun",
+      "operator": "ar armaksis ar verdepunto",
+      "adres": "Güzel Yalı Mahallesi 3047 Sokağı  No:2 Atakum / SAMSUN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.350221,
+      "boylam": 36.243764,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 8.25,
+        "dc": 9.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10965",
+      "ad": "CEYLAN PETROL",
+      "operator": "3a",
+      "adres": "Soğuksu Mahallesi Nurettin Cinsoy Caddesi  No:72 Kavak / SAMSUN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.0688,
+      "boylam": 36.0362,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 7.95,
+        "dc": 10.95,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15111",
+      "ad": "City Mall AVM",
+      "operator": "GEL DOL",
+      "adres": "Mimar Sinan Mahallesi  No:1  55200 Atakum / SAMSUN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 41.33534,
+      "boylam": 36.27249,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15110",
+      "ad": "Deniz Kızı Cafe",
+      "operator": "GEL DOL",
+      "adres": "Cumhuriyet Mahallesi  No:383  55200 Atakum / SAMSUN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 41.34313,
+      "boylam": 36.25943,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6179",
+      "ad": "ŞARJON ATAKUM BELEDİYE BAŞKANLIĞI GENÇLİK MERKEZİ",
+      "operator": "ŞARJON",
+      "adres": "Cumhuriyet Mah. Caddesi 48. Sokak Sokağı  No:No:4/1/1 Atakum / SAMSUN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.336166,
+      "boylam": 36.265184,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6372",
+      "ad": "ŞARJON ATAKUM BELEDİYESİ NİKAH SALONU",
+      "operator": "ŞARJON",
+      "adres": "Mimar Sinan Mahallesi Mahallesi 151. Sokak Sokağı  No:No:1/1 Atakum / SAMSUN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.331941,
+      "boylam": 36.278669,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7208",
+      "ad": "ŞARJON ATAKUM BELEDİYESİ ANA HİZMET BİNASI",
+      "operator": "ŞARJON",
+      "adres": "Mimar Sinan Mahallesi  No:114 Atakum / SAMSUN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.328623,
+      "boylam": 36.285298,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6183",
+      "ad": "İNDİRİM MARKET",
+      "operator": "VOLTRUN",
+      "adres": "Adalet Mahallesi Şehit Polis Murat Çalışkan Caddesi  No:1/4 İlkadım / SAMSUN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.27093,
+      "boylam": 36.34023,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6872",
+      "ad": "Kıcıroğlu Et Restoran Atakum",
+      "operator": "zes",
+      "adres": "İncesu Mahallesi  No:9 Atakum / SAMSUN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.380277,
+      "boylam": 36.216476,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7518",
+      "ad": "Usluoğlu",
+      "operator": "zes",
+      "adres": "Toybelen Mahallesi  No:246 İlkadım / SAMSUN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.29183,
+      "boylam": 36.232607,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8308",
+      "ad": "BC Otel",
+      "operator": "zes",
+      "adres": "Körfez Mahallesi 5010 Sokağı  No:3 Atakum / SAMSUN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.360792,
+      "boylam": 36.234739,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/954",
+      "ad": "Vezirköprü Butik Otel",
+      "operator": "zes",
+      "adres": "Cumhuriyet Mahallesi 515. Sokağı  No:7 /1 Vezirköprü / SAMSUN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.138853,
+      "boylam": 35.470189,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1971",
+      "ad": "Mola Çatalçam",
+      "operator": "zes",
+      "adres": "Güzelyurt Mahallesi  No:35 Atakum / SAMSUN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.41588,
+      "boylam": 36.171245,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1972",
+      "ad": "Mola Tekkeköy",
+      "operator": "zes",
+      "adres": "Kirazlık Mahallesi  No:2 /A Tekkeköy / SAMSUN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.251927,
+      "boylam": 36.387683,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8842",
+      "ad": "Orhan Acar Petrol Tekkeköy",
+      "operator": "zes",
+      "adres": "Şabanoğlu Mahallesi  No:298/A Tekkeköy / SAMSUN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.23013,
+      "boylam": 36.421168,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8852",
+      "ad": "Turkish Oil Kavak IMC Petrol",
+      "operator": "zes",
+      "adres": "Mahmutlu Mahallesi Sapak Sokağı  No:45/1 Kavak / SAMSUN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 41.186349,
+      "boylam": 36.111958,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8832",
+      "ad": "An İnşaat Acar Petrol 2",
+      "operator": "zes",
+      "adres": "19 Mayıs Mahallesi Ş. Nurettin Cinsoy Caddesi Havza / SAMSUN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.070079,
+      "boylam": 36.030466,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1970",
+      "ad": "AZİZ ATİK RENAULT",
+      "operator": "zes",
+      "adres": "İstiklal Mahallesi  No:205 Tekkeköy / SAMSUN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.236203,
+      "boylam": 36.413421,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8834",
+      "ad": "Candal Country Club",
+      "operator": "zes",
+      "adres": "Köprübaşı Mahallesi Selanik Caddesi  No:200 Tekkeköy / SAMSUN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.1912,
+      "boylam": 36.50267,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8836",
+      "ad": "Çepnis Hotel",
+      "operator": "zes",
+      "adres": "Körfez Mahallesi  No:110 Atakum / SAMSUN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.366501,
+      "boylam": 36.230017,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2746",
+      "ad": "Grand Atakum Otel",
+      "operator": "zes",
+      "adres": "Yenimahalle Mahallesi  No:183 Atakum / SAMSUN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.354987,
+      "boylam": 36.237189,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5078",
+      "ad": "Mes Hotel",
+      "operator": "zes",
+      "adres": "Kıran Mahallesi 725. Sokağı  No:1 Atakum / SAMSUN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.271365,
+      "boylam": 36.293722,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6552",
+      "ad": "Turan Usta Restoran",
+      "operator": "zes",
+      "adres": "Merkez Mahallesi Atatürk Caddesi 19 Mayıs / SAMSUN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.468833,
+      "boylam": 36.107425,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6889",
+      "ad": "Usluoğlu Mimar Sinan Şubesi",
+      "operator": "zes",
+      "adres": "Mimar Sinan Mahallesi  No:16 Atakum / SAMSUN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.329952,
+      "boylam": 36.28171,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9126",
+      "ad": "Hilas Termal Resort&Spa",
+      "operator": "zes",
+      "adres": "Hamamyağı Mahallesi Hamamyağı Sokağı  No:12 Ladik / SAMSUN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.970719,
+      "boylam": 35.787275,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20781",
+      "ad": "Lovely Butik Hotel Samsun",
+      "operator": "zes",
+      "adres": "Kozköy Mahallesi 314 Sokağı  No:9 Yakakent / SAMSUN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.62672,
+      "boylam": 35.545124,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15189",
+      "ad": "AKM Charge - Samsun Ladik - 22 kW",
+      "operator": "akmcharge",
+      "adres": "Koğa Mahallesi Tayyar Mehmet Paşa Sokağı  Ladik Belediye Otoparkı Ladik / SAMSUN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.903777,
+      "boylam": 35.89404,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15344",
+      "ad": "AKM Charge Samsun/Bafra 22 kW - 1AC",
+      "operator": "akmcharge",
+      "adres": "Fevzi Çakmak Mahallesi Samsun Caddesi  No:162  Akmercan Delta Bölge Müdürlük Binası Bafra / SAMSUN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.5558,
+      "boylam": 35.913598,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6133",
+      "ad": "VM MEDİCAL PARK SAMSUN HASTANESİ",
+      "operator": "i-şarj",
+      "adres": "Mimarsinan Mahallesi Alparslan Blv. Caddesi  No:17  Vm Medical Park Samsun Atakum / SAMSUN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.33307,
+      "boylam": 36.27193,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.98,
+        "dc": 11.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13571",
+      "ad": "VM MEDİCAL PARK SAMSUN HASTANESİ - 2",
+      "operator": "i-şarj",
+      "adres": "Mimarsinan Mahallesi  No:17/1 Atakum / SAMSUN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.33327,
+      "boylam": 36.27199,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.98,
+        "dc": 11.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6184",
+      "ad": "OTO ANALİZ ATAKUM",
+      "operator": "VOLTRUN",
+      "adres": "Kirazlık Mahallesi . Caddesi  No:47/1 Tekkeköy / SAMSUN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.329583,
+      "boylam": 36.294237,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14230",
+      "ad": "MEVLÜT USTA ALABALIK TESİSİ",
+      "operator": "VOLTRUN",
+      "adres": "Tepealtı Mahallesi Demirli Sokağı  No:55 Salıpazarı / SAMSUN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.120322,
+      "boylam": 36.787839,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6207",
+      "ad": "PİLOT GARAGE KİRAZLIK",
+      "operator": "VOLTRUN",
+      "adres": "Kirazlık Mahallesi . Caddesi  No:47/1 Tekkeköy / SAMSUN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.247222,
+      "boylam": 36.396341,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6160",
+      "ad": "DEVECİOĞLU ET MANGAL",
+      "operator": "VOLTRUN",
+      "adres": "İncesu Yalı Mahallesi  No:7/A Atakum / SAMSUN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.380298,
+      "boylam": 36.216143,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6169",
+      "ad": "MERSİNLİ CİĞERCİ APO",
+      "operator": "VOLTRUN",
+      "adres": "Cumhuriyet Mahallesi . Caddesi  No:380 Atakum / SAMSUN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.34119,
+      "boylam": 36.26216,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16565",
+      "ad": "DAMLA TOWERS",
+      "operator": "VOLTRUN",
+      "adres": "Hasköy Mahallesi Üsküp Caddesi  No:17 Canik / SAMSUN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.2609,
+      "boylam": 36.3697,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18006",
+      "ad": "ÖZER TEKNİK PLAZA",
+      "operator": "VOLTRUN",
+      "adres": "Totbelen Mahallesi  No:217 Atakum / SAMSUN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.2918,
+      "boylam": 36.2425,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14039",
+      "ad": "FELEK KATLI OTOPARK",
+      "operator": "VOLTRUN",
+      "adres": "Zeytinlik Mahallesi Genç Osman Sokağı  No:40/1 İlkadım / SAMSUN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.28944,
+      "boylam": 36.326333,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8168",
+      "ad": "FORD TRUCKS SAMSUN",
+      "operator": "Wattarya",
+      "adres": "Civril Mahallesi Merkez Sokağı  No:264 İlkadım / SAMSUN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.291706,
+      "boylam": 36.225973,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19676",
+      "ad": "CASTROL TUNALAR DEPO",
+      "operator": "Wattarya",
+      "adres": "Çobanözü Mahallesi  No:18  Çobanlı Kümesi Atakum / SAMSUN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.308715,
+      "boylam": 36.231321,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18484",
+      "ad": "19 Mayıs Üniversitesi Konuk Evi",
+      "operator": "wat mobilite",
+      "adres": "Körfez Mahallesi Atakum / SAMSUN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.37507,
+      "boylam": 36.21661,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18485",
+      "ad": "19 Mayıs Üniversitesi Rektörlük",
+      "operator": "wat mobilite",
+      "adres": "Körfez Mahallesi Atakum / SAMSUN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.371843,
+      "boylam": 36.220343,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18486",
+      "ad": "19 Mayıs Üniversitesi Yaşam Merkezi",
+      "operator": "wat mobilite",
+      "adres": "Körfez Mahallesi  No:55270 Atakum / SAMSUN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.365115,
+      "boylam": 36.185688,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12625",
+      "ad": "Bizim Toptan Samsun",
+      "operator": "wat mobilite",
+      "adres": "Kirazlık Çay Mahallesi Ayvacık Baraj Yolu Üzeri Caddesi  No:NO.82 Çarşamba / SAMSUN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.192975,
+      "boylam": 36.705659,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22842",
+      "ad": "Hilal Evleri 2",
+      "operator": "Elaris Elektrikli Araç Şarj Hizmetleri",
+      "adres": "Derebahçe Mahallesi Kafkas Caddesi  No:220 İlkadım / SAMSUN",
+      "ilce": null,
+      "gucKw": 21,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 41.2604,
+      "boylam": 36.3258,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 10,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20166",
+      "ad": "Üçay Mühendislik Samsun Şubesi",
+      "operator": "Elaris Elektrikli Araç Şarj Hizmetleri",
+      "adres": "Toybelen Mahallesi 9035 Sokağı  No:1/9  Toybelen Sanayi Sitesi İlkadım / SAMSUN",
+      "ilce": null,
+      "gucKw": 18,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 41.307884,
+      "boylam": 36.238854,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 10,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6182",
+      "ad": "ŞARJON ATAKUM BELEDİYESİ BANDA ACEH HALI SAHA",
+      "operator": "ŞARJON",
+      "adres": "Cumhuriyet Mahallesi Mahallesi 48.sokak Sokağı  No:No:10 Atakum / SAMSUN",
+      "ilce": null,
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.336911,
+      "boylam": 36.266731,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23622",
+      "ad": "Havza Mekanik Otopark",
+      "operator": "varr TM",
+      "adres": "25 Mayıs Mahallesi Şehit Er Raşit Çakır Sokağı  No:1  Havza Şehir Mezarlığı Yanı Havza / SAMSUN",
+      "ilce": null,
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.96934,
+      "boylam": 35.668231,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8868",
+      "ad": "Aydın Petrol",
+      "operator": "zes",
+      "adres": "Karlı Mahallesi Yolboyu Caddesi  No:13 Alaçam / SAMSUN",
+      "ilce": null,
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.60812,
+      "boylam": 35.673517,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17104",
+      "ad": "BUYAR OTEL",
+      "operator": "QC QUIKŞARJ",
+      "adres": "Cumhuriyet Caddesi  No:25 İlkadım / SAMSUN",
+      "ilce": null,
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.287271,
+      "boylam": 36.338543,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3288",
+      "ad": "SAMSUN BORKONUT NİŞ İŞ MERKEZİ",
+      "operator": "VOLTRUN",
+      "adres": "Kılıçdede Mahallesi Ülkem Sokağı  No:8 İlkadım / SAMSUN",
+      "ilce": null,
+      "gucKw": 7.4,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.278053,
+      "boylam": 36.349468,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4817",
+      "ad": "Zeplin Samsun",
+      "operator": "ZEPLİN CAR rental",
+      "adres": "Kirazlık Mahallesi  No:123/1 Tekkeköy / SAMSUN",
+      "ilce": null,
+      "gucKw": 7,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.239885,
+      "boylam": 36.40794,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.5,
+        "dc": 10.3,
+        "birim": "TL/kWh"
+      }
+    }
+  ]
+}

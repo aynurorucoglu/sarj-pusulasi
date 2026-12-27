@@ -1,0 +1,3454 @@
+{
+  "kaynak": "EPDK şarj ağı işletmeci kayıtları",
+  "guncellendi": "2026-12-07",
+  "lisans": "Kaynak gösterilerek alıntılanabilir: eŞarjRadar (esarjradar.com)",
+  "il": "Afyonkarahisar",
+  "sayfa": "https://esarjradar.com/afyonkarahisar-sarj-istasyonlari/",
+  "toplam": 165,
+  "istasyonlar": [
+    {
+      "epdkNo": "ŞRJ/23826",
+      "ad": "ASTORŞARJ KOLAYLI CUMHURİYET TESİSLERİ",
+      "operator": "ASTOR",
+      "adres": "Bağdat Mahallesi Sinanpaşa / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 400,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 14,
+      "enlem": 38.794428,
+      "boylam": 30.388813,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14574",
+      "ad": "Iyaş Dinar AVM",
+      "operator": "zes",
+      "adres": "İstasyon Mahallesi Denizli Caddesi  No:122 Dinar / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 400,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 38.056471,
+      "boylam": 30.144561,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7275",
+      "ad": "Watermall AVM",
+      "operator": "zes",
+      "adres": "Dörtyol Mahallesi Turgut Özal Caddesi  No:38 Merkez / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 400,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 15,
+      "enlem": 38.789717,
+      "boylam": 30.459062,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21825",
+      "ad": "Özdilek Afyonkarahisar AVM",
+      "operator": "zes",
+      "adres": "Dörtyol Mahallesi  No:1  Afyon Kütahya Yolu Merkez / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 400,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 8,
+      "enlem": 38.791804,
+      "boylam": 30.453619,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21505",
+      "ad": "Cumhuriyet Sucukları Dinlenme Tesisi Çıkış",
+      "operator": "zes",
+      "adres": "Bağdat Mahallesi İzmir Afyon Karayolu 16.km. Caddesi Merkez / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 400,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 8,
+      "enlem": 38.795297,
+      "boylam": 30.389849,
+      "yesilEnerji": true,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17687",
+      "ad": "Batı Petrol Afyon",
+      "operator": "zes",
+      "adres": "Akçin Mahallesi  No:87/A Merkez / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 400,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.777764,
+      "boylam": 30.593448,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14438",
+      "ad": "Demoto Afyonkarahisar - Skoda",
+      "operator": "D-Charge",
+      "adres": "Fevzi Çakmak Mahallesi  No:57/1 Merkez / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 360,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.779995,
+      "boylam": 30.486559,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4539",
+      "ad": "Otojet - Önka Park AVM",
+      "operator": "Otojet",
+      "adres": "Dörtyol Mahallesi Kütahya Yolu Caddesi  No:9 Merkez / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 360,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 8,
+      "enlem": 38.756981,
+      "boylam": 30.538687,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20770",
+      "ad": "Shell Afyon Çevreyolu",
+      "operator": "SHELL",
+      "adres": "Akçin Mahallesi  No:64 Merkez / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 320,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.775144,
+      "boylam": 30.570423,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/24411",
+      "ad": "Shell Emirdağ",
+      "operator": "SHELL",
+      "adres": "Yeni Mahallesi  No:390/1 Emirdağ / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 320,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.044,
+      "boylam": 31.163,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/11595",
+      "ad": "GIOev - Özdilek Afyon AVM",
+      "operator": "GIOEV",
+      "adres": "Dörtyol Mahallesi  No:1/A Merkez / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 300,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 8,
+      "enlem": 38.792793,
+      "boylam": 30.454388,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8496",
+      "ad": "Afyonkarahisar Ticaret ve Sanayi Odası",
+      "operator": "Trugo",
+      "adres": "Dörtyol Mahallesi Turgut Özal Caddesi 2078 Sokağı  No:11 Merkez / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 300,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 38.7887,
+      "boylam": 30.4588,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12798",
+      "ad": "ASTORŞARJ IYAŞ DİNAR AVM",
+      "operator": "ASTOR",
+      "adres": "Otogar Mahallesi Dinar / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 300,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.05646,
+      "boylam": 30.14556,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8494",
+      "ad": "ASTORŞARJ AFİUM AVM ELEKTRİKLİ",
+      "operator": "ASTOR",
+      "adres": "Dörtyol Mahallesi  No:2 /1 Merkez / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 300,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 38.79637,
+      "boylam": 30.45704,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23456",
+      "ad": "Emirdağ Çıldıroğulları Petrol Ofisi",
+      "operator": "evbee",
+      "adres": "Adaçal Mahallesi  No:489 Emirdağ / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 270,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.05152,
+      "boylam": 31.16276,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20063",
+      "ad": "Güvenevler Afyonkarahisar",
+      "operator": "TESLA",
+      "adres": "Güvenevler Mahallesi 1. Sokağı Merkez / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 250,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 12,
+      "enlem": 38.75503,
+      "boylam": 30.556146,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/22129",
+      "ad": "Dörtyol Afyonkarahisar",
+      "operator": "TESLA",
+      "adres": "Dörtyol Mahallesi Afyon Kütahya Yolu Caddesi  No:1 Merkez / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 250,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 12,
+      "enlem": 38.791823,
+      "boylam": 30.453794,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/11196",
+      "ad": "Dinar IYAŞ PARK AVM 240 kW",
+      "operator": "NEVA ŞARJ",
+      "adres": "Otogar Mahallesi Yeni Denizli Caddesi  No:122 Dinar / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.056483,
+      "boylam": 30.14474,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13534",
+      "ad": "SÇ Park Dinlenme Tesisi",
+      "operator": "NEVA ŞARJ",
+      "adres": "Bağdat Mahallesi Uşak Caddesi  No:6 Sinanpaşa / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.795685,
+      "boylam": 30.395857,
+      "yesilEnerji": false,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22140",
+      "ad": "Köfteci Yusuf Çay",
+      "operator": "Trugo",
+      "adres": "Ali Kaleli Mahallesi Yaşar Çengel Caddesi  No:137 Çay / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.77389,
+      "boylam": 29.58531,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22139",
+      "ad": "Köfteci Yusuf Sandıklı",
+      "operator": "Trugo",
+      "adres": "Yunus Emre Mahallesi Toros Sokağı  No:98-2 Sandıklı / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.43478,
+      "boylam": 30.25003,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22810",
+      "ad": "Köfteci Yusuf Bolvadin",
+      "operator": "Trugo",
+      "adres": "Yavuz Selim Mahallesi Bolvadin Caddesi  No:10A Bolvadin / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.790536,
+      "boylam": 31.044199,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18990",
+      "ad": "KIRCI",
+      "operator": "GERİLİM ENERJİ",
+      "adres": "Çakır Mahallesi Fevzipaşa Caddesi Sandıklı / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.43468,
+      "boylam": 30.248033,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.9,
+        "dc": 10.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22242",
+      "ad": "DEMPET PETROL",
+      "operator": "GERİLİM ENERJİ",
+      "adres": "Tepecik Mahallesi Dangış Caddesi  No:5 İscehisar / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 38.844506,
+      "boylam": 30.744201,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 8.9,
+        "dc": 10.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14079",
+      "ad": "Shell Akören",
+      "operator": "SHELL",
+      "adres": "Bağdat Mahallesi  Akören Sinanpaşa / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.795845,
+      "boylam": 30.394962,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/21420",
+      "ad": "Shell Sandıklı",
+      "operator": "SHELL",
+      "adres": "Yunus Emre Mahallesi  No:477 Sandıklı / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.40575,
+      "boylam": 30.227089,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/23751",
+      "ad": "Shell İscehisar",
+      "operator": "SHELL",
+      "adres": "Fatih Mahallesi  No:21  Afyon Ankara Yolu İscehisar / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.84475,
+      "boylam": 30.743951,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/20625",
+      "ad": "AFYON DAZKIRI PETROL OFİSİ",
+      "operator": "AOSTECHNOLOGY",
+      "adres": "Yeniyol Mahallesi Denizli Yolu Caddesi  No:3 Dazkırı / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.918641,
+      "boylam": 29.864487,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.8,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24429",
+      "ad": "Iyaş Dinar Park AVM",
+      "operator": "AOSTECHNOLOGY",
+      "adres": "Yeni Denizli Caddesi Dinar / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.056168,
+      "boylam": 30.145585,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.8,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6590",
+      "ad": "Afyon İşisağ",
+      "operator": "tunçmatik",
+      "adres": "Yenice Mahallesi  No:123/A Merkez / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.776595,
+      "boylam": 30.566138,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22091",
+      "ad": "Kadaifçioğlu Dinlenme Tesisleri",
+      "operator": "tunçmatik",
+      "adres": "Hürriyet Mahallesi Erkmen Caddesi Merkez / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 8,
+      "enlem": 38.77997,
+      "boylam": 30.490023,
+      "yesilEnerji": false,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8337",
+      "ad": "AFYON ÇARŞI LOKUMCUSU 1",
+      "operator": "EN YAKIT",
+      "adres": "Bağdat Mahallesi Uşak Caddesi  No:9 /1 Sinanpaşa / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.795148,
+      "boylam": 30.394572,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8608",
+      "ad": "AFYON ÇARŞI LOKUMCUSU 2",
+      "operator": "EN YAKIT",
+      "adres": "Bağdat Mahallesi Uşak Caddesi  No:9 /1 Sinanpaşa / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.795148,
+      "boylam": 30.394572,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21139",
+      "ad": "Avşarbey Tesisleri",
+      "operator": "EN YAKIT",
+      "adres": "Köprübaşı Mahallesi Çivici Sokağı  No:176 Çay / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.590968,
+      "boylam": 31.055034,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9838",
+      "ad": "Afyonkarahisar Zafer Anıt Park",
+      "operator": "Trugo",
+      "adres": "Burmalı Mahallesi Dervişpaşa Caddesi  No:8 Merkez / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.75806,
+      "boylam": 30.53753,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18139",
+      "ad": "Köfteci Yusuf Çay",
+      "operator": "Trugo",
+      "adres": "Ahmet Kaleli Mahallesi Yaşar Çengel Caddesi  No:137 Çay / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.59761,
+      "boylam": 30.9931,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16730",
+      "ad": "Köfteci Yusuf Yenice",
+      "operator": "Trugo",
+      "adres": "Yeni Çiftlik Mahallesi  No:85 Merkez / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.772613,
+      "boylam": 30.572897,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16748",
+      "ad": "Köfteci Yusuf Taşoluk Antalya Yönü",
+      "operator": "Trugo",
+      "adres": "Taşoluk Beldesi Bahçelievler Mahallesi Milli İrade Şehitleri Caddesi  No:87 Sinanpaşa / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 38.63305,
+      "boylam": 30.298706,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16751",
+      "ad": "Afyon Taşoluk Afyonkarahisar Yönü Köfteci Yusuf Şarj",
+      "operator": "Trugo",
+      "adres": "Taşoluk Beldesi Bahçelievler Mahallesi Milli İrade Şehitleri Caddesi  No:109/1 Sinanpaşa / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 38.631017,
+      "boylam": 30.298917,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18781",
+      "ad": "Shell Cumhuriyet Afyon",
+      "operator": "Trugo",
+      "adres": "Cumhuriyet Köyü Mahallesi  Afyon Konya Yolu Çay / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.5915,
+      "boylam": 30.9728,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20079",
+      "ad": "Shell Sandıklı Batı",
+      "operator": "Trugo",
+      "adres": "İstasyon Mahallesi  Afyon Denizli Yolu Sandıklı / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.4747,
+      "boylam": 30.2512,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20924",
+      "ad": "Gelişgen Petrol Akaryakıt İstasyonu",
+      "operator": "Trugo",
+      "adres": "Yenice Mahallesi Merkez / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.7742,
+      "boylam": 30.5481,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5991",
+      "ad": "Önka Park AVM, Afyonkarahisar",
+      "operator": "eşarj",
+      "adres": "Dörtyol Mahallesi Afyon Kütahya Yolu Caddesi  No:9/2 Merkez / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 12,
+      "enlem": 38.797584,
+      "boylam": 30.452097,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22673",
+      "ad": "BALLIPINAR AĞIZ VE DİŞ SAĞLIĞI MERKEZİ",
+      "operator": "ovolt",
+      "adres": "Selçuklu Mahallesi  No:44/6 Merkez / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.766859,
+      "boylam": 30.537494,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17063",
+      "ad": "YILDIZ PETROL",
+      "operator": "ovolt",
+      "adres": "Denizli - Ankara Karayolu Mahallesi Dazkırı - Ankara Istikameti 2.km Caddesi 03950 Sokağı Dazkırı / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.933223,
+      "boylam": 29.877704,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14040",
+      "ad": "ORUÇOĞLU TERMAL RESORT",
+      "operator": "HIZZLAN Charge N'Drive",
+      "adres": "Dörtyol Mahallesi Ömer Caddesi  No:1 Merkez / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.83722,
+      "boylam": 30.429576,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6865",
+      "ad": "Cumhuriyet Sucukları Dinlenme Tesisi - 2",
+      "operator": "zes",
+      "adres": "İzmir Afyon Karayolu 16.km Caddesi Bayat / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.921704,
+      "boylam": 30.89559,
+      "yesilEnerji": true,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7270",
+      "ad": "Nebioğlu Akaryakıt",
+      "operator": "zes",
+      "adres": "Elbiz Mahallesi Mustafa Kızıloğlu Caddesi  No:26 Çay / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 38.594852,
+      "boylam": 30.98414,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6746",
+      "ad": "TrioVista Konakları 1",
+      "operator": "zes",
+      "adres": "Erkmen Kasabası Cumhuriyet Mahallesi Bahçeşehir Caddesi  No:2 Merkez / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.781782,
+      "boylam": 30.498537,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6747",
+      "ad": "TrioVista Konakları 2",
+      "operator": "zes",
+      "adres": "Erkmen Kasabası Cumhuriyet Mahallesi Bahçeşehir Caddesi  No:2 Merkez / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.781357,
+      "boylam": 30.498288,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12384",
+      "ad": "TrioVista Konakları 4",
+      "operator": "zes",
+      "adres": "Erkmen Kasabası Cumhuriyet Mahallesi Bahçeşehir Caddesi  No:2 Merkez / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.781745,
+      "boylam": 30.498844,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1278",
+      "ad": "Afyon Kolaylı Dinlenme Tesisi DC",
+      "operator": "zes",
+      "adres": "Afyon İzmir Karayolu 10.km Mahallesi  Afyon İzmir Karayolu 10.km Merkez / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 10,
+      "enlem": 38.78952,
+      "boylam": 30.458026,
+      "yesilEnerji": true,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/282",
+      "ad": "Adalya Dinlenme Tesisleri",
+      "operator": "zes",
+      "adres": "Afyon Karayolu Caddesi  Afyon Karayolu 7. Km Adalya Dinlenme Tesisleri Sandıklı / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 8,
+      "enlem": 38.523101,
+      "boylam": 30.220935,
+      "yesilEnerji": true,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1312",
+      "ad": "Park Afyon AVM",
+      "operator": "zes",
+      "adres": "Güven Evler Mahallesi 2096. Sokağı  No:2 Merkez / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.755477,
+      "boylam": 30.554939,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23061",
+      "ad": "Ceyka Petrol Afyonkarahisar",
+      "operator": "zes",
+      "adres": "Burunkaya Mahallesi  No:124 Dinar / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.086147,
+      "boylam": 30.252865,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10063",
+      "ad": "CV Charging-Jura Hotels Afyon Termal",
+      "operator": "CHARGING VEHICLES CV",
+      "adres": "Hürriyet Mahallesi  No:16 Merkez / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.78451,
+      "boylam": 30.476772,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17295",
+      "ad": "ZIRHLI MARKET AFYON",
+      "operator": "gotedygo",
+      "adres": "Hasan Karaağaç -merkez Mahallesi Merkez / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 38.774955,
+      "boylam": 30.504321,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16923",
+      "ad": "İRFAN ÖZTÜRK",
+      "operator": "GERİLİM ENERJİ",
+      "adres": "Tepecik Mahallesi Ankara Afyon Karayolu Caddesi  No:34/1 İscehisar / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 38.855983,
+      "boylam": 30.764406,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.9,
+        "dc": 10.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17431",
+      "ad": "PO Afyon Merkez",
+      "operator": "5 şarj",
+      "adres": "Akçin Mahallesi  Biçiciler Petrol Sitesi Merkez / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.777523,
+      "boylam": 30.592412,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12184",
+      "ad": "Afium Outlet",
+      "operator": "wat mobilite",
+      "adres": "Dörtyol Mahallesi  No:40/11C Merkez / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 38.793854,
+      "boylam": 30.459753,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21889",
+      "ad": "Long Akaryakıt Afyon",
+      "operator": "wat mobilite",
+      "adres": "Otogar Belediye Mahallesi Dinar / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.050232,
+      "boylam": 30.119446,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14093",
+      "ad": "VoltUp Dinar Ceyka Petrol Ofisi",
+      "operator": "VOLTUP",
+      "adres": "Burunkaya Mahallesi  No:124  Burunkaya Dinar / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.085796,
+      "boylam": 30.253379,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 7.8,
+        "dc": 9.8,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4315",
+      "ad": "İyaş AVM Dinar",
+      "operator": "POWERŞARJ",
+      "adres": "Otogar Belediye Mahallesi Eski Denizli Caddesi Dinar / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.05645,
+      "boylam": 30.14553,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17629",
+      "ad": "AFYON HATİPOĞLU PETROL",
+      "operator": "ovolt",
+      "adres": "Susuz Mahallesi Sakarya Caddesi  No:5 Merkez / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 160,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.7868,
+      "boylam": 30.605099,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3560",
+      "ad": "Otojet - Kocaoğlu Petrol",
+      "operator": "Otojet",
+      "adres": "Anıtkaya Zafer Mahallesi Anıtkaya Caddesi  Zafer Merkez / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 150,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.952248,
+      "boylam": 30.335579,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9704",
+      "ad": "KÜÇÜK SANAYİ",
+      "operator": "Rst ChargePoint",
+      "adres": "Oğullar Mahallesi Dinar / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.045963,
+      "boylam": 30.109807,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 5.9,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9706",
+      "ad": "LUKOİL PETROL",
+      "operator": "Rst ChargePoint",
+      "adres": "Turgut Özal Caddesi  Körbağlar  Vakıf Çay / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.598524,
+      "boylam": 31.028922,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 5.9,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9710",
+      "ad": "DALYAN PETROL",
+      "operator": "Rst ChargePoint",
+      "adres": "Esentepe Mahallesi  Öz  Ekinova Kızılören / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.30218,
+      "boylam": 30.191757,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 5.9,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24164",
+      "ad": "İyaş Dinar AVM",
+      "operator": "Trugo",
+      "adres": "Otogar Mahallesi Yeni Denizli Caddesi  No:122/A Dinar / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.0567,
+      "boylam": 30.1448,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24172",
+      "ad": "Park Hayat Hastanesi Afyonkarahisar",
+      "operator": "Trugo",
+      "adres": "Hasan Karaağaç Mahallesi Turgul Özal Caddesi  No:37 Merkez / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 38.7736,
+      "boylam": 30.5086,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24175",
+      "ad": "Park Afyon AVM",
+      "operator": "Trugo",
+      "adres": "Güvenevler Mahallesi 2096. Sokağı  No:2 Merkez / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.7548,
+      "boylam": 30.5561,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2864",
+      "ad": "İkbal Thermal Hotel, Afyonkarahisar",
+      "operator": "eşarj",
+      "adres": "Dörtyol Mahallesi  No:2/3 Merkez / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.793294,
+      "boylam": 30.457864,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5979",
+      "ad": "Çıldır Beton, Afyonkarahisar",
+      "operator": "eşarj",
+      "adres": "Yeni Mahallesi  No:442 Emirdağ / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.059197,
+      "boylam": 31.164594,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7151",
+      "ad": "Propratik (Özkan Oto), Afyonkarahisar",
+      "operator": "eşarj",
+      "adres": "Veysel Karani Mahallesi  No:75 Merkez / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.774278,
+      "boylam": 30.588722,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7341",
+      "ad": "Kutlu Kardeşler, Afyonkarahisar",
+      "operator": "eşarj",
+      "adres": "Sakarya Mahallesi Merkez / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.796333,
+      "boylam": 30.619889,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12929",
+      "ad": "Hyundaı Gürses Plaza, Afyonkarahisar",
+      "operator": "eşarj",
+      "adres": "Fevzi Çakmak Mahallesi  No:9  Erkmen Merkez / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.778306,
+      "boylam": 30.4925,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10154",
+      "ad": "Iyaş Dinar Avm, Afyonkarahisar",
+      "operator": "eşarj",
+      "adres": "Otogar Mahallesi Yeni Denizli Caddesi  No:1 Dinar / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.056753,
+      "boylam": 30.144828,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14881",
+      "ad": "Emirdağ AVM",
+      "operator": "CTG ELEKTRİK ANONİM ŞİRKETİ",
+      "adres": "Yenimahalle Mahallesi 3140 Sokağı Emirdağ / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 39.0196,
+      "boylam": 31.1513,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3016",
+      "ad": "AFYON ETÇİ BABA RESTAURANT (ETÇİ)",
+      "operator": "VOLTRUN",
+      "adres": "Dumlupınar Mahallesi İzmir Karayolu 5.km Caddesi Merkez / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 38.784109,
+      "boylam": 30.479561,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11053",
+      "ad": "Arya Termal Otel",
+      "operator": "wat mobilite",
+      "adres": "Ali Çetinkaya Mahallesi Eskişehir Yolu Sokağı  No:20 Merkez / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.928681,
+      "boylam": 30.503341,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11097",
+      "ad": "Afyon Double Tree",
+      "operator": "wat mobilite",
+      "adres": "Selçuklu Mahallesi  No:25/A Merkez / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.771249,
+      "boylam": 30.543085,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12866",
+      "ad": "PARK AFYON AVM",
+      "operator": "wat mobilite",
+      "adres": "Güvenevler Mahallesi 2 Sokağı Merkez / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.755308,
+      "boylam": 30.554932,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13052",
+      "ad": "OPET BALLIPINAR",
+      "operator": "wat mobilite",
+      "adres": "Sadıkbey Mahallesi Afyon Kütahya 13.km Caddesi Merkez / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.836591,
+      "boylam": 30.432857,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11054",
+      "ad": "Başaranlar Termal Otel",
+      "operator": "wat mobilite",
+      "adres": "Esentepe Mahallesi İhsaniye / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.9313,
+      "boylam": 30.50612,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2818",
+      "ad": "Opet Dempet Demireller Petrol 1",
+      "operator": "wat mobilite",
+      "adres": "Cumhuriyet Köyü Köyün Kendisi Mahallesi  No:102 Çay / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.5905,
+      "boylam": 30.95273,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2888",
+      "ad": "Opet Dempet Demireller 3",
+      "operator": "wat mobilite",
+      "adres": "Susuz Mahallesi Ankara Caddesi  No:5 Merkez / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 38.786806,
+      "boylam": 30.605408,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12865",
+      "ad": "Opet Bağırkanlar",
+      "operator": "wat mobilite",
+      "adres": "Otogar Yeni Denizli Caddesi Caddesi  No:1 Dinar / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.055729,
+      "boylam": 30.140207,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12867",
+      "ad": "Opet Güneyce",
+      "operator": "wat mobilite",
+      "adres": "Adliye Mahallesi Terminal Caddesi Dinar / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.065483,
+      "boylam": 30.165539,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12125",
+      "ad": "KENT GROUP TURİZM GIDA SANAYİ TİCARET LTD. ŞTİ.",
+      "operator": "ŞarjMatik",
+      "adres": "Esentepe Mahallesi Gül Sokağı  No:1  Yaylabağı İhsaniye / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 90,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 38.950728,
+      "boylam": 30.522152,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/11001",
+      "ad": "SÖZLER PETROL-DİNAR",
+      "operator": "MULTI FORCE",
+      "adres": "Afyon-keçiborlu Yolu Caddesi  Akgün Dinar / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 80,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.1083,
+      "boylam": 30.2193,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.5,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14212",
+      "ad": "Kantarcı Petrol, Afyonkarahisar",
+      "operator": "eşarj",
+      "adres": "Kırkgöz Mahallesi İstasyon Caddesi Bolvadin / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.699932,
+      "boylam": 31.04854,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1287",
+      "ad": "DoubleTree by Hilton Afyonkarahisar",
+      "operator": "zes",
+      "adres": "Selçuklu Mahallesi  No:25 /A Merkez / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.77143,
+      "boylam": 30.542594,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1273",
+      "ad": "Akrones Otel",
+      "operator": "zes",
+      "adres": "Dörtyol Mahallesi Turgut Özal Caddesi  No:38 Merkez / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 38.790069,
+      "boylam": 30.4605,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1309",
+      "ad": "Oepsaş Afyon",
+      "operator": "zes",
+      "adres": "Selçuklu Mahallesi Atatürk Caddesi  No:44 /3 Merkez / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.766643,
+      "boylam": 30.537967,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1313",
+      "ad": "Sandıklı Termal Park Otel",
+      "operator": "zes",
+      "adres": "Çakır Mahallesi  No:264  Tozkoparan Sandıklı / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.43785,
+      "boylam": 30.19568,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18848",
+      "ad": "Afyon Gecek Termal",
+      "operator": "GERİLİM ENERJİ",
+      "adres": "Dörtyol Mahallesi Gecek Caddesi  No:8/b-a Merkez / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 38.844607,
+      "boylam": 30.424537,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 8.9,
+        "dc": 10.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14304",
+      "ad": "SPECTRUM-1",
+      "operator": "spectrum girişimcilik",
+      "adres": "İstasyon Mahallesi Uşak Caddesi - Sokağı  No:177 /-  -  - Sandıklı / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 50,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 37,
+      "enlem": 38.45331,
+      "boylam": 30.226216,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 6.5,
+        "dc": 9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21108",
+      "ad": "Kadoil Haydaroğulları Afyonkarahisar",
+      "operator": "eşarj",
+      "adres": "Ali Çetinkaya Mahallesi Afyon- Uşak Yolu Caddesi Sinanpaşa / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 30,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.795667,
+      "boylam": 30.194261,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21916",
+      "ad": "Nallar Petrol, Afyonkarahisar",
+      "operator": "eşarj",
+      "adres": "Yeşilevler Mahallesi  No:54 Çay / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 30,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.591547,
+      "boylam": 31.057739,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20300",
+      "ad": "Armatec Otoparkı",
+      "operator": "Cavalier",
+      "adres": "Gölcük Mahallesi Çobanlar / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 30,
+      "enlem": 38.6891,
+      "boylam": 30.8261,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 10.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6281",
+      "ad": "JURA OTEL AFYON",
+      "operator": "ŞS ŞARJSTOP Güvenli Şarj Noktası",
+      "adres": "Hürriyet Mahallesi Atatürk Caddesi  No:16 Merkez / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.784698,
+      "boylam": 30.476771,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 14.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5922",
+      "ad": "REGULUS TERMAL HOTEL#BLUE ENERJİ#",
+      "operator": "ŞarjMatik",
+      "adres": "Yayla Belediyesi Esentepe Mahallesi Çakmak Sokk Sokağı  No:171 C/1  Topçu Apartmanı İhsaniye / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.950728,
+      "boylam": 30.522152,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/21085",
+      "ad": "Volkan Park",
+      "operator": "Elaris Elektrikli Araç Şarj Hizmetleri",
+      "adres": "Yeşilevler Mahallesi 14. Sokağı  No:24 Çay / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.59206,
+      "boylam": 31.049567,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 10,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14651",
+      "ad": "Petrol Ofisi-Veysel Karani",
+      "operator": "e-POwer",
+      "adres": "Veysel Karani Mahallesi  No:158/8 Merkez / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.781532,
+      "boylam": 30.599676,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 8.49,
+        "dc": 10.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3460",
+      "ad": "MİGROS ATAKÖY AFYON MM",
+      "operator": "MİGGO",
+      "adres": "Esentepe Mahallesi  No:74 Merkez / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.73217,
+      "boylam": 30.562956,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9931",
+      "ad": "Zeplin Özel Fuar Hastanesi",
+      "operator": "ZEPLİN CAR rental",
+      "adres": "Yenice Mahallesi 1231 Sokağı  No:2  Fuar Hastanesi Sitesi Merkez / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.765327,
+      "boylam": 30.569145,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 8.5,
+        "dc": 10.3,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5527",
+      "ad": "KÖKSOY MOBİLYA",
+      "operator": "enertürk rhg enerji",
+      "adres": "Yenice Mahallesi Bolvadin / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.70771,
+      "boylam": 31.04782,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5563",
+      "ad": "TÜVTÜRK Araç Muayene İstasyonu-Merkez/AFYONKARAHİSAR",
+      "operator": "TÜVTURK",
+      "adres": "Sakarya Mahallesi Ankara Caddesi  No:31 Merkez / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.79758,
+      "boylam": 30.61894,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14437",
+      "ad": "Demoto Afyonkarahisar - Volkswagen",
+      "operator": "D-Charge",
+      "adres": "Fevzi Çakmak Mahallesi  No:57/1 Merkez / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.780151,
+      "boylam": 30.486553,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16347",
+      "ad": "Afyonkarahisar Ticaret Odası",
+      "operator": "Trugo",
+      "adres": "Dörtyol Mahallesi 1078. Sokağı  No:11 Merkez / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.7885,
+      "boylam": 30.4584,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15658",
+      "ad": "Sandıklı Belediye Otoparkı",
+      "operator": "Trugo",
+      "adres": "Ece Mahallesi Alattin Sokağı  No:1/81 /81 Sandıklı / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.463376,
+      "boylam": 30.273191,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15662",
+      "ad": "Kaplıca Termal Otel",
+      "operator": "Trugo",
+      "adres": "Çakır Mahallesi Hüdai Kap. Küme Evleri Caddesi  No:257 Sandıklı / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.432101,
+      "boylam": 30.180351,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15661",
+      "ad": "Katipoğlu Otomotiv",
+      "operator": "Trugo",
+      "adres": "Tabduk Emre Mahallesi 1. Caddesi  No:25 Sandıklı / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.446774,
+      "boylam": 30.260667,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14307",
+      "ad": "Kırkpınar Hotel",
+      "operator": "Trugo",
+      "adres": "Çakır Mahallesi M.fevzipaşa Caddesi - Sokağı  No:116 /-  -  - Sandıklı / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.446919,
+      "boylam": 30.259036,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15664",
+      "ad": "KAPLICA",
+      "operator": "spectrum girişimcilik",
+      "adres": "Çakır Mahallesi Hüdai Kap. Küme Evleri Caddesi  No:1 Sandıklı / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.432772,
+      "boylam": 30.183694,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 6.5,
+        "dc": 9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1593",
+      "ad": "BioGreen: Söztürk Hotel - 22 kW AC",
+      "operator": "biogreen",
+      "adres": "Hürriyet Mahallesi  No:8  Erkmen Merkez / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.781348,
+      "boylam": 30.486692,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7656",
+      "ad": "ASTORŞARJ BOLVADİN HEYBELİ TERMAL TESİSLERİ",
+      "operator": "ASTOR",
+      "adres": "Güvenevler Mahallesi Bolvadin Çobanlar Yolu Caddesi Bolvadin / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.71259,
+      "boylam": 31.0484,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4102",
+      "ad": "Doğuş Mola Park",
+      "operator": "zes",
+      "adres": "Köprübaşı Mahallesi Çinili Sokağı  No:200 Çay / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.590872,
+      "boylam": 31.062127,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6318",
+      "ad": "Arya Termal Turizm",
+      "operator": "zes",
+      "adres": "Yunus Emre Mahallesi Karahisar Caddesi İhsaniye / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.927357,
+      "boylam": 30.503301,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6515",
+      "ad": "Çayırbağı Termopet Akaryakıt İstasyonu",
+      "operator": "zes",
+      "adres": "Fatih Mahallesi Karahisar Caddesi  No:48 Merkez / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.845222,
+      "boylam": 30.531769,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6516",
+      "ad": "Demireller Renault",
+      "operator": "zes",
+      "adres": "Yenice Mahallesi  No:55 Merkez / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.764085,
+      "boylam": 30.575326,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6517",
+      "ad": "İdil Petrol",
+      "operator": "zes",
+      "adres": "Bağdat Mahallesi Uşak Caddesi  No:80/1 Sinanpaşa / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.798638,
+      "boylam": 30.373965,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7358",
+      "ad": "Lokum Sarayı",
+      "operator": "zes",
+      "adres": "Bağdat Mahallesi Afyon Caddesi  No:216 Sinanpaşa / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.783385,
+      "boylam": 30.377154,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/313",
+      "ad": "İhsaniye Belediyesi",
+      "operator": "zes",
+      "adres": "Cumhuriyet Mahallesi İhsaniye / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.031776,
+      "boylam": 30.41703,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/315",
+      "ad": "Kaptan Dinlenme Tesisleri",
+      "operator": "zes",
+      "adres": "Bozanköyü Mahallesi Dazkırı / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.990299,
+      "boylam": 29.927288,
+      "yesilEnerji": true,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/322",
+      "ad": "Marpark Cafer Usta Dinlenme Tesisleri",
+      "operator": "zes",
+      "adres": "Dombay Mahallesi Afyon Denizli Otoyolu Caddesi Dinar / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.164485,
+      "boylam": 30.192739,
+      "yesilEnerji": true,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1281",
+      "ad": "BAŞARANLAR TERMAL",
+      "operator": "zes",
+      "adres": "Esentepe Mahallesi Başaranlar Caddesi  No:13  Yayla Bağı İhsaniye / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.931509,
+      "boylam": 30.50679,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1283",
+      "ad": "Çobanlar Belediyesi",
+      "operator": "zes",
+      "adres": "Zafer Mahallesi Ülküm 1 Sokağı Çobanlar / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.699447,
+      "boylam": 30.786794,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1288",
+      "ad": "ELİNT PETROL",
+      "operator": "zes",
+      "adres": "Sandıklı Antalya Yolu 10.km Mahallesi Sandıklı / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.360838,
+      "boylam": 30.210783,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1291",
+      "ad": "GZM FRİGYA OTEL",
+      "operator": "zes",
+      "adres": "Esentepe Mahallesi Gül Sokağı  No:14 İhsaniye / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.944827,
+      "boylam": 30.516653,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1294",
+      "ad": "Hocalar Belediyesi",
+      "operator": "zes",
+      "adres": "Şafak Mahallesi Hasan Yalın Caddesi  No:51 Hocalar / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.5806,
+      "boylam": 29.966417,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1307",
+      "ad": "Köroğlu Meşelik Mangal Evi",
+      "operator": "zes",
+      "adres": "Afyon Antalya Karayolu 35. Km Mahallesi Sinanpaşa / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.64513,
+      "boylam": 30.311672,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1314",
+      "ad": "SERİPEK ŞEKERLEME DİNLENME TESİSLERİ - 2",
+      "operator": "zes",
+      "adres": "Bağdat Mahallesi Afyon Caddesi  No:198 /1  Akören Sinanpaşa / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.793354,
+      "boylam": 30.386064,
+      "yesilEnerji": true,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1318",
+      "ad": "ŞEHRİ FRİG RESTAURANT",
+      "operator": "zes",
+      "adres": "Cumhuriyet Mahallesi Arpacık Sokağı  No:12 /1  Cumhuriyet İhsaniye / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.010298,
+      "boylam": 30.571921,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1320",
+      "ad": "Zigana Ekmek Unlu Mamülleri",
+      "operator": "zes",
+      "adres": "Bağdat Mahallesi Uşak Caddesi  No:86 Sinanpaşa / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.794947,
+      "boylam": 30.400309,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1282",
+      "ad": "Cumhuriyet Dinlenme Tesisleri",
+      "operator": "zes",
+      "adres": "İzmir Afyon Karayolu 16.km Mahallesi Sinanpaşa / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.794685,
+      "boylam": 30.388629,
+      "yesilEnerji": true,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1279",
+      "ad": "Afyonkarahisar OSB",
+      "operator": "zes",
+      "adres": "Mermer Osb Mahallesi 3. Caddesi  No:6 /1 Merkez / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.786781,
+      "boylam": 30.564441,
+      "yesilEnerji": true,
+      "mekanTuru": "sanayi",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1275",
+      "ad": "Aforia Otel",
+      "operator": "zes",
+      "adres": "Demirçevre Mahallesi  Kütahya Karayolu 13.km  Demirçevre Merkez / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.816864,
+      "boylam": 30.440774,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4133",
+      "ad": "Davulga Belediye Binası",
+      "operator": "zes",
+      "adres": "Cumhuriyet Mahallesi Zübeyde Hanım Caddesi  No:4 Emirdağ / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.979188,
+      "boylam": 31.371946,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1285",
+      "ad": "DEMPET DEMİRELLER PETROL",
+      "operator": "zes",
+      "adres": "Tepecik Mahallesi Dangış Caddesi  No:5 İscehisar / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.844345,
+      "boylam": 30.745044,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4111",
+      "ad": "Ege Grand Otel",
+      "operator": "zes",
+      "adres": "Sıra Mahallesi Ağılönü Sokağı  No:35  Yeşilçiftlik Sultandağı / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.552646,
+      "boylam": 31.228279,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1296",
+      "ad": "İscehisar OSB",
+      "operator": "zes",
+      "adres": "Organize Sanayi Bölgesi Mahallesi 3. Caddesi İscehisar / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.868073,
+      "boylam": 30.773766,
+      "yesilEnerji": true,
+      "mekanTuru": "sanayi",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1306",
+      "ad": "Korel Thermal Resort Clinic & SPA",
+      "operator": "zes",
+      "adres": "Kütahya Karayolu 13.km Mahallesi  Demirçevre Merkez / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.819759,
+      "boylam": 30.439935,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6521",
+      "ad": "Pınarbaşı Balık Restorant",
+      "operator": "zes",
+      "adres": "Eldere Mahallesi  No:18/A Dinar / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.074396,
+      "boylam": 30.275438,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4123",
+      "ad": "Çilekli Bahçe Mola Park",
+      "operator": "zes",
+      "adres": "Yeşilevler Mahallesi 14. Sokağı  No:56 Çay / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.591402,
+      "boylam": 31.061817,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1284",
+      "ad": "DEMPET DEMİRELLER",
+      "operator": "zes",
+      "adres": "Dinar Yolu Mahallesi  Dinar Yolu  Cumhuriyet Çay / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.590389,
+      "boylam": 30.9524,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1290",
+      "ad": "EMRE ÇAĞA DİNLENME TESİSLERİ",
+      "operator": "zes",
+      "adres": "Alikaleli Mahallesi Yaşar Çengel Sokağı  No:137 Çay / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.597023,
+      "boylam": 30.994371,
+      "yesilEnerji": true,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4120",
+      "ad": "Sarılar Lokum",
+      "operator": "zes",
+      "adres": "Ali Kaleci Mahallesi Yaşar Çengel Caddesi  No:125 Çay / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.59605,
+      "boylam": 30.993749,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1293",
+      "ad": "Gömü Belediyesi",
+      "operator": "zes",
+      "adres": "4 Yol Afyon Ankara Yolu Mahallesi Emirdağ / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.05717,
+      "boylam": 31.081758,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6322",
+      "ad": "Ceylan Termal",
+      "operator": "zes",
+      "adres": "Esentepe Mahallesi Çakmak Sokağı  No:5/1 İhsaniye / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.937332,
+      "boylam": 30.513865,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1292",
+      "ad": "GZM ROYAL OTEL",
+      "operator": "zes",
+      "adres": "Aydın Termal Mahallesi  No:1  Karaoğlan  Yayla Bağı İhsaniye / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.936761,
+      "boylam": 30.507295,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4119",
+      "ad": "Klas Gözde Apart Otel",
+      "operator": "zes",
+      "adres": "Esentepe Mahallesi Fatih Sultan Mehmet Caddesi  No:140 İhsaniye / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.943843,
+      "boylam": 30.51275,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2753",
+      "ad": "Özgül Termal Otel",
+      "operator": "zes",
+      "adres": "Esentepe Mahallesi Çakmak Sokağı  No:10 İhsaniye / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.934094,
+      "boylam": 30.514465,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1305",
+      "ad": "Kınioğlu Ali Akaryakıt",
+      "operator": "zes",
+      "adres": "Mehmet Akif Ersoy Mahallesi Afyon Caddesi Şuhut / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.542114,
+      "boylam": 30.557424,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1317",
+      "ad": "Sultandağı Yaşar Petrol",
+      "operator": "zes",
+      "adres": "Yıldırım Mahallesi İstasyon Caddesi  No:88  Yeşil Çiftlik Sultandağı / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.535144,
+      "boylam": 31.23805,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1311",
+      "ad": "Özköse Şekerleme",
+      "operator": "zes",
+      "adres": "Akçin Mahallesi  No:72 /A Merkez / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.776406,
+      "boylam": 30.56831,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1315",
+      "ad": "Seryıldız Şekerleme",
+      "operator": "zes",
+      "adres": "Yenice Mahallesi  No:115 Merkez / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.776072,
+      "boylam": 30.566987,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6317",
+      "ad": "Alkan Şekerleme",
+      "operator": "zes",
+      "adres": "Akçin Mahallesi  No:80/A Merkez / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.776871,
+      "boylam": 30.567548,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6329",
+      "ad": "Garden Kale Termal Otel",
+      "operator": "zes",
+      "adres": "Çakır Mahallesi İzmir Yolu 6.km Caddesi Merkez / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.783445,
+      "boylam": 30.473962,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4116",
+      "ad": "Grand Derya Düğün Salonu",
+      "operator": "zes",
+      "adres": "Yeşilyurt Mahallesi Hüseyin Tiryakioğlu Caddesi  No:60/1 Merkez / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.782344,
+      "boylam": 30.530197,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1304",
+      "ad": "Kavallıoğlu Petrol",
+      "operator": "zes",
+      "adres": "Yıldırım Mahallesi  No:28  Ticaret Bölgesi Bolvadin / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.708778,
+      "boylam": 31.0337,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12383",
+      "ad": "TrioVista Konakları 3",
+      "operator": "zes",
+      "adres": "Erkmen Kasabası Cumhuriyet Mahallesi Bahçeşehir Caddesi  No:2 Merkez / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 38.781745,
+      "boylam": 30.498844,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11575",
+      "ad": "Alusso Termal Otel Açık - Kapalı Otopark",
+      "operator": "zes",
+      "adres": "Dörtyol Mahallesi 2056 Sokağı  No:19/1 Merkez / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 7,
+      "enlem": 38.808564,
+      "boylam": 30.440804,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5109",
+      "ad": "Opet Uzuntarım",
+      "operator": "wat mobilite",
+      "adres": "Yunus Emre Mahallesi Antalya Caddesi  No:59 Sandıklı / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.43404,
+      "boylam": 30.24871,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20294",
+      "ad": "Afyon Sandıklı Belediyesi Sosyal Tesisi",
+      "operator": "Trugo",
+      "adres": "Tabduk Emre Mahallesi 1. Caddesi  No:6 /18 Sandıklı / AFYONKARAHİSAR",
+      "ilce": null,
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.444068,
+      "boylam": 30.25746,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    }
+  ]
+}

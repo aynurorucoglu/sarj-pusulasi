@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Yatırımcı girişi | Şarj Ağı Planlama</title><link rel="stylesheet" href="style.css"><script defer src="investor-login.js"></script></head>
+<body><header><div class="bar"><a class="brand" href="/"><span>ϟ</span> Şarj Ağı Planlama</a><nav aria-label="Uygulama bölümleri"><a href="/">İstasyon bul</a></nav></div></header>
+<main><section class="panel controls login-panel"><h1>Yatırımcı girişi</h1>
+<p>Yatırım paneli için yöneticinizin oluşturduğu hesabı kullanın.</p>
+<p id="login-status" role="alert" hidden></p>
+<form method="post" action="/yatirimci-girisi">
+<label for="username">Kullanıcı adı</label><input id="username" name="username" autocomplete="username" maxlength="32" required>
+<label for="password">Parola</label><input id="password" name="password" type="password" autocomplete="current-password" maxlength="128" required>
+<button class="primary" type="submit">Giriş yap</button>
+</form></section></main></body></html>

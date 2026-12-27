@@ -1,0 +1,622 @@
+{
+  "kaynak": "EPDK şarj ağı işletmeci kayıtları",
+  "guncellendi": "2026-12-07",
+  "lisans": "Kaynak gösterilerek alıntılanabilir: eŞarjRadar (esarjradar.com)",
+  "il": "Adıyaman",
+  "sayfa": "https://esarjradar.com/adiyaman-sarj-istasyonlari/",
+  "toplam": 29,
+  "istasyonlar": [
+    {
+      "epdkNo": "ŞRJ/17710",
+      "ad": "Vimsa Adıyaman - Volkswagen",
+      "operator": "D-Charge",
+      "adres": "Altınşehir Mahallesi Gölbaşı Karayolu 7.km Caddesi Merkez / ADIYAMAN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.727432,
+      "boylam": 38.198455,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14902",
+      "ad": "WHİTE STAR HOTEL",
+      "operator": "EN YAKIT",
+      "adres": "Yunusemre Mahallesi  No:384 Merkez / ADIYAMAN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.763489,
+      "boylam": 38.301472,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9098",
+      "ad": "Adıyaman Ticaret ve Sanayi Odası",
+      "operator": "Trugo",
+      "adres": "Altınşehir Mahallesi Merkez / ADIYAMAN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.73732,
+      "boylam": 38.22175,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9768",
+      "ad": "Shell Adıyaman Gölbaşı Çıkışı",
+      "operator": "Trugo",
+      "adres": "Cumhuriyet Mahallesi Gölbaşı / ADIYAMAN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.77784,
+      "boylam": 37.62634,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9759",
+      "ad": "Adıyaman Gümüş Petrol",
+      "operator": "Trugo",
+      "adres": "Kayacık Mahallesi Merkez / ADIYAMAN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.7006,
+      "boylam": 38.121181,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5893",
+      "ad": "Adıyaman Dedeman Otel",
+      "operator": "Trugo",
+      "adres": "Siteler Mahallesi Merkez / ADIYAMAN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.7666,
+      "boylam": 38.3061,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15152",
+      "ad": "AKM Charge Adıyaman/Merkez AC 22+DC180 - 3AC-1DC",
+      "operator": "akmcharge",
+      "adres": "Karapınar Mahallesi 27196 Sokağı  No:4 Merkez / ADIYAMAN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 37.76963,
+      "boylam": 38.21302,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24337",
+      "ad": "ASTORŞARJ GÖLBAŞI MHY AKARYAKIT",
+      "operator": "ASTOR",
+      "adres": "Hürriyet Mahallesi  No:240 Gölbaşı / ADIYAMAN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.6067,
+      "boylam": 37.7704,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1727",
+      "ad": "ADIYAMAN PARK AVM",
+      "operator": "VOLTRUN",
+      "adres": "Yeni Sanayi Mahallesi 2819 Sokağı Merkez / ADIYAMAN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.75025,
+      "boylam": 38.23876,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9277",
+      "ad": "Adıyaman Bayındır Lukoil Petrol",
+      "operator": "Trugo",
+      "adres": "Burunçayır Mahallesi Besni / ADIYAMAN",
+      "ilce": null,
+      "gucKw": 90,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.75126,
+      "boylam": 37.77234,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18027",
+      "ad": "OMS Collection, Gölbaşı - DC",
+      "operator": "Otopriz",
+      "adres": "Asfalt Mahallesi Gaziantep Kahramanmaraş Yolu Caddesi  No:65/1  Balkar Gölbaşı / ADIYAMAN",
+      "ilce": null,
+      "gucKw": 80,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.740628,
+      "boylam": 37.573439,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21286",
+      "ad": "Aryon Altınşehir AVM, Adıyaman Merkez - DC",
+      "operator": "Otopriz",
+      "adres": "Altınşehir Mahallesi 30157 Sokağı  No:4 Merkez / ADIYAMAN",
+      "ilce": null,
+      "gucKw": 80,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.744861,
+      "boylam": 38.224935,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16984",
+      "ad": "Kahta Belediyesi Otogar",
+      "operator": "Trugo",
+      "adres": "Girne Mahallesi Ahmet Aydın Caddesi  No:3 Kahta / ADIYAMAN",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.787,
+      "boylam": 38.6228,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13723",
+      "ad": "TP Dehlevi Petrol",
+      "operator": "zes",
+      "adres": "Menzil Mahallesi  Durak Kahta / ADIYAMAN",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.769383,
+      "boylam": 38.764654,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19586",
+      "ad": "EKAADYMNMRK1",
+      "operator": "EKA ENERJİ",
+      "adres": "Turgut Reis Mahallesi  No:259 Merkez / ADIYAMAN",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.7639,
+      "boylam": 38.2767,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.49,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14676",
+      "ad": "Besni Belediyesi",
+      "operator": "Trugo",
+      "adres": "Dumlupınar Mahallesi Eski Besni Caddesi  No:2 Besni / ADIYAMAN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.693328,
+      "boylam": 37.861185,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3694",
+      "ad": "İnterteks Otomotiv, Adıyaman",
+      "operator": "eşarj",
+      "adres": "Altınşehir Mahallesi  Gölbaşı Yolu Kucuk Sanayi Sitesi Karsisi Ford Plaza Merkez / ADIYAMAN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.734444,
+      "boylam": 38.217194,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2603",
+      "ad": "Adıyaman Üniversitesi Rektörlüğü",
+      "operator": "zes",
+      "adres": "Altınşehir Mahallesi 3005. Sokağı Merkez / ADIYAMAN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.743863,
+      "boylam": 38.233484,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7357",
+      "ad": "Adıyaman Üniversitesi Mühendislik Fakültesi",
+      "operator": "zes",
+      "adres": "Altınşehir Mahallesi Merkez / ADIYAMAN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.747937,
+      "boylam": 38.221688,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/712",
+      "ad": "Adıyaman Gümüş Petrol",
+      "operator": "zes",
+      "adres": "Börkelek Mahallesi  Kahramanmaraş Adıyaman Yolu Merkez / ADIYAMAN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.700543,
+      "boylam": 38.120758,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/716",
+      "ad": "Park Dedeman Adıyaman",
+      "operator": "zes",
+      "adres": "Siteler Mahallesi  No:1 Merkez / ADIYAMAN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.766579,
+      "boylam": 38.305762,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/719",
+      "ad": "TG Akaryakıt Adıyaman",
+      "operator": "zes",
+      "adres": "Kayalık Mahallesi H.mansur Caddesi  No:275 /A Merkez / ADIYAMAN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.774224,
+      "boylam": 38.271652,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6303",
+      "ad": "Adıyaman Üniversitesi MYO",
+      "operator": "zes",
+      "adres": "Altınşehir Mahallesi 3005 Sokağı Merkez / ADIYAMAN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.743863,
+      "boylam": 38.233484,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8792",
+      "ad": "Esentepe Petrol",
+      "operator": "zes",
+      "adres": "Doyran Mahallesi  Kızılcahöyük Merkez / ADIYAMAN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.676518,
+      "boylam": 38.158081,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8791",
+      "ad": "Bera Akaryakıt",
+      "operator": "zes",
+      "adres": "Sümerevleri Mah. Mahallesi Eski Besni Cad Caddesi  No:146 Merkez / ADIYAMAN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.742896,
+      "boylam": 38.245726,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15162",
+      "ad": "AKM Charge - Adıyaman Merkez - 22 kW - 3AC",
+      "operator": "akmcharge",
+      "adres": "Yenisanayi Mahallesi 2896 Sokağı  No:3 Merkez / ADIYAMAN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.755,
+      "boylam": 38.234,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15164",
+      "ad": "AKM Charge - Adıyaman Samsat - 22 kW - 1AC",
+      "operator": "akmcharge",
+      "adres": "Kale Mahallesi Adıyaman Caddesi  No:2  Samsat Cng Boşaltım İstasyonu Samsat / ADIYAMAN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.575,
+      "boylam": 38.474,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14390",
+      "ad": "Deniz Kardeşler Arçelik",
+      "operator": "wat mobilite",
+      "adres": "Karapınar Mahallesi Petrol Caddesi  No:45/A Merkez / ADIYAMAN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.757204,
+      "boylam": 38.233008,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21609",
+      "ad": "TOGER - HAZRETİ ÜZEYR PEYGAMBER TÜRBESİ",
+      "operator": "TOGER",
+      "adres": "Sultepe Mahallesi Gerger Yolu Caddesi Gerger / ADIYAMAN",
+      "ilce": null,
+      "gucKw": 4,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.8131,
+      "boylam": 37.9258,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.39,
+        "dc": 11.39,
+        "birim": "TL/kWh"
+      }
+    }
+  ]
+}

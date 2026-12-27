@@ -1,0 +1,1296 @@
+{
+  "kaynak": "EPDK şarj ağı işletmeci kayıtları",
+  "guncellendi": "2026-12-07",
+  "lisans": "Kaynak gösterilerek alıntılanabilir: eŞarjRadar (esarjradar.com)",
+  "il": "Kastamonu",
+  "sayfa": "https://esarjradar.com/kastamonu-sarj-istasyonlari/",
+  "toplam": 61,
+  "istasyonlar": [
+    {
+      "epdkNo": "ŞRJ/22028",
+      "ad": "Kastamonu Sunpet Akaryakıt İstasyonu",
+      "operator": "Trugo",
+      "adres": "İnönü Mahallesi Rauf Denktaş Caddesi  No:157 Merkez / KASTAMONU",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 41.410391,
+      "boylam": 33.802908,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14219",
+      "ad": "Ekmekçiler Petrol İnönü",
+      "operator": "ovolt",
+      "adres": "İnönü Mahallesi Taşköprü Sokağı  No:270 Merkez / KASTAMONU",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.426156,
+      "boylam": 33.823224,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21094",
+      "ad": "EKMEKÇİLER KUZEYKENT Opet",
+      "operator": "ovolt",
+      "adres": "Kuzeykent Mahallesi Alparslan Türkeş Sokağı  No:63 Merkez / KASTAMONU",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.422976,
+      "boylam": 33.80153,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23939",
+      "ad": "ERDEM SEPETÇİOĞLU DİNLENME TESİSİLERİ",
+      "operator": "evroad",
+      "adres": "Gelersin Mahallesi Karabük Yolu Caddesi Merkez / KASTAMONU",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 41.356095,
+      "boylam": 33.667267,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24238",
+      "ad": "İNEBOLU",
+      "operator": "AOSTECHNOLOGY",
+      "adres": "Abdurrahmanpaşa Caddesi Hastane Yanı Sokağı İnebolu / KASTAMONU",
+      "ilce": null,
+      "gucKw": 220,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 41.961571,
+      "boylam": 33.75161,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.8,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9184",
+      "ad": "PARK DEDEMAN KASTAMONU",
+      "operator": "EN YAKIT",
+      "adres": "Saraçlar Mahallesi Stadyum Sokağı  No:40/C Merkez / KASTAMONU",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.359005,
+      "boylam": 33.76085,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12688",
+      "ad": "OPET ÜNLÜLER PETROL",
+      "operator": "EN YAKIT",
+      "adres": "Candaroğulları Mahallesi Miralay Halit Bey Sokağı  No:65/1 Merkez / KASTAMONU",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.417728,
+      "boylam": 33.778103,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21073",
+      "ad": "Azdavay Belediyesi, Kastamonu - DC",
+      "operator": "Otopriz",
+      "adres": "Merkez Mahallesi Hükümet Caddesi  No:2 Azdavay / KASTAMONU",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.64143,
+      "boylam": 33.30206,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11777",
+      "ad": "Shell Tosya | Kastamonu",
+      "operator": "Trugo",
+      "adres": "Yavuz Selim Mahallesi  İstanbul Samsun Yolu Tosya / KASTAMONU",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.018736,
+      "boylam": 34.081011,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14290",
+      "ad": "Shell Tosya-2",
+      "operator": "Trugo",
+      "adres": "Yavuz Selim Mahallesi 38/1 Sokağı  İstanbul Samsun Yolu Tosya / KASTAMONU",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.018736,
+      "boylam": 34.081011,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8143",
+      "ad": "Kastamonu KastaMall AVM",
+      "operator": "Trugo",
+      "adres": "Saraçlar Mahallesi Stadyum Caddesi Merkez / KASTAMONU",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.363647,
+      "boylam": 33.766482,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10005",
+      "ad": "Shell Kastamonu Merkez",
+      "operator": "Trugo",
+      "adres": "Saraçlar Mahallesi Merkez / KASTAMONU",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.368769,
+      "boylam": 33.76999,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19335",
+      "ad": "Abana Belediyesi Sahil",
+      "operator": "Trugo",
+      "adres": "Merkez Mahallesi Kazım Yazgan Caddesi  No:81 Abana / KASTAMONU",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.97963,
+      "boylam": 34.0008,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19332",
+      "ad": "Kazım Yazgan Caddesi",
+      "operator": "Trugo",
+      "adres": "Merkez Mahallesi Kazım Yazgan Caddesi  No:81 Abana / KASTAMONU",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.9796,
+      "boylam": 34.0008,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7307",
+      "ad": "Enerjisa, Kastamonu Lojistik Hizmet Merkezi",
+      "operator": "eşarj",
+      "adres": "İnönü Mahallesi Halil Rıfat Paşa Caddesi  No:9 Merkez / KASTAMONU",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.408666,
+      "boylam": 33.794552,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7305",
+      "ad": "Taşcıoğlu Akaryakıt, Kastamonu",
+      "operator": "eşarj",
+      "adres": "Acısu Mahallesi Kastamonu İnebolu Yolu Caddesi Merkez / KASTAMONU",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 41.472278,
+      "boylam": 33.775889,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/828",
+      "ad": "Park Dedeman Kastamonu",
+      "operator": "zes",
+      "adres": "Saraçlar Mahallesi Stadyum Caddesi  No:40 /A  İstanbul Yolu Merkez / KASTAMONU",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.363589,
+      "boylam": 33.766262,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/823",
+      "ad": "Mete Dinlenme Tesisleri",
+      "operator": "zes",
+      "adres": "Avşar Mahallesi 25. Sokağı  No:10  İstanbul-samsun Karayolu Tosya / KASTAMONU",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.940091,
+      "boylam": 33.869928,
+      "yesilEnerji": true,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5490",
+      "ad": "TOSYA ONUR PARK PLUS",
+      "operator": "i-şarj",
+      "adres": "Karşıyaka Mahallesi Atatürk Caddesi  No:222  Ermelik Tosya / KASTAMONU",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.97999,
+      "boylam": 34.00221,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.98,
+        "dc": 11.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24515",
+      "ad": "Devrekani Best Fetih Petrol",
+      "operator": "GREEN SCIENCE",
+      "adres": "Yukarı Alıççılar Mahallesi Kastamonu Devrekani Yolu Caddesi  No:25 Devrekani / KASTAMONU",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.593699,
+      "boylam": 33.786846,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 7.7,
+        "dc": 9.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22012",
+      "ad": "Opet Ekmekçiler Kuzeykent",
+      "operator": "wat mobilite",
+      "adres": "Kuzeykent Mahallesi Alparslan Türkeş Caddesi  No:63 Merkez / KASTAMONU",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.42283,
+      "boylam": 33.801463,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17728",
+      "ad": "Sunpet Savaşlar Petrol",
+      "operator": "POWERŞARJ",
+      "adres": "Merkez Mahallesi Şehit Şerife Bacı Sokağı  No:2/A Seydiler / KASTAMONU",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.618351,
+      "boylam": 33.71895,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18810",
+      "ad": "Şahin Mermer-Kamil Şahin",
+      "operator": "POWERŞARJ",
+      "adres": "Nasuh Mahallesi Şeker Ahmet Sokağı  No:9/C Cide / KASTAMONU",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.888,
+      "boylam": 32.9993,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19818",
+      "ad": "RENAULT ELİF 2",
+      "operator": "AKSA ŞARJ",
+      "adres": "Kavacık Mahallesi Kavacık Sokağı  No:41/1  Örencik Merkez / KASTAMONU",
+      "ilce": null,
+      "gucKw": 160,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 41.32492,
+      "boylam": 33.775009,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9429",
+      "ad": "KASTAMONU - 1 – YÜKSEL Petrol",
+      "operator": "SOLARGIZE",
+      "adres": "Kuzeykent Mah Mahallesi Alparslan Türkeş Sk Sokağı  No:197 Merkez / KASTAMONU",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.435227,
+      "boylam": 33.797811,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2048",
+      "ad": "Kastamonu OSB",
+      "operator": "oncharge",
+      "adres": "Aksinir Köyü Mahallesi  No:3 Merkez / KASTAMONU",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.518913,
+      "boylam": 33.761826,
+      "yesilEnerji": true,
+      "mekanTuru": "sanayi",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2051",
+      "ad": "Amorium Hotel Otoparkı",
+      "operator": "oncharge",
+      "adres": "Kumara Mahallesi  No:7  Tekçam Merkez / KASTAMONU",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 41.322275,
+      "boylam": 33.766934,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12176",
+      "ad": "Fındıkoğlu Petrol",
+      "operator": "oncharge",
+      "adres": "Has Mahallesi 54 Sokağı Merkez / KASTAMONU",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.444589,
+      "boylam": 33.844799,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12160",
+      "ad": "Akkent İş Merkezi",
+      "operator": "oncharge",
+      "adres": "Kuzeykent Mahallesi Miralay Halit Bey Caddesi 14/f Sokağı Merkez / KASTAMONU",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.415504,
+      "boylam": 33.784294,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16991",
+      "ad": "Araç Belediyesi",
+      "operator": "Trugo",
+      "adres": "Yeni Mahallesi Camii Sokağı Araç / KASTAMONU",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 41.2423,
+      "boylam": 33.3251,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7156",
+      "ad": "Taşköprü Belediyesi, Otogar Otoparkı, Kastamonu",
+      "operator": "eşarj",
+      "adres": "Musalla Mahallesi Süleyman Demirel Caddesi Taşköprü / KASTAMONU",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.513528,
+      "boylam": 34.218139,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12465",
+      "ad": "Kastamall AVM, Kastamonu",
+      "operator": "eşarj",
+      "adres": "Saraçlar Mahallesi Stadyum Caddesi Erkez Yol Sokağı  No:40 A Merkez / KASTAMONU",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.363806,
+      "boylam": 33.766222,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23828",
+      "ad": "MY MÜTEVELLİ MOBİLYA",
+      "operator": "evroad",
+      "adres": "Merkez Mahallesi İnebolu Yolu Üzeri Caddesi  No:201 Merkez / KASTAMONU",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.437143,
+      "boylam": 33.797252,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2459",
+      "ad": "Kas Proje İnşaat Elektrikli Araç Şarj İstasyonu",
+      "operator": "CHARGING VEHICLES CV",
+      "adres": "Saraçlar Mahallesi Stadyum Caddesi  No:40A Merkez / KASTAMONU",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 41.364328,
+      "boylam": 33.76625,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24516",
+      "ad": "Araç Sunpet Yusufoğlu Petrol",
+      "operator": "GREEN SCIENCE",
+      "adres": "Yeşil Mahallesi Kastamonu Caddesi Armutlar Yolu Sokağı  No:48 Araç / KASTAMONU",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.2515,
+      "boylam": 33.3447,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 7.7,
+        "dc": 9.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24517",
+      "ad": "Çatalzeytin Toki",
+      "operator": "GREEN SCIENCE",
+      "adres": "Merkez Mahallesi Akyol Caddesi  No:TOKİ SİTESİ Çatalzeytin / KASTAMONU",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.953363,
+      "boylam": 34.191652,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 7.7,
+        "dc": 9.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16835",
+      "ad": "Emine Yücetürk - Yücetürk Petrol",
+      "operator": "POWERŞARJ",
+      "adres": "Merkez Mahallesi Kazım Özcan Caddesi  No:20 Bozkurt / KASTAMONU",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.9606,
+      "boylam": 34.0089,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13379",
+      "ad": "Canoğlu Restoran ve Cafe",
+      "operator": "POWERŞARJ",
+      "adres": "İsmailbey Mahallesi Kışla Caddesi  No:1  Kışla Parkı Merkez / KASTAMONU",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.38123,
+      "boylam": 33.777997,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8439",
+      "ad": "Otojet - Doğramacı Otel",
+      "operator": "Otojet",
+      "adres": "Yunus Emre Mahallesi Hoca Ahmet Yesevi Sokağı  No:1 Tosya / KASTAMONU",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.006882,
+      "boylam": 34.056559,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9414",
+      "ad": "Sunpet A-1 Enerji Akaryakıt İstasyonu",
+      "operator": "POWERŞARJ",
+      "adres": "İnönü Mahallesi Rauf Denktaş Caddesi Merkez / KASTAMONU",
+      "ilce": null,
+      "gucKw": 50,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.410213,
+      "boylam": 33.80323,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10062",
+      "ad": "Çalıkuşu Fırın&Kafe",
+      "operator": "POWERŞARJ",
+      "adres": "Dilkuşa Mahallesi Kastamonu Sokağı  No:183 Tosya / KASTAMONU",
+      "ilce": null,
+      "gucKw": 40,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.017574,
+      "boylam": 34.050787,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6587",
+      "ad": "JURA ILGAZ OTEL KASTAMONU",
+      "operator": "ŞS ŞARJSTOP Güvenli Şarj Noktası",
+      "adres": "Bostan Mahallesi Bostan Sokağı Merkez / KASTAMONU",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.08139,
+      "boylam": 33.7315,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 14.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6684",
+      "ad": "JURA ILGAZ OTEL KASTAMONU",
+      "operator": "ŞS ŞARJSTOP Güvenli Şarj Noktası",
+      "adres": "Bostan Mahallesi Bostan Sokağı  No:1 Merkez / KASTAMONU",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.08143,
+      "boylam": 33.73169,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 14.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4343",
+      "ad": "Petrol Ofisi - Taşköprü",
+      "operator": "e-POwer",
+      "adres": "Ağcıkişi Mahallesi Kastamonu Caddesi  No:2 Taşköprü / KASTAMONU",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.515776,
+      "boylam": 34.20805,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 8.49,
+        "dc": 10.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4373",
+      "ad": "İntegral İşgem",
+      "operator": "POWERŞARJ",
+      "adres": "Kuzeykent Mahallesi Merkez / KASTAMONU",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.421567,
+      "boylam": 33.786551,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7283",
+      "ad": "Kastilya Otel",
+      "operator": "POWERŞARJ",
+      "adres": "Yolkonak Köyü Mahallesi Kımız Sokak Sokağı Merkez / KASTAMONU",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.376625,
+      "boylam": 33.776497,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5542",
+      "ad": "HALICILAR HALI-MOBİLYA",
+      "operator": "enertürk rhg enerji",
+      "adres": "Kuzeykent Mahallesi Alparslan Türkeş Sokağı Merkez / KASTAMONU",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.422465,
+      "boylam": 33.801331,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8150",
+      "ad": "DEKOREV MOBİLYA",
+      "operator": "enertürk rhg enerji",
+      "adres": "Kuzeykent Mahallesi Kamil Demircioğlu Sokağı  No:24A Merkez / KASTAMONU",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.429261,
+      "boylam": 33.786664,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/246",
+      "ad": "FINDIKOĞLU DİNLENME TESİSLERİ 2",
+      "operator": "ovolt",
+      "adres": "Has Mahallesi Rauf Denktaş 10. Km Caddesi Merkez / KASTAMONU",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.444559,
+      "boylam": 33.844908,
+      "yesilEnerji": true,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7675",
+      "ad": "KASTAMONU SUNPET",
+      "operator": "ovolt",
+      "adres": "İnönü Mahallesi Rauf Denktaş Caddesi  No:157 Merkez / KASTAMONU",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.410294,
+      "boylam": 33.80235,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21652",
+      "ad": "ECEVİT HANI HOTEL KASTAMONU",
+      "operator": "CTG ELEKTRİK ANONİM ŞİRKETİ",
+      "adres": "Ambarlı Mahallesi Ambarlı Sokağı  No:1 Küre / KASTAMONU",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.769925,
+      "boylam": 33.71159,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2609",
+      "ad": "KASTAMONU BELEDİYESİ OTOPARK",
+      "operator": "zes",
+      "adres": "Honsalar Mahallesi Topçuoğlu Caddesi  No:19 Merkez / KASTAMONU",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.379057,
+      "boylam": 33.773901,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7843",
+      "ad": "Kastamonu Kadıoğlu Konağı",
+      "operator": "zes",
+      "adres": "Cebrail Mahallesi Kırkçeşme Caddesi  No:55/1 Merkez / KASTAMONU",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.377697,
+      "boylam": 33.778181,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8088",
+      "ad": "Armoni Park Otel",
+      "operator": "zes",
+      "adres": "Saraçlar Mahallesi Güven Sokağı  No:18 Merkez / KASTAMONU",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.35508,
+      "boylam": 33.768338,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/802",
+      "ad": "Kastamonu Barutçuoğlu AVM",
+      "operator": "zes",
+      "adres": "Aktekke Mahallesi Yalçın Caddesi  No:2 /7 Merkez / KASTAMONU",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.382788,
+      "boylam": 33.780161,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/813",
+      "ad": "Kastamall AVM",
+      "operator": "zes",
+      "adres": "Saraçlar Mahallesi Stadyum Caddesi Merkez Yol Sokağı  No:40 /A Merkez / KASTAMONU",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.363777,
+      "boylam": 33.766185,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2608",
+      "ad": "Gölköy Yaşam Resort",
+      "operator": "zes",
+      "adres": "Göynük Mahallesi  No:56 /A Merkez / KASTAMONU",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.451924,
+      "boylam": 33.735221,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2614",
+      "ad": "Turkish Oil Tosya IMC Petrol",
+      "operator": "zes",
+      "adres": "Zicirliköyü Mahallesi  No:28 /1/A  Hatçeler  Zincirliköyü Tosya / KASTAMONU",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 41.039296,
+      "boylam": 34.198656,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3446",
+      "ad": "Otojet- Doğramacı Akaryakıt",
+      "operator": "Otojet",
+      "adres": "Yunus Emre Mahallesi Çanakkale Şehit Caddesi  No:5 Tosya / KASTAMONU",
+      "ilce": null,
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.01234,
+      "boylam": 34.04452,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21653",
+      "ad": "QUİET OTEL ABANA KASTAMONU",
+      "operator": "CTG ELEKTRİK ANONİM ŞİRKETİ",
+      "adres": "Hacıveli Mahallesi Bahattin Yorgancı 1 Sokağı  No:12 Abana / KASTAMONU",
+      "ilce": null,
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 41.979115,
+      "boylam": 34.049504,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17070",
+      "ad": "Şenpazar Belediyesi",
+      "operator": "POWERŞARJ",
+      "adres": "Merkez Mahallesi Cumhuriyet Sokağı  No:15/1 Şenpazar / KASTAMONU",
+      "ilce": null,
+      "gucKw": 9,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.809741,
+      "boylam": 33.231404,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    }
+  ]
+}

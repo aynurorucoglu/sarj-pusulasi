@@ -1,0 +1,1611 @@
+{
+  "kaynak": "EPDK şarj ağı işletmeci kayıtları",
+  "guncellendi": "2026-12-07",
+  "lisans": "Kaynak gösterilerek alıntılanabilir: eŞarjRadar (esarjradar.com)",
+  "il": "Isparta",
+  "sayfa": "https://esarjradar.com/isparta-sarj-istasyonlari/",
+  "toplam": 76,
+  "istasyonlar": [
+    {
+      "epdkNo": "ŞRJ/7248",
+      "ad": "Isparta IyasPark AVM",
+      "operator": "BLADECO",
+      "adres": "Bahçelievler Mahallesi Ertokuş Cd Caddesi  No:No : 3, 32200 Merkez / ISPARTA",
+      "ilce": null,
+      "gucKw": 320,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.78153,
+      "boylam": 30.54537,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 8.98,
+        "dc": 11.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20304",
+      "ad": "Iyaş Açık Otopark",
+      "operator": "BLADECO",
+      "adres": "Fatih Mahallesi 4502/1 Sokağı  No:1 Merkez / ISPARTA",
+      "ilce": null,
+      "gucKw": 320,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.7837,
+      "boylam": 30.5459,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.98,
+        "dc": 11.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20335",
+      "ad": "Iyaş Açık Otopark",
+      "operator": "BLADECO",
+      "adres": "Fatih Mahallesi 4502/1 Sokağı  No:1 Merkez / ISPARTA",
+      "ilce": null,
+      "gucKw": 320,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.7838,
+      "boylam": 30.546,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.98,
+        "dc": 11.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9936",
+      "ad": "ASTORŞARJ İYAŞPARK AVM",
+      "operator": "ASTOR",
+      "adres": "Bahçelievler Mahallesi Ertokuş Caddesi  No:3 Merkez / ISPARTA",
+      "ilce": null,
+      "gucKw": 300,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.78231,
+      "boylam": 30.5446,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9937",
+      "ad": "ASTORŞARJ İYAŞ BULVAR AVM",
+      "operator": "ASTOR",
+      "adres": "Çünür Mahallesi Merkez / ISPARTA",
+      "ilce": null,
+      "gucKw": 300,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.7986,
+      "boylam": 30.53863,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20670",
+      "ad": "Keçiborlu Isparta",
+      "operator": "TESLA",
+      "adres": "Kükürt Mahallesi 110. Sokağı  No:6  37.90969339924011, 30.311252655917265 Keçiborlu / ISPARTA",
+      "ilce": null,
+      "gucKw": 250,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 8,
+      "enlem": 37.909693,
+      "boylam": 30.311252,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/7311",
+      "ad": "Isparta Iyas Bulvar",
+      "operator": "BLADECO",
+      "adres": "Çünür Mahallesi  No:32200 Merkez / ISPARTA",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 7,
+      "enlem": 37.79822,
+      "boylam": 30.53859,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.98,
+        "dc": 11.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23496",
+      "ad": "Senirce Petrol Ofisi",
+      "operator": "BLADECO",
+      "adres": "Çünür Mahallesi 102 Caddesi  No:350/1  Senirce Gönen / ISPARTA",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.885311,
+      "boylam": 30.506226,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.98,
+        "dc": 11.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23520",
+      "ad": "Isparta Isbaş Otogar Opet",
+      "operator": "Trugo",
+      "adres": "Karaağaç Mahallesi 106 Caddesi  No:155 Merkez / ISPARTA",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.810671,
+      "boylam": 30.53595,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23567",
+      "ad": "Isbaş Otogar Opet",
+      "operator": "zes",
+      "adres": "Çünür Mahallesi 245. Caddesi  No:22 Merkez / ISPARTA",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.810506,
+      "boylam": 30.535789,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23481",
+      "ad": "Opet İsbaş 2",
+      "operator": "wat mobilite",
+      "adres": "Çünür Mahallesi 245 Sokağı  No:22 Merkez / ISPARTA",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.810596,
+      "boylam": 30.535853,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9436",
+      "ad": "Bladeco Açık Otopark",
+      "operator": "BLADECO",
+      "adres": "Cami Mahallesi 401 Sokağı  No:11 Gönen / ISPARTA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 31,
+      "enlem": 37.923036,
+      "boylam": 30.487898,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.98,
+        "dc": 11.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23313",
+      "ad": "Shell Gülkent",
+      "operator": "SHELL",
+      "adres": "Kükürt Mahallesi 112 Sokağı  No:2 Keçiborlu / ISPARTA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.899598,
+      "boylam": 30.339703,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/15701",
+      "ad": "Otojet - TotalEnergies Isparta Havalimanı",
+      "operator": "Otojet",
+      "adres": "Yenice Mahallesi  No:1  Güneykent/keçiborlu Gönen / ISPARTA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.897676,
+      "boylam": 30.378838,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19228",
+      "ad": "Otojet - İYAŞ AVM",
+      "operator": "Otojet",
+      "adres": "Aşağı Mahallesi Koy Sokağı  Deregümü Merkez / ISPARTA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.783625,
+      "boylam": 30.546012,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20782",
+      "ad": "İyaş Bulvar AVM, Isparta Merkez - DC 1, DC 2",
+      "operator": "Otopriz",
+      "adres": "Çünür Mahallesi Süleyman Demirel Caddesi  No:D:167 Merkez / ISPARTA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.798296,
+      "boylam": 30.537919,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7000",
+      "ad": "Shell Isparta Çevreyolu",
+      "operator": "Trugo",
+      "adres": "Davraz Mahallesi Alparslan Türkeş Caddesi  No:81/50 Merkez / ISPARTA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.777426,
+      "boylam": 30.570155,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8342",
+      "ad": "Shell Lavanta",
+      "operator": "Trugo",
+      "adres": "Kükürt Mahallesi  Isparta Afyon Yolu Keçiborlu / ISPARTA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.912581,
+      "boylam": 30.3079,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5910",
+      "ad": "Isparta Ticaret ve Sanayi Odası",
+      "operator": "Trugo",
+      "adres": "Çünür Mahallesi  No:185 Merkez / ISPARTA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.80215,
+      "boylam": 30.5371,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5888",
+      "ad": "Isparta Hilton Garden Inn",
+      "operator": "Trugo",
+      "adres": "Sanayi Mahallesi  No:73/1 Merkez / ISPARTA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.78201,
+      "boylam": 30.56454,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7001",
+      "ad": "Isparta Meydan AVM",
+      "operator": "Trugo",
+      "adres": "Yayla Mahallesi 1612 Sokağı  No:5 Merkez / ISPARTA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.764867,
+      "boylam": 30.551011,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9358",
+      "ad": "Gülal Tarım",
+      "operator": "Trugo",
+      "adres": "Kerkük Mahallesi  Eyüp Sultan Cami Karşısı Şarkikaraağaç / ISPARTA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.08204,
+      "boylam": 31.384216,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22048",
+      "ad": "Yalvaç Akaryakıt İstasyonu",
+      "operator": "Trugo",
+      "adres": "Abacılar Mahallesi Kuşku İnişi Caddesi  No:40 Yalvaç / ISPARTA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.288327,
+      "boylam": 31.177585,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10523",
+      "ad": "Iyaş Park Avm",
+      "operator": "zes",
+      "adres": "Bahçelievler Mahallesi Ertokuş Caddesi  No:3 Merkez / ISPARTA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.781512,
+      "boylam": 30.544702,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/664",
+      "ad": "Iyaş Bulvar AVM Isparta",
+      "operator": "zes",
+      "adres": "Çündür Mahallesi Süleyman Demirel Caddesi  No:167 Merkez / ISPARTA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.798294,
+      "boylam": 30.538185,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/663",
+      "ad": "Isparta Centrum Garden",
+      "operator": "zes",
+      "adres": "Sanayi Mahallesi  No:73 Merkez / ISPARTA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.782429,
+      "boylam": 30.564396,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16868",
+      "ad": "İyaşpark Isparta",
+      "operator": "wat mobilite",
+      "adres": "Çünür Mahallesi Süleyman Demirel Caddesi  No:167 Merkez / ISPARTA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.798048,
+      "boylam": 30.539365,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4314",
+      "ad": "İyaşPark AVM",
+      "operator": "POWERŞARJ",
+      "adres": "Bahçelievler Mahallesi Merkez / ISPARTA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.78151,
+      "boylam": 30.54739,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22807",
+      "ad": "Şarkikaraağaç Kültür Parkı",
+      "operator": "BLADECO",
+      "adres": "Kerkük Mahallesi Mahallesi 122. Cadde Caddesi  No:58/1 Şarkikaraağaç / ISPARTA",
+      "ilce": null,
+      "gucKw": 160,
+      "soketler": [
+        "CCS2",
+        "CHAdeMO",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 38.086458,
+      "boylam": 31.375019,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.98,
+        "dc": 11.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3139",
+      "ad": "Otojet İbrahim Çelik",
+      "operator": "Otojet",
+      "adres": "Güneykent Köyü Mahallesi  Bozyer Gönen / ISPARTA",
+      "ilce": null,
+      "gucKw": 150,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.898065,
+      "boylam": 30.37644,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8240",
+      "ad": "IYAŞPARK AVM",
+      "operator": "MULTI FORCE",
+      "adres": "Bahçelievler Mahallesi 156. Caddesi Merkez / ISPARTA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.181177,
+      "boylam": 30.54498,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 10.5,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19132",
+      "ad": "Barida Hotels, Isparta - DC 1, DC 2, AC",
+      "operator": "Otopriz",
+      "adres": "Bahçelievler Mahallesi Süleyman Demirel - 102 Caddesi Merkez / ISPARTA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 37.780346,
+      "boylam": 30.546632,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22188",
+      "ad": "Can Kardeşler Akaryakıt, Isparta Merkez - DC",
+      "operator": "Otopriz",
+      "adres": "Muzaffer Türkeş Mahallesi Muzaffer Sinop Caddesi Merkez / ISPARTA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.146681,
+      "boylam": 37.775043,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19545",
+      "ad": "IYAŞ Bulvar Avm",
+      "operator": "Trugo",
+      "adres": "Çünür Mahallesi  No:167 Merkez / ISPARTA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.797993,
+      "boylam": 30.539183,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2796",
+      "ad": "Ramada by Wyndham, Isparta",
+      "operator": "eşarj",
+      "adres": "Bahçelievler Mahallesi 3035 Sokağı  No:25 Merkez / ISPARTA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.774167,
+      "boylam": 30.549056,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2797",
+      "ad": "Yapaş Züccaciye, Isparta",
+      "operator": "eşarj",
+      "adres": "Fatih Mahallesi  No:85 Merkez / ISPARTA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.762583,
+      "boylam": 30.612583,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7575",
+      "ad": "Iyaş Park AVM, Isparta",
+      "operator": "eşarj",
+      "adres": "Fatih Mahallesi Ertokuş Caddesi  No:2/8 Merkez / ISPARTA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 37.781778,
+      "boylam": 30.545556,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12439",
+      "ad": "Iyaş Bulvar Avm, Isparta",
+      "operator": "eşarj",
+      "adres": "Çünür Mahallesi Süleyman Demirel Caddesi  No:167 Merkez / ISPARTA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 37.798306,
+      "boylam": 30.5385,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12045",
+      "ad": "My Power - Emin Oto- Total/Isparta",
+      "operator": "MYPOWER",
+      "adres": "Modernevler Mahallesi 102. Caddesi  No:132,3200 Merkez / ISPARTA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.79881,
+      "boylam": 30.53994,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 11.5,
+        "dc": 13.6,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13536",
+      "ad": "Eğirdir GO",
+      "operator": "ŞARJEN",
+      "adres": "Eğirdir Mahallesi  13. Km Merkez / ISPARTA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.866637,
+      "boylam": 30.63976,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.95,
+        "dc": 10.95,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3607",
+      "ad": "ISPARTA MEYDAN AVM",
+      "operator": "VOLTRUN",
+      "adres": "Yayla Mahallesi 1612 Sokağı  No:5 Merkez / ISPARTA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.76492,
+      "boylam": 30.55088,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10083",
+      "ad": "Arçelik Servis Isparta",
+      "operator": "wat mobilite",
+      "adres": "Davraz Mahallesi Mahallesi 115 Cadde Caddesi  No:127 Merkez / ISPARTA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.774224,
+      "boylam": 30.569603,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10199",
+      "ad": "Öz Nebioğulları",
+      "operator": "wat mobilite",
+      "adres": "Davraz Mahallesi 5920 Sokağı  No:18-20 Merkez / ISPARTA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.775471,
+      "boylam": 30.574154,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10195",
+      "ad": "Çadırcılar Petrol",
+      "operator": "wat mobilite",
+      "adres": "Kükürt Mahallesi  Dörtyol Mevki Keçiborlu / ISPARTA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.906466,
+      "boylam": 30.32126,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12951",
+      "ad": "VoltUp Keçiborlu Çadırcılar Petrol Ofisi",
+      "operator": "VOLTUP",
+      "adres": "Kükürt Mahallesi  Dörtyol Keçiborlu / ISPARTA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.906237,
+      "boylam": 30.321049,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 7.8,
+        "dc": 9.8,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2956",
+      "ad": "Opel Mutsan Otomotiv, Isparta",
+      "operator": "eşarj",
+      "adres": "Sanayi Mahallesi 104 Caddesi  No:97 Merkez / ISPARTA",
+      "ilce": null,
+      "gucKw": 90,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.798,
+      "boylam": 30.577833,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9569",
+      "ad": "TR-32-003-DC1 Ünsal Oto",
+      "operator": "ŞARJPLUS",
+      "adres": "Gül Sanayi Sitesi Mahallesi B Blok Caddesi  No:1 Merkez / ISPARTA",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.784676,
+      "boylam": 30.564868,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13658",
+      "ad": "VoltUp Gönen Ateşoğulları M-Oil",
+      "operator": "VOLTUP",
+      "adres": "İstanbul Karayolu Caddesi  Güneykent Kasabası Gönen / ISPARTA",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.898211,
+      "boylam": 30.377775,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 7.8,
+        "dc": 9.8,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22667",
+      "ad": "0020-0021-0022",
+      "operator": "windmark",
+      "adres": "Çünür Mahallesi 102 Caddesi  Süleyman Demirel Üniversitesi Doğu Kampüsü Ortak Otopark Merkez / ISPARTA",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.8289,
+      "boylam": 30.5338,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.9,
+        "dc": 9.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23707",
+      "ad": "Isparta Merkez Petrol Ofisi",
+      "operator": "BLADECO",
+      "adres": "Modernevler Mahallesi 102 Caddesi  No:62/1 Merkez / ISPARTA",
+      "ilce": null,
+      "gucKw": 40,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.776255,
+      "boylam": 30.549216,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.98,
+        "dc": 11.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8906",
+      "ad": "Grand Palace",
+      "operator": "BLADECO",
+      "adres": "Işıkkent Mahallesi 255. Cd Caddesi  No:2 /2 Merkez / ISPARTA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.76966,
+      "boylam": 30.525819,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.98,
+        "dc": 11.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9172",
+      "ad": "Kırsel Cam Isparta",
+      "operator": "BLADECO",
+      "adres": "Savköy Fatih Mahallesi Merkez / ISPARTA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.750517,
+      "boylam": 30.63194,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.98,
+        "dc": 11.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16061",
+      "ad": "Bladeco Iron Loft Hotel",
+      "operator": "BLADECO",
+      "adres": "Fatih Mahallesi 4500 Caddesi  No:5 Merkez / ISPARTA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.781743,
+      "boylam": 30.542364,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 8.98,
+        "dc": 11.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4282",
+      "ad": "TR-32-007 Harmoni Pastanesi",
+      "operator": "ŞARJPLUS",
+      "adres": "İstasyon Mahallesi İstasyon Caddesi  No:16 Eğirdir / ISPARTA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.878798,
+      "boylam": 30.82327,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7474",
+      "ad": "TR-32-002 Uğur Pide",
+      "operator": "ŞARJPLUS",
+      "adres": "Sanayi Mahallesi 3245 Sokağı  No:50 Merkez / ISPARTA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.778134,
+      "boylam": 30.554909,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7473",
+      "ad": "TR-32-008 Grand Palace Düğün Salonu",
+      "operator": "ŞARJPLUS",
+      "adres": "Işıkkent 255. Caddesi  No:2 Merkez / ISPARTA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.769567,
+      "boylam": 30.525745,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3860",
+      "ad": "TR-32-001 Ege Balık Ağları",
+      "operator": "ŞARJPLUS",
+      "adres": "Kızılçubuk Mahallesi 104 Caddesi  No:12 Eğirdir / ISPARTA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 37.835549,
+      "boylam": 30.867942,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4258",
+      "ad": "Centrum Garden",
+      "operator": "carbonage",
+      "adres": "Sanayi Mahallesi 104 Caddesi  No:73 Merkez / ISPARTA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.781685,
+      "boylam": 30.564671,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22512",
+      "ad": "Barida Hotels Davraz, Isparta Merkez - AC 1, AC 2",
+      "operator": "Otopriz",
+      "adres": "Coban Isa Mahallesi  Kulovasi Mevkii Merkez / ISPARTA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.783311,
+      "boylam": 30.763708,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2479",
+      "ad": "KABULOĞLU PETROL",
+      "operator": "TORA",
+      "adres": "Akköprü Mahallesi  Akköprü Yalvaç / ISPARTA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.307128,
+      "boylam": 31.157057,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7059",
+      "ad": "ZENGİLER YAPI MARKET",
+      "operator": "VOLTRUN",
+      "adres": "Bahçelievler Mahallesi 141 Caddesi  No:102 Merkez / ISPARTA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.79138,
+      "boylam": 30.54328,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12209",
+      "ad": "GO - İPRAGAZ ISPARTA",
+      "operator": "VOLTRUN",
+      "adres": "Kuleönü Mahallesi  Eğidir Yolu Üzeri 13 Km. Merkez / ISPARTA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.866865,
+      "boylam": 30.639705,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/351",
+      "ad": "ÇELİK PETROL GO",
+      "operator": "ovolt",
+      "adres": "Kükürt Mahallesi Dörtyol Sokağı  No:5/B Keçiborlu / ISPARTA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.920103,
+      "boylam": 30.301938,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/671",
+      "ad": "Levent Köklü Termo Petrol Isparta",
+      "operator": "zes",
+      "adres": "Yukarıkökdere Mahallesi  No:35 /B Eğirdir / ISPARTA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.698183,
+      "boylam": 30.875549,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/711",
+      "ad": "Ünlüler İplik AŞ Isparta",
+      "operator": "zes",
+      "adres": "Sanayi Mahallesi 104. Caddesi  No:147 Merkez / ISPARTA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.809981,
+      "boylam": 30.588256,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14967",
+      "ad": "Aktaş Otomotiv Bosch Car Servis",
+      "operator": "zes",
+      "adres": "Sanayi Mahallesi 287. Caddesi  No:9 Merkez / ISPARTA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.808296,
+      "boylam": 30.580051,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6360",
+      "ad": "GARDENYA ÖZEL BAKIM MERKEZİ",
+      "operator": "VOLTRUN",
+      "adres": "Namazgah Mahallesi . Caddesi  No:13/2 Uluborlu / ISPARTA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.0789,
+      "boylam": 30.44105,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16561",
+      "ad": "SENİRKENT BELEDİYESİ AKARYAKIT İŞLETMESİ",
+      "operator": "VOLTRUN",
+      "adres": "İstiklal Mahallesi  No:93-1 Senirkent / ISPARTA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.1065,
+      "boylam": 30.5403,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6355",
+      "ad": "BASMACIOĞLU HOTEL",
+      "operator": "VOLTRUN",
+      "adres": ". Mahallesi . Caddesi  No:81 Merkez / ISPARTA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.7684,
+      "boylam": 30.55243,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11020",
+      "ad": "HAYAT AKARYAKIT",
+      "operator": "VOLTRUN",
+      "adres": "Yalvaç Mahallesi Barbaros Caddesi  Gençali Senirkent / ISPARTA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.198384,
+      "boylam": 30.715324,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22394",
+      "ad": "0023-0024-0025-0026-0027",
+      "operator": "windmark",
+      "adres": "Çünür Mahallesi 102 Caddesi  No:252  Sdü Göller Bölgesi Teknokenti Merkez / ISPARTA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 37.8435,
+      "boylam": 30.5288,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.9,
+        "dc": 9.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22665",
+      "ad": "0018 – 0019",
+      "operator": "windmark",
+      "adres": "Çünür Mahallesi 102 Caddesi  Süleyman Demirel Üni. Batı Kampüsü Ortak Otopark Merkez / ISPARTA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.8288,
+      "boylam": 30.5252,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.9,
+        "dc": 9.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7472",
+      "ad": "TR-32-004 Uyar İnşaat",
+      "operator": "ŞARJPLUS",
+      "adres": "Modernevler Mahallesi Hüseyin Avni Paşa Caddesi  No:14 Merkez / ISPARTA",
+      "ilce": null,
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.785072,
+      "boylam": 30.54796,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8011",
+      "ad": "TR-32-009 Şarkikaraağaç",
+      "operator": "ŞARJPLUS",
+      "adres": "Ulvikale Mahallesi 1205 Caddesi Arpalık Sokağı Şarkikaraağaç / ISPARTA",
+      "ilce": null,
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.082267,
+      "boylam": 31.36635,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2478",
+      "ad": "GÖLKAR OTOMOTİV",
+      "operator": "TORA",
+      "adres": "Menderes Mahallesi Doktor İsa Köklü Caddesi  No:278 Eğirdir / ISPARTA",
+      "ilce": null,
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.842283,
+      "boylam": 30.863091,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9509",
+      "ad": "Kroısos Lake Rosert Otel",
+      "operator": "BLADECO",
+      "adres": "Yeşilada Mahallesi Cami Sokağı  No:1 Eğirdir / ISPARTA",
+      "ilce": null,
+      "gucKw": 3.7,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.881571,
+      "boylam": 30.86682,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 8.98,
+        "dc": 11.98,
+        "birim": "TL/kWh"
+      }
+    }
+  ]
+}

@@ -1,0 +1,452 @@
+{
+  "kaynak": "EPDK şarj ağı işletmeci kayıtları",
+  "guncellendi": "2026-12-07",
+  "lisans": "Kaynak gösterilerek alıntılanabilir: eŞarjRadar (esarjradar.com)",
+  "il": "Bartın",
+  "sayfa": "https://esarjradar.com/bartin-sarj-istasyonlari/",
+  "toplam": 21,
+  "istasyonlar": [
+    {
+      "epdkNo": "ŞRJ/10003",
+      "ad": "Shell Bartın Gecen",
+      "operator": "Trugo",
+      "adres": "Gecen Mahallesi  No:13/1  Aşağıdüzü Merkez / BARTIN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.637602,
+      "boylam": 32.333811,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7867",
+      "ad": "Bartın Kemer Köprü",
+      "operator": "Trugo",
+      "adres": "Kemerköprü Mahallesi Elmalık Sokağı Merkez / BARTIN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.62645,
+      "boylam": 32.329319,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14306",
+      "ad": "ASTORŞARJ BARTIN DOĞA PARK OTEL",
+      "operator": "ASTOR",
+      "adres": "Mezgeller Mahallesi Çınar Sokağı Ulus / BARTIN",
+      "ilce": null,
+      "gucKw": 160,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.580484,
+      "boylam": 32.64385,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20851",
+      "ad": "Amasra Diamond Hotel",
+      "operator": "NEVA ŞARJ",
+      "adres": "Kaleşah Mahallesi Bülent Ecevit Sokağı  No:59 Amasra / BARTIN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.736894,
+      "boylam": 32.39869,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10014",
+      "ad": "Toksözler Petrol",
+      "operator": "oncharge",
+      "adres": "Cumhuriyet Mahallesi Atatürk Sokağı  No:12  Bucak Merkez Merkez / BARTIN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.62051,
+      "boylam": 32.321941,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12743",
+      "ad": "Dadaş Petrol",
+      "operator": "oncharge",
+      "adres": "Düzmevkii Mahallesi  No:48  Büyükkıran Merkez / BARTIN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.567105,
+      "boylam": 32.403083,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24098",
+      "ad": "Bartın Belediyesi, Merkez - DC 1, DC 2, DC 3",
+      "operator": "Otopriz",
+      "adres": "Gölbucağı Mahallesi  No:107 Merkez / BARTIN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 41.639038,
+      "boylam": 32.323859,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20438",
+      "ad": "North Door Hotel",
+      "operator": "Trugo",
+      "adres": "Kum Mahallesi Turgut Işık Sokağı  No:1 Amasra / BARTIN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.744532,
+      "boylam": 32.38807,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2524",
+      "ad": "Aktıp Hastanesi, Bartın",
+      "operator": "eşarj",
+      "adres": "Kemerköprü Mahallesi Kadıoğlu Sokağı  No:30 Merkez / BARTIN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.622147,
+      "boylam": 32.341381,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10894",
+      "ad": "Azim Otomotiv, Bartın",
+      "operator": "eşarj",
+      "adres": "Cumhuriyet Mahallesi Cumhuriyet Caddesi  No:10 Merkez / BARTIN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.624639,
+      "boylam": 32.320444,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21170",
+      "ad": "74 120-KW _DC AKM-SARJ BARTIN ÜNİVERSİTESİ KUTLUBEY",
+      "operator": "akmcharge",
+      "adres": "Kutlubeyyazıcılar Mahallesi Köybağlısı Yeni Sokağı  No:32/2 Merkez / BARTIN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 41.55464,
+      "boylam": 32.29276,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3690",
+      "ad": "Baskent Edaş Bartın OM",
+      "operator": "eşarj",
+      "adres": "Kemer Köprü Mahallesi 875 Sokağı  No:17 Merkez / BARTIN",
+      "ilce": null,
+      "gucKw": 90,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 41.623017,
+      "boylam": 32.325928,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17181",
+      "ad": "ÖZGÜN OTEL",
+      "operator": "QC QUIKŞARJ",
+      "adres": "Kum Mahallesi Küçük Liman Sokağı Amasra / BARTIN",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.747092,
+      "boylam": 32.384706,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20850",
+      "ad": "Amasra Diamond Koru Hotel",
+      "operator": "NEVA ŞARJ",
+      "adres": "Fatih Mahallesi Zübeyde Hanım Sokağı  No:4/26 Amasra / BARTIN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.746523,
+      "boylam": 32.382416,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4375",
+      "ad": "İnkumu Teras Otel",
+      "operator": "POWERŞARJ",
+      "adres": "İskele Mah Mahallesi Merkez / BARTIN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.675826,
+      "boylam": 32.229266,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8157",
+      "ad": "YURTBAY MOBİLYA-BARTIN",
+      "operator": "enertürk rhg enerji",
+      "adres": "Şiremirçavuş Mahallesi Çavuş Caddesi  No:2-2 Merkez / BARTIN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.605158,
+      "boylam": 32.31862,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7620",
+      "ad": "Seymen Otel Amasra",
+      "operator": "tunçmatik",
+      "adres": "Kum Mahallesi Suphi Kalafatoğlu Sokağı  No:2 Amasra / BARTIN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.746658,
+      "boylam": 32.383509,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9258",
+      "ad": "AS DÜĞÜN VE KONGRE SALONU",
+      "operator": "ovolt",
+      "adres": "Şiremir Çavuş Mahallesi Merkez / BARTIN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.614045,
+      "boylam": 32.323024,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15184",
+      "ad": "AKM Charge - Bartın Ulus - 22 kW - 3AC",
+      "operator": "akmcharge",
+      "adres": "Kaldırım Mahallesi Cevdet Ulus Üniversite Caddesi  No:13  Ulus Cng Tesisi Ulus / BARTIN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 41.58534,
+      "boylam": 32.6364,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15187",
+      "ad": "AKM Charge - Bartın Merkez - 22 kW - 2AC",
+      "operator": "akmcharge",
+      "adres": "Kırtepe Mahallesi 164 Sokağı  Bartın Kemik Park Otel Otoparkı Merkez / BARTIN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.6362,
+      "boylam": 32.3327,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7057",
+      "ad": "SUNRISE HOTEL",
+      "operator": "VOLTRUN",
+      "adres": "Kaleşah Mahallesi Cide Yolu Caddesi  No:45 /1 Amasra / BARTIN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.73907,
+      "boylam": 32.400939,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    }
+  ]
+}

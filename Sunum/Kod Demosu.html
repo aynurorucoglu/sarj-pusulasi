@@ -1,0 +1,88 @@
+<!doctype html><html lang="tr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Şarj Ağı Planlama | Kod Demosu</title><style>body{font:19px Arial,sans-serif;margin:3rem auto;max-width:1130px;padding:0 1.3rem;background:#f1f5f0;color:#142f2b}h1{font-size:2.8rem;margin-bottom:.5rem}h2{margin-bottom:.25rem}nav{display:flex;flex-wrap:wrap;gap:.6rem;margin:2rem 0}button,select{font:inherit;padding:.65rem .8rem;background:white;border:1px solid #41806b;border-radius:7px;color:#143b31}button{cursor:pointer}button[aria-pressed=true]{background:#126955;color:white}pre{background:#123831;color:#e6f5e6;padding:1.25rem;border-radius:8px;overflow:auto;font-size:17px}output{display:block;background:#deebe2;border-left:5px solid #126955;padding:1rem;white-space:pre-line;line-height:1.5}small{color:#425a55}label{display:inline-block;margin:.6rem 0}</style><h1>Şarj Ağı Planlama</h1><p>Projeden alınan JavaScript kodlarıyla beş kısa deney. Hesap örnekleri ve Kavaklıdere kaydı çevrimdışı gösterilebilir.</p><nav id="menu" aria-label="Deneyler"></nav><h2 id="heading"></h2><small id="source"></small><pre id="code"></pre><label id="label"></label><output id="result" aria-live="polite"></output><script>
+function distance(a,b) {
+  const rad = value => value*Math.PI/180;
+  const h = Math.sin(rad(b[0]-a[0])/2)**2
+    + Math.cos(rad(a[0]))*Math.cos(rad(b[0]))*Math.sin(rad(b[1]-a[1])/2)**2;
+  return 12742*Math.asin(Math.sqrt(Math.min(1,h)));
+}
+function matching() {
+  return stationRows.filter(station=>station.power>=Number(power.value)
+    && (!socket.value || station.sockets.includes(socket.value)));
+}
+function rankCandidates(candidates) {
+  const priced=candidates.map(candidate=>{
+    const tariff=socket.value==="Type2"?candidate.station.ac:candidate.station.dc;
+    return {...candidate,cost:tariff};
+  });
+  if (priority.value==="nearest") return priced.sort((a,b)=>a.km-b.km);
+  const comparable=priced.filter(candidate=>candidate.cost!==null);
+  if (priority.value==="cost") return comparable.sort((a,b)=>a.cost-b.cost || a.km-b.km);
+  const minKm=Math.min(...comparable.map(candidate=>candidate.km));
+  const minCost=Math.min(...comparable.map(candidate=>candidate.cost));
+  const score=({km,cost})=>0.5*(minKm+1)/(km+1)+0.5*minCost/cost;
+  return comparable.sort((a,b)=>score(b)-score(a) || a.km-b.km);
+}
+function topsis(values, weights) {
+  const norms = weights.map((_,j) => Math.hypot(...values.map(row=>row[j])));
+  const weighted = values.map(row=>row.map((v,j)=>norms[j] ? v*weights[j]/norms[j] : 0));
+  const best = weights.map((_,j)=>Math.max(...weighted.map(row=>row[j])));
+  const worst = weights.map((_,j)=>Math.min(...weighted.map(row=>row[j])));
+  return weighted.map(row=>{
+    const p = Math.hypot(...row.map((v,j)=>v-best[j]));
+    const n = Math.hypot(...row.map((v,j)=>v-worst[j]));
+    return p+n ? n/(p+n) : .5;
+  });
+}
+const examples = [
+ ["Uyumluluk", "Asgari güç", [["50","50 kW"],["100","100 kW"]], v => {
+   power.value=v;
+   return "A: 75 kW CCS2, B: 22 kW Type 2, C: 120 kW CCS2. Geçen adaylar: "+matching().map(s=>s.name).join(", ");
+ }],
+ ["Dengeli öneri", "Öncelik", [["balanced","Dengeli"],["cost","En düşük ücret"],["nearest","En yakın"]], v => {
+   priority.value=v;
+   return "Sıralama: "+rankCandidates(priced).map(r=>r.station.name).join(" → ")+" | A: 2 km, 12 TL/kWh. B: 5 km, 8 TL/kWh.";
+ }],
+ ["Mesafe ve eşik", "Erişim hedefi", [["15","15 km"],["25","25 km"]], v => {
+   const km=22.064;
+   const sample=distance([37.445631,28.364925],[37.445631,28.464925]);
+   return "Proje kaydı, Kavaklıdere: "+num(km)+" km. "+(km>+v?"Hedefi aşıyor.":"Hedef içinde.")+"\nHaversine örneği: merkezden aynı enlemde 0,1° doğuya "+num(sample)+" km (örnek koordinat).";
+ }],
+ ["Tesis puanı", "Hesap yöntemi", [["1","Yol ağı"],["0","Kuş uçuşu"]], v => {
+   const road=v==="1",distanceBenefit=.4,timeBenefit=.25,ease=.5;
+   const score=road ? .55*distanceBenefit+.30*timeBenefit+.15*ease : .85*distanceBenefit+.15*ease;
+   return "Örnek girdiler: %40 mesafe kazanımı, %25 süre kazanımı, 0,50 kullanım puanı.\nAday puanı: "+num(score,3);
+ }],
+ ["TOPSİS", "Ölçüt ağırlıkları", [["70","%70 kapsama / %30 erişim"],["30","%30 kapsama / %70 erişim"]], v => {
+   const w=+v/100;
+   const [a,b]=topsis([[8,-4],[4,-1]],[w,1-w]);
+   return "Örnek A: 8 km kapsama kazanımı, 4 dk ek uğrama. B: 4 km kazanım, 1 dk ek uğrama.\nA: "+num(a,3)+" | B: "+num(b,3)+" | İlk aday: "+(a>b?"A":"B");
+ }]
+];
+const power={value:"50"}, socket={value:"CCS2"}, priority={value:"balanced"};
+const stationRows=[{name:"A",power:75,sockets:["CCS2"]},{name:"B",power:22,sockets:["Type2"]},{name:"C",power:120,sockets:["CCS2"]}];
+const priced=[{station:{name:"A",dc:12},km:2},{station:{name:"B",dc:8},km:5}];
+const num=(n,d=2)=>n.toLocaleString("tr-TR",{minimumFractionDigits:d,maximumFractionDigits:d});
+
+const cases = [[3,"Uyumluluk filtresi","driver.js:26–29","function matching() {\n  return stationRows.filter(station=>\n    station.power>=Number(power.value)\n    && (!socket.value || station.sockets.includes(socket.value)));\n}","CCS2 + en az 50 kW","75 kW CCS2 → kalır\n22 kW Type 2 → elenir","Soket ve güç koşulları birlikte sağlanır."],[4,"Mesafe ve fiyat puanı","driver.js:113–116","  const minKm=Math.min(...comparable.map(candidate=>candidate.km));\n  const minCost=Math.min(...comparable.map(candidate=>candidate.cost));\n  const score=({km,cost})=>\n    0.5*(minKm+1)/(km+1)+0.5*minCost/cost;\n  return comparable.sort((a,b)=>score(b)-score(a) || a.km-b.km);","Dengeli  →  A","A  2 km  |  12 TL/kWh  |  0,833\nB  5 km  |    8 TL/kWh  |  0,750","En düşük ücret seçilirse B öne çıkar."],[7,"Bir ilçenin erişim açığı","driver.js:20–25  /  district-coverage.csv","function distance(a,b) {\n  const rad = value => value*Math.PI/180;\n  const h = Math.sin(rad(b[0]-a[0])/2)**2\n    + Math.cos(rad(a[0]))*Math.cos(rad(b[0]))\n      *Math.sin(rad(b[1]-a[1])/2)**2;\n  return 12742*Math.asin(Math.sqrt(Math.min(1,h)));\n}","Kavaklıdere  22,06 km","15 km hedef → aşıyor\n25 km hedef → içinde","Mesafe kuş uçuşudur. Eşik ayrı uygulanır."],[8,"Tesis adayının puanı","province.js:115–122","const score=road\n  ? .55*distanceBenefit+.30*timeBenefit+.15*ease\n  : .85*distanceBenefit+.15*ease;","0,37  |  Yol puanı","%40 mesafe kazanımı\n%25 süre kazanımı\n0,50 kullanım puanı","Örnek: 0,55 × 0,40 + 0,30 × 0,25 + 0,15 × 0,50."],[9,"TOPSİS ile aday sıralama","app.js:67–76","const p = Math.hypot(...row.map((v,j)=>v-best[j]));\n    const n = Math.hypot(...row.map((v,j)=>v-worst[j]));\n    return p+n ? n/(p+n) : .5;","0,75  |  Örnek aday","İdeal en iyiye uzaklık  p = 0,2\nİdeal en kötüye uzaklık  n = 0,6","Puan = 0,6 ÷ (0,2 + 0,6). Yüksek puan daha iyi."]];const byId=id=>document.getElementById(id);
+function show(i){
+ const [title,label,options,run]=examples[i];
+ byId("heading").textContent=title;
+ byId("source").textContent=cases[i][2];
+ byId("code").textContent=cases[i][3];
+ for(const [index,button] of [...byId("menu").children].entries()) button.setAttribute("aria-pressed",String(index===i));
+ const select=document.createElement("select");
+ for(const [value,caption] of options) select.add(new Option(caption,value));
+ byId("label").replaceChildren(label+" ",select);
+ const update=()=>{byId("result").textContent=run(select.value);};
+ select.addEventListener("change",update);
+ update();
+}
+for(const [i,[name]] of examples.entries()){
+ const button=document.createElement("button");
+ button.textContent=name;
+ button.addEventListener("click",()=>show(i));
+ byId("menu").append(button);
+}
+show(0);
+
+</script></html>

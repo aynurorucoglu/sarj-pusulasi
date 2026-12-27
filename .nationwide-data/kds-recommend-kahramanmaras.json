@@ -1,0 +1,1961 @@
+{
+  "kaynak": "EPDK şarj ağı işletmeci kayıtları",
+  "guncellendi": "2026-12-07",
+  "lisans": "Kaynak gösterilerek alıntılanabilir: eŞarjRadar (esarjradar.com)",
+  "il": "Kahramanmaraş",
+  "sayfa": "https://esarjradar.com/kahramanmaras-sarj-istasyonlari/",
+  "toplam": 95,
+  "istasyonlar": [
+    {
+      "epdkNo": "ŞRJ/21665",
+      "ad": "Tekerek Mahallesi Otoparkı",
+      "operator": "Trugo",
+      "adres": "Haydarbey Mahallesi 32050. Sokağı Onikişubat / KAHRAMANMARAŞ",
+      "ilce": null,
+      "gucKw": 400,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 8,
+      "enlem": 37.584502,
+      "boylam": 36.868997,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24187",
+      "ad": "Naz Konutları",
+      "operator": "zes",
+      "adres": "Haydar Bey Mahallesi 32017 Sokağı  No:1 Onikişubat / KAHRAMANMARAŞ",
+      "ilce": null,
+      "gucKw": 400,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.877674,
+      "boylam": 37.588657,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13845",
+      "ad": "Elis Kahramanmaraş - Skoda Showroom",
+      "operator": "D-Charge",
+      "adres": "Malik Ejder Mahallesi  No:67A Onikişubat / KAHRAMANMARAŞ",
+      "ilce": null,
+      "gucKw": 360,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.564286,
+      "boylam": 36.900289,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18450",
+      "ad": "KMBB Enerji İzzetbegoviç Parkı",
+      "operator": "Trugo",
+      "adres": "Abdullah Çavuş Mahallesi Adil Erdem Beyazıt Caddesi Onikişubat / KAHRAMANMARAŞ",
+      "ilce": null,
+      "gucKw": 360,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.5836,
+      "boylam": 36.8896,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21622",
+      "ad": "Tekerek LC WAİKİKİ",
+      "operator": "EN YAKIT",
+      "adres": "Vadi Mahallesi  No:27/A Onikişubat / KAHRAMANMARAŞ",
+      "ilce": null,
+      "gucKw": 320,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.582705,
+      "boylam": 36.87128,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23701",
+      "ad": "Naz Konutları",
+      "operator": "EN YAKIT",
+      "adres": "Haydar Bey Mahallesi 32016 Sokağı  No:2 Onikişubat / KAHRAMANMARAŞ",
+      "ilce": null,
+      "gucKw": 320,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.588567,
+      "boylam": 36.877462,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24074",
+      "ad": "Naz Konutları",
+      "operator": "Trugo",
+      "adres": "Haydar Bey Mahallesi 32017. Sokağı  No:2/1 Onikişubat / KAHRAMANMARAŞ",
+      "ilce": null,
+      "gucKw": 320,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 36.8775,
+      "boylam": 37.5886,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24392",
+      "ad": "LC Waikiki Tekerek",
+      "operator": "Trugo",
+      "adres": "Vadi Mahallesi 97022. Sokağı  No:1 Onikişubat / KAHRAMANMARAŞ",
+      "ilce": null,
+      "gucKw": 320,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 36.8712,
+      "boylam": 37.5826,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23640",
+      "ad": "ASTORŞARJ KAHRAMANMARAŞ NAZ KONUTLARI",
+      "operator": "ASTOR",
+      "adres": "Şehit Abdullah Çavuş Mahallesi Başkonuş Caddesi Onikişubat / KAHRAMANMARAŞ",
+      "ilce": null,
+      "gucKw": 320,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.588518,
+      "boylam": 36.877303,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20235",
+      "ad": "Kahramanmaraş Ticaret ve Sanayi Odası",
+      "operator": "Trugo",
+      "adres": "İstasyon Mahallesi İlahiyat Caddesi Dulkadiroğlu / KAHRAMANMARAŞ",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.9378,
+      "boylam": 37.5626,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17380",
+      "ad": "POLATOĞLU PETROL",
+      "operator": "ovolt",
+      "adres": "Köprübaşı Mahallesi  No:132 Elbistan / KAHRAMANMARAŞ",
+      "ilce": null,
+      "gucKw": 200,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.207554,
+      "boylam": 37.17428,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18762",
+      "ad": "HAYSPET PETROL",
+      "operator": "ovolt",
+      "adres": "Türkoğlu Kılılı Mahallesi  No:53/A Merkez / KAHRAMANMARAŞ",
+      "ilce": null,
+      "gucKw": 200,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.424025,
+      "boylam": 36.882455,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10491",
+      "ad": "CONTİNENT HOTEL",
+      "operator": "ŞS ŞARJSTOP Güvenli Şarj Noktası",
+      "adres": "Gayberli Mahallesi 28033 Sokağı  No:2 Onikişubat / KAHRAMANMARAŞ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.568581,
+      "boylam": 36.91574,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 14.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10497",
+      "ad": "DÖNGELLİFE BUNGALOV",
+      "operator": "ŞS ŞARJSTOP Güvenli Şarj Noktası",
+      "adres": "Döngel Mahallesi Küme Evleri Sokağı  No:77 Onikişubat / KAHRAMANMARAŞ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.851474,
+      "boylam": 36.64246,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 14.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6968",
+      "ad": "MADO - YAŞAR DONDURMA",
+      "operator": "EN YAKIT",
+      "adres": "Ferhuş Mahallesi Dulkadiroğlu / KAHRAMANMARAŞ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.541533,
+      "boylam": 36.973884,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12689",
+      "ad": "ÖZEL ELBİSTAN YAŞAM HASTANESİ",
+      "operator": "EN YAKIT",
+      "adres": "Battalgazi Mahallesi 39 Sokağı Elbistan / KAHRAMANMARAŞ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.206306,
+      "boylam": 37.184902,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15268",
+      "ad": "SOBACILAR BAHARAT - AKDO CAFE",
+      "operator": "EN YAKIT",
+      "adres": "Mehmetbey Mahallesi  No:1  Kümeevler Göksun / KAHRAMANMARAŞ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.076923,
+      "boylam": 36.466644,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16056",
+      "ad": "Opet Demgün Petrol",
+      "operator": "EN YAKIT",
+      "adres": "Narlı Cumhuriyet Mahallesi 4 Sokağı Pazarcık / KAHRAMANMARAŞ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.395039,
+      "boylam": 37.134552,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23468",
+      "ad": "Ticaret ve Sanayi Odası",
+      "operator": "EN YAKIT",
+      "adres": "İstasyon Mahallesi İlahiyat Caddesi  No:6 Dulkadiroğlu / KAHRAMANMARAŞ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.562471,
+      "boylam": 36.937942,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8996",
+      "ad": "MADO EVİ DC-1",
+      "operator": "beefull",
+      "adres": "Erkenez Mahallesi 23018 Sokağı  No:1 Dulkadiroğlu / KAHRAMANMARAŞ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.541498,
+      "boylam": 36.973846,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10715",
+      "ad": "DC YONCA 1/2",
+      "operator": "MYCHARGE",
+      "adres": "Yenişehir Mahallesi  No:144/A Dulkadiroğlu / KAHRAMANMARAŞ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.54821,
+      "boylam": 36.96487,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.65,
+        "dc": 15,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15060",
+      "ad": "Shell Narlı",
+      "operator": "Trugo",
+      "adres": "Bahçelievler Mahallesi  No:Gaziantep Kahramanmaraş Yolu Pazarcık / KAHRAMANMARAŞ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.38406,
+      "boylam": 37.135116,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16226",
+      "ad": "Lord Dondurma",
+      "operator": "Trugo",
+      "adres": "Karacasu Karaziyaret Mahallesi Fatif Sultan Mehmet Caddesi Dulkadiroğlu / KAHRAMANMARAŞ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.529,
+      "boylam": 36.987,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18593",
+      "ad": "AMR Akaryakıt İstasyonu",
+      "operator": "Trugo",
+      "adres": "İstasyon Mahallesi Narlı Yolu Caddesi Türkoğlu / KAHRAMANMARAŞ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.3799,
+      "boylam": 36.87,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15586",
+      "ad": "Shell Köprübaşı Elbistan",
+      "operator": "Trugo",
+      "adres": "Köprübaşı Mahallesi Gariplik Caddesi  No:4A Elbistan / KAHRAMANMARAŞ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.204185,
+      "boylam": 37.180607,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18890",
+      "ad": "Ozansan Akaryakıt İstasyonu",
+      "operator": "Trugo",
+      "adres": "Çınarlı Mahallesi Çınarlı Sokağı Dulkadiroğlu / KAHRAMANMARAŞ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.46854,
+      "boylam": 37.073597,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15587",
+      "ad": "Kahramanmaraş Ticaret Borsası-2",
+      "operator": "Trugo",
+      "adres": "Gayberli Mahallesi 28043 Sokağı  No:45/A Onikişubat / KAHRAMANMARAŞ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.566116,
+      "boylam": 36.901966,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7655",
+      "ad": "Kahramanmaraş Ticaret Borsası",
+      "operator": "Trugo",
+      "adres": "Hayrullah Mahallesi Onikişubat / KAHRAMANMARAŞ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.566232,
+      "boylam": 36.901552,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8627",
+      "ad": "Toyota Plaza Toymar, Kahramanmaraş",
+      "operator": "eşarj",
+      "adres": "Mehmet Akif Mahallesi  No:99/A Dulkadiroğlu / KAHRAMANMARAŞ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.563228,
+      "boylam": 36.944858,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5956",
+      "ad": "Kahramanmaraş Piazza",
+      "operator": "RÖNESANS CHARGER",
+      "adres": "Şazi Bey Mahallesi  No:3-224 Onikişubat / KAHRAMANMARAŞ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 37.569561,
+      "boylam": 36.921613,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20582",
+      "ad": "ASTORŞARJ PAZARCIK GÜLSEDEF DİNLENME TESİSLERİ",
+      "operator": "ASTOR",
+      "adres": "Karabıyıklı Mahallesi  No:130 Pazarcık / KAHRAMANMARAŞ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.311352,
+      "boylam": 37.15111,
+      "yesilEnerji": false,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/718",
+      "ad": "Ramada Otel Kahramanmaraş",
+      "operator": "zes",
+      "adres": "Üngüt Mahallesi  No:192 Onikişubat / KAHRAMANMARAŞ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.600274,
+      "boylam": 36.820953,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13023",
+      "ad": "AKDO DONDURMA EVİ BATI ÇEVREYOLU",
+      "operator": "i-şarj",
+      "adres": "Boğaziçi Mahallesi Batı Çevre Yolu Bulvarı Caddesi Akpınar Sokağı  No:166/A Merkez / KAHRAMANMARAŞ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.57368,
+      "boylam": 36.84881,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.98,
+        "dc": 11.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19285",
+      "ad": "KERVAN HAN RESTORAN KAHRAMANMARAŞ",
+      "operator": "i-şarj",
+      "adres": "Mehmet Akif Mahallesi  No:1 Dulkadiroğlu / KAHRAMANMARAŞ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.55934,
+      "boylam": 36.95469,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.98,
+        "dc": 11.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21373",
+      "ad": "OPET KARACASU DC",
+      "operator": "Greenwatt",
+      "adres": "Karacasu Kırım Mahallesi Üniversite Caddesi  No:3/A Dulkadiroğlu / KAHRAMANMARAŞ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.51953,
+      "boylam": 36.99927,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/22149",
+      "ad": "Afşin Meydan Parkı",
+      "operator": "Greenwatt",
+      "adres": "Yeşilyurt Mahallesi Afşin / KAHRAMANMARAŞ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.243376,
+      "boylam": 36.915117,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/22551",
+      "ad": "AUTO ANALİZ DC",
+      "operator": "Greenwatt",
+      "adres": "Oruç Reis Mh. Mahallesi 52044 Sokağı  No:26A Onikişubat / KAHRAMANMARAŞ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.56313,
+      "boylam": 36.89044,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/24465",
+      "ad": "Çamlıkaya Sitesi",
+      "operator": "Greenwatt",
+      "adres": "Yahya Kemal Mahallesi Dulkadiroğlu / KAHRAMANMARAŞ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.59815,
+      "boylam": 36.8445,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/24466",
+      "ad": "Günışığı Sitesi",
+      "operator": "Greenwatt",
+      "adres": "Haydar Bey Mahallesi  Günışığı Sitesi Onikişubat / KAHRAMANMARAŞ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.58332,
+      "boylam": 36.87168,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/24468",
+      "ad": "Kuyumcukent Sitesi",
+      "operator": "Greenwatt",
+      "adres": "Yahya Kemal Mahallesi Dulkadiroğlu / KAHRAMANMARAŞ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.57628,
+      "boylam": 36.97475,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/19058",
+      "ad": "Ayranpınar Gross, Dulkadiroğlu - DC",
+      "operator": "Otopriz",
+      "adres": "İstasyon Mahallesi  No:64 Dulkadiroğlu / KAHRAMANMARAŞ",
+      "ilce": null,
+      "gucKw": 160,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.550331,
+      "boylam": 36.921964,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18452",
+      "ad": "Hünkar Restoran",
+      "operator": "Trugo",
+      "adres": "Köprübaşı Mahallesi  No:22 Elbistan / KAHRAMANMARAŞ",
+      "ilce": null,
+      "gucKw": 160,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.207989,
+      "boylam": 37.1736,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21666",
+      "ad": "HG Hospital",
+      "operator": "Trugo",
+      "adres": "Üngüt Mahallesi  No:209 Onikişubat / KAHRAMANMARAŞ",
+      "ilce": null,
+      "gucKw": 160,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 8,
+      "enlem": 36.8187,
+      "boylam": 37.5991,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18744",
+      "ad": "GÖKSUN OTOGAR DC",
+      "operator": "i-şarj",
+      "adres": "Harbiye Mahallesi Kayseri - Kahramanmaraş Yolu Cd. Caddesi  No:1  Göksun Otogarı Göksun / KAHRAMANMARAŞ",
+      "ilce": null,
+      "gucKw": 150,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.02301,
+      "boylam": 36.5041,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.98,
+        "dc": 11.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24031",
+      "ad": "PO Onikişubat-Kemal Sezal",
+      "operator": "5 şarj",
+      "adres": "Mimar Sinan Mahallesi 48025 Sokağı  No:76A Onikişubat / KAHRAMANMARAŞ",
+      "ilce": null,
+      "gucKw": 150,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.589166,
+      "boylam": 36.8799,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24471",
+      "ad": "Veli Çavuş Konağı",
+      "operator": "Greenwatt",
+      "adres": "Tavşantepe Mahallesi Onikişubat / KAHRAMANMARAŞ",
+      "ilce": null,
+      "gucKw": 150,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.59949,
+      "boylam": 36.89601,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/13846",
+      "ad": "Elis Kahramanmaraş - Skoda Servis",
+      "operator": "D-Charge",
+      "adres": "Malik Ejder Mahallesi  No:67A Onikişubat / KAHRAMANMARAŞ",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.56446,
+      "boylam": 36.900509,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20830",
+      "ad": "JET10 Oto Yıkama",
+      "operator": "Trugo",
+      "adres": "Üngüt Mahallesi 71092 Sokağı  No:4/1 Onikişubat / KAHRAMANMARAŞ",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.8354,
+      "boylam": 37.5923,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13176",
+      "ad": "Sular Akademi Hastanesi, Kahramanmaraş",
+      "operator": "eşarj",
+      "adres": "İstasyon Mahallesi 1. Sokağı  No:27  Tren Garı Karşısı Dulkadiroğlu / KAHRAMANMARAŞ",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.56555,
+      "boylam": 36.929047,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18029",
+      "ad": "Türkoğlu OSB, Kahramanmaraş",
+      "operator": "eşarj",
+      "adres": "Osb Mahallesi 1. Caddesi  No:2 Türkoğlu / KAHRAMANMARAŞ",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.340939,
+      "boylam": 36.821094,
+      "yesilEnerji": true,
+      "mekanTuru": "sanayi",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12828",
+      "ad": "Elis Otomotiv, Kahramanmaraş",
+      "operator": "eşarj",
+      "adres": "Barbaros Mahallesi Kayseri Kara Yolu 2. Km Caddesi Onikişubat / KAHRAMANMARAŞ",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.564878,
+      "boylam": 36.900014,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13073",
+      "ad": "AKDO DONDURMA SARAY ŞUBE",
+      "operator": "i-şarj",
+      "adres": "Cumhuriyet Mahallesi  No:40/A  Sinan Apt. Onikişubat / KAHRAMANMARAŞ",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.5935,
+      "boylam": 36.85947,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.98,
+        "dc": 11.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19712",
+      "ad": "Proma AVM",
+      "operator": "solinved",
+      "adres": "Ceyhan Mahallesi Göktürk Caddesi  No:15 Elbistan / KAHRAMANMARAŞ",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.196647,
+      "boylam": 37.193615,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20868",
+      "ad": "K.MARAŞ BARO ÖNÜ",
+      "operator": "Greenwatt",
+      "adres": "Yamaçtepe Mahallesi Doktor Mustafa Bey Caddesi  No:1 Onikişubat / KAHRAMANMARAŞ",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.5986,
+      "boylam": 36.8402,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/22555",
+      "ad": "Ulus Sitesi DC",
+      "operator": "Greenwatt",
+      "adres": "Yirmiikigün Mahallesi 91010 Sokağı  No:2A-1 Onikişubat / KAHRAMANMARAŞ",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.598216,
+      "boylam": 36.861576,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/24464",
+      "ad": "365 Rezidans",
+      "operator": "Greenwatt",
+      "adres": "Cumhuriyet Mahallesi Onikişubat / KAHRAMANMARAŞ",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.599352,
+      "boylam": 36.849139,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/18099",
+      "ad": "GİMPA GROSS MARKET",
+      "operator": "VOLTRUN",
+      "adres": "Avşar Mahallesi  No:167 Onikişubat / KAHRAMANMARAŞ",
+      "ilce": null,
+      "gucKw": 96,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.5683,
+      "boylam": 36.8704,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20450",
+      "ad": "ASTORŞARJ KAHRAMANMARAŞ ŞİRİKCİLER AKARYAKIT",
+      "operator": "ASTOR",
+      "adres": "Mehmet Akif Mahallesi  No:108/B Dulkadiroğlu / KAHRAMANMARAŞ",
+      "ilce": null,
+      "gucKw": 95,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.56402,
+      "boylam": 36.951808,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5988",
+      "ad": "Kemak Ford, Kahramanmaraş",
+      "operator": "eşarj",
+      "adres": "Ferhuş Mahallesi Dulkadiroğlu / KAHRAMANMARAŞ",
+      "ilce": null,
+      "gucKw": 90,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.540881,
+      "boylam": 36.975822,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23493",
+      "ad": "Panaroma Life",
+      "operator": "zes",
+      "adres": "Cumhuriyet Mahallesi 14062 Sokağı  No:11 Onikişubat / KAHRAMANMARAŞ",
+      "ilce": null,
+      "gucKw": 80,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.6021,
+      "boylam": 36.8415,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22890",
+      "ad": "MARFEDO DONDURMA",
+      "operator": "MAGIC LINE",
+      "adres": "Çakallıhasanağa Mahallesi  No:109 Türkoğlu / KAHRAMANMARAŞ",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.46813,
+      "boylam": 36.892782,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.2,
+        "dc": 9.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8203",
+      "ad": "K.MARAŞ TEKNOKENT",
+      "operator": "BÖLGEM mobilite",
+      "adres": "Üngüt Mahallesi Onikişubat / KAHRAMANMARAŞ",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.5918,
+      "boylam": 36.8262,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.59,
+        "dc": 12.39,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7990",
+      "ad": "KAHRAMANMARAŞ EXPO-1",
+      "operator": "BÖLGEM mobilite",
+      "adres": "Hasancıklı Mahallesi Onikişubat / KAHRAMANMARAŞ",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 37.6062,
+      "boylam": 36.791,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.59,
+        "dc": 12.39,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17031",
+      "ad": "TAM ŞARJ - BİYERKAFE",
+      "operator": "TAMŞARJ",
+      "adres": "Maarif Mahallesi 92011 Caddesi  No:1/A Onikişubat / KAHRAMANMARAŞ",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 37.587199,
+      "boylam": 36.838927,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17095",
+      "ad": "TAM ŞARJ - TATLIPARK DC",
+      "operator": "TAMŞARJ",
+      "adres": "Ağcalı Mahallesi Ali Sezal Caddesi 2 Sokağı Onikişubat / KAHRAMANMARAŞ",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.563944,
+      "boylam": 36.875392,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17097",
+      "ad": "TAM ŞARJ - AYDASÜT DC",
+      "operator": "TAMŞARJ",
+      "adres": "Çakırlar Mahallesi Onikişubat / KAHRAMANMARAŞ",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.483677,
+      "boylam": 36.894394,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22553",
+      "ad": "Demkay Sitesi Otoparkı",
+      "operator": "Greenwatt",
+      "adres": "Hürriyet Mahallesi 34034 Sokağı  No:19/13 Onikişubat / KAHRAMANMARAŞ",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.60042,
+      "boylam": 36.888931,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/23056",
+      "ad": "Göksun Arslanbey Konağı",
+      "operator": "Greenwatt",
+      "adres": "Kayabaşı Mahallesi Şehit Uzm. Çavuş Mehmet Kökkaya Sokağı  No:7 Göksun / KAHRAMANMARAŞ",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.020554,
+      "boylam": 36.498201,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/23793",
+      "ad": "ASTORŞARJ KAHRAMANMARAŞ ÜSKÜDAR KONUTLARI",
+      "operator": "ASTOR",
+      "adres": "Cumhuriyet Mahallesi 14042 Sokağı  No:2 /23 Onikişubat / KAHRAMANMARAŞ",
+      "ilce": null,
+      "gucKw": 50,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.598911,
+      "boylam": 36.846113,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24284",
+      "ad": "Has Bahçe Konutları- DC",
+      "operator": "i-şarj",
+      "adres": "Süleymanşah Mahallesi 1060 Sokağı  No:4 Onikişubat / KAHRAMANMARAŞ",
+      "ilce": null,
+      "gucKw": 30,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.598735,
+      "boylam": 36.860957,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.98,
+        "dc": 11.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5613",
+      "ad": "TÜVTÜRK Araç Muayene İstasyonu-Pazarcık/KAHRAMANMARAŞ",
+      "operator": "TÜVTURK",
+      "adres": "Karaçay Mahallesi Pazarcık / KAHRAMANMARAŞ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.38291,
+      "boylam": 37.13443,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13847",
+      "ad": "Elis Kahramanmaraş - Volkswagen",
+      "operator": "D-Charge",
+      "adres": "Malik Ejder Mahallesi  No:67A Onikişubat / KAHRAMANMARAŞ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.56446,
+      "boylam": 36.900509,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24308",
+      "ad": "KMBB Enerji Çınaraltı",
+      "operator": "Trugo",
+      "adres": "Bayazıtlı Mahallesi Dulkadiroğlu / KAHRAMANMARAŞ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.3559,
+      "boylam": 36.563,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7991",
+      "ad": "KAHRAMANMARAŞ EXPO-2",
+      "operator": "BÖLGEM mobilite",
+      "adres": "Hasancıklı Mahallesi Onikişubat / KAHRAMANMARAŞ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 37.6053,
+      "boylam": 36.7791,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.59,
+        "dc": 12.39,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7992",
+      "ad": "KAHRAMANMARAŞ EXPO-3",
+      "operator": "BÖLGEM mobilite",
+      "adres": "Hasancıklı Mahallesi Onikişubat / KAHRAMANMARAŞ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.6078,
+      "boylam": 36.787,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.59,
+        "dc": 12.39,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18756",
+      "ad": "AKTİF GAZ PETROL",
+      "operator": "ovolt",
+      "adres": "İstasyon Mh. Mahallesi  No:No:17 Dulkadiroğlu / KAHRAMANMARAŞ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.561525,
+      "boylam": 36.923644,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2604",
+      "ad": "Elbistan Petrol",
+      "operator": "zes",
+      "adres": "Kümbet Mahallesi  No:162 Elbistan / KAHRAMANMARAŞ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.206765,
+      "boylam": 37.20425,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/714",
+      "ad": "Continent Hotel Kahramanmaraş",
+      "operator": "zes",
+      "adres": "Gayberli Mahallesi 2833. Sokağı  No:3 Onikişubat / KAHRAMANMARAŞ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.568614,
+      "boylam": 36.916121,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/717",
+      "ad": "Ramada Elbistan",
+      "operator": "zes",
+      "adres": "Köprübaşı Mahallesi Ragiplik Caddesi Elbistan / KAHRAMANMARAŞ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.204584,
+      "boylam": 37.179751,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11363",
+      "ad": "YEG DENTAL KAHRAMANMARAŞ",
+      "operator": "i-şarj",
+      "adres": "22 Gün Mahallesi Şehit Polis Ali Mülazımoğlu Caddesi 32096 Sokağı  No:37/B Onikişubat / KAHRAMANMARAŞ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.586077,
+      "boylam": 36.86003,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.98,
+        "dc": 11.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18636",
+      "ad": "TAŞ KONAK TESİSLERİ",
+      "operator": "i-şarj",
+      "adres": "Şahinkayası Mahallesi  No:39  Hocalar Kümeevleri Onikişubat / KAHRAMANMARAŞ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.81076,
+      "boylam": 36.67597,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.98,
+        "dc": 11.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15765",
+      "ad": "ORKİS PALACE THERMAL & SPA",
+      "operator": "VOLTRUN",
+      "adres": "Döngele Mahallesi Ali Rıza Kısakürek Caddesi  No:70 Onikişubat / KAHRAMANMARAŞ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.550972,
+      "boylam": 36.659851,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9751",
+      "ad": "BAŞKONUŞ YAYLASI",
+      "operator": "VOLTRUN",
+      "adres": "Avgasır Mahallesi Araplı Sokağı  No:100/A Onikişubat / KAHRAMANMARAŞ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.565889,
+      "boylam": 36.582342,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22366",
+      "ad": "AFŞİN GO PETROL",
+      "operator": "VOLTRUN",
+      "adres": "Dedebaba Mahallesi Elçibey Caddesi  No:60 Afşin / KAHRAMANMARAŞ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.915422,
+      "boylam": 38.24733,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16898",
+      "ad": "TAM ŞARJ -TATLIPARK KONAK",
+      "operator": "TAMŞARJ",
+      "adres": "Ağcalı Mahallesi Alisezal Caddesi 2 Sokağı Onikişubat / KAHRAMANMARAŞ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.56395,
+      "boylam": 36.875259,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17018",
+      "ad": "TAM ŞARJ - AYDASÜT",
+      "operator": "TAMŞARJ",
+      "adres": "Çakırlar Mahallesi Gazimustafa Kemal Caddesi Onikişubat / KAHRAMANMARAŞ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.483707,
+      "boylam": 36.894374,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19866",
+      "ad": "Proma AVM AC",
+      "operator": "solinved",
+      "adres": "Ceyhan Mahallesi Göktürk Caddesi  No:15 Elbistan / KAHRAMANMARAŞ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.196647,
+      "boylam": 37.193615,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21209",
+      "ad": "AL-İS Petrol",
+      "operator": "solinved",
+      "adres": "Kullar Mahallesi Yunus Emre Caddesi  No:6 Nurhak / KAHRAMANMARAŞ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.968657,
+      "boylam": 37.487323,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19072",
+      "ad": "Kahramanmaraş-Onikişubat- KSÜ Uygulama ve Araştırma Hastanesi Otoparkı",
+      "operator": "VOLTGO",
+      "adres": "Avşar Mahallesi Avşar Kampüsü Caddesi Onikişubat / KAHRAMANMARAŞ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.586472,
+      "boylam": 36.823805,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.4,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19073",
+      "ad": "Kahramanmaraş-Onikişubat - KSÜ Yüzme Havuzu Otoparkı",
+      "operator": "VOLTGO",
+      "adres": "Avşar Mahallesi 46050 Sokağı  No:251/A Onikişubat / KAHRAMANMARAŞ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.586542,
+      "boylam": 36.832236,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.4,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19108",
+      "ad": "Kahramanmaraş-Onikişubat - KSÜ Rektörlük Otoparkı",
+      "operator": "VOLTGO",
+      "adres": "Avşar Mahallesi Avşar Kampüsü Caddesi 251/a Sokağı  No:46050 Onikişubat / KAHRAMANMARAŞ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.585995,
+      "boylam": 36.81813,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.4,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19642",
+      "ad": "Kahramanmaraş-Onikişubat -KSÜ Uygulama ve Araştırma Hastanesi 2",
+      "operator": "VOLTGO",
+      "adres": "Avşar Mahallesi  No:251/A Onikişubat / KAHRAMANMARAŞ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.587678,
+      "boylam": 36.828037,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.4,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22552",
+      "ad": "AYG Elektrik",
+      "operator": "Greenwatt",
+      "adres": "Bahçelievler Mahallesi 9044 Sokağı  No:24A Onikişubat / KAHRAMANMARAŞ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.56629,
+      "boylam": 36.94015,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/16472",
+      "ad": "ELBİSTAN EUAŞ MİSAFİRHANE",
+      "operator": "ÇELİKLER ENERJİ",
+      "adres": "Pınarbaşı Mahallesi  No:EÜAŞ LOJMANLARI Elbistan / KAHRAMANMARAŞ",
+      "ilce": null,
+      "gucKw": 16,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 8,
+      "enlem": 38.188529,
+      "boylam": 37.206452,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 11.6,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9131",
+      "ad": "MARASİUM SUİT OTEL",
+      "operator": "VOLTRUN",
+      "adres": "Mercimektepe Mahallesi 51007 Sokağı  No:45/A Onikişubat / KAHRAMANMARAŞ",
+      "ilce": null,
+      "gucKw": 7.4,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.583328,
+      "boylam": 36.909291,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    }
+  ]
+}

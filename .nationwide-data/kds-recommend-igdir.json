@@ -1,0 +1,199 @@
+{
+  "kaynak": "EPDK şarj ağı işletmeci kayıtları",
+  "guncellendi": "2026-12-07",
+  "lisans": "Kaynak gösterilerek alıntılanabilir: eŞarjRadar (esarjradar.com)",
+  "il": "Iğdır",
+  "sayfa": "https://esarjradar.com/igdir-sarj-istasyonlari/",
+  "toplam": 9,
+  "istasyonlar": [
+    {
+      "epdkNo": "ŞRJ/5807",
+      "ad": "Iğdır Migros",
+      "operator": "Trugo",
+      "adres": "Bağlar Mahallesi Kırk Evler Sokağı  No:11-1 Merkez / IĞDIR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.922748,
+      "boylam": 44.043986,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12250",
+      "ad": "Aslankaya Petrol",
+      "operator": "oncharge",
+      "adres": "Konaklı Mahallesi Doğubeyazıt Caddesi  No:195  Çevre Yolayrımı Merkez / IĞDIR",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.903983,
+      "boylam": 44.061499,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8948",
+      "ad": "Kahraman Petrol",
+      "operator": "GREEN SCIENCE",
+      "adres": "Yeni Mahalle Mahallesi . Caddesi Tuzluca / IĞDIR",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.034644,
+      "boylam": 43.663161,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 7.7,
+        "dc": 9.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12832",
+      "ad": "Melekli Aytemiz Petrol",
+      "operator": "GREEN SCIENCE",
+      "adres": "14 Kasım Mahallesi  No:334 Karakoyunlu / IĞDIR",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.93837,
+      "boylam": 44.08693,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 7.7,
+        "dc": 9.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12831",
+      "ad": "Ald Petrol",
+      "operator": "GREEN SCIENCE",
+      "adres": "Iğdır Doğubeyazıt Yolu Mahallesi  No:108 Merkez / IĞDIR",
+      "ilce": null,
+      "gucKw": 65,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.8609,
+      "boylam": 44.06453,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 7.7,
+        "dc": 9.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5609",
+      "ad": "TÜVTÜRK Araç Muayene İstasyonu-Merkez/IĞDIR",
+      "operator": "TÜVTURK",
+      "adres": "Namık Kemal Mahallesi Ortaokul Sokağı  No:51  Melekli Merkez / IĞDIR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.93936,
+      "boylam": 44.09069,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5996",
+      "ad": "Otopratik (Metin Oto), Iğdır",
+      "operator": "eşarj",
+      "adres": "Sanayi Sitesi Mahallesi  No:13 B Blok /1 Merkez / IĞDIR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.928611,
+      "boylam": 44.07341,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/783",
+      "ad": "Lukoil İsmail Demirel Petrol Iğdır",
+      "operator": "zes",
+      "adres": "14 Kasım Mahallesi Nihat Polat Caddesi  No:54 /A Merkez / IĞDIR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.933114,
+      "boylam": 44.056814,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12326",
+      "ad": "AUTO KİNG OTO EKSPERTİZ IĞDIR",
+      "operator": "VOLTRUN",
+      "adres": "Cumhuriyet Mahallesi K.karabekir Caddesi  No:13/A Merkez / IĞDIR",
+      "ilce": null,
+      "gucKw": 7.4,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.90478,
+      "boylam": 44.06099,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    }
+  ]
+}

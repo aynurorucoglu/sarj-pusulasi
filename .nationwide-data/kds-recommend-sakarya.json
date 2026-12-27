@@ -1,0 +1,4633 @@
+{
+  "kaynak": "EPDK şarj ağı işletmeci kayıtları",
+  "guncellendi": "2026-12-07",
+  "lisans": "Kaynak gösterilerek alıntılanabilir: eŞarjRadar (esarjradar.com)",
+  "il": "Sakarya",
+  "sayfa": "https://esarjradar.com/sakarya-sarj-istasyonlari/",
+  "toplam": 220,
+  "istasyonlar": [
+    {
+      "epdkNo": "ŞRJ/22240",
+      "ad": "ASTORŞARJ AKYAZI CLASS AKARYAKIT",
+      "operator": "ASTOR",
+      "adres": "Bediltahirbey Mahallesi Akyazı / SAKARYA",
+      "ilce": null,
+      "gucKw": 400,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 40.753208,
+      "boylam": 30.5485,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17688",
+      "ad": "Baysallar Dinlenme Tesisleri",
+      "operator": "zes",
+      "adres": "Alancuma Mahallesi  İstanbul Ankara Otoyolu 133+800 Km Erenler / SAKARYA",
+      "ilce": null,
+      "gucKw": 400,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.717355,
+      "boylam": 30.430001,
+      "yesilEnerji": true,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21040",
+      "ad": "Cadde54 Alışveriş ve Yaşam Merkezi",
+      "operator": "zes",
+      "adres": "Arabacıalanı Mahallesi Mehmet Akif Ersoy Caddesi  No:12 Serdivan / SAKARYA",
+      "ilce": null,
+      "gucKw": 400,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.774364,
+      "boylam": 30.364409,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21815",
+      "ad": "Çakar Islama Köfte",
+      "operator": "zes",
+      "adres": "Karaçam Mahallesi Kestanelik Sokağı  No:25 Geyve / SAKARYA",
+      "ilce": null,
+      "gucKw": 400,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.649848,
+      "boylam": 30.346951,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19413",
+      "ad": "IslaKöfte Dinlenme Tesisleri",
+      "operator": "zes",
+      "adres": "Alancuma Mahallesi  No:77B  Anadolu Otoyolu Erenler / SAKARYA",
+      "ilce": null,
+      "gucKw": 400,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.719062,
+      "boylam": 30.4326,
+      "yesilEnerji": true,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23806",
+      "ad": "Göl Petrol Mekece",
+      "operator": "zes",
+      "adres": "Mekece Mahallesi Mekece Sokağı  No:409 Pamukova / SAKARYA",
+      "ilce": null,
+      "gucKw": 400,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.446095,
+      "boylam": 30.050618,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16239",
+      "ad": "Tunatan Dinlenme Tesisleri Pamukova",
+      "operator": "tunçmatik",
+      "adres": "Gökgöz Mahallesi Pamukova / SAKARYA",
+      "ilce": null,
+      "gucKw": 360,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 40.514011,
+      "boylam": 30.236649,
+      "yesilEnerji": false,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16588",
+      "ad": "ASTORŞARJ ADAPAZARI AS PLAZA",
+      "operator": "ASTOR",
+      "adres": "Ozanlar Mahallesi  No:18 Adapazarı / SAKARYA",
+      "ilce": null,
+      "gucKw": 300,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.79106,
+      "boylam": 30.372935,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20571",
+      "ad": "ASTORŞARJ ARİFİYE CLASS AKARYAKIT",
+      "operator": "ASTOR",
+      "adres": "Ahmediye Mahallesi  No:777 Arifiye / SAKARYA",
+      "ilce": null,
+      "gucKw": 300,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.679006,
+      "boylam": 30.363465,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19497",
+      "ad": "İlhan Tan Dinlenme Tesisleri",
+      "operator": "tunçmatik",
+      "adres": "Alifuatpaşa Mahallesi  Eskişehir Yolu Üzeri Geyve / SAKARYA",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 40.521236,
+      "boylam": 30.275257,
+      "yesilEnerji": false,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19890",
+      "ad": "Shell Korucuk Yolu",
+      "operator": "Trugo",
+      "adres": "Prof. Dr. Sabahattin Zaim Mahallesi  No:16 Adapazarı / SAKARYA",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.791,
+      "boylam": 30.373,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22043",
+      "ad": "Shell Korucuk Yolu",
+      "operator": "Trugo",
+      "adres": "Merkez Mahallesi  No:16 Adapazarı / SAKARYA",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.791,
+      "boylam": 30.373,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22222",
+      "ad": "Cadde 54 AVM Kapalı Otopark-1",
+      "operator": "Trugo",
+      "adres": "Arabacı Alanı Mahallesi 54. Caddesi  No:3 Serdivan / SAKARYA",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 40.7743,
+      "boylam": 30.3645,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24250",
+      "ad": "Ada AVM",
+      "operator": "Trugo",
+      "adres": "Çaykışla Mahallesi D 100 Yanyolu Caddesi  No:226 Erenler / SAKARYA",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.746048,
+      "boylam": 30.413613,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9900",
+      "ad": "KMO AKYAZI OHT GÜNEY DC-1, DC-2",
+      "operator": "beefull",
+      "adres": "Küçükesence Caddesi  No:302  Kmo Akyazı Güney Otoyol Hizmet Tesisi Erenler / SAKARYA",
+      "ilce": null,
+      "gucKw": 200,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.779104,
+      "boylam": 30.522036,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9901",
+      "ad": "KMO AKYAZI OHT KUZEY DC-1, DC-2",
+      "operator": "beefull",
+      "adres": "Küçükesence Caddesi  No:302  Kmo Akyazı Kuzey Otoyol Hizmet Tesisi Erenler / SAKARYA",
+      "ilce": null,
+      "gucKw": 200,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.779842,
+      "boylam": 30.523922,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21432",
+      "ad": "TÜRASAŞ SAKARYA OTOPARK",
+      "operator": "U-ŞARJ",
+      "adres": "Mithatpaşa Mahallesi Milli Egemenlik Caddesi  No:131 Adapazarı / SAKARYA",
+      "ilce": null,
+      "gucKw": 200,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.757395,
+      "boylam": 30.379306,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.29,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17544",
+      "ad": "APEKSA PETROL",
+      "operator": "ovolt",
+      "adres": "Tekeler Mahallesi Çevre Yolu Caddesi  No:112 Adapazarı / SAKARYA",
+      "ilce": null,
+      "gucKw": 200,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.80046,
+      "boylam": 30.411826,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17504",
+      "ad": "SERDİVAN BELEDİYE BAŞKANLIĞI",
+      "operator": "QC QUIKŞARJ",
+      "adres": "Arabacıalanı Mahallesi Çark Caddesi  No:328 Serdivan / SAKARYA",
+      "ilce": null,
+      "gucKw": 200,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.772569,
+      "boylam": 30.36355,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24382",
+      "ad": "CADDE 54 AVM",
+      "operator": "Sepaş Akıllı Çözümler Anonim Şirketi",
+      "adres": "Arabacıalanı Mahallesi Mehmet Akif Ersoy Caddesi  No:12 Serdivan / SAKARYA",
+      "ilce": null,
+      "gucKw": 200,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 10,
+      "enlem": 40.774521,
+      "boylam": 30.365081,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 10.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23644",
+      "ad": "Shell Akyazı",
+      "operator": "SHELL",
+      "adres": "İnönü Mahallesi Şehit Furkan Çelik Caddesi  No:153/A Akyazı / SAKARYA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.680259,
+      "boylam": 30.6077,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/23654",
+      "ad": "Shell Geyve Çıkışı",
+      "operator": "SHELL",
+      "adres": "Bağlarbaşı Mahallesi Garaşlar Sokağı  No:141 Geyve / SAKARYA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.570313,
+      "boylam": 30.32781,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/10496",
+      "ad": "TARAKLI TERMAL",
+      "operator": "ŞS ŞARJSTOP Güvenli Şarj Noktası",
+      "adres": "Ulu Cami Mahallesi Termal Sokağı  No:19/2 Taraklı / SAKARYA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.399808,
+      "boylam": 30.480219,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 14.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6742",
+      "ad": "Sakarya Oto Ticaret Merkezi",
+      "operator": "oncharge",
+      "adres": "1.organize Sanayi Bölgesi Mahallesi 12 Caddesi  No:3 Arifiye / SAKARYA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.732661,
+      "boylam": 30.410188,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3575",
+      "ad": "Sakarya Cadde 54",
+      "operator": "oncharge",
+      "adres": "Arabacıalanı Mahallesi 54 Caddesi  No:3 Serdivan / SAKARYA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 8,
+      "enlem": 40.774615,
+      "boylam": 30.36476,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12787",
+      "ad": "Akyazı Kuzey OHT",
+      "operator": "oncharge",
+      "adres": "Bayraktar Mahallesi  No:50  Çatalköprü Yolu Erenler / SAKARYA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.779947,
+      "boylam": 30.523641,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12790",
+      "ad": "Akyazı Güney OHT",
+      "operator": "oncharge",
+      "adres": "Bayraktar Mahallesi  Çatalköprü Yolu Erenler / SAKARYA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.779217,
+      "boylam": 30.522258,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3363",
+      "ad": "Adapazarı Kuzey OHT",
+      "operator": "oncharge",
+      "adres": "Korucuk Mahallesi Akpınar Sokağı Adapazarı / SAKARYA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 40.84465,
+      "boylam": 30.286711,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3364",
+      "ad": "Adapazarı Güney OHT",
+      "operator": "oncharge",
+      "adres": "Korucuk Mahallesi Akpınar Sokağı Adapazarı / SAKARYA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 40.843633,
+      "boylam": 30.284661,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7819",
+      "ad": "Sakarya D650 karayolu - Meridyen Mermer",
+      "operator": "tunçmatik",
+      "adres": "Adliye Mahallesi 1522 Caddesi  No:186 Arifiye / SAKARYA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.665278,
+      "boylam": 30.357188,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5282",
+      "ad": "BERCESTE UZUNKUM GÜNEY 1",
+      "operator": "EN YAKIT",
+      "adres": "Uzunkum Mahallesi Ankara Yönü Caddesi  No:108 /1 Sapanca / SAKARYA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.703163,
+      "boylam": 30.313044,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8156",
+      "ad": "BERCESTE 5 DİNLENME TESİSİ - İSTANBUL YÖNÜ 1",
+      "operator": "EN YAKIT",
+      "adres": "Göl Mahallesi Tem Otoyolu İstanbul İstikameti Caddesi Okumuş Sokağı Sapanca / SAKARYA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.692182,
+      "boylam": 30.28291,
+      "yesilEnerji": false,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8260",
+      "ad": "BERCESTE 5 DİNLENME TESİSİ - İSTANBUL YÖNÜ 2",
+      "operator": "EN YAKIT",
+      "adres": "Göl Mahallesi Tem Otoyolu İstanbul İstikameti Caddesi Okumuş Sokağı Sapanca / SAKARYA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.692182,
+      "boylam": 30.28291,
+      "yesilEnerji": false,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9320",
+      "ad": "BERCESTE 3 DİNLENME TESİSİ",
+      "operator": "EN YAKIT",
+      "adres": "Uzunkum Mahallesi Ankara İstikameti Caddesi  No:108 /1 Sapanca / SAKARYA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.703167,
+      "boylam": 30.313047,
+      "yesilEnerji": false,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9336",
+      "ad": "BERCESTE 3 DİNLENME TESİSİ",
+      "operator": "EN YAKIT",
+      "adres": "Uzunkum Mahallesi Ankara İstikameti Caddesi  No:108 /1 Sapanca / SAKARYA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.703167,
+      "boylam": 30.313047,
+      "yesilEnerji": false,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9921",
+      "ad": "Otojet - Emiroğlu Petrol",
+      "operator": "Otojet",
+      "adres": "Hanlıköy Mahallesi Eskişehir Caddesi  No:38 Z1 Arifiye / SAKARYA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.729632,
+      "boylam": 30.382236,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4157",
+      "ad": "Berceste 5 Tesisi",
+      "operator": "Trugo",
+      "adres": "Göl Mahallesi  No:150  Tem Otoyolu Berceste Tesisi Sapanca / SAKARYA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.692243,
+      "boylam": 30.283412,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4931",
+      "ad": "Sakarya Ticaret ve Sanayi Odası",
+      "operator": "Trugo",
+      "adres": "Hanlı Sakarya Mahallesi Şehit Onbaşı Zekeriya Gözyuman Caddesi  No:27/A Arifiye / SAKARYA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.733888,
+      "boylam": 30.413055,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5920",
+      "ad": "Shell Karasu",
+      "operator": "Trugo",
+      "adres": "Yalı Mahallesi İstanbul Caddesi  No:110 Karasu / SAKARYA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.109989,
+      "boylam": 30.672061,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7842",
+      "ad": "Berceste Sapanca Ankara Yönü",
+      "operator": "Trugo",
+      "adres": "Uzunkum Mahallesi  Tem Otoyolu Ankara İstikameti Sapanca / SAKARYA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.702883,
+      "boylam": 30.312846,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9941",
+      "ad": "Shell Akova",
+      "operator": "Trugo",
+      "adres": "Karagalıhanbaba Mahallesi  Adapazarı Düzce Yolu Hendek / SAKARYA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.77607,
+      "boylam": 30.651389,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10023",
+      "ad": "Shell Serdivan Yazlık",
+      "operator": "Trugo",
+      "adres": "Köprübaşı Mahallesi Mehmet Akif Ersoy Caddesi Serdivan / SAKARYA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.786,
+      "boylam": 30.3676,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3802",
+      "ad": "Alandüzü Kuzey Marmara Otoyolu (Kuzey)",
+      "operator": "Trugo",
+      "adres": "Alandüzü Mahallesi  Kuzey Marmara Otoyolu Alandüzü Kuzey Mevkiii Adapazarı / SAKARYA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.844975,
+      "boylam": 30.287878,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3803",
+      "ad": "Alandüzü Kuzey Marmara Otoyolu (Güney)",
+      "operator": "Trugo",
+      "adres": "Alandüzü Mahallesi  Kuzey Marmara Otoyolu Alandüzü Güney Mevkiii Adapazarı / SAKARYA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.843305,
+      "boylam": 30.284158,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5919",
+      "ad": "Shell Adapazarı Çevreyolu",
+      "operator": "Trugo",
+      "adres": "Güneşler Merkez Mahallesi  Yeni Karasu Yolu Üzeri Adapazarı / SAKARYA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.784001,
+      "boylam": 30.434031,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9947",
+      "ad": "Köfteci Yusuf Pamukova",
+      "operator": "Trugo",
+      "adres": "Turgutlu Mahallesi 17. Sokağı  No:8 Pamukova / SAKARYA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 40.509133,
+      "boylam": 30.199327,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18254",
+      "ad": "Shell Karaçam Boğazı",
+      "operator": "Trugo",
+      "adres": "Karaçam Mahallesi  Adapazarı Bilecik Yolu Geyve / SAKARYA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.6409,
+      "boylam": 30.3363,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19013",
+      "ad": "Shell Karasu-2",
+      "operator": "Trugo",
+      "adres": "Yalı Mahallesi İstanbul Caddesi Karasu / SAKARYA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.1102,
+      "boylam": 30.6722,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23226",
+      "ad": "Akyazı Güney OHT",
+      "operator": "Trugo",
+      "adres": "Küçükesence Mahallesi  No:300  Akyazı Park Alanı Erenler / SAKARYA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.779069,
+      "boylam": 30.52217,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23227",
+      "ad": "Akyazı Kuzey OHT",
+      "operator": "Trugo",
+      "adres": "Küçükesence Mahallesi  No:302  Akyazı Park Alanı Erenler / SAKARYA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.779944,
+      "boylam": 30.523998,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14237",
+      "ad": "Aytemiz, Eren Kaya, Sakarya",
+      "operator": "eşarj",
+      "adres": "Büyükesence Mahallesi D-100 Yanyol Caddesi  No:202 Erenler / SAKARYA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.74487,
+      "boylam": 30.47698,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17904",
+      "ad": "ASTORŞARJ SÖĞÜTLÜ 3. OSB",
+      "operator": "ASTOR",
+      "adres": "Soğucak Mahallesi 22 Sokağı Söğütlü / SAKARYA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.898308,
+      "boylam": 30.510819,
+      "yesilEnerji": false,
+      "mekanTuru": "sanayi",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7099",
+      "ad": "Ada AVM Sakarya",
+      "operator": "zes",
+      "adres": "Yeni Mahallesi Sakarya Caddesi  No:324 Erenler / SAKARYA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.746448,
+      "boylam": 30.414255,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8764",
+      "ad": "ZIRHLI MARKET ERENLER",
+      "operator": "gotedygo",
+      "adres": "Erenler Mah. Mahallesi Uluyol Cad. Caddesi No:52a Sokağı Erenler / SAKARYA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 40.742581,
+      "boylam": 30.406848,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18709",
+      "ad": "PO Pamukova-Aydın Özdemir",
+      "operator": "5 şarj",
+      "adres": "Hayrettin Mahallesi Pamukova / SAKARYA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.498071,
+      "boylam": 30.095285,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14269",
+      "ad": "Parkshop Outlet",
+      "operator": "wat mobilite",
+      "adres": "Kargalıyeniköy Mahallesi  Hamitli Mevkii Hendek / SAKARYA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.750989,
+      "boylam": 30.696213,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12814",
+      "ad": "Pacific Akaryakıt Hendek Güney",
+      "operator": "POWERŞARJ",
+      "adres": "Hendek Mahallesi  Tem Otoyolu Üzeri 178. Km Hendek / SAKARYA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.75409,
+      "boylam": 30.69869,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3539",
+      "ad": "KMO ADAPAZARI OHT GÜNEY 1 ve KMO ADAPAZARI OHT GÜNEY 2",
+      "operator": "beefull",
+      "adres": "Korucuk Mahallesi  Kuzey Marmara Otoyolu Adapazarı / SAKARYA",
+      "ilce": null,
+      "gucKw": 160,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 40.843031,
+      "boylam": 30.284857,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3543",
+      "ad": "KMO ADAPAZARI OHT KUZEY 1 ve KMO ADAPAZARI OHT KUZEY 2",
+      "operator": "beefull",
+      "adres": "Korucuk Mahallesi  Kuzey Marmara Otoyolu Adapazarı / SAKARYA",
+      "ilce": null,
+      "gucKw": 160,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 40.844536,
+      "boylam": 30.289178,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3374",
+      "ad": "Otojet - VMC Petrol",
+      "operator": "Otojet",
+      "adres": "Susuz Beldesi / Köyü Sakarya Mahallesi Ankara Caddesi  No:41/C ( Ada: - , Pafta: - , Parsel: - )",
+      "ilce": null,
+      "gucKw": 150,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.801053,
+      "boylam": 30.624223,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3440",
+      "ad": "Otojet - YBZ Petrol",
+      "operator": "Otojet",
+      "adres": "Sinanoğlu Mahallesi Seyitonbaşı Caddesi  No:1 Ferizli / SAKARYA",
+      "ilce": null,
+      "gucKw": 150,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.984193,
+      "boylam": 30.544068,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5463",
+      "ad": "Otojet - Beşler Akaryakıt",
+      "operator": "Otojet",
+      "adres": "Yayla Mahallesi Sahil Yolu Caddesi  No:121 Kocaali / SAKARYA",
+      "ilce": null,
+      "gucKw": 150,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.07174,
+      "boylam": 30.85857,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23327",
+      "ad": "KÖKÜMER PETROL OPET",
+      "operator": "ovolt",
+      "adres": "Şeker Mahallesi Sedat Kirtetepe Caddesi  No:60 Adapazarı / SAKARYA",
+      "ilce": null,
+      "gucKw": 150,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.784725,
+      "boylam": 30.388831,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21134",
+      "ad": "Del Lago Luxury Hotel",
+      "operator": "360° ENERJİ",
+      "adres": "Esentepe Mahallesi İstanbul Caddesi  No:11/A Serdivan / SAKARYA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.7395,
+      "boylam": 30.31042,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 11.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5197",
+      "ad": "Meydan 54 AVM",
+      "operator": "getacharge",
+      "adres": "Erenler Mahallesi 1201. Sokağı  No:5 Erenler / SAKARYA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.740382,
+      "boylam": 30.410606,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8478",
+      "ad": "Beylik Kebap",
+      "operator": "getacharge",
+      "adres": "Yenidoğan Mahallesi Yenibosna Caddesi  No:71 Adapazarı / SAKARYA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.77092,
+      "boylam": 30.396551,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2910",
+      "ad": "Meydan 54",
+      "operator": "oncharge",
+      "adres": "Erenler Mahallesi 1201 Sokağı  No:12/1 Erenler / SAKARYA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.739928,
+      "boylam": 30.410872,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2911",
+      "ad": "Serdivan Kapalı Otopark",
+      "operator": "oncharge",
+      "adres": "Kemalpaşa Mahallesi Karabaş Sokağı  No:9 Serdivan / SAKARYA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.762769,
+      "boylam": 30.359473,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5545",
+      "ad": "Ramada Resort By Wyndham Thermal",
+      "operator": "oncharge",
+      "adres": "Uzunkum Mahallesi 2. Caddesi  No:10 Sapanca / SAKARYA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.695402,
+      "boylam": 30.301972,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6048",
+      "ad": "Continent Luxury Suites Sakarya",
+      "operator": "oncharge",
+      "adres": "Kemalpaşa Mah. Mahallesi 135. Sok. Sokağı  No:8 Serdivan / SAKARYA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.7485,
+      "boylam": 30.3529,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3574",
+      "ad": "Ramada By Wyndham Sakarya Otel",
+      "operator": "oncharge",
+      "adres": "Güllük Mahallesi 364 Sokağı  No:1 /1 Adapazarı / SAKARYA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.760941,
+      "boylam": 30.392248,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11460",
+      "ad": "Hannes Kafe",
+      "operator": "oncharge",
+      "adres": "Kemaliye Mahallesi Şehit Ali Gaffar Okkan Sokağı Hendek / SAKARYA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.797278,
+      "boylam": 30.741239,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12732",
+      "ad": "Akyazı Belediyesi Otoparkı",
+      "operator": "oncharge",
+      "adres": "Konuralp Mahallesi Yağcılar Sokağı  No:12 Akyazı / SAKARYA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.682082,
+      "boylam": 30.625468,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12738",
+      "ad": "Parkshop Outlet Center",
+      "operator": "oncharge",
+      "adres": "Hamitli Mahallesi  Tem Otoyolu 157. Km  Hamitli Hendek / SAKARYA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.751221,
+      "boylam": 30.695281,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4830",
+      "ad": "Dünyagöz Sakarya",
+      "operator": "Trugo",
+      "adres": "Arabacıalanı Mehmet Akif Ersoy Caddesi  No:7/a Serdivan / SAKARYA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.773172,
+      "boylam": 30.363673,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4835",
+      "ad": "Cadde 54 AVM",
+      "operator": "Trugo",
+      "adres": "Arabacıalanı 54. Caddesi  No:3 Serdivan / SAKARYA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 40.775026,
+      "boylam": 30.364553,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15816",
+      "ad": "Cadde 54 AVM Kapalı Otopark-2",
+      "operator": "Trugo",
+      "adres": "Arabacı Alanı Mahallesi 54. Caddesi  No:3 Serdivan / SAKARYA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.774,
+      "boylam": 30.3643,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9346",
+      "ad": "Cabir Deluxe Sapanca",
+      "operator": "Trugo",
+      "adres": "Yavuzselim Mahallesi Kurtköy Caddesi Bağ Sokağı  No:35 Sapanca / SAKARYA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.68888,
+      "boylam": 30.193361,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15938",
+      "ad": "BYD Sandıkçı",
+      "operator": "Trugo",
+      "adres": "Hanlıköy Mahallesi Kartopu Sokağı  No:19 Arifiye / SAKARYA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.7287,
+      "boylam": 30.3834,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17215",
+      "ad": "Sakarya Teknokent",
+      "operator": "Trugo",
+      "adres": "Esentepe Mahallesi Akademiyolu Sokağı  No:10-A/116  Teknoloji Geliştirme Bölgeleri Serdivan / SAKARYA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.7415,
+      "boylam": 30.3384,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18397",
+      "ad": "Sakarya Teknokent-2",
+      "operator": "Trugo",
+      "adres": "Esentepe Mahallesi Akademiyolu Sokağı  No:10-A Serdivan / SAKARYA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.7392,
+      "boylam": 30.3373,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18410",
+      "ad": "Radisson Blu Hotel",
+      "operator": "Trugo",
+      "adres": "Hanlıköy Mahallesi Eskişehir Caddesi  No:70/1 Arifiye / SAKARYA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.7219,
+      "boylam": 30.3819,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19963",
+      "ad": "Arteria Avm",
+      "operator": "Trugo",
+      "adres": "Kemalpaşa Mahallesi Üniversite Caddesi  No:31 Serdivan / SAKARYA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.7485,
+      "boylam": 30.3529,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20538",
+      "ad": "Arteria Avm",
+      "operator": "Trugo",
+      "adres": "Kemalpaşa Mahallesi Üniversite Caddesi  No:31 Serdivan / SAKARYA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.7482,
+      "boylam": 30.3529,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/398",
+      "ad": "Serdivan AVM, Sakarya",
+      "operator": "eşarj",
+      "adres": "Arabacı Alanı Mahallesi Mehmet Akif Ersoy Caddesi  No:25 Adapazarı / SAKARYA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.778324,
+      "boylam": 30.365519,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3831",
+      "ad": "Radisson Blu Hotel, Sakarya",
+      "operator": "eşarj",
+      "adres": "Hanlıköy Mahallesi Eskişehir Caddesi  No:70/1 Arifiye / SAKARYA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.721333,
+      "boylam": 30.381889,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3832",
+      "ad": "Bül Otomotiv, Sakarya",
+      "operator": "eşarj",
+      "adres": "Güllük Mahallesi Zübeyde Hanım Caddesi  No:87 Adapazarı / SAKARYA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.760583,
+      "boylam": 30.392722,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6379",
+      "ad": "Ekin Otomotiv, Sakarya",
+      "operator": "eşarj",
+      "adres": "Hanlı Merkez Mahallesi D-100 Karayolu Caddesi  No:312/1 Arifiye / SAKARYA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.73423,
+      "boylam": 30.380332,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6644",
+      "ad": "Aytemiz, Cihan Petrol, Sakarya",
+      "operator": "eşarj",
+      "adres": "Bağlarbaşı Mahallesi Merkez Sokağı  No:5 Geyve / SAKARYA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.55283,
+      "boylam": 30.314222,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15901",
+      "ad": "Gansed Turizm",
+      "operator": "eşarj",
+      "adres": "Uzunkum Mahallesi Sakarya Caddesi  No:19 Sapanca / SAKARYA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 40.6911,
+      "boylam": 30.3172,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14119",
+      "ad": "Kaynarca Mobilya İhtisas OSB",
+      "operator": "ROYAL",
+      "adres": "Gaziler Mahallesi Molla Ahmetler Caddesi  No:1 Kaynarca / SAKARYA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.024329,
+      "boylam": 30.286557,
+      "yesilEnerji": false,
+      "mekanTuru": "sanayi",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16828",
+      "ad": "Hyundai Ferhat Otomotiv",
+      "operator": "ROYAL",
+      "adres": "Hanlıköy Mahallesi Eskişehir Caddesi  No:64/1 Arifiye / SAKARYA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.724101,
+      "boylam": 30.382373,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10879",
+      "ad": "PRİMER İN HOTEL",
+      "operator": "MYPOWER",
+      "adres": "Erenler Mahallesi Sakarya Cad. Caddesi  No:228 Erenler / SAKARYA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.758,
+      "boylam": 30.4137,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 11.5,
+        "dc": 13.6,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15629",
+      "ad": "SAKARYA AQUAPARK",
+      "operator": "ovolt",
+      "adres": "Karakamış Mahallesi  No:167 Adapazarı / SAKARYA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.812634,
+      "boylam": 30.36069,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21256",
+      "ad": "ASTORŞARJ ERENLER ERNAZ RENAULT",
+      "operator": "ASTOR",
+      "adres": "Küpçüler Mahallesi  No:70 Erenler / SAKARYA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.759835,
+      "boylam": 30.421511,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15356",
+      "ad": "AKM Charge Sakarya/Pamukova 22kW 2AC - 120kW 1DC",
+      "operator": "akmcharge",
+      "adres": "Cumhuriyet Mahallesi Fatih Caddesi  No:138  Pamukova Belediyesi Gölpark Tesisleri Pamukova / SAKARYA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.50409,
+      "boylam": 30.161516,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15430",
+      "ad": "PAMUKOVA ÖZDEMİRLER",
+      "operator": "akmcharge",
+      "adres": "Hayrettin Mahallesi Adapazarı Bilecik Yolu Caddesi  No:1 Pamukova / SAKARYA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.498732,
+      "boylam": 30.096456,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4572",
+      "ad": "AGORA ADAPAZARI AVM",
+      "operator": "VOLTRUN",
+      "adres": "Arabacı Alanı Mahallesi Kasımpaşa Caddesi  No:14 Adapazarı / SAKARYA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 40.775181,
+      "boylam": 30.38035,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18557",
+      "ad": "ÖZKARAARSLAN PETROL OFİSİ-SÖĞÜTLÜ",
+      "operator": "Sepaş Akıllı Çözümler Anonim Şirketi",
+      "adres": "Gündoğan Mahallesi Çevre Yolu Caddesi  No:61/2 Söğütlü / SAKARYA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.895004,
+      "boylam": 30.471886,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 10.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16160",
+      "ad": "SERDİVAN AVM",
+      "operator": "Sepaş Akıllı Çözümler Anonim Şirketi",
+      "adres": "Arabacıalanı Mahallesi Mert Sokağı  No:25 Serdivan / SAKARYA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.778853,
+      "boylam": 30.365033,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 10.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19786",
+      "ad": "TT365 SELF SERVİS OTO YIKAMA",
+      "operator": "Sepaş Akıllı Çözümler Anonim Şirketi",
+      "adres": "Yeşiltepe Mahallesi Uluyol Caddesi  No:27 Erenler / SAKARYA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.738841,
+      "boylam": 30.398864,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 10.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24381",
+      "ad": "KAYNARCA PETROL OFİSİ",
+      "operator": "Sepaş Akıllı Çözümler Anonim Şirketi",
+      "adres": "Orta Mahallesi Sakarya Caddesi  No:70 Kaynarca / SAKARYA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.036844,
+      "boylam": 30.300267,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 10.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2892",
+      "ad": "Serdivan AVM",
+      "operator": "wat mobilite",
+      "adres": "Arabacıalanı Mahallesi Serdivan / SAKARYA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.778835,
+      "boylam": 30.365233,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13042",
+      "ad": "Opet ERSZ Akaryakıt",
+      "operator": "wat mobilite",
+      "adres": "Kozluk Mahallesi Kozluk Caddesi Ülker Kardeşler Sokağı  No:31/1 Erenler / SAKARYA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.720109,
+      "boylam": 30.36796,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13608",
+      "ad": "Opet Atl Petrol",
+      "operator": "wat mobilite",
+      "adres": "Arif Bey Mahallesi Atatürk Caddesi  No:12/1 Arifiye / SAKARYA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.720109,
+      "boylam": 30.36796,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18901",
+      "ad": "Doğu Karadeniz Otopark",
+      "operator": "wat mobilite",
+      "adres": "Aziziye Mahallesi 362 Sokağı  No:99 Karasu / SAKARYA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.103533,
+      "boylam": 30.712715,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19469",
+      "ad": "SAKARYA CAMİLİ-AÇIK OTOPARK",
+      "operator": "Sepaş Akıllı Çözümler Anonim Şirketi",
+      "adres": "15 Temmuz Camili Mahallesi  No:1 Adapazarı / SAKARYA",
+      "ilce": null,
+      "gucKw": 110,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.852104,
+      "boylam": 30.314051,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 10.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13187",
+      "ad": "Sakarya 1 – Ülker Kardeşler",
+      "operator": "SOLARGIZE",
+      "adres": "Kozluk Mahallesi Kozluk Caddesi  No:31 Erenler / SAKARYA",
+      "ilce": null,
+      "gucKw": 100,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.7449,
+      "boylam": 30.4358,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3825",
+      "ad": "Carrefoursa, Sapanca, Sakarya",
+      "operator": "eşarj",
+      "adres": "Hasanpaşa Mahallesi Şht. Cevdet Koç Caddesi  No:10 Sapanca / SAKARYA",
+      "ilce": null,
+      "gucKw": 90,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.689556,
+      "boylam": 30.235167,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13160",
+      "ad": "Otopratik, Bayraktarlar, Sakarya",
+      "operator": "eşarj",
+      "adres": "Büyükkesence Mahallesi D100 Karayolu Üzeri Sokağı  No:265 Erenler / SAKARYA",
+      "ilce": null,
+      "gucKw": 90,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.74475,
+      "boylam": 30.462861,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23582",
+      "ad": "Geyve Yöresel Ürünler",
+      "operator": "solarşarj",
+      "adres": "Yörükler Mahallesi 934 Sokağı  No:25 Geyve / SAKARYA",
+      "ilce": null,
+      "gucKw": 80,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.505598,
+      "boylam": 30.320671,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.89,
+        "dc": 13.89,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22285",
+      "ad": "AKSA DOĞALGAZ SAKARYA",
+      "operator": "AKSA ŞARJ",
+      "adres": "Şeker Mahallesi  No:8 Adapazarı / SAKARYA",
+      "ilce": null,
+      "gucKw": 80,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.789247,
+      "boylam": 30.373745,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16967",
+      "ad": "SERDİVAN BLD.KAPALI PAZAR YERİ",
+      "operator": "QC QUIKŞARJ",
+      "adres": "Kemalpaşa Mahallesi Karabaş Sokağı  No:9/2 Serdivan / SAKARYA",
+      "ilce": null,
+      "gucKw": 80,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.762804,
+      "boylam": 30.359135,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16976",
+      "ad": "SERDİVAN BLD.ADATIP HASTANE KARŞISI",
+      "operator": "QC QUIKŞARJ",
+      "adres": "Arabacıalanı Mahallesi Zarif Sokağı  No:2/1 Serdivan / SAKARYA",
+      "ilce": null,
+      "gucKw": 80,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.775823,
+      "boylam": 30.355227,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16977",
+      "ad": "SERDİVAN BLD.ESENTEPE MUHTARLIK",
+      "operator": "QC QUIKŞARJ",
+      "adres": "Esentepe Mahallesi Mina Sokağı  No:1/1 Serdivan / SAKARYA",
+      "ilce": null,
+      "gucKw": 80,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.740244,
+      "boylam": 30.307944,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12815",
+      "ad": "Pacific Akaryakıt Hendek Kuzey",
+      "operator": "POWERŞARJ",
+      "adres": "Hendek Mahallesi  Tem Otoyolu Üzeri 178. Km Hendek / SAKARYA",
+      "ilce": null,
+      "gucKw": 80,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.75176,
+      "boylam": 30.6983,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13172",
+      "ad": "Zeplin Sapanca Sunday Konaklama",
+      "operator": "ZEPLİN CAR rental",
+      "adres": "Rüstempaşa Merkez Mahallesi Vakıf Caddesi  No:22 Sapanca / SAKARYA",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 40.698485,
+      "boylam": 30.263903,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.5,
+        "dc": 10.3,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5819",
+      "ad": "VP-HOTEL ON7 SERDİVAN",
+      "operator": "ar armaksis ar verdepunto",
+      "adres": "Kemalpaşa Mahallesi Kenan Sofuoğlu Caddesi 111. Sokağı  No:10-A Serdivan / SAKARYA",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.758122,
+      "boylam": 30.36364,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 8.25,
+        "dc": 9.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5259",
+      "ad": "Asaş İdari Bina Otopark Şarj İstasyonu",
+      "operator": "ECOCONNECT",
+      "adres": "Küçücek İstiklal Mahallesi Akyazı / SAKARYA",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.66639,
+      "boylam": 30.583699,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/16830",
+      "ad": "MEPSA",
+      "operator": "ROYAL",
+      "adres": "Hanlıköy Mahallesi Eskişehir Caddesi  No:36 Arifiye / SAKARYA",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.729679,
+      "boylam": 30.382396,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16831",
+      "ad": "ROYAL BY FEDERAL",
+      "operator": "ROYAL",
+      "adres": "1.organize Sanayi Bölgesi Mahallesi 1. Caddesi  No:25 Arifiye / SAKARYA",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.721389,
+      "boylam": 30.401923,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4230",
+      "ad": "Sakarya Otel",
+      "operator": "zes",
+      "adres": "Ozanlar Mahallesi  No:74 Adapazarı / SAKARYA",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 40.8009,
+      "boylam": 30.367906,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6875",
+      "ad": "NG Sapanca Bedesten AVM",
+      "operator": "zes",
+      "adres": "Çalca Mahallesi  No:97/1 Sapanca / SAKARYA",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.688816,
+      "boylam": 30.239374,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1131",
+      "ad": "Serdivan AVM Sakarya",
+      "operator": "zes",
+      "adres": "Arabacıalanı Mahallesi Mert Sokağı  No:25 Serdivan / SAKARYA",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.778831,
+      "boylam": 30.365019,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1606",
+      "ad": "NG Hotels Sapanca Enjoy",
+      "operator": "zes",
+      "adres": "Tepebaşı Mahallesi Şht.cevdet Koç Caddesi  No:73 Sapanca / SAKARYA",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 40.690701,
+      "boylam": 30.219695,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1127",
+      "ad": "NG Sapanca Hotel",
+      "operator": "zes",
+      "adres": "Tepebaşı Mahallesi Şht.cevdet Koç Caddesi  No:73 Sapanca / SAKARYA",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 40.690569,
+      "boylam": 30.213175,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15121",
+      "ad": "Sapanca CarrefourSA",
+      "operator": "ŞARJON",
+      "adres": "Kırkpınar Mahallesi Sapanca / SAKARYA",
+      "ilce": null,
+      "gucKw": 50,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.689568,
+      "boylam": 30.234913,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14115",
+      "ad": "ONZ Akaryakıt",
+      "operator": "ovolt",
+      "adres": "Adliye Mahallesi Eskişehir Caddesi  No:186 Arifiye / SAKARYA",
+      "ilce": null,
+      "gucKw": 50,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.666864,
+      "boylam": 30.358664,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14649",
+      "ad": "Tempet Akaryakıt Pamukova",
+      "operator": "ovolt",
+      "adres": "Turgutlu Mahallesi Turgutlu Sokağı  No:264 Pamukova / SAKARYA",
+      "ilce": null,
+      "gucKw": 50,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.50946,
+      "boylam": 30.199668,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15626",
+      "ad": "KARASU SEFEROĞLU AKARYAKIT",
+      "operator": "ovolt",
+      "adres": "Aziziye Mahallesi Ankara Caddesi Karasu / SAKARYA",
+      "ilce": null,
+      "gucKw": 50,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.09165,
+      "boylam": 30.72608,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14114",
+      "ad": "OPET HASBİL AKARYAKIT",
+      "operator": "ovolt",
+      "adres": "Poyrazlar Mahallesi  No:432  Yeni Karası Yolu Üzeri 5. Km  Poyrazlar Adapazarı / SAKARYA",
+      "ilce": null,
+      "gucKw": 50,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.82832,
+      "boylam": 30.4699,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1646",
+      "ad": "ELITE WORLD SAPANCA",
+      "operator": "VOLTRUN",
+      "adres": "Göl Koşuyolu Caddesi  No:71 Sapanca / SAKARYA",
+      "ilce": null,
+      "gucKw": 44,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.688794,
+      "boylam": 30.295459,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5581",
+      "ad": "ZİRVE ET",
+      "operator": "EPSIS",
+      "adres": "Beşevler Mahallesi Çiftlik Sokağı  No:16/A Serdivan / SAKARYA",
+      "ilce": null,
+      "gucKw": 30,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.838628,
+      "boylam": 30.233555,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 10.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2824",
+      "ad": "Hotel Bonvie",
+      "operator": "Elaris Elektrikli Araç Şarj Hizmetleri",
+      "adres": "Tekeler Mahallesi Çevre Yolu Caddesi Adapazarı / SAKARYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.79662,
+      "boylam": 30.39477,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 10,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17000",
+      "ad": "Morrian Bungalov",
+      "operator": "Elaris Elektrikli Araç Şarj Hizmetleri",
+      "adres": "Akçay Mahallesi Yeşiltepe Sokağı  No:3 Sapanca / SAKARYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.662422,
+      "boylam": 30.324096,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 10,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20630",
+      "ad": "Üçay Mühendislik Sakarya Şubesi",
+      "operator": "Elaris Elektrikli Araç Şarj Hizmetleri",
+      "adres": "Erenler Mahallesi 1244 Sokağı  No:8/B Erenler / SAKARYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.745507,
+      "boylam": 30.41128,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 10,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21199",
+      "ad": "Söğütlü Belediyesi",
+      "operator": "Elaris Elektrikli Araç Şarj Hizmetleri",
+      "adres": "Orta Mahallesi Atatürk Caddesi  No:625 Söğütlü / SAKARYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.905666,
+      "boylam": 30.473395,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 10,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19643",
+      "ad": "Kaynarca Belediyesi Kapalı Otopark",
+      "operator": "Elaris Elektrikli Araç Şarj Hizmetleri",
+      "adres": "Merkez Mahallesi Şht. Yılmaz Vural Caddesi  No:37 Kaynarca / SAKARYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 41.03311,
+      "boylam": 30.304967,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 10,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4328",
+      "ad": "Petrol Ofisi - Bekirpaşa Beldesi",
+      "operator": "e-POwer",
+      "adres": "D-100 Karayolu Kenarı Mahallesi  Kozluk Mevkii  Bekirpaşa Adapazarı / SAKARYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.740831,
+      "boylam": 30.436677,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 8.49,
+        "dc": 10.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4349",
+      "ad": "Petrol Ofisi - Karakamış Mah.",
+      "operator": "e-POwer",
+      "adres": "Karakamış Mahallesi  No:200 Adapazarı / SAKARYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.824009,
+      "boylam": 30.353373,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 8.49,
+        "dc": 10.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2974",
+      "ad": "MİGROS ADAPAZARI ERENLER MM",
+      "operator": "MİGGO",
+      "adres": "Dilmen Mahallesi Sakarbaba Caddesi  No:119 Adapazarı / SAKARYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.766305,
+      "boylam": 30.397547,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15225",
+      "ad": "MİGROS SAPANCA KIRKPINAR MM",
+      "operator": "MİGGO",
+      "adres": "Hasanpaşa Mahallesi Şehit Cevdet Koç Caddesi  No:148 Sapanca / SAKARYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.691141,
+      "boylam": 30.221787,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21136",
+      "ad": "The Riada Hotel",
+      "operator": "360° ENERJİ",
+      "adres": "Papuççular Mahallesi Bosna Caddesi  No:7 Adapazarı / SAKARYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.77092,
+      "boylam": 30.39507,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 11.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15781",
+      "ad": "ON7 SAPANCA PRİVATE OTEL",
+      "operator": "ar armaksis ar verdepunto",
+      "adres": "Nailiye Mahallesi Nailiye Caddesi  No:17/Şantiye Sapanca / SAKARYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.666008,
+      "boylam": 30.270478,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 8.25,
+        "dc": 9.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20503",
+      "ad": "Çebi Panaroma Sapanca",
+      "operator": "AOSTECHNOLOGY",
+      "adres": "İlmiye Mahallesi Memnuniye Sokağı  No:114 Sapanca / SAKARYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.652935,
+      "boylam": 30.271248,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.8,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9579",
+      "ad": "Adapazarı Outlet Center",
+      "operator": "solarşarj",
+      "adres": "Ozanlar Mahallesi  Çevreyolu Mevkii Adapazarı / SAKARYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.791785,
+      "boylam": 30.384934,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 10.89,
+        "dc": 13.89,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14565",
+      "ad": "Otokur Sakarya - Volkswagen",
+      "operator": "D-Charge",
+      "adres": "Hanlıköy Mahallesi Eskişehir Caddesi  No:99 Arifiye / SAKARYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.719745,
+      "boylam": 30.383629,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2039",
+      "ad": "Naturköy Sapanca",
+      "operator": "oncharge",
+      "adres": "Mahmudiye Mahallesi Ceylan 1 Sokağı  No:87 Sapanca / SAKARYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.670347,
+      "boylam": 30.221907,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2040",
+      "ad": "Casagiallo Sapanca",
+      "operator": "oncharge",
+      "adres": "Mahmudiye Mahallesi Kuruçay Caddesi  No:10/1 Sapanca / SAKARYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.679394,
+      "boylam": 30.230532,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18063",
+      "ad": "The Green Park Sapanca",
+      "operator": "oncharge",
+      "adres": "İlmiye Mahallesi Karaman Sokağı  No:57/1 Sapanca / SAKARYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.674,
+      "boylam": 30.285,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2928",
+      "ad": "ŞARJON SAPANCA BAMBOOLOW RESORT",
+      "operator": "ŞARJON",
+      "adres": "Yanık Mahallesi Tanık Orta Sokağı  No:No:28/1 Sapanca / SAKARYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.711197,
+      "boylam": 30.164571,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11263",
+      "ad": "WORLD DELUXE SAPANCA",
+      "operator": "AKSA ŞARJ",
+      "adres": "Hacı Mercan Merkez Mahallesi  No:40  Hacı Mercan Köyü Mezarlığı İçi Sapanca / SAKARYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.6788,
+      "boylam": 30.2936,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11514",
+      "ad": "WORLD DELUXE FOREST SAPANCA",
+      "operator": "AKSA ŞARJ",
+      "adres": "Uzunkum Mahallesi  No:165  Köyiçi Sapanca / SAKARYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.6875,
+      "boylam": 30.3066,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4541",
+      "ad": "B-CHARGE - FERİZLİ OSB",
+      "operator": "B-CHARGE",
+      "adres": "Ferizli Osb Mahallesi 1. Cadde Caddesi Ferizli / SAKARYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.95579,
+      "boylam": 30.51225,
+      "yesilEnerji": false,
+      "mekanTuru": "sanayi",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 11.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12527",
+      "ad": "Asaş Şarj İstasyonu",
+      "operator": "ECOCONNECT",
+      "adres": "Harmanlı Mahallesi Karapürçek / SAKARYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.668637,
+      "boylam": 30.58155,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/11563",
+      "ad": "FEDERAL ELEKTRİK",
+      "operator": "ROYAL",
+      "adres": "1. Organize Sanayi Bölgesi Mahallesi 1. Caddesi  No:25 Arifiye / SAKARYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.72165,
+      "boylam": 30.40174,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11574",
+      "ad": "FEDERAL ELEKTRİK",
+      "operator": "ROYAL",
+      "adres": "1. Organize Sanayi Bölgesi Mahallesi 1. Caddesi  No:25 Arifiye / SAKARYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 19,
+      "enlem": 40.72165,
+      "boylam": 30.40174,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11622",
+      "ad": "Meşelik Park",
+      "operator": "ROYAL",
+      "adres": "Yanık Mahallesi Meşelik 1. Sokağı  No:127/1 Sapanca / SAKARYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.694908,
+      "boylam": 30.168405,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11739",
+      "ad": "Gün İnşaat",
+      "operator": "ROYAL",
+      "adres": "3 Osb Mahallesi Organize Sanayi Bölgesi Küme Evler Caddesi  No:12 D1 Söğütlü / SAKARYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 18,
+      "enlem": 40.897008,
+      "boylam": 30.516019,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12510",
+      "ad": "ADAPOWER",
+      "operator": "ROYAL",
+      "adres": "Yenimahalle Mahallesi Karasu Caddesi  No:67 Erenler / SAKARYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.751522,
+      "boylam": 30.416365,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12724",
+      "ad": "SMMMO",
+      "operator": "ROYAL",
+      "adres": "Bahçelievler Mahallesi 9. Caddesi  No:4 Serdivan / SAKARYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.757737,
+      "boylam": 30.365111,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20312",
+      "ad": "ÖLMEZ ÇELİK MÜHENDİSLİK",
+      "operator": "ROYAL",
+      "adres": "Adliye Köyü Mahallesi  Meşelik Arifiye / SAKARYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.662987,
+      "boylam": 30.355276,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7993",
+      "ad": "HASER İŞ MERKEZİ KEBAPÇI BEY RESTORAN",
+      "operator": "BÖLGEM mobilite",
+      "adres": "Yeşiltepe Mahallesi  No:87 /1 Erenler / SAKARYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.7408,
+      "boylam": 30.389,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.59,
+        "dc": 12.39,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14003",
+      "ad": "MAS OTELCİLİK",
+      "operator": "MEHMETÇİK ENERJİ GRUBU",
+      "adres": "Arabacıalanı Mahallesi Ünlü Sokağı  No:310  Serdivan Serdivan / SAKARYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.77331,
+      "boylam": 30.36489,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 10.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3700",
+      "ad": "HOTEL LİMAPARK",
+      "operator": "ovolt",
+      "adres": "İstiklal Mahallesi 2. Caddesi  No:65 Serdivan / SAKARYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.761715,
+      "boylam": 30.363508,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3711",
+      "ad": "İNCİPARK OTEL",
+      "operator": "ovolt",
+      "adres": "İstiklal Mahallesi 2. Caddesi  No:65 Serdivan / SAKARYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.792461,
+      "boylam": 30.372347,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11036",
+      "ad": "KIA MOTORS SANDIKÇI",
+      "operator": "ovolt",
+      "adres": "Yeşiltepe Mahallesi D-100 Yan Yol Caddesi  No:135 Erenler / SAKARYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.737692,
+      "boylam": 30.404213,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/136",
+      "ad": "RİADA HOTEL",
+      "operator": "ovolt",
+      "adres": "Yenidoğan Mahallesi Ana Sokağı  No:49 Adapazarı / SAKARYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.770978,
+      "boylam": 30.395071,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1604",
+      "ad": "MC Sapanca Otel",
+      "operator": "zes",
+      "adres": "Kurtköy Mahallesi Değirmen 1 Sokağı  No:20 Sapanca / SAKARYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.682025,
+      "boylam": 30.203482,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1118",
+      "ad": "Cabir Deluxe Hotel Sapanca",
+      "operator": "zes",
+      "adres": "Yavuzselim Mahallesi Kurtköy Caddesi Bağ Sokağı  No:35 Sapanca / SAKARYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.688826,
+      "boylam": 30.19278,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1130",
+      "ad": "Sakarya Köfteci Mert",
+      "operator": "zes",
+      "adres": "Arifbey Mahallesi Atatürk Caddesi  No:139 Arifiye / SAKARYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.720285,
+      "boylam": 30.367986,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1114",
+      "ad": "Başkent Vizyon Akaryakıt",
+      "operator": "zes",
+      "adres": "Turgutlu Mahallesi  No:249 Pamukova / SAKARYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.509678,
+      "boylam": 30.198639,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5038",
+      "ad": "Gölevi Restorant",
+      "operator": "zes",
+      "adres": "Kırkpınar Hasanpaşa Mahallesi Aktar Sokağı  No:3 Sapanca / SAKARYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.701565,
+      "boylam": 30.222155,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7232",
+      "ad": "Kayalar Akaryakıt",
+      "operator": "zes",
+      "adres": "Adliye Mahallesi Eskişehir Caddesi  No:28 Arifiye / SAKARYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.660547,
+      "boylam": 30.353987,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6750",
+      "ad": "Mekece Işık Tesisleri",
+      "operator": "zes",
+      "adres": "Şeyhvarmaz Mahallesi Pamukova / SAKARYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.474402,
+      "boylam": 30.057827,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6754",
+      "ad": "Parkshop Outlet Güney Sakarya",
+      "operator": "zes",
+      "adres": "Tem Otoyolu 157. Km Caddesi  Hamitli Mevkii Hendek / SAKARYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.751041,
+      "boylam": 30.695039,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1133",
+      "ad": "TT365 Car Wash Service",
+      "operator": "zes",
+      "adres": "Erenler Mahallesi Uluyol Caddesi  No:27 Erenler / SAKARYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.73911,
+      "boylam": 30.399582,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1951",
+      "ad": "Adapazarı Erenler Migros",
+      "operator": "zes",
+      "adres": "Dilmen Mahallesi Sakar Baba Caddesi  No:119 Adapazarı / SAKARYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.766203,
+      "boylam": 30.397935,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1128",
+      "ad": "Özöztürkler Bosch Araç Servisi Sakarya",
+      "operator": "zes",
+      "adres": "Yeşiltepe Mahallesi D-100 Yan Yolu Caddesi  No:115 Erenler / SAKARYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.737146,
+      "boylam": 30.398422,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5036",
+      "ad": "Ramada Hendek Kapalı Otopark",
+      "operator": "zes",
+      "adres": "Yeni Mahallesi 2078. Caddesi  No:5 Hendek / SAKARYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.792681,
+      "boylam": 30.738474,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15167",
+      "ad": "AKM Charge - Sakarya Geyve - 22 kW - 2AC",
+      "operator": "akmcharge",
+      "adres": "İnciksuyu Mahallesi Şeyh Edebali Cad. Caddesi Şeyh Edebali Sokak Sokağı  No:52  Sarp Cng Dolum İstasyonu Geyve / SAKARYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.496056,
+      "boylam": 30.273339,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15169",
+      "ad": "AKM Charge - Sakarya Pamukova - 22 kW - 2AC",
+      "operator": "akmcharge",
+      "adres": "Yenice Mahallesi Cihadiye Caddesi 10 Sokağı  No:9  Pamukova Belediyesi Kültür Merkezi Pamukova / SAKARYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.503963,
+      "boylam": 30.173195,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7926",
+      "ad": "BERSİS ELEKTRİK",
+      "operator": "gotedygo",
+      "adres": "Erenler Mahallesi Erenler / SAKARYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.740655,
+      "boylam": 30.392027,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8885",
+      "ad": "FERİZLİ DM4",
+      "operator": "gotedygo",
+      "adres": "Ferizli Osb Mah. Mahallesi 1. Cadde No:2 Caddesi Ferizli / SAKARYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.962114,
+      "boylam": 30.52133,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8886",
+      "ad": "FERİZLİ DM5",
+      "operator": "gotedygo",
+      "adres": "Ferizli Osb Mah. Mahallesi 1. Cadde No:2 Caddesi Ferizli / SAKARYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.959978,
+      "boylam": 30.523613,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8890",
+      "ad": "FERİZLİ DM6",
+      "operator": "gotedygo",
+      "adres": "Ferizli Osb Mah. Mahallesi 1. Cadde No:2 Caddesi Ferizli / SAKARYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.957453,
+      "boylam": 30.518665,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8892",
+      "ad": "EMTAŞ",
+      "operator": "gotedygo",
+      "adres": "Sakarya 1.osb Mahallesi 13.cadde Caddesi No:3 Sokağı Arifiye / SAKARYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 40.715182,
+      "boylam": 30.390347,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8690",
+      "ad": "FERİZLİ DM1",
+      "operator": "gotedygo",
+      "adres": "Ferizli Osb Mah. Mahallesi 1. Cadde No:2 Caddesi Ferizli / SAKARYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.955184,
+      "boylam": 30.512901,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8879",
+      "ad": "FERİZLİ DM2",
+      "operator": "gotedygo",
+      "adres": "Ferizli Osb Mah. Mahallesi 1. Cadde No:2 Caddesi Ferizli / SAKARYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.957586,
+      "boylam": 30.515426,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8882",
+      "ad": "FERİZLİ DM3",
+      "operator": "gotedygo",
+      "adres": "Ferizli Osb Mah. Mahallesi 1. Cadde No:2 Caddesi Ferizli / SAKARYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.960371,
+      "boylam": 30.517908,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16970",
+      "ad": "SERDİVAN BLD.MİLLET BAHÇESİ",
+      "operator": "QC QUIKŞARJ",
+      "adres": "Arabacıalanı Mahallesi 559 Sokağı  No:8/1 Serdivan / SAKARYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.784034,
+      "boylam": 30.367574,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16972",
+      "ad": "SERDİBAN BLD.ZAMAN PARK",
+      "operator": "QC QUIKŞARJ",
+      "adres": "İstiklal Mahallesi 382 Sokağı  No:2/1 /1  Zaman Park Serdivan / SAKARYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.681695,
+      "boylam": 30.448129,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16974",
+      "ad": "SERDİVAN BLD.KAPALI SPOR SALONU",
+      "operator": "QC QUIKŞARJ",
+      "adres": "Köprübaşı Mahallesi 4034 Sokağı  No:13/1 Serdivan / SAKARYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.787012,
+      "boylam": 30.367384,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17541",
+      "ad": "TRAFİK PARK-SERDİVAN",
+      "operator": "QC QUIKŞARJ",
+      "adres": "İstiklal Mahallesi 403 Sokağı  No:11/1 Serdivan / SAKARYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.76459,
+      "boylam": 30.367532,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17542",
+      "ad": "KAMPÜS YOLU-SERDİVAN",
+      "operator": "QC QUIKŞARJ",
+      "adres": "Kemalpaşa Mahallesi 6 Sokağı  No:1/1 Serdivan / SAKARYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.746421,
+      "boylam": 30.345154,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16591",
+      "ad": "MEYDAN 54 AVM",
+      "operator": "Sepaş Akıllı Çözümler Anonim Şirketi",
+      "adres": "Erenler Mahallesi 1201. Sokağı  No:5 Erenler / SAKARYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 40.740722,
+      "boylam": 30.41009,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 10.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5115",
+      "ad": "Bizim Toptan Adapazarı",
+      "operator": "wat mobilite",
+      "adres": "Şehit İlhan Aslan Caddesi Erenler / SAKARYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.74848,
+      "boylam": 30.401219,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18806",
+      "ad": "Kentpark Otopark",
+      "operator": "wat mobilite",
+      "adres": "İncilli Mahallesi Karasu / SAKARYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.095693,
+      "boylam": 30.691399,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18807",
+      "ad": "Şehri Keyif Otopark AC-1",
+      "operator": "wat mobilite",
+      "adres": "Aşağı Mahallesi Doğu Karadeniz Caddesi Karasu / SAKARYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.09006,
+      "boylam": 30.742583,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18899",
+      "ad": "Pazar Yeri Otopark",
+      "operator": "wat mobilite",
+      "adres": "İncilli Mahallesi Pazar Caddesi  No:99 Karasu / SAKARYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.110224,
+      "boylam": 30.693018,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18900",
+      "ad": "Sahilpark Otopark",
+      "operator": "wat mobilite",
+      "adres": "Yalı Mahallesi Doğru Karadeniz Caddesi  No:1 Karasu / SAKARYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.096542,
+      "boylam": 30.693135,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16255",
+      "ad": "Zeplin Forest World",
+      "operator": "ZEPLİN CAR rental",
+      "adres": "Nailiye Mahallesi - Caddesi Nailiye Sokağı  No:5/1 Sapanca / SAKARYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.67053,
+      "boylam": 30.27705,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.5,
+        "dc": 10.3,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17600",
+      "ad": "Zeplin Sapanca Grand",
+      "operator": "ZEPLİN CAR rental",
+      "adres": "Kuruçeşme Mahallesi Tantan Sokağı  No:24 Sapanca / SAKARYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.6818,
+      "boylam": 30.2793,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.5,
+        "dc": 10.3,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22179",
+      "ad": "Sapanca Mars Life Bungalov",
+      "operator": "AUTOLL",
+      "adres": "Göl Mahallesi Ünlüce Yolu Caddesi  No:61/1 Sapanca / SAKARYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 7,
+      "enlem": 40.675979,
+      "boylam": 30.289436,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 14,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22180",
+      "ad": "Sapanca Baga Bungalov",
+      "operator": "AUTOLL",
+      "adres": "Ünlüce Mahallesi Ünlüce Caddesi  No:113 Sapanca / SAKARYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.681223,
+      "boylam": 30.284016,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 14,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22181",
+      "ad": "Sapanca Wooden Palace",
+      "operator": "AUTOLL",
+      "adres": "Nailiye Mahallesi Nailiye Caddesi  No:159 Sapanca / SAKARYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 40.674958,
+      "boylam": 30.26729,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 14,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22182",
+      "ad": "Sapanca Lake Palace",
+      "operator": "AUTOLL",
+      "adres": "Hacımercan Mahallesi Yukarı 2 Sokağı  No:14 Sapanca / SAKARYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 40.673143,
+      "boylam": 30.296078,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 14,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22183",
+      "ad": "Sapanca Sophones  Bungalov",
+      "operator": "AUTOLL",
+      "adres": "Nailiye Mahallesi Nailiye 4 Sokağı Sapanca / SAKARYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.667961,
+      "boylam": 30.266073,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 14,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22184",
+      "ad": "Sapanca Uzunkum Bungalov",
+      "operator": "AUTOLL",
+      "adres": "Uzunkum Mahallesi Köydışı Sokağı  No:20 Sapanca / SAKARYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.691244,
+      "boylam": 30.317335,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 14,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22797",
+      "ad": "Taraklı Termal Tesisleri",
+      "operator": "Greenwatt",
+      "adres": "Ulu Camii Mahallesi Termal Sokağı  No:19/2 Taraklı / SAKARYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.399854,
+      "boylam": 30.480046,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/4811",
+      "ad": "Zeplin Adapazarı",
+      "operator": "ZEPLİN CAR rental",
+      "adres": "Güllük Mahallesi Adapazarı / SAKARYA",
+      "ilce": null,
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.764591,
+      "boylam": 30.395624,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.5,
+        "dc": 10.3,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21137",
+      "ad": "Sakarya Ottoman Hotel",
+      "operator": "360° ENERJİ",
+      "adres": "Yenigün Mahallesi  No:120 Adapazarı / SAKARYA",
+      "ilce": null,
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.77522,
+      "boylam": 30.41657,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 11.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7445",
+      "ad": "Erenler Center",
+      "operator": "solarşarj",
+      "adres": "Hacıoğlu Mahallesi Sakarbaba Caddesi Erenler / SAKARYA",
+      "ilce": null,
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.765103,
+      "boylam": 30.400432,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.89,
+        "dc": 13.89,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11959",
+      "ad": "DİDİ OTEL",
+      "operator": "GezCar",
+      "adres": "Kırkpınar Hasanpaşa Mahallesi İstasyon 3 Caddesi  No:55 Sapanca / SAKARYA",
+      "ilce": null,
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.700011,
+      "boylam": 30.222197,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19647",
+      "ad": "BG Sapanca Otel",
+      "operator": "evbee",
+      "adres": "Yanık Mahallesi Orta 1 Sokağı  No:25 Sapanca / SAKARYA",
+      "ilce": null,
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.6925,
+      "boylam": 30.1811,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11621",
+      "ad": "Saklı Göl",
+      "operator": "ROYAL",
+      "adres": "Karapınar Mahallesi Korucuk Yolu Üzeri Caddesi  No:65/1 Adapazarı / SAKARYA",
+      "ilce": null,
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.854538,
+      "boylam": 30.300183,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15357",
+      "ad": "AKM Charge Sakarya/Pamukova 11kW - 2AC",
+      "operator": "akmcharge",
+      "adres": "Cumhuriyet Mahallesi Ankara Caddesi  No:176  Akmercan Gepa Bm Binası Pamukova / SAKARYA",
+      "ilce": null,
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.505989,
+      "boylam": 30.157766,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21604",
+      "ad": "SERDİVAN AVM",
+      "operator": "Sepaş Akıllı Çözümler Anonim Şirketi",
+      "adres": "Arabacıalanı Mahallesi Mert Sokağı  No:25 Serdivan / SAKARYA",
+      "ilce": null,
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 40.778853,
+      "boylam": 30.365033,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 10.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6727",
+      "ad": "ESBİ BİLİŞİM",
+      "operator": "Fast-Go",
+      "adres": "Yeni Mahallesi Sakarya Caddesi  No:325  Esbi Bilgisayar Erenler / SAKARYA",
+      "ilce": null,
+      "gucKw": 8,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.752661,
+      "boylam": 30.415393,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7447",
+      "ad": "Türkyolu Oto Lasitk",
+      "operator": "solarşarj",
+      "adres": "İstiklal Mahallesi Sanayii Cad Caddesi  No:75 Serdivan / SAKARYA",
+      "ilce": null,
+      "gucKw": 7,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.768772,
+      "boylam": 30.380345,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.89,
+        "dc": 13.89,
+        "birim": "TL/kWh"
+      }
+    }
+  ]
+}

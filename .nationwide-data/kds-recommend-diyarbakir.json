@@ -1,0 +1,3248 @@
+{
+  "kaynak": "EPDK şarj ağı işletmeci kayıtları",
+  "guncellendi": "2026-12-07",
+  "lisans": "Kaynak gösterilerek alıntılanabilir: eŞarjRadar (esarjradar.com)",
+  "il": "Diyarbakır",
+  "sayfa": "https://esarjradar.com/diyarbakir-sarj-istasyonlari/",
+  "toplam": 156,
+  "istasyonlar": [
+    {
+      "epdkNo": "ŞRJ/12860",
+      "ad": "Arm Diyarbakır - Skoda",
+      "operator": "D-Charge",
+      "adres": "Cumhuriyet Mahallesi  No:Skoda Plaza / 196 Yenişehir / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 360,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.9474,
+      "boylam": 40.2345,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9210",
+      "ad": "ASTORŞARJ CEYLAN KARAVİL PARK AVM",
+      "operator": "ASTOR",
+      "adres": "Fırat Mahallesi  No:98 Kayapınar / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 300,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.92874,
+      "boylam": 40.17087,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20913",
+      "ad": "Mega Arslan Plaza",
+      "operator": "Trugo",
+      "adres": "Peyas Mahallesi Kayapınar / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 37.9263,
+      "boylam": 40.1515,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23536",
+      "ad": "Ergani Ergünler Akaryakıt İstasyonu",
+      "operator": "Trugo",
+      "adres": "Fevzi Çakmak Mahallesi  Ergani Yolu Üzeri Ergani / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.24642,
+      "boylam": 39.780909,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17243",
+      "ad": "Anemon Suit Residence Hotel",
+      "operator": "PROMASTER",
+      "adres": "Fırat Mahallesi 589/1 Sokağı  No:1 Kayapınar / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.918971,
+      "boylam": 40.129891,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 7,
+        "dc": 9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10378",
+      "ad": "Miram Diyarbakır - Cupra",
+      "operator": "D-Charge",
+      "adres": "Seyrantepe Mahallesi  No:30/3 Yenişehir / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.933877,
+      "boylam": 40.211265,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11585",
+      "ad": "Dicle Diyarbakır - Volkswagen",
+      "operator": "D-Charge",
+      "adres": "Fabrika Mahallesi Elazığ Caddesi Yenişehir / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.967013,
+      "boylam": 40.174465,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1720",
+      "ad": "ÖZEL BAĞLAR HASTANESİ",
+      "operator": "EN YAKIT",
+      "adres": "Kaynartepe Mahallesi Nükhet Çoşkun Caddesi  No:87/3 Bağlar / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.91897,
+      "boylam": 40.20765,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9910",
+      "ad": "ODABAŞI OPET",
+      "operator": "EN YAKIT",
+      "adres": "Dökmetaş Mahallesi Yenişehir / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.004436,
+      "boylam": 40.119919,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21546",
+      "ad": "Akcan Otomotiv Volvo",
+      "operator": "EN YAKIT",
+      "adres": "Çölgüzeli Mahallesi 296 Sokağı  Şanlıurfa Yolu 8.km Kayapınar / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.91277,
+      "boylam": 40.095857,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10691",
+      "ad": "Otojet - Mir U Beg Petrol",
+      "operator": "Otojet",
+      "adres": "Fırat Mahallesi  No:68 Kayapınar / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.923374,
+      "boylam": 40.14958,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7961",
+      "ad": "Shell Bismil",
+      "operator": "Trugo",
+      "adres": "Diyarbakır Batman Yolu Mahallesi Bismil / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.8452,
+      "boylam": 40.7027,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13541",
+      "ad": "Diyarbakır Nay Petrol",
+      "operator": "Trugo",
+      "adres": "Kolludere Mahallesi Bağlar / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.873924,
+      "boylam": 40.069809,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14816",
+      "ad": "Kaplaner Akaryakıt İstasyonu",
+      "operator": "Trugo",
+      "adres": "Yeşilköy Mahallesi Sur / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.987828,
+      "boylam": 40.371973,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10934",
+      "ad": "Diyarbakır Ticaret Borsası",
+      "operator": "Trugo",
+      "adres": "Bağcılar Mahallesi Bağlar / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.9165,
+      "boylam": 40.131,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5774",
+      "ad": "Winstown AVM",
+      "operator": "Trugo",
+      "adres": "Talaytepe Mahallesi 4005 Caddesi  No:1 Kayapınar / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.968372,
+      "boylam": 40.155286,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10933",
+      "ad": "Togg Store Diyarbakır",
+      "operator": "Trugo",
+      "adres": "Yolboyu Pirinçlik Mahallesi  No:7  Diyarbakır Şanlıurfa Yolu 20. Km Merkez / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.900573,
+      "boylam": 40.0432,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14819",
+      "ad": "Shell Dicle Mahallesi",
+      "operator": "Trugo",
+      "adres": "Özdemir Mahallesi Yeni Mardin Yolu Caddesi Bağlar / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.8698,
+      "boylam": 40.2211,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18894",
+      "ad": "Winstown AVM-2",
+      "operator": "Trugo",
+      "adres": "Talaytepe Mahallesi 4005 Caddesi Merkez / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.9682,
+      "boylam": 40.155,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6637",
+      "ad": "Oto Seç, Diyarbakır",
+      "operator": "eşarj",
+      "adres": "Fabrika Mahallesi  Birtane Gold Office Altı Yenişehir / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.964703,
+      "boylam": 40.177002,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15237",
+      "ad": "Çavuşoğlu Otomotiv, Diyarbakır",
+      "operator": "eşarj",
+      "adres": "Bağcılar Mahallesi  No:269  500 Evler Kavşağı Bağlar / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.9129,
+      "boylam": 40.1121,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19249",
+      "ad": "ASPLUS FORUM NOVOTEL",
+      "operator": "ASPLUS",
+      "adres": "Fabrika Mahallesi Yenişehir / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.95669,
+      "boylam": 40.185095,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11093",
+      "ad": "Asplus Big Mama's",
+      "operator": "ASPLUS",
+      "adres": "Mezopotamya Mahallesi 607 Sokağı  Mahal Deluxe Cafe Kayapınar / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.9415,
+      "boylam": 40.1411,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11094",
+      "ad": "Asplus Nevada Cafe",
+      "operator": "ASPLUS",
+      "adres": "Mezopotamya Mahallesi İdare Binası Caddesi  No:50/18 Kayapınar / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.9367,
+      "boylam": 40.1543,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21329",
+      "ad": "ASPLUS TOPTANCILAR SİTESİ",
+      "operator": "ASPLUS",
+      "adres": "Bağcılar Mahallesi Yenihal Caddesi  No:4/1 Bağlar / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.9273,
+      "boylam": 40.1852,
+      "yesilEnerji": false,
+      "mekanTuru": "sanayi",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23400",
+      "ad": "ASPLUS URFA YOLU DAĞLI PETROL",
+      "operator": "ASPLUS",
+      "adres": "Bağcılar Mahallesi  No:253 Bağlar / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.91179,
+      "boylam": 40.09412,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15366",
+      "ad": "ASPLUS CEYLAN KARAVİL AVM SİTESİ",
+      "operator": "ASPLUS",
+      "adres": "Fırat Mahallesi Urfa Yolu Üzeri Caddesi  No:98 Kayapınar / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.9288,
+      "boylam": 40.1703,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12392",
+      "ad": "DİYARBAKIR MEMORIAL",
+      "operator": "ekojet",
+      "adres": "Peyas Mahallesi  No:12 Kayapınar / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.93638,
+      "boylam": 40.18772,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/22387",
+      "ad": "ASTORŞARJ KAYAPINAR ÖZEL BATI HASTANESİ",
+      "operator": "ASTOR",
+      "adres": "Diclekent Mahallesi  No:100 Kayapınar / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.946236,
+      "boylam": 40.176599,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21877",
+      "ad": "Dicle Üniv. Diş Hekimliği Fakültesi",
+      "operator": "AUTOVOLT",
+      "adres": "Dicle Üniversitesi Diş Hekimliğifakültesi Caddesi  Dicle Üniversitesi Kampüsü Sur / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.9202,
+      "boylam": 40.2694,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9,
+        "dc": 10.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21878",
+      "ad": "Dicle Üniv. Sivil Havacılık YO",
+      "operator": "AUTOVOLT",
+      "adres": "Dicle Üniversitesi Sivil Havacılık Yüksek Okulu Caddesi  Dicle Üniversitesi Kampüsü Sur / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.9153,
+      "boylam": 40.2753,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9,
+        "dc": 10.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17309",
+      "ad": "Opet Avcıkıran Petrol",
+      "operator": "wat mobilite",
+      "adres": "Fırat Mahallesi  No:172 Kayapınar / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.9181,
+      "boylam": 40.134,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19206",
+      "ad": "Opet ALP Petrol",
+      "operator": "wat mobilite",
+      "adres": "Fevzi Çakmak Mahallesi  Diyarbakır Yolu 3.km Ergani / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.242106,
+      "boylam": 39.78367,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9415",
+      "ad": "Oto Seç Auto King Diyarbakır",
+      "operator": "POWERŞARJ",
+      "adres": "Fırat Mahallesi Kayapınar / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.9294,
+      "boylam": 40.1424,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22688",
+      "ad": "Fırat Bulvarı, Kayapınar - DC",
+      "operator": "Otopriz",
+      "adres": "Fırat Mahallesi  No:127/1 Kayapınar / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 160,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.12897,
+      "boylam": 37.94063,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5518",
+      "ad": "NİNOVA PARK AVM",
+      "operator": "MYCHARGE",
+      "adres": "Selahattin Eyyubi Mahallesi Bayındırlık Caddesi  No:13/1 Bağlar / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 160,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 9,
+      "enlem": 37.93431,
+      "boylam": 40.20253,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 10.65,
+        "dc": 15,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5769",
+      "ad": "Otojet - Özkılıç Renault",
+      "operator": "Otojet",
+      "adres": "Bağcılar Mahallesi Şanlıurfa Karayolu Caddesi 1107 Sokağı Bağlar / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 150,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.928823,
+      "boylam": 40.17886,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19889",
+      "ad": "Shell Forum Diyarbakır",
+      "operator": "Trugo",
+      "adres": "Fabrika Mahallesi Elazığ Caddesi  No:153 Yenişehir / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 150,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.9558,
+      "boylam": 40.1869,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8903",
+      "ad": "ÖNİZŞARJ CLUB MARDUK SPA&FİTNESS",
+      "operator": "önizşarj",
+      "adres": "Mezopotamya Mahallesi 601 Sokağı  No:5 Kayapınar / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.93839,
+      "boylam": 40.142753,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.28,
+        "dc": 10.48,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10838",
+      "ad": "Özel Yediiklim Okulları",
+      "operator": "CheckPoint",
+      "adres": "Fırat Mahallesi Mahallesi 583 Caddesi Kayapınar / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.931194,
+      "boylam": 40.12702,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 6.49,
+        "dc": 8.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9434",
+      "ad": "Kilim Mobilya",
+      "operator": "CheckPoint",
+      "adres": "Peyas Mah. Mahallesi Selehattin Eyyübi Cad. Caddesi  No:26C  Hamzaoğulları Sitesi Altı Kayapınar / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.939086,
+      "boylam": 40.181209,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 6.49,
+        "dc": 8.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9719",
+      "ad": "Ncity AVM Diyarbakır",
+      "operator": "CheckPoint",
+      "adres": "Selehattin Eyyubi Mahallesi  No:50 Bağlar / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.929823,
+      "boylam": 40.205331,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 6.49,
+        "dc": 8.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9422",
+      "ad": "Ergani2 Kemaliye",
+      "operator": "CheckPoint",
+      "adres": "Makamdağı Mahallesi Ergani Dicle Yolu Caddesi Ergani / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.269116,
+      "boylam": 39.7899,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 6.49,
+        "dc": 8.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9430",
+      "ad": "Mega Sanayi Sitesi",
+      "operator": "CheckPoint",
+      "adres": "Topraktaş Mahallesi Topraktaş Kümeevler Caddesi  No:72A-21  Mega Sanayi Sitesi Bağlar / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.886056,
+      "boylam": 39.991441,
+      "yesilEnerji": false,
+      "mekanTuru": "sanayi",
+      "fiyat": {
+        "ac": 6.49,
+        "dc": 8.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10839",
+      "ad": "Şehri Park",
+      "operator": "CheckPoint",
+      "adres": "Mezopotamya Bulvarı Mahallesi 601 Caddesi Kayapınar / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.939094,
+      "boylam": 40.140688,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 6.49,
+        "dc": 8.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9431",
+      "ad": "Ergani1 Elazığ Yolu",
+      "operator": "CheckPoint",
+      "adres": "Elazığ Caddesi Caddesi  11. Etap A Blok Altı Ergani / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.24808,
+      "boylam": 39.779422,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 6.49,
+        "dc": 8.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5813",
+      "ad": "PLAZA OTEL",
+      "operator": "Fast-Go",
+      "adres": "Yenişehir Mahallesi Prof. Dr. Selahattin Yazıcıoğlu Caddesi  No:3 /1 Yenişehir / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.9203,
+      "boylam": 40.2339,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7038",
+      "ad": "SAYAR PETROL",
+      "operator": "Fast-Go",
+      "adres": "Fatih Mahallesi Mezarlık Caddesi  Mardin Yolu 1.km Çınar / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.423398,
+      "boylam": 40.253976,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10377",
+      "ad": "Miram Diyarbakır - Audi",
+      "operator": "D-Charge",
+      "adres": "Seyrantepe Sanayi Mahallesi  No:30/3 Yenişehir / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.934283,
+      "boylam": 40.210721,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13275",
+      "ad": "Arm Diyarbakır - Skoda Servis",
+      "operator": "D-Charge",
+      "adres": "Cumhuriyet Mahallesi  No:196 Yenişehir / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.9474,
+      "boylam": 40.2345,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7782",
+      "ad": "Dünyapark, Kayapınar - DC",
+      "operator": "Otopriz",
+      "adres": "Fırat Mahallesi 595 Sokağı  No:4 Kayapınar / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.931001,
+      "boylam": 40.150975,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18338",
+      "ad": "Wyndham Garden, Yenişehir - DC",
+      "operator": "Otopriz",
+      "adres": "Yenişehir Mahallesi Dr.şeref İnalöz Caddesi  No:28 Yenişehir / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.9226,
+      "boylam": 40.2386,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20023",
+      "ad": "Aycenter Plaza, Kayapınar - DC, AC 1, AC 2",
+      "operator": "Otopriz",
+      "adres": "Talaytepe Mahallesi 21070 Sokağı Kayapınar / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.983997,
+      "boylam": 40.141471,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18936",
+      "ad": "Öz Miranlı Petrol, Kayapınar - DC",
+      "operator": "Otopriz",
+      "adres": "Fırat Mahallesi  No:174 Kayapınar / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.9212,
+      "boylam": 40.1458,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19079",
+      "ad": "Diclekent Petrol, Kayapınar - DC",
+      "operator": "Otopriz",
+      "adres": "Huzurevleri Mahallesi  No:66 Kayapınar / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.944,
+      "boylam": 40.1852,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23518",
+      "ad": "Ceylan Karavil Park AVM Kapalı Otopark",
+      "operator": "Trugo",
+      "adres": "Peyas Mahallesi Kayapınar Caddesi  No:4 Kayapınar / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.17051,
+      "boylam": 37.92876,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6426",
+      "ad": "Otopratik (Miram), Diyarbakır",
+      "operator": "eşarj",
+      "adres": "Elazığ Yolu 2. San. Sitesi Cami Karşısı Mahallesi Yenişehir / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.942111,
+      "boylam": 40.20225,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9018",
+      "ad": "Citroen Başdaş, Diyarbakır",
+      "operator": "eşarj",
+      "adres": "Çölgüzeli Mahallesi  Diyarbakır-şanlıurfa Yolu 12. Km Bağlar / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.911833,
+      "boylam": 40.092444,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10152",
+      "ad": "Propratik (Çağlayan Kardeşler), Diyarbakır",
+      "operator": "eşarj",
+      "adres": "Çeltikli Mahallesi  No:227  Batman – Bismil Karayolu 22.km Bismil / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.863933,
+      "boylam": 40.899183,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16318",
+      "ad": "Gelecek Otomotiv, Diyarbakır",
+      "operator": "eşarj",
+      "adres": "Bağcılar Mahallesi  No:175 Kayapınar / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.925892,
+      "boylam": 40.166961,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15367",
+      "ad": "ASPLUS WİNSTOWN AVM 2",
+      "operator": "ASPLUS",
+      "adres": "Talaytepe Mahallesi 4005. Sokağı  No:183 Kayapınar / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.968351,
+      "boylam": 40.154924,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22434",
+      "ad": "ASPLUS DİCLEHAN OPET PETROL",
+      "operator": "ASPLUS",
+      "adres": "Fırat Mahallesi Nazım Hikmet Caddesi Kayapınar / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.93265,
+      "boylam": 40.13805,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18514",
+      "ad": "ASPLUS HMT PLAZA",
+      "operator": "ASPLUS",
+      "adres": "Medya Mahallesi 629 Sokağı  No:11/B/1 Kayapınar / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.9545,
+      "boylam": 40.1683,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19594",
+      "ad": "Güven Life Düğün Salonu",
+      "operator": "varr TM",
+      "adres": "Mezopatamya Mahallesi Stat Yolu Caddesi 601 Sokağı  No:4A Kayapınar / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.938984,
+      "boylam": 40.140173,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20155",
+      "ad": "PLAZA OTEL DİYARBAKIR",
+      "operator": "KRNENERJİ ŞARJ İSTASYONLARI",
+      "adres": "Yenişehir Mahallesi Prof. Dr. Selahattin Yazıoğlu Caddesi  No:3 /1 Yenişehir / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.9203,
+      "boylam": 40.2339,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.98,
+        "dc": 12.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20324",
+      "ad": "SAYAR PETROL",
+      "operator": "KRNENERJİ ŞARJ İSTASYONLARI",
+      "adres": "Fatih Mahallesi Mezarlık Tavşantepe Mardin Yolu 1. Km Caddesi Çınar / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.7094,
+      "boylam": 40.4277,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.98,
+        "dc": 12.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23629",
+      "ad": "KÜRE PETROL OFİSİ",
+      "operator": "GREEN SCIENCE",
+      "adres": "Seyh Samil Mahallesi 500/1 Caddesi  No:6 Bağlar / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.7429,
+      "boylam": 33.6776,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 7.7,
+        "dc": 9.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24518",
+      "ad": "Daday Sunpet Işık Petrol",
+      "operator": "GREEN SCIENCE",
+      "adres": "Seyh Samil Mahallesi 500/1 Caddesi  No:6 Bağlar / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.472839,
+      "boylam": 33.451442,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 7.7,
+        "dc": 9.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7960",
+      "ad": "Shell Diyarbakır Şanlıurfa Çıkışı",
+      "operator": "Trugo",
+      "adres": "Yol Boyu Pirinçlik Mahallesi Kayapınar / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 90,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.8912,
+      "boylam": 40.0074,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7959",
+      "ad": "Shell Diyarbakır Şanlıurfa Girişi",
+      "operator": "Trugo",
+      "adres": "Yol Boyu Pirinçlik Mahallesi  Şanlıurfa Diyarbakır Yolu Kayapınar / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 90,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.8892,
+      "boylam": 40.0036,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19592",
+      "ad": "GO - Kayapınar",
+      "operator": "varr TM",
+      "adres": "Mezopatamya Mahallesi  No:70 Kayapınar / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 80,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.939047,
+      "boylam": 40.139619,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23692",
+      "ad": "TUNCER ÖKMEN PETROL SİLVAN",
+      "operator": "CheckPoint",
+      "adres": "Kulfa Mahallesi Gazi Caddesi  No:250 Silvan / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.13525,
+      "boylam": 41.029542,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 6.49,
+        "dc": 8.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22151",
+      "ad": "Max UPS DC",
+      "operator": "tunçmatik",
+      "adres": "Diclekent Mahallesi 618 Sokağı  No:2 /Delfina 2 Sitesi C Blok Altı Kayapınar / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.949473,
+      "boylam": 40.159937,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8440",
+      "ad": "Otojet - Karpet Petrol",
+      "operator": "Otojet",
+      "adres": "Huzurevleri Mahallesi  No:11 Kayapınar / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.9572,
+      "boylam": 40.1726,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24095",
+      "ad": "Eryıl Akaryakıt, Sur - DC",
+      "operator": "Otopriz",
+      "adres": "Mermer Mahallesi Sur / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.44435,
+      "boylam": 38.09876,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19248",
+      "ad": "ASPLUS ÇEYSA CENTROPOL MERKEZ OFİS",
+      "operator": "ASPLUS",
+      "adres": "Bağcılar Mahallesi Bağlar / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.9208,
+      "boylam": 40.1511,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11318",
+      "ad": "City Park AVM",
+      "operator": "zes",
+      "adres": "Huzurevleri Mahallesi  Roboski Parkı Karşısı Kayapınar / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.942818,
+      "boylam": 40.186433,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1764",
+      "ad": "FORUM DİYARBAKIR AVM-AÇIK OTOPARK",
+      "operator": "zes",
+      "adres": "Fabrika Mahallesi  No:165 Yenişehir / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.958627,
+      "boylam": 40.183718,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1763",
+      "ad": "Forum Diyarbakır AVM Kapalı Otopark",
+      "operator": "zes",
+      "adres": "Fabrika Mahallesi  No:165 Yenişehir / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 37.957879,
+      "boylam": 40.182013,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7512",
+      "ad": "Metro Market Diyarbakır",
+      "operator": "zes",
+      "adres": "Bağcılar Mahallesi  No:207 Bağlar / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 37.918937,
+      "boylam": 40.141312,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5158",
+      "ad": "ALACAN OTOMOTİV",
+      "operator": "PROMASTER",
+      "adres": "Fabrika Mahallesi  No:225-1 Yenişehir / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 50,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.967064,
+      "boylam": 40.174347,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 7,
+        "dc": 9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14697",
+      "ad": "ASPLUS AKSA SOĞUTMA",
+      "operator": "ASPLUS",
+      "adres": "Üçkuyu Mahallesi  No:236/BA Yenişehir / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 45,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.9789,
+      "boylam": 40.1563,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10348",
+      "ad": "LİV SUİT HOTEL",
+      "operator": "VOLTRUN",
+      "adres": "Huzurevleri Mahallesi  No:24 Kayapınar / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 44,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.935313,
+      "boylam": 40.200448,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1817",
+      "ad": "Başakşehir 1",
+      "operator": "turuncu mühendislik",
+      "adres": "Köseli Mahallesi Bismil / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.836179,
+      "boylam": 40.635851,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9,
+        "dc": 12,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1977",
+      "ad": "Başakşehir 2",
+      "operator": "turuncu mühendislik",
+      "adres": "Köseli Mahallesi Bismil / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.836115,
+      "boylam": 40.636042,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9,
+        "dc": 12,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4655",
+      "ad": "DİYARBAKIR YENİ STADYUM BURGERKİNG",
+      "operator": "turuncu mühendislik",
+      "adres": "Fırat Mahallesi  No:127 Kayapınar / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.94015,
+      "boylam": 40.129975,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9,
+        "dc": 12,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7326",
+      "ad": "LYRA GARDEN#BLUE ENERJİ#",
+      "operator": "ŞarjMatik",
+      "adres": "Konak Mahallesi Pir Konak Sokağı  No:43 Eğil / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 38.186984,
+      "boylam": 40.136083,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/17357",
+      "ad": "DİYARBAKIR YENİ STANDYUM BURGERKİNG",
+      "operator": "PROMASTER",
+      "adres": "Fırat Mahallesi  No:127 Kayapınar / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.940014,
+      "boylam": 40.129906,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 7,
+        "dc": 9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5603",
+      "ad": "TÜVTÜRK Araç Muayene İstasyonu-Merkez/DİYARBAKIR",
+      "operator": "TÜVTURK",
+      "adres": "Bağcılar Mahallesi Zümrüt Kent Caddesi  No:74 Merkez / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.91846,
+      "boylam": 40.15347,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9406",
+      "ad": "Max UPS Enerji",
+      "operator": "tunçmatik",
+      "adres": "Diclekent Mahallesi 618 Sokağı  No:2 /Delfina 2 Sitesi C Blok Altı Kayapınar / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.949625,
+      "boylam": 40.160006,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24278",
+      "ad": "Diyarpark 2 Sitesi",
+      "operator": "tunçmatik",
+      "adres": "İclekent Mahallesi  No:Diyarpark 2 Sitesi Kayapınar / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.948998,
+      "boylam": 40.163077,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18661",
+      "ad": "Liva Yapı, Kayapınar - AC",
+      "operator": "Otopriz",
+      "adres": "Mezopotamya Mahallesi Stadyum Caddesi Kayapınar / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.944,
+      "boylam": 40.1243,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20150",
+      "ad": "DEDAŞ, Kayapınar - AC",
+      "operator": "Otopriz",
+      "adres": "Bağcılar Mahallesi  No:119 Kayapınar / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.930588,
+      "boylam": 40.177713,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11384",
+      "ad": "ASPLUS HANGAR OTO",
+      "operator": "ASPLUS",
+      "adres": "Bağcılar Mahallesi  No:223/B Bağlar / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.917562,
+      "boylam": 40.135665,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11095",
+      "ad": "Asplus Winstown Avm",
+      "operator": "ASPLUS",
+      "adres": "Talaytepe Mahallesi 4005 Sokağı  No:1/183 Kayapınar / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.969214,
+      "boylam": 40.154308,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20354",
+      "ad": "ASPLUS ÇEYSA SERHAT PLAZA",
+      "operator": "ASPLUS",
+      "adres": "Fırat Mahallesi 507 Sokağı Kayapınar / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.926,
+      "boylam": 40.1629,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23748",
+      "ad": "ASPLUS BULUTBEY VENEZIA KONUTLARI",
+      "operator": "ASPLUS",
+      "adres": "Fabrika Mahallesi 809 Sokağı  No:8A/1 Yenişehir / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 10,
+      "enlem": 37.97038,
+      "boylam": 40.16329,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23761",
+      "ad": "ASPLUS SUN 3 SİTESİ",
+      "operator": "ASPLUS",
+      "adres": "Bağcılar Mahallesi 1205/1 Sokağı Bağlar / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.91969,
+      "boylam": 40.15049,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24038",
+      "ad": "ASPLUS BULUT ANATOLIA SİTESİ",
+      "operator": "ASPLUS",
+      "adres": "Talaytepe Mahallesi 4003 Sokağı  No:3 Kayapınar / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.96415,
+      "boylam": 40.15139,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24039",
+      "ad": "ASPLUS ÖZAY SİTESİ",
+      "operator": "ASPLUS",
+      "adres": "Talaytepe Mahallesi 4035/3 Sokağı  No:1A/1 Kayapınar / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.95595,
+      "boylam": 40.12785,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11357",
+      "ad": "ASPLUS UĞUR OKULLARI",
+      "operator": "ASPLUS",
+      "adres": "Kemaliye Mahallesi  Kemaliye Yakacık Mevki Ergani / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.282393,
+      "boylam": 39.781104,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11852",
+      "ad": "ASPLUS ÖNYA PARK PLAZA",
+      "operator": "ASPLUS",
+      "adres": "Medya Mahallesi Mahallesi Kayapınar / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.9561,
+      "boylam": 40.17,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14032",
+      "ad": "ASPLUS POSİTİVE PLAZA",
+      "operator": "ASPLUS",
+      "adres": "Talaytepe Mahallesi 4003. Sokağı  No:4/A 101 Kayapınar / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.9668,
+      "boylam": 40.1527,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17231",
+      "ad": "ASPLUS 75 ADRESS PLAZA",
+      "operator": "ASPLUS",
+      "adres": "Mezopotamya Mahallesi 326. Sokağı  No:9 Kayapınar / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.9384,
+      "boylam": 40.1568,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17340",
+      "ad": "ASPLUS STAR OFFİCE",
+      "operator": "ASPLUS",
+      "adres": "Bağcılar Mahallesi Mahallesi 1207. Sokak Sokağı  No:1A/5 Bağlar / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.9186,
+      "boylam": 40.1408,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19002",
+      "ad": "ASPLUS CORNER OFFİCE",
+      "operator": "ASPLUS",
+      "adres": "Talaytepe Mahallesi  No:6FA Kayapınar / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.9837,
+      "boylam": 40.1383,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19872",
+      "ad": "ASPLUS ÇÖLGÜZELİ ADLİYE LOJMANLARI",
+      "operator": "ASPLUS",
+      "adres": "Barış Mahallesi 1054 Sokağı  No:ÇÖLGÜZELİ 870 TOKİ Kayapınar / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.9259,
+      "boylam": 40.1061,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20826",
+      "ad": "ASPLUS FORUM ADLİYE LOJMANLARI",
+      "operator": "ASPLUS",
+      "adres": "Fabrika Mahallesi 761 Sokağı  No:5 Yenişehir / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.9557,
+      "boylam": 40.1833,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21328",
+      "ad": "ASPLUS GORDİON MAHAL KONAKLARI",
+      "operator": "ASPLUS",
+      "adres": "Talaytepe Mahallesi 4006 Sokak Sokağı  No:4D  Gordion Mahal Konakları D Blok Kayapınar / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.9708,
+      "boylam": 40.1556,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21480",
+      "ad": "ASPLUS ABLAKLAR DÍCLE CİTY",
+      "operator": "ASPLUS",
+      "adres": "Bağcılar Mahallesi 1226 Sokağı  No:2 a Bağlar / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.9141,
+      "boylam": 40.1261,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21896",
+      "ad": "ASPLUS AGC TUNÇ FLORYA PARK",
+      "operator": "ASPLUS",
+      "adres": "Medya Mahallesi 638. Sokak Sokağı Kayapınar / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.9702,
+      "boylam": 40.1606,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21989",
+      "ad": "ASPLUS URFA YOLU POLİS LOJMANLARI",
+      "operator": "ASPLUS",
+      "adres": "Polis Lojmanları Mahallesi Urfa Yolu Üzeri Caddesi Kayapınar / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.9323,
+      "boylam": 40.1856,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22293",
+      "ad": "ASPLUS YILDIZ YAPI VİZYON REZİDANCE",
+      "operator": "ASPLUS",
+      "adres": "Barış Mahallesi 1011 Sokağı  No:2A/32 Kayapınar / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.9145,
+      "boylam": 40.11531,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23156",
+      "ad": "ASPLUS VEGA 50 SİTESİ",
+      "operator": "ASPLUS",
+      "adres": "Fabrika Mahallesi 808/1 Sokağı Yenişehir / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.97298,
+      "boylam": 40.16239,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23455",
+      "ad": "ASPLUS TEMA YAŞAM SİTESİ",
+      "operator": "ASPLUS",
+      "adres": "Talaytepe Mahallesi 4013 Sokağı  No:2C/42 Kayapınar / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.98206,
+      "boylam": 40.1321,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23483",
+      "ad": "ASPLUS LİMKAY SİTESİ",
+      "operator": "ASPLUS",
+      "adres": "Mezopotamya Mahallesi 298 Sokağı  No:9/A Kayapınar / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.94431,
+      "boylam": 40.16332,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24339",
+      "ad": "ASPLUS CITY FLOWERS 2 SİTESİ",
+      "operator": "ASPLUS",
+      "adres": "Peyas Mahallesi 7. Sokağı Kayapınar / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.95637,
+      "boylam": 40.16469,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24341",
+      "ad": "ASPLUS ALINAK KUTAY PALADYUM KONUTLARI",
+      "operator": "ASPLUS",
+      "adres": "Fırat Mahallesi Nazım Hikmet Caddesi  No:53A/1 Kayapınar / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.93424,
+      "boylam": 40.13349,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24525",
+      "ad": "ASPLUS DİYARTREND LİFE SİTESİ",
+      "operator": "ASPLUS",
+      "adres": "Medya Mahallesi 639/1 Sokağı  No:2A/1 Kayapınar / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.96113,
+      "boylam": 40.16228,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24526",
+      "ad": "ASPLUS KAYALAR TOWERS SİTESİ",
+      "operator": "ASPLUS",
+      "adres": "Peyas Mahallesi 607 Sokağı  No:12 Kayapınar / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.94002,
+      "boylam": 40.14676,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24527",
+      "ad": "ASPLUS ZANA LEZGİN MARKA PARK EVLERİ",
+      "operator": "ASPLUS",
+      "adres": "Medya Mahallesi 638 Sokağı  No:5 Kayapınar / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.96941,
+      "boylam": 40.16119,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12393",
+      "ad": "DİCLE MEMORIAL",
+      "operator": "ekojet",
+      "adres": "Fırat Mahallesi Urfa Yolu Caddesi 507. Sokak Sokağı  No:150 Dicle / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.9254,
+      "boylam": 40.162,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/15602",
+      "ad": "Dibor Boru",
+      "operator": "Sky World Solar Enerji",
+      "adres": "Oyalı Osb Mahallesi 28 Caddesi  No:4/2 Eğil / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.103972,
+      "boylam": 40.066361,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/15648",
+      "ad": "Disan Grup",
+      "operator": "Sky World Solar Enerji",
+      "adres": "Yaytaş Mahallesi Organize Sanayi 15. Caddesi  No:24/1 Yenişehir / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.07565,
+      "boylam": 40.062564,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/15650",
+      "ad": "Mina Galvaniz Diyarbakır",
+      "operator": "Sky World Solar Enerji",
+      "adres": "Yaytaş Mahallesi Organize Sanayi 11. Caddesi  No:11 Yenişehir / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 38.075729,
+      "boylam": 40.06242,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/15706",
+      "ad": "Organize Sanayi İdari Binna",
+      "operator": "Sky World Solar Enerji",
+      "adres": "Elazığ Yolu 22.km Caddesi Yenişehir / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 38.07602,
+      "boylam": 40.04038,
+      "yesilEnerji": false,
+      "mekanTuru": "sanayi",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/23198",
+      "ad": "AZD Konutları",
+      "operator": "Sky World Solar Enerji",
+      "adres": "Diclekent Mahallesi 616 Sokağı Kayapınar / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.16316,
+      "boylam": 37.95156,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/23199",
+      "ad": "Çeysa Park",
+      "operator": "Sky World Solar Enerji",
+      "adres": "Talaytepe Mahallesi 4002 Caddesi 2a Sokağı  No:26 Kayapınar / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.14321,
+      "boylam": 37.96297,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/23200",
+      "ad": "Ed-Yıl Paris Villaları",
+      "operator": "Sky World Solar Enerji",
+      "adres": "Yukarıkılıçtaşı Mahallesi 6120 Sokağı  No:3a Sur / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.26957,
+      "boylam": 37.9674,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/23205",
+      "ad": "Ronay Park",
+      "operator": "Sky World Solar Enerji",
+      "adres": "Mezopotamya Mahallesi 281 Caddesi  No:1317/3 Kayapınar / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.16694,
+      "boylam": 37.94574,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/23214",
+      "ad": "İpek Şehir Konutları",
+      "operator": "Sky World Solar Enerji",
+      "adres": "Peyaş Mahallesi 617 Sokağı  No:12 Kayapınar / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.16251,
+      "boylam": 37.95166,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/852",
+      "ad": "Asmin Petrol",
+      "operator": "zes",
+      "adres": "Yeşilvadi Mahallesi Yeni Mardin Yolu Caddesi  No:307 Sur / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.833062,
+      "boylam": 40.246227,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/855",
+      "ad": "Marallar Petrol Diyarbakır",
+      "operator": "zes",
+      "adres": "Köprübaşı Mahallesi  No:545 Sur / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.982406,
+      "boylam": 40.362925,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/859",
+      "ad": "Temsan AŞ Diyarbakır",
+      "operator": "zes",
+      "adres": "Dökmetaş Mahallesi  No:429 Kayapınar / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.003421,
+      "boylam": 40.1096,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21776",
+      "ad": "Dicle Üniv. Eczacılık Fakültesi",
+      "operator": "AUTOVOLT",
+      "adres": "Dicle Üniversitesi Eczacılık Fakültesi Caddesi  Dicle Üniversitesi Kampüsü Sur / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.917484,
+      "boylam": 40.26963,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9,
+        "dc": 10.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21777",
+      "ad": "Dicle Üniv. Eğitim Fakültesi",
+      "operator": "AUTOVOLT",
+      "adres": "Dicle Üniversitesi Eğitim Fakültesi Caddesi  Dicle Üniversitesi Kampüsü Sur / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.9067,
+      "boylam": 40.2741,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9,
+        "dc": 10.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21778",
+      "ad": "Dicle Üniv. Hukuk Fakültesi",
+      "operator": "AUTOVOLT",
+      "adres": "Dicle Üniversitesi Hukuk Fakültesi Caddesi  Dicle Üniversitesi Kampüsü Sur / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.9079,
+      "boylam": 40.2777,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9,
+        "dc": 10.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21779",
+      "ad": "Dicle Üniv. İletişim Fakültesi",
+      "operator": "AUTOVOLT",
+      "adres": "Dicle Üniversitesi İibf Fakültesi Caddesi  Dicle Üniversitesi Kampüsü Sur / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.905,
+      "boylam": 40.2784,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9,
+        "dc": 10.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21780",
+      "ad": "Dicle Üniv. Meslek Yüksek Okulu",
+      "operator": "AUTOVOLT",
+      "adres": "Dicle Üniversitesi Meslek Yüksek Okulu Caddesi  Dicle Üniversitesi Kampüsü Sur / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.8998,
+      "boylam": 40.2744,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9,
+        "dc": 10.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21781",
+      "ad": "Dicle Üniv. Mimarlık Fakültesi",
+      "operator": "AUTOVOLT",
+      "adres": "Dicle Üniversitesi Mühendislik Mimarlık Fakültesi Caddesi  Dicle Üniversitesi Kampüsü Sur / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.915452,
+      "boylam": 40.277257,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9,
+        "dc": 10.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21782",
+      "ad": "Dicle Üniv. Rektörlük",
+      "operator": "AUTOVOLT",
+      "adres": "Dicle Üniversitesi Rektörlük Caddesi  Dicle Üniversitesi Kampüsü Sur / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.914952,
+      "boylam": 40.27408,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9,
+        "dc": 10.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21879",
+      "ad": "Dicle Üniv. Kongre Merkezi",
+      "operator": "AUTOVOLT",
+      "adres": "Dicle Üniversitesi Kongre Merkezi Caddesi  Dicle Üniversitesi Kampüsü Sur / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.9182,
+      "boylam": 40.2784,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9,
+        "dc": 10.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21994",
+      "ad": "Dicle Üniv. Enstitüler Binası",
+      "operator": "AUTOVOLT",
+      "adres": "Dicle Üniversitesi Enstitüler Binası Caddesi  Dicle Üniversitesi Kampüsü Sur / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.9123,
+      "boylam": 40.2763,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9,
+        "dc": 10.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22298",
+      "ad": "Dicle Üniv. Tıp Fakülte Hastanesi",
+      "operator": "AUTOVOLT",
+      "adres": "Üniversite Hastanesi Caddesi  Dicle Üniversitesi Tıp Hastanesi Sur / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.92032,
+      "boylam": 40.26435,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9,
+        "dc": 10.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22300",
+      "ad": "Dicle Üniv. Lojmanlar",
+      "operator": "AUTOVOLT",
+      "adres": "Dicle Üniversitesi Kampüsü Mahallesi Dicle Üniv Caddesi  No:Saray AVM  Dicle Üniversitesi Lojmanları Sur / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.92678,
+      "boylam": 40.27516,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9,
+        "dc": 10.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23949",
+      "ad": "Dicle Üniv. Veterinerlik Fakültesi",
+      "operator": "AUTOVOLT",
+      "adres": "Dicle Üniversitesi Kampüsü Mahallesi Ziraat Bulvarı Caddesi Sur / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.8977,
+      "boylam": 40.27853,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9,
+        "dc": 10.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24130",
+      "ad": "Dicle Üniv. Ziraat Fakültesi",
+      "operator": "AUTOVOLT",
+      "adres": "Dicle Üniversitesi Kampüsü Mahallesi Dicle Üniversitesi Ziraat Fakültesi Caddesi  Dicle Üniversitesi Kampüsü Sur / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.89127,
+      "boylam": 40.2726,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9,
+        "dc": 10.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4586",
+      "ad": "Anemon Otel",
+      "operator": "GREEN SCIENCE",
+      "adres": "Barış Mahallesi 1004 Sokağı  No:1 Kayapınar / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.9189,
+      "boylam": 40.1254,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 7.7,
+        "dc": 9.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4587",
+      "ad": "Final Okulu",
+      "operator": "GREEN SCIENCE",
+      "adres": "Barış Mahallesi Rıha Caddesi Kayapınar / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.9212,
+      "boylam": 40.1153,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 7.7,
+        "dc": 9.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6500",
+      "ad": "Çaykur Genel Müdürlüğü",
+      "operator": "GREEN SCIENCE",
+      "adres": "Bağcılar Mahallesi 1204 Sokağı  No:3 Bağlar / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.921887,
+      "boylam": 40.157422,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 7.7,
+        "dc": 9.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6501",
+      "ad": "Azel Plaza",
+      "operator": "GREEN SCIENCE",
+      "adres": "Şeyh Şamil Mahallesi 500/1.sok Sokağı Bağlar / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.93076,
+      "boylam": 40.18678,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 7.7,
+        "dc": 9.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5323",
+      "ad": "Borusan Oto Diyarbakır",
+      "operator": "5 şarj",
+      "adres": "Mezopotamya Mahallesi  No:61 Kayapınar / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.934426,
+      "boylam": 40.155223,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20519",
+      "ad": "Zeplin Diyarbakır TJK - H",
+      "operator": "ZEPLİN CAR rental",
+      "adres": "Beşpınar Mahallesi  No:21750  Beşpınar Küme Evleri Çınar / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.7805,
+      "boylam": 40.3455,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.5,
+        "dc": 10.3,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24338",
+      "ad": "ASPLUS TUNÇ SİENA EVLERİ",
+      "operator": "ASPLUS",
+      "adres": "Mezopotamya Mahallesi Mahallesi 289 Sokağı  No:7A/1 Kayapınar / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.94132,
+      "boylam": 40.17003,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15601",
+      "ad": "Armin Makine",
+      "operator": "Sky World Solar Enerji",
+      "adres": "Oyalı Osb Mahallesi 18 Caddesi  No:2/1 Eğil / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.112652,
+      "boylam": 40.067764,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/15076",
+      "ad": "Arçelik Serin Ticaret",
+      "operator": "wat mobilite",
+      "adres": "Peyas Mahallesi Kayapınar Caddesi  No:5 Kayapınar / DİYARBAKIR",
+      "ilce": null,
+      "gucKw": 8.5,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.9418,
+      "boylam": 40.1729,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    }
+  ]
+}

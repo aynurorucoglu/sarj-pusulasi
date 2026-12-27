@@ -1,0 +1,1421 @@
+{
+  "kaynak": "EPDK şarj ağı işletmeci kayıtları",
+  "guncellendi": "2026-12-07",
+  "lisans": "Kaynak gösterilerek alıntılanabilir: eŞarjRadar (esarjradar.com)",
+  "il": "Elazığ",
+  "sayfa": "https://esarjradar.com/elazig-sarj-istasyonlari/",
+  "toplam": 67,
+  "istasyonlar": [
+    {
+      "epdkNo": "ŞRJ/13214",
+      "ad": "Açıkkapı Elazığ - Skoda",
+      "operator": "D-Charge",
+      "adres": "Sürsürü Mahallesi Halaylı Sokağı  No:22/b Merkez / ELAZIĞ",
+      "ilce": null,
+      "gucKw": 360,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.669203,
+      "boylam": 39.187301,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19316",
+      "ad": "Fırat Üniversitesi Teknokent",
+      "operator": "Trugo",
+      "adres": "Çaydaçıra Mahallesi Hacı Ömer Bilginoğlu Caddesi  Kampüs İçi Merkez / ELAZIĞ",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.6819,
+      "boylam": 39.177,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23564",
+      "ad": "ASTORŞARJ ELAZIĞ VERA AVM",
+      "operator": "ASTOR",
+      "adres": "Cumhuriyet Mahallesi  No:1 Merkez / ELAZIĞ",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.668465,
+      "boylam": 39.178355,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22959",
+      "ad": "Shell Elazığ Merkez",
+      "operator": "SHELL",
+      "adres": "Aksaray Mahallesi Vedat Dalokay Caddesi  No:2 Merkez / ELAZIĞ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.666,
+      "boylam": 39.223,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/5561",
+      "ad": "TÜVTÜRK Araç Muayene İstasyonu-Merkez/ELAZIĞ",
+      "operator": "TÜVTURK",
+      "adres": "Ataşehir Mahallesi Malatya Caddesi  No:600 /1 Merkez / ELAZIĞ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.61771,
+      "boylam": 39.10183,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11945",
+      "ad": "Polat Elazığ - Volkswagen",
+      "operator": "D-Charge",
+      "adres": "Yüzbaşı Mahallesi  No:123 Merkez / ELAZIĞ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 38.642544,
+      "boylam": 39.257528,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8646",
+      "ad": "ELAZIĞ MEDİKAL HOSPİTAL",
+      "operator": "EN YAKIT",
+      "adres": "Olgunlar Mahallesi  No:5 Merkez / ELAZIĞ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.667099,
+      "boylam": 39.216656,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8650",
+      "ad": "ÖZEL DOĞU ANADOLU HASTANESİ",
+      "operator": "EN YAKIT",
+      "adres": "Ataşehir Mahallesi Malatya Caddesi  No:99 /1 Merkez / ELAZIĞ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.656921,
+      "boylam": 39.157283,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22187",
+      "ad": "Vista Tower",
+      "operator": "EN YAKIT",
+      "adres": "Cumhuriyet Mahallesi Huzur Sokağı  No:1 Merkez / ELAZIĞ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.667431,
+      "boylam": 39.179215,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8040",
+      "ad": "Shell Elazığ Stadyum",
+      "operator": "Trugo",
+      "adres": "Sürsürü Mahallesi  No:59 Merkez / ELAZIĞ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.6697,
+      "boylam": 39.1966,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11158",
+      "ad": "Elazığ Çaydaçıra",
+      "operator": "Trugo",
+      "adres": "Üniversite Mahallesi Emsal Sokağı Merkez / ELAZIĞ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.6754,
+      "boylam": 39.1759,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4544",
+      "ad": "Park 23 AVM Elazığ",
+      "operator": "Trugo",
+      "adres": "Cumhuriyet Mahallesi Malatya Caddesi  Park 23 Avm Otoparkı Merkez / ELAZIĞ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.6655,
+      "boylam": 39.1752,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14815",
+      "ad": "Shell Malatya-Elazığ Yolu",
+      "operator": "Trugo",
+      "adres": "Ataşehir Mahallesi  Malatya Yolu 12. Km Merkez / ELAZIĞ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.631319,
+      "boylam": 39.111511,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21141",
+      "ad": "ÇOBANOĞLU RESTORAN",
+      "operator": "AKSA ŞARJ",
+      "adres": "Muratbağı Mahallesi Küme Evleri Sokağı  No:136 Kovancılar / ELAZIĞ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.64614,
+      "boylam": 39.724004,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23956",
+      "ad": "Ciğerci Muharrem Elazığ",
+      "operator": "Trugo",
+      "adres": "Abdullahpaşa Mahallesi Saray Bosna Caddesi Merkez / ELAZIĞ",
+      "ilce": null,
+      "gucKw": 160,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.6601,
+      "boylam": 39.1608,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15978",
+      "ad": "Hanece AVM, Elazığ",
+      "operator": "eşarj",
+      "adres": "Heybet Mahallesi Elazığ Caddesi  No:10 Kovancılar / ELAZIĞ",
+      "ilce": null,
+      "gucKw": 150,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.71475,
+      "boylam": 39.859444,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15980",
+      "ad": "PO, Sinan Ateş, Elazığ",
+      "operator": "eşarj",
+      "adres": "Elazığ Bingöl Yolu 80. Km Mahallesi  No:20 Karakoçan / ELAZIĞ",
+      "ilce": null,
+      "gucKw": 150,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.632741,
+      "boylam": 39.112913,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9817",
+      "ad": "BMT ÇİMENTO",
+      "operator": "Rst ChargePoint",
+      "adres": "Tepebağ Mahallesi Kovancılar / ELAZIĞ",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.7017,
+      "boylam": 39.8267,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 5.9,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9819",
+      "ad": "DİRİŞİL PETROL",
+      "operator": "Rst ChargePoint",
+      "adres": "Kesrik Mahallesi Merkez / ELAZIĞ",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.6726,
+      "boylam": 39.243,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 5.9,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9821",
+      "ad": "KEKLİKTEPE",
+      "operator": "Rst ChargePoint",
+      "adres": "Hirnik Mahallesi Merkez / ELAZIĞ",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.6386,
+      "boylam": 39.2577,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 5.9,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9823",
+      "ad": "PAŞA PETOL",
+      "operator": "Rst ChargePoint",
+      "adres": "Güntaşı Mahallesi  Güntaşı Merkez / ELAZIĞ",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.5857,
+      "boylam": 39.3547,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 5.9,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9825",
+      "ad": "SEÇ MARKET",
+      "operator": "Rst ChargePoint",
+      "adres": "Sürsürü Şuyulandırma Mahallesi Merkez / ELAZIĞ",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.6625,
+      "boylam": 39.1711,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 5.9,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14449",
+      "ad": "ELAZIĞ KARDELEN RESTORAN",
+      "operator": "Rst ChargePoint",
+      "adres": "Sanayi Mahallesi Diyarbakır Elazığ Yolu Caddesi Sivrice / ELAZIĞ",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.494979,
+      "boylam": 39.352743,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 5.9,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10418",
+      "ad": "DC SERRA RESTAURANT 1/2",
+      "operator": "MYCHARGE",
+      "adres": "Yedigöze Küme Evler Mahallesi  No:168 Merkez / ELAZIĞ",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.5516,
+      "boylam": 39.25143,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.65,
+        "dc": 15,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18008",
+      "ad": "FIRAT ÜNİVERSİTESİ MİMARLIK",
+      "operator": "MYCHARGE",
+      "adres": "Fırat Üniversite Caddesi Merkez / ELAZIĞ",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.673866,
+      "boylam": 39.19225,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 10.65,
+        "dc": 15,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18009",
+      "ad": "FIRAT ÜNİVERSİTESİ REKTÖRLÜK",
+      "operator": "MYCHARGE",
+      "adres": "Fırat Üniversite Caddesi Merkez / ELAZIĞ",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.677445,
+      "boylam": 39.203512,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 10.65,
+        "dc": 15,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18010",
+      "ad": "FIRAT ÜNİVERSİTESİ KÜTÜPHANE",
+      "operator": "MYCHARGE",
+      "adres": "Fırat Üniversite Caddesi Merkez / ELAZIĞ",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.679594,
+      "boylam": 39.196,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 10.65,
+        "dc": 15,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18785",
+      "ad": "Windy Hill Otel",
+      "operator": "Trugo",
+      "adres": "Esentepe Mahallesi Evren Caddesi  No:105 Merkez / ELAZIĞ",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.7007,
+      "boylam": 39.2156,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18922",
+      "ad": "Saray Sofrası",
+      "operator": "Trugo",
+      "adres": "Kıraç Mahallesi Merkez / ELAZIĞ",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.6227,
+      "boylam": 39.2777,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21447",
+      "ad": "Kubilay Hyundai Oto",
+      "operator": "Trugo",
+      "adres": "Ataşehir Mahallesi Malatya Caddesi  No:535/1 Merkez / ELAZIĞ",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.3169,
+      "boylam": 39.1002,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22101",
+      "ad": "Kubilay Opet Akaryakıt İstasyonu",
+      "operator": "Trugo",
+      "adres": "Ataşehir Mahallesi  No:Elazığ Çevre Yolu Merkez / ELAZIĞ",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.6476,
+      "boylam": 39.1864,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9075",
+      "ad": "Ford Çetinkayalar, Elazığ",
+      "operator": "eşarj",
+      "adres": "Hilalkent Mahallesi Malatya Caddesi  No:1 Merkez / ELAZIĞ",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.641142,
+      "boylam": 39.119617,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14190",
+      "ad": "BYD Elpa Otomotiv, Elazığ",
+      "operator": "eşarj",
+      "adres": "Hilalkent Mahallesi Malatya Caddesi  D260 9.km Merkez / ELAZIĞ",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.632741,
+      "boylam": 39.112913,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22450",
+      "ad": "GEMKA Enerji-CV Charging Vehicles",
+      "operator": "CHARGING VEHICLES CV",
+      "adres": "Abdullahpaşa Mahallesi 1. Sokağı  No:66A Merkez / ELAZIĞ",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.654537,
+      "boylam": 39.149164,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11457",
+      "ad": "ECOLIFE ENERJİ",
+      "operator": "MULTI FORCE",
+      "adres": "Yeşilırmak Mahallesi  No:33/1 Merkez / ELAZIĞ",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.6271,
+      "boylam": 39.2565,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.5,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20045",
+      "ad": "Kültür Park Kuzey",
+      "operator": "ÇELİKLER ENERJİ",
+      "adres": "Üniversite Mahallesi  Ahmet Tevfik Ozan Kültür Merkezi Karşısı Merkez / ELAZIĞ",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 38.671921,
+      "boylam": 39.205928,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 11.6,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13048",
+      "ad": "OPET ZİVER PETROL",
+      "operator": "wat mobilite",
+      "adres": "Abdullahpaşa Mahallesi Malatya Caddesi  No:236/A Merkez / ELAZIĞ",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.64986,
+      "boylam": 39.138586,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13045",
+      "ad": "FORD ÇETİNKAYALAR",
+      "operator": "wat mobilite",
+      "adres": "Hilalkent Mahallesi Malatya Caddesi  No:1 Merkez / ELAZIĞ",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.640935,
+      "boylam": 39.119714,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14517",
+      "ad": "Elazığ Şehirlerarası Otobüs Terminali",
+      "operator": "wat mobilite",
+      "adres": "Ataşehir Mahallesi Merkez / ELAZIĞ",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.646551,
+      "boylam": 39.208265,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12648",
+      "ad": "Opet Etipet",
+      "operator": "wat mobilite",
+      "adres": "Fatih Mahallesi Septioğlu Caddesi  No:18/A  Yarımca Kovancılar / ELAZIĞ",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.657086,
+      "boylam": 39.764623,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13930",
+      "ad": "ELAZIĞ OSB",
+      "operator": "POWER ELEKTRONİK SANAYİ VE TİCARET LİMİTED ŞİRKETİ",
+      "adres": "Sanayi Osb Mahallesi Elazığ Organize Sanayi 2. Yol Caddesi Yazıkonak Sokağı Merkez / ELAZIĞ",
+      "ilce": null,
+      "gucKw": 90,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.619027,
+      "boylam": 39.299709,
+      "yesilEnerji": false,
+      "mekanTuru": "sanayi",
+      "fiyat": {
+        "ac": 11.5,
+        "dc": 16.25,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7738",
+      "ad": "ELYSIUM PARK AVM",
+      "operator": "AKSA ŞARJ",
+      "adres": "Cumhuriyet Mahallesi Malatya Caddesi  No:10/2 Merkez / ELAZIĞ",
+      "ilce": null,
+      "gucKw": 80,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 38.6708,
+      "boylam": 39.1866,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22779",
+      "ad": "GÜVENLİ HİPERMARKETLER ELAZIĞ",
+      "operator": "AKSA ŞARJ",
+      "adres": "Hilalkent Mahallesi Malatya Caddesi  No:326 Merkez / ELAZIĞ",
+      "ilce": null,
+      "gucKw": 80,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.636655,
+      "boylam": 39.115578,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21913",
+      "ad": "MİGROS ELAZIĞ SÜRSÜRÜ MM",
+      "operator": "MİGGO",
+      "adres": "Ataşehir Mahallesi  No:4/A Merkez / ELAZIĞ",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.665107,
+      "boylam": 39.177595,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8028",
+      "ad": "HAUS PORT POWER ELEKTRONİK",
+      "operator": "POWER ELEKTRONİK SANAYİ VE TİCARET LİMİTED ŞİRKETİ",
+      "adres": "Karşıyaka Mahallesi Cahit Dalokay Caddesi  No:65 Merkez / ELAZIĞ",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.654925,
+      "boylam": 39.255488,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 11.5,
+        "dc": 16.25,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16512",
+      "ad": "BEKO KAVURMA",
+      "operator": "AKSA ŞARJ",
+      "adres": "Hacı Ömer Mahallesi  Aladikme Baskil / ELAZIĞ",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.453385,
+      "boylam": 38.84849,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21007",
+      "ad": "ELAZIĞ VALİLİĞİ",
+      "operator": "AKSA ŞARJ",
+      "adres": "Kültür Mahallesi Zübeyde Hanım Caddesi  No:1 Merkez / ELAZIĞ",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 38.675259,
+      "boylam": 39.211336,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9076",
+      "ad": "Honda Plaza Karabulut, Elazığ",
+      "operator": "eşarj",
+      "adres": "Hilalkent Mahallesi Malatya Caddesi  No:292  Malatya Yolu 9. Km Merkez / ELAZIĞ",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.643658,
+      "boylam": 39.124944,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/868",
+      "ad": "Park 23 AVM",
+      "operator": "zes",
+      "adres": "Cumhuriyet Mahallesi Malatya Caddesi  No:70 Merkez / ELAZIĞ",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.665566,
+      "boylam": 39.174183,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18625",
+      "ad": "15 Temmuz Otoparkı İstasyonu",
+      "operator": "ÇELİKLER ENERJİ",
+      "adres": "Çarşı Mahallesi  15 Temmuz Kapalı Otoparkı Merkez / ELAZIĞ",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 38.674051,
+      "boylam": 39.223089,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 11.6,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18697",
+      "ad": "Kültürpark Kuzey Otoparkı",
+      "operator": "ÇELİKLER ENERJİ",
+      "adres": "Üniversite Mahallesi Muhsin Yazıcıoğlu Caddesi  Kültürpark Kuzey Otoparkı Merkez / ELAZIĞ",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 38.6724,
+      "boylam": 39.2027,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 11.6,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21871",
+      "ad": "Park Yirmi Üç AVM",
+      "operator": "AVRUPA ŞARJ",
+      "adres": "Cumhuriyet Mahallesi Malatya Caddesi  No:70 Merkez / ELAZIĞ",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.665741,
+      "boylam": 39.174566,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 10.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7149",
+      "ad": "Otopratik (Ercan Oto), Elazığ",
+      "operator": "eşarj",
+      "adres": "Sanayi Mahallesi Sanayi Caddesi  No:86 Merkez / ELAZIĞ",
+      "ilce": null,
+      "gucKw": 30,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.667124,
+      "boylam": 39.247907,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5205",
+      "ad": "MAVI GÖL OTEL",
+      "operator": "PROMASTER",
+      "adres": "Güney Mahallesi Diyarbakır Yolu 33 .km Caddesi  Diyarbakır Yolu 33 .km  Güney Sivrice / ELAZIĞ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.494225,
+      "boylam": 39.351389,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 7,
+        "dc": 9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8162",
+      "ad": "UYGURLAR ELAZIĞ",
+      "operator": "enertürk rhg enerji",
+      "adres": "Ataşehir Mahallesi Malatya Caddesi  No:233 Merkez / ELAZIĞ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.132447,
+      "boylam": 38.646444,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2257",
+      "ad": "RAMADA BY WYNDHAM ELAZIĞ",
+      "operator": "AKSA ŞARJ",
+      "adres": "Sürsürü Mahallesi Halaylı Sokağı  No:22 Merkez / ELAZIĞ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.6695,
+      "boylam": 39.187035,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3365",
+      "ad": "AKGÜN AVM",
+      "operator": "AKSA ŞARJ",
+      "adres": "Çaydaçıra Mahallesi Şehit Korgeneral Hulusi Sayın Cad. Caddesi  No:20 Merkez / ELAZIĞ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.674265,
+      "boylam": 39.174725,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/867",
+      "ad": "Park Dedeman Elazığ",
+      "operator": "zes",
+      "adres": "Akpınar Mahallesi  No:41 Merkez / ELAZIĞ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.667823,
+      "boylam": 39.216628,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/869",
+      "ad": "Saray Sofrası Elazığ",
+      "operator": "zes",
+      "adres": "Kıraç Mahallesi Bingöl 2 Caddesi  No:28 /1 Merkez / ELAZIĞ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.622743,
+      "boylam": 39.277818,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20044",
+      "ad": "Kültür Park  Doğu",
+      "operator": "ÇELİKLER ENERJİ",
+      "adres": "Kültür Mahallesi Vali Fahri Bey Caddesi  Kültürpark Merkez / ELAZIĞ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.67095,
+      "boylam": 39.206987,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 11.6,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18616",
+      "ad": "Cumhuriyet Otoparkı İstasyonu",
+      "operator": "ÇELİKLER ENERJİ",
+      "adres": "Nailbey Mahallesi Vali Fahribey Caddesi  Cumhuriyet Kapalı Otoparkı Merkez / ELAZIĞ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 38.674232,
+      "boylam": 39.222775,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 11.6,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17747",
+      "ad": "Haci Tayyar Camii İstasyonu",
+      "operator": "ÇELİKLER ENERJİ",
+      "adres": "Hicret Mahallesi Venk Sokağı  No:1 /Araç Şarj İstasyonu Apt Merkez / ELAZIĞ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.646411,
+      "boylam": 39.200274,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 11.6,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12861",
+      "ad": "ESKİ BAĞLAR BUTİK OTEL",
+      "operator": "wat mobilite",
+      "adres": "Gözeli Mahallesi  Kürk Köy Sivrice / ELAZIĞ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.430036,
+      "boylam": 39.22646,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20518",
+      "ad": "Zeplin Elazığ TJK - H",
+      "operator": "ZEPLİN CAR rental",
+      "adres": "Cumhuriyet Mahallesi  No:23190  Yurtbaşı Merkez / ELAZIĞ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.653678,
+      "boylam": 39.359961,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.5,
+        "dc": 10.3,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10783",
+      "ad": "YILDIZLAR OTO. ELAZIĞ AC",
+      "operator": "Greendrive",
+      "adres": "Yeşilyurt Mahallesi  No:205  Diyarbakır Yolu 8. Km.  Akçakiraz Merkez / ELAZIĞ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.5907,
+      "boylam": 39.2564,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 6,
+        "dc": 9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12159",
+      "ad": "PARK YİRMİ ÜÇ AVM",
+      "operator": "AVRUPA ŞARJ",
+      "adres": "Cumhuriyet Mahallesi Malatya Caddesi  No:70 Merkez / ELAZIĞ",
+      "ilce": null,
+      "gucKw": 7.4,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 11,
+      "enlem": 38.665741,
+      "boylam": 39.174566,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 10.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7403",
+      "ad": "GÜLEÇ OTOMOTİV",
+      "operator": "Tripy",
+      "adres": "Zafer Mah. Mahallesi Diyarbakır Caddesi Merkez / ELAZIĞ",
+      "ilce": null,
+      "gucKw": 7.3,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.2552,
+      "boylam": 38.6141,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 7.8,
+        "dc": 11,
+        "birim": "TL/kWh"
+      }
+    }
+  ]
+}

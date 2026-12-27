@@ -1,0 +1,536 @@
+{
+  "kaynak": "EPDK şarj ağı işletmeci kayıtları",
+  "guncellendi": "2026-12-07",
+  "lisans": "Kaynak gösterilerek alıntılanabilir: eŞarjRadar (esarjradar.com)",
+  "il": "Sinop",
+  "sayfa": "https://esarjradar.com/sinop-sarj-istasyonlari/",
+  "toplam": 25,
+  "istasyonlar": [
+    {
+      "epdkNo": "ŞRJ/11210",
+      "ad": "Sinop Kültür Merkezi",
+      "operator": "Trugo",
+      "adres": "Gelincik Mahallesi Fatih Caddesi  No:24 Merkez / SİNOP",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 42.0235,
+      "boylam": 35.1364,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9580",
+      "ad": "Sinop Boyabat Belediyesi",
+      "operator": "Trugo",
+      "adres": "Camikebir Mahallesi Atatürk Caddesi  Boyabat Belediye Otoparkı Boyabat / SİNOP",
+      "ilce": null,
+      "gucKw": 150,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.4688,
+      "boylam": 34.7685,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12806",
+      "ad": "SinopSis Resort Otel",
+      "operator": "oncharge",
+      "adres": "Yalıboyu Mahallesi  No:2  Çiftlik Merkez / SİNOP",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.966358,
+      "boylam": 35.09047,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12720",
+      "ad": "Sinop Antik Otel",
+      "operator": "oncharge",
+      "adres": "Gelincik Mahallesi Merkez / SİNOP",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 42.015325,
+      "boylam": 35.124353,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17564",
+      "ad": "Alpet Akaryakıt İstasyonu",
+      "operator": "Trugo",
+      "adres": "Durağan Mahallesi  Saraydüzü Yolu Saraydüzü / SİNOP",
+      "ilce": null,
+      "gucKw": 90,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.333524,
+      "boylam": 34.851091,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7137",
+      "ad": "Vira Otel Suites",
+      "operator": "zes",
+      "adres": "Ada Mahallesi Enver Bahadır Caddesi  No:18/1 Merkez / SİNOP",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 42.015425,
+      "boylam": 35.187594,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2212",
+      "ad": "ALİNN OTEL",
+      "operator": "zes",
+      "adres": "Gelincik Mahallesi Ordu Caddesi  No:23 Merkez / SİNOP",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 42.016773,
+      "boylam": 35.127435,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22004",
+      "ad": "The Liora Hotel, Boyabat - DC",
+      "operator": "Otopriz",
+      "adres": "Çamlıca Mahallesi Akçıl Sokağı  No:3/1 Boyabat / SİNOP",
+      "ilce": null,
+      "gucKw": 40,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.465563,
+      "boylam": 34.787681,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19230",
+      "ad": "Şen Petrol",
+      "operator": "eşarj",
+      "adres": "Merkez Mahallesi Durağan Saraydüzü Yolu Caddesi  No:6 Saraydüzü / SİNOP",
+      "ilce": null,
+      "gucKw": 30,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.333627,
+      "boylam": 34.851037,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5627",
+      "ad": "TÜVTÜRK Araç Muayene İstasyonu-Merkez/SİNOP",
+      "operator": "TÜVTURK",
+      "adres": "Gelincik Mahallesi Yasemin Sokağı  No:11 Merkez / SİNOP",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 42.0174,
+      "boylam": 35.11931,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5348",
+      "ad": "ARCONA / SUNRİSE Otel",
+      "operator": "AARCONA",
+      "adres": "Zeytinlik Mahallesi Enver Bahadır Caddesi  No:113 Merkez / SİNOP",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 42.018518,
+      "boylam": 35.185815,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.95,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13195",
+      "ad": "DERYA MOBİLYA",
+      "operator": "Trugo",
+      "adres": "Gelincik Mahallesi Fatih Caddesi  No:101 Merkez / SİNOP",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.975584,
+      "boylam": 37.931946,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13094",
+      "ad": "ÖZDEMİRLER PETROL",
+      "operator": "ovolt",
+      "adres": "Cevizli Mahallesi Recep Tayyip Erdoğan Caddesi  No:53/1 Ayancık / SİNOP",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.933411,
+      "boylam": 34.586317,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19835",
+      "ad": "TÜRKELİ PETROL OFİSİ",
+      "operator": "CTG ELEKTRİK ANONİM ŞİRKETİ",
+      "adres": "Tümerkan Mahallesi Recep Tayyip Erdoğan Caddesi  No:21 /1 Türkeli / SİNOP",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.945,
+      "boylam": 34.3332,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2748",
+      "ad": "Beyaz Ev Otel",
+      "operator": "zes",
+      "adres": "Korucuk Mahallesi  No:23  Tabyalar  Korucuk Merkez / SİNOP",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 42.011939,
+      "boylam": 35.119927,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2749",
+      "ad": "Zinos Otel",
+      "operator": "zes",
+      "adres": "Ada Mahallesi  No:69  Karakum  Enver Balkır Yolu Merkez / SİNOP",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 42.01541,
+      "boylam": 35.188763,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7118",
+      "ad": "Otel Diyojen",
+      "operator": "zes",
+      "adres": "Korucuk Mahallesi Babacan Yolu 1 Nolu Sokağı  No:2  Denizler Mevkii  Korucuk Merkez / SİNOP",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 42.010034,
+      "boylam": 35.117664,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6321",
+      "ad": "Beyaz Otel",
+      "operator": "zes",
+      "adres": "Çarşı Mahallesi Samsun Caddesi  No:95 Gerze / SİNOP",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.793279,
+      "boylam": 35.192129,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5005",
+      "ad": "Suites Otel Sinop",
+      "operator": "zes",
+      "adres": "Korucuk Mahallesi Saraç Sokağı  No:85 Merkez / SİNOP",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 42.013809,
+      "boylam": 35.118328,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15175",
+      "ad": "AKM Charge - Sinop Türkeli - 22 kW - 1AC",
+      "operator": "akmcharge",
+      "adres": "Güzelyurt Mahallesi Sanayi 3 Sokağı  No:11 Türkeli / SİNOP",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.945113,
+      "boylam": 34.339363,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15177",
+      "ad": "AKM Charge - Sinop Merkez - 22 kW - 2AC",
+      "operator": "akmcharge",
+      "adres": "Ordu Mahallesi 15 Eylül Caddesi  No:20 Merkez / SİNOP",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.99382,
+      "boylam": 35.094511,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15331",
+      "ad": "AKM Charge Sinop/Boyabat 22 kW - 2AC",
+      "operator": "akmcharge",
+      "adres": "Maruf Mahallesi  No:5  Organize Sanayi Bölgesi  Maruf Köyü Boyabat / SİNOP",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.558859,
+      "boylam": 34.810939,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23972",
+      "ad": "BL KARAKUM SUİTES&OTEL",
+      "operator": "evroad",
+      "adres": "Zeytinlik Mahallesi Enver Bahadır Caddesi  No:6 Merkez / SİNOP",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 42.017944,
+      "boylam": 35.177234,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2122",
+      "ad": "SADIKOĞLU AKARYAKIT",
+      "operator": "ovolt",
+      "adres": "Pazarcık Mücavir Mahallesi Gazi Caddesi Gazi Sokağı  No:5  Pazarcık Mücavir  Pazarcık Ayancık / SİNOP",
+      "ilce": null,
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.918674,
+      "boylam": 34.585831,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17436",
+      "ad": "DURAĞAN BELEDİYESİ OTOPARKI",
+      "operator": "QC QUIKŞARJ",
+      "adres": "Merkez Mahallesi Cumhuriyet Caddesi  No:117 Durağan / SİNOP",
+      "ilce": null,
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.415834,
+      "boylam": 35.057944,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    }
+  ]
+}

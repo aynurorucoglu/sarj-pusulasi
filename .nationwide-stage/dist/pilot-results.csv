@@ -1,0 +1,43 @@
+﻿İl;Koridor;Mesafe yöntemi;Eşik (km);Asgari güç (kW);Sıra;Aday kodu;Aday;Referans aralık;Enlem;Boylam;En uzun mevcut aralık (km);Yeni kurulum sonrası en uzun aralık (km);Eşiği aşan mesafe azalması (km);Ek erişim mesafesi (km);TOPSİS
+Antalya;Aksu–Serik–Manavgat;Kuş uçuşu;40;50;1;A1;Kurulum bölgesi 1;PO Serik Abdullah Ege – Alva Donna Beach Resort;36.866352;31.196603;19,715;17,426;0,000;0,000;1,000
+Antalya;Aksu–Serik–Manavgat;Kuş uçuşu;40;50;2;A2;Kurulum bölgesi 2;Azim Han Ticaret – Shell Karacalar;36.769857;31.463036;19,715;19,715;0,000;0,000;0,000
+Antalya;Aksu–Serik–Manavgat;Kuş uçuşu;40;50;3;A3;Kurulum bölgesi 3;Shell Altıntaş – Shell Silyon;36.913714;30.888636;19,715;19,715;0,000;0,000;0,000
+Antalya;Aksu–Serik–Manavgat;Kuş uçuşu;60;50;1;A1;Kurulum bölgesi 1;PO Serik Abdullah Ege – Alva Donna Beach Resort;36.866352;31.196603;19,715;17,426;0,000;0,000;1,000
+Antalya;Aksu–Serik–Manavgat;Kuş uçuşu;60;50;2;A2;Kurulum bölgesi 2;Azim Han Ticaret – Shell Karacalar;36.769857;31.463036;19,715;19,715;0,000;0,000;0,000
+Antalya;Aksu–Serik–Manavgat;Kuş uçuşu;60;50;3;A3;Kurulum bölgesi 3;Shell Altıntaş – Shell Silyon;36.913714;30.888636;19,715;19,715;0,000;0,000;0,000
+İzmir;Güzelbahçe–Urla–Çeşme;Kuş uçuşu;40;50;1;A1;Kurulum bölgesi 1;Yeni Hanedan – Shell Çeşme Şifne;38.294404;26.469722;15,102;9,902;0,000;0,000;1,000
+İzmir;Güzelbahçe–Urla–Çeşme;Kuş uçuşu;40;50;2;A2;Kurulum bölgesi 2;Urla Sahne – Shell Gülbahçe;38.329509;26.701324;15,102;15,102;0,000;0,000;0,000
+İzmir;Güzelbahçe–Urla–Çeşme;Kuş uçuşu;40;50;3;A3;Kurulum bölgesi 3;Shell Yelki – Urla Sahne;38.336650;26.810766;15,102;15,102;0,000;0,000;0,000
+İzmir;Güzelbahçe–Urla–Çeşme;Kuş uçuşu;60;50;1;A1;Kurulum bölgesi 1;Yeni Hanedan – Shell Çeşme Şifne;38.294404;26.469722;15,102;9,902;0,000;0,000;1,000
+İzmir;Güzelbahçe–Urla–Çeşme;Kuş uçuşu;60;50;2;A2;Kurulum bölgesi 2;Urla Sahne – Shell Gülbahçe;38.329509;26.701324;15,102;15,102;0,000;0,000;0,000
+İzmir;Güzelbahçe–Urla–Çeşme;Kuş uçuşu;60;50;3;A3;Kurulum bölgesi 3;Shell Yelki – Urla Sahne;38.336650;26.810766;15,102;15,102;0,000;0,000;0,000
+Isparta;Isparta Merkez–Eğirdir–Şarkikaraağaç;Kuş uçuşu;40;50;1;A1;Kurulum bölgesi 1;Eğirdir GO – Şarkikaraağaç Kültür Parkı;37.976547;31.007390;68,925;34,485;28,925;0,000;1,000
+Isparta;Isparta Merkez–Eğirdir–Şarkikaraağaç;Kuş uçuşu;40;50;2;A2;Kurulum bölgesi 2;Isparta Centrum Garden – Eğirdir GO;37.824533;30.602078;68,925;68,925;0,000;0,000;0,000
+Isparta;Isparta Merkez–Eğirdir–Şarkikaraağaç;Kuş uçuşu;40;50;3;A3;Kurulum bölgesi 3;Iyaş Bulvar AVM – Isparta Centrum Garden;37.790362;30.551291;68,925;68,925;0,000;0,000;0,000
+Isparta;Isparta Merkez–Eğirdir–Şarkikaraağaç;Kuş uçuşu;60;50;1;A1;Kurulum bölgesi 1;Eğirdir GO – Şarkikaraağaç Kültür Parkı;37.976547;31.007390;68,925;34,485;8,925;0,000;1,000
+Isparta;Isparta Merkez–Eğirdir–Şarkikaraağaç;Kuş uçuşu;60;50;2;A2;Kurulum bölgesi 2;Isparta Centrum Garden – Eğirdir GO;37.824533;30.602078;68,925;68,925;0,000;0,000;0,000
+Isparta;Isparta Merkez–Eğirdir–Şarkikaraağaç;Kuş uçuşu;60;50;3;A3;Kurulum bölgesi 3;Iyaş Bulvar AVM – Isparta Centrum Garden;37.790362;30.551291;68,925;68,925;0,000;0,000;0,000
+Muğla;Gökova–Köyceğiz–Dalaman;Kuş uçuşu;40;50;1;A1;Kurulum bölgesi 1;Temiz Grup Akaryakıt – Grand Özalp Airport Hotel;36.884919;28.763905;14,636;13,286;0,000;0,000;1,000
+Muğla;Gökova–Köyceğiz–Dalaman;Kuş uçuşu;40;50;2;A2;Kurulum bölgesi 2;Arif Sevinç – Aytemiz Merpez Petrol;36.999745;28.540623;14,636;14,636;0,000;0,000;0,000
+Muğla;Gökova–Köyceğiz–Dalaman;Kuş uçuşu;40;50;3;A3;Kurulum bölgesi 3;Aytemiz Merpez Petrol – Shell Köyceğiz;36.975577;28.662334;14,636;14,636;0,000;0,000;0,000
+Muğla;Gökova–Köyceğiz–Dalaman;Kuş uçuşu;60;50;1;A1;Kurulum bölgesi 1;Temiz Grup Akaryakıt – Grand Özalp Airport Hotel;36.884919;28.763905;14,636;13,286;0,000;0,000;1,000
+Muğla;Gökova–Köyceğiz–Dalaman;Kuş uçuşu;60;50;2;A2;Kurulum bölgesi 2;Arif Sevinç – Aytemiz Merpez Petrol;36.999745;28.540623;14,636;14,636;0,000;0,000;0,000
+Muğla;Gökova–Köyceğiz–Dalaman;Kuş uçuşu;60;50;3;A3;Kurulum bölgesi 3;Aytemiz Merpez Petrol – Shell Köyceğiz;36.975577;28.662334;14,636;14,636;0,000;0,000;0,000
+Burdur;Burdur–Çeltikçi–Bucak;Kuş uçuşu;40;50;1;A1;Kurulum bölgesi 1;Kurtlar Petrol Ofisi – Long Güneş Petrol;37.682809;30.425894;22,359;11,182;0,000;0,000;1,000
+Burdur;Burdur–Çeltikçi–Bucak;Kuş uçuşu;40;50;2;A2;Kurulum bölgesi 2;Long Güneş Petrol – Shell Çeltikçi;37.568855;30.506925;22,359;22,359;0,000;0,000;0,000
+Burdur;Burdur–Çeltikçi–Bucak;Kuş uçuşu;40;50;3;A3;Kurulum bölgesi 3;Shell Dağarcık – Sönmez Opet Petrol;37.489993;30.551991;22,359;22,359;0,000;0,000;0,000
+Burdur;Burdur–Çeltikçi–Bucak;Kuş uçuşu;60;50;1;A1;Kurulum bölgesi 1;Kurtlar Petrol Ofisi – Long Güneş Petrol;37.682809;30.425894;22,359;11,182;0,000;0,000;1,000
+Burdur;Burdur–Çeltikçi–Bucak;Kuş uçuşu;60;50;2;A2;Kurulum bölgesi 2;Long Güneş Petrol – Shell Çeltikçi;37.568855;30.506925;22,359;22,359;0,000;0,000;0,000
+Burdur;Burdur–Çeltikçi–Bucak;Kuş uçuşu;60;50;3;A3;Kurulum bölgesi 3;Shell Dağarcık – Sönmez Opet Petrol;37.489993;30.551991;22,359;22,359;0,000;0,000;0,000
+Aydın;Efeler–Germencik–Söke;Kuş uçuşu;40;50;1;A1;Kurulum bölgesi 1;Aydın Auto King – Sultan Çöp Şiş;37.839799;27.662838;25,889;12,945;0,000;0,000;1,000
+Aydın;Efeler–Germencik–Söke;Kuş uçuşu;40;50;2;A2;Kurulum bölgesi 2;Özce Akaryakıt İstasyonu – Novada Söke;37.783417;27.447862;25,889;25,889;0,000;0,000;0,000
+Aydın;Efeler–Germencik–Söke;Kuş uçuşu;40;50;3;A3;Kurulum bölgesi 3;Aydın Valiliği – Aydın Auto King;37.849830;27.827110;25,889;25,889;0,000;0,000;0,000
+Aydın;Efeler–Germencik–Söke;Kuş uçuşu;60;50;1;A1;Kurulum bölgesi 1;Aydın Auto King – Sultan Çöp Şiş;37.839799;27.662838;25,889;12,945;0,000;0,000;1,000
+Aydın;Efeler–Germencik–Söke;Kuş uçuşu;60;50;2;A2;Kurulum bölgesi 2;Özce Akaryakıt İstasyonu – Novada Söke;37.783417;27.447862;25,889;25,889;0,000;0,000;0,000
+Aydın;Efeler–Germencik–Söke;Kuş uçuşu;60;50;3;A3;Kurulum bölgesi 3;Aydın Valiliği – Aydın Auto King;37.849830;27.827110;25,889;25,889;0,000;0,000;0,000
+Afyonkarahisar;Afyonkarahisar–Sandıklı–Dinar;Kuş uçuşu;40;50;1;A1;Kurulum bölgesi 1;Kolaylı Cumhuriyet Tesisleri – Köfteci Yusuf Sandıklı;38.614604;30.319421;41,769;39,501;1,769;0,000;1,000
+Afyonkarahisar;Afyonkarahisar–Sandıklı–Dinar;Kuş uçuşu;40;50;2;A2;Kurulum bölgesi 2;Shell Sandıklı – Iyaş Dinar AVM;38.231110;30.185825;41,769;41,769;0,000;0,000;0,000
+Afyonkarahisar;Afyonkarahisar–Sandıklı–Dinar;Kuş uçuşu;40;50;3;A3;Kurulum bölgesi 3;Watermall AVM – Kolaylı Cumhuriyet Tesisleri;38.792073;30.423938;41,769;41,769;0,000;0,000;0,000
+Afyonkarahisar;Afyonkarahisar–Sandıklı–Dinar;Kuş uçuşu;60;50;1;A1;Kurulum bölgesi 1;Kolaylı Cumhuriyet Tesisleri – Köfteci Yusuf Sandıklı;38.614604;30.319421;41,769;39,501;0,000;0,000;1,000
+Afyonkarahisar;Afyonkarahisar–Sandıklı–Dinar;Kuş uçuşu;60;50;2;A2;Kurulum bölgesi 2;Shell Sandıklı – Iyaş Dinar AVM;38.231110;30.185825;41,769;41,769;0,000;0,000;0,000
+Afyonkarahisar;Afyonkarahisar–Sandıklı–Dinar;Kuş uçuşu;60;50;3;A3;Kurulum bölgesi 3;Watermall AVM – Kolaylı Cumhuriyet Tesisleri;38.792073;30.423938;41,769;41,769;0,000;0,000;0,000

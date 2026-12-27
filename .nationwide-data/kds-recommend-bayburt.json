@@ -1,0 +1,262 @@
+{
+  "kaynak": "EPDK şarj ağı işletmeci kayıtları",
+  "guncellendi": "2026-12-07",
+  "lisans": "Kaynak gösterilerek alıntılanabilir: eŞarjRadar (esarjradar.com)",
+  "il": "Bayburt",
+  "sayfa": "https://esarjradar.com/bayburt-sarj-istasyonlari/",
+  "toplam": 12,
+  "istasyonlar": [
+    {
+      "epdkNo": "ŞRJ/11630",
+      "ad": "CV Charging-Bayburt Lamia Petrol Elektrikli Araç Şarj İstasyonu",
+      "operator": "CHARGING VEHICLES CV",
+      "adres": "Şingah Mahallesi  No:37 Merkez / BAYBURT",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.270785,
+      "boylam": 40.195773,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6494",
+      "ad": "Bayburt Sekmenli Tesisleri",
+      "operator": "Trugo",
+      "adres": "Aşağı Gümüşsu Mahallesi Merkez / BAYBURT",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.221683,
+      "boylam": 40.266579,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9177",
+      "ad": "Shell Bayburt",
+      "operator": "Trugo",
+      "adres": "Tuzcuzade Mahallesi  No:19/11 Merkez / BAYBURT",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.257861,
+      "boylam": 40.215221,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8393",
+      "ad": "Bayburt Üniversitesi Kültür Merkezi",
+      "operator": "Trugo",
+      "adres": "Danişment Mahallesi Merkez / BAYBURT",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.251174,
+      "boylam": 40.184114,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9882",
+      "ad": "BAYBERD HOTEL",
+      "operator": "EN YAKIT",
+      "adres": "Şinhag Mahallesi  No:44 Merkez / BAYBURT",
+      "ilce": null,
+      "gucKw": 160,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.267181,
+      "boylam": 40.200612,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2798",
+      "ad": "Bayberd Hotel, Bayburt",
+      "operator": "eşarj",
+      "adres": "Şingah Mahallesi  No:44 Merkez / BAYBURT",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.267208,
+      "boylam": 40.200664,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7598",
+      "ad": "Bayburt Günpaş AVM",
+      "operator": "eşarj",
+      "adres": "Bayburt Çaykara Yolu Caddesi  Bayburt Kuleleri Altı Merkez / BAYBURT",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.261194,
+      "boylam": 40.213806,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9852",
+      "ad": "Opet Ekrem Kırali",
+      "operator": "wat mobilite",
+      "adres": "Zahit Mahallesi  No:55 Merkez / BAYBURT",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.244464,
+      "boylam": 40.242284,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6646",
+      "ad": "Aytemiz, Özbekoğlu Petrol, Bayburt",
+      "operator": "eşarj",
+      "adres": "Şingah Mahallesi  No:22  Kayışkıran Merkez / BAYBURT",
+      "ilce": null,
+      "gucKw": 90,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.268764,
+      "boylam": 40.197261,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7300",
+      "ad": "Bayburt Otel Konaklama",
+      "operator": "eşarj",
+      "adres": "Şingah Mahallesi  No:17 Merkez / BAYBURT",
+      "ilce": null,
+      "gucKw": 90,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.25925,
+      "boylam": 40.213694,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21796",
+      "ad": "Bayburt Sitare",
+      "operator": "zes",
+      "adres": "Tuzcuzade Mahallesi  No:1  Gökpınar Yolu Küme Evler Merkez / BAYBURT",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.248123,
+      "boylam": 40.197609,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13801",
+      "ad": "OTORAPOR OTO EKSPERTİZ BAYBURT",
+      "operator": "VOLTRUN",
+      "adres": "Gençosman Mahallesi  No:158/A Merkez / BAYBURT",
+      "ilce": null,
+      "gucKw": 3.7,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.247995,
+      "boylam": 40.232423,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "kaynak": "EPDK şarj ağı işletmeci kayıtları",
+  "guncellendi": "2026-12-07",
+  "lisans": "Kaynak gösterilerek alıntılanabilir: eŞarjRadar (esarjradar.com)",
+  "il": "Ardahan",
+  "sayfa": "https://esarjradar.com/ardahan-sarj-istasyonlari/",
+  "toplam": 8,
+  "istasyonlar": [
+    {
+      "epdkNo": "ŞRJ/11694",
+      "ad": "Ardahan Kahramanlar Caddesi",
+      "operator": "Trugo",
+      "adres": "Karagöl Mahallesi Kongre Caddesi  No:46 Merkez / ARDAHAN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.11112,
+      "boylam": 42.6983,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11161",
+      "ad": "Aydemirler Petrol PO",
+      "operator": "Trugo",
+      "adres": "Gürçayır Mahallesi Kongre Caddesi  No:139/A Merkez / ARDAHAN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.103345,
+      "boylam": 42.683631,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12207",
+      "ad": "Ardahan AVM",
+      "operator": "oncharge",
+      "adres": "Kaptanpaşa Mahallesi Hal Caddesi  No:18 Merkez / ARDAHAN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.114129,
+      "boylam": 42.700337,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22225",
+      "ad": "Ardahan Üniversitesi",
+      "operator": "Trugo",
+      "adres": "Yenisey Mahallesi  Ardahan Üniversitesi Merkez / ARDAHAN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.1312,
+      "boylam": 42.7807,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11960",
+      "ad": "Özer Kardeşler Petrol",
+      "operator": "GREEN SCIENCE",
+      "adres": "Çamlıçatak Mahallesi 177 Sokağı  Çamlıçatak Mücavir  Çamlıçatak Merkez / ARDAHAN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.121885,
+      "boylam": 42.8192,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 7.7,
+        "dc": 9.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12846",
+      "ad": "Avşar Petrol",
+      "operator": "GREEN SCIENCE",
+      "adres": "Höçvan Hasköy Mahallesi Hasköy 1. Sokağı Merkez / ARDAHAN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.992543,
+      "boylam": 42.88705,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 7.7,
+        "dc": 9.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13174",
+      "ad": "Kuzey Yıldızı Otel, Ardahan",
+      "operator": "eşarj",
+      "adres": "İnönü Mahallesi Kongre Caddesi  No:297  Ardahan Göle Yolu Merkez / ARDAHAN",
+      "ilce": null,
+      "gucKw": 90,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.097782,
+      "boylam": 42.669243,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/775",
+      "ad": "Alpet Aktaşlar Petrol Ardahan",
+      "operator": "zes",
+      "adres": "Halilefendi Mahallesi Artvin Caddesi  No:77 Merkez / ARDAHAN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.125389,
+      "boylam": 42.683386,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    }
+  ]
+}

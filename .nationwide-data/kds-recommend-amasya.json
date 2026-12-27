@@ -1,0 +1,1100 @@
+{
+  "kaynak": "EPDK şarj ağı işletmeci kayıtları",
+  "guncellendi": "2026-12-07",
+  "lisans": "Kaynak gösterilerek alıntılanabilir: eŞarjRadar (esarjradar.com)",
+  "il": "Amasya",
+  "sayfa": "https://esarjradar.com/amasya-sarj-istasyonlari/",
+  "toplam": 52,
+  "istasyonlar": [
+    {
+      "epdkNo": "ŞRJ/23805",
+      "ad": "ENS Park Merzifon",
+      "operator": "zes",
+      "adres": "Kümbet Hatun Mahallesi Samsun Yolu Sokağı  No:1 Merzifon / AMASYA",
+      "ilce": null,
+      "gucKw": 400,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.869243,
+      "boylam": 35.49671,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6647",
+      "ad": "ASTORŞARJ MERZİFON ENSPARK",
+      "operator": "ASTOR",
+      "adres": "Karamustafapaşa Mahallesi İncecikler Caddesi Merzifon / AMASYA",
+      "ilce": null,
+      "gucKw": 344,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.869243,
+      "boylam": 35.496139,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3239",
+      "ad": "GIOev - Merzifon - Tuğra Dinlenme Tesisi",
+      "operator": "GIOEV",
+      "adres": "Kayadüzü Mahallesi  No:394  Işıklar Merzifon / AMASYA",
+      "ilce": null,
+      "gucKw": 300,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.877127,
+      "boylam": 35.590666,
+      "yesilEnerji": false,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23865",
+      "ad": "Merzifon Amasya",
+      "operator": "TESLA",
+      "adres": "Karamustafapaşa Mahallesi Samsun Çorum Yolu Caddesi  No:7 Merzifon / AMASYA",
+      "ilce": null,
+      "gucKw": 250,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 8,
+      "enlem": 40.868927,
+      "boylam": 35.496641,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/17523",
+      "ad": "T.C. Amasya Belediyesi Kapalı Otoparkı",
+      "operator": "oncharge",
+      "adres": "Yüzevler Mahallesi Çelebi Mehmet Caddesi Merkez / AMASYA",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.64996,
+      "boylam": 35.830692,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22881",
+      "ad": "Köroğlu Akaryakıt İstasyonu",
+      "operator": "Trugo",
+      "adres": "Kayadüzü Mahallesi  No:1  Samsun Karayolu 8. Km Merzifon / AMASYA",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.87653,
+      "boylam": 35.581567,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23604",
+      "ad": "Merzifon OSB",
+      "operator": "Trugo",
+      "adres": "Kümbethatun Mahallesi  No:2/1 Merzifon / AMASYA",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.8502,
+      "boylam": 35.4634,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24213",
+      "ad": "OPET 10 NOLU AKARYAKIT",
+      "operator": "ovolt",
+      "adres": "Mahsenli Mahallesi Samsun Çorum Yolu Caddesi  No:9  Kayadüzü Merzifon / AMASYA",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.877809,
+      "boylam": 35.587197,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15715",
+      "ad": "Ens Park Merzifon",
+      "operator": "EN YAKIT",
+      "adres": "Karamustafapaşa Mahallesi  No:309  Karamustafapaşa Merzifon / AMASYA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.869236,
+      "boylam": 35.496376,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9335",
+      "ad": "Shell Merzifon",
+      "operator": "Trugo",
+      "adres": "Kümbet Hatun Mahallesi  No:45  Çevreyolu Merzifon / AMASYA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.86294,
+      "boylam": 35.4855,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9342",
+      "ad": "Shell Amasya Merkez",
+      "operator": "Trugo",
+      "adres": "Orman Bağları Mahallesi  Köy Hizmetleri Merkez / AMASYA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.607921,
+      "boylam": 35.811791,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9345",
+      "ad": "Shell Suluova",
+      "operator": "Trugo",
+      "adres": "Hacıbayram Mahallesi İstiklal Caddesi  No:275 Suluova / AMASYA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.845971,
+      "boylam": 35.629829,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9644",
+      "ad": "Amasya Elmasiye Caddesi",
+      "operator": "Trugo",
+      "adres": "Nergiz Mahallesi Elmasiye Caddesi Merkez / AMASYA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.653203,
+      "boylam": 35.833289,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15096",
+      "ad": "Shell Merzifon Merkez -2",
+      "operator": "Trugo",
+      "adres": "Kümbet Hatun Mahallesi  No:45  Çevreyolu Merzifon / AMASYA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.8629,
+      "boylam": 35.4855,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22034",
+      "ad": "Opet Yenidoğan",
+      "operator": "wat mobilite",
+      "adres": "Yenidoğan Mahallesi İstiklal Caddesi  No:107 Suluova / AMASYA",
+      "ilce": null,
+      "gucKw": 160,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.831255,
+      "boylam": 35.632947,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10312",
+      "ad": "ON AKARYAKIT LUKOİL",
+      "operator": "EN YAKIT",
+      "adres": "Karasu Caddesi  No:2  Gönülbağları Merkez / AMASYA",
+      "ilce": null,
+      "gucKw": 150,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.671673,
+      "boylam": 35.831659,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14167",
+      "ad": "Pol-sa, Amasya",
+      "operator": "eşarj",
+      "adres": "Karamustafapaşa Mahallesi  No:4  Samsun Karayolu 3.km Merzifon / AMASYA",
+      "ilce": null,
+      "gucKw": 150,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.871,
+      "boylam": 35.513056,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6817",
+      "ad": "Yolpınar, Suluova - DC",
+      "operator": "Otopriz",
+      "adres": "Amasya- Samsun Yolu Caddesi  Uzunoba Suluova / AMASYA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.757464,
+      "boylam": 35.72477,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6816",
+      "ad": "Wosmer, Merzifon - DC",
+      "operator": "Otopriz",
+      "adres": "Kümbet Hatun Mahallesi  No:37/1 Merzifon / AMASYA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.861329,
+      "boylam": 35.469853,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6814",
+      "ad": "ÇTN, Merzifon - DC",
+      "operator": "Otopriz",
+      "adres": "Samsun İstanbul Karayolu 100. Km Caddesi  Turkish Oil Yanı Merzifon / AMASYA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.874053,
+      "boylam": 35.545993,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6617",
+      "ad": "Başak Petrol, Taşova - DC 2",
+      "operator": "Otopriz",
+      "adres": "Yolağan Kümeevleri Mahallesi 127 Sokağı  Yolağan Köyü Taşova / AMASYA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.731542,
+      "boylam": 36.382431,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6616",
+      "ad": "Başak Petrol, Taşova - DC 1",
+      "operator": "Otopriz",
+      "adres": "Yolağan Kümeevleri Mahallesi 120/1 Sokağı  Yolağan Köyü Taşova / AMASYA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.732977,
+      "boylam": 36.370219,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6813",
+      "ad": "Parla Oto, Amasya Merkez - DC",
+      "operator": "Otopriz",
+      "adres": "Şamlar Mahallesi Zübeyde Hanım Caddesi  No:3/A Merkez / AMASYA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.658379,
+      "boylam": 35.834593,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10821",
+      "ad": "Propratik (Sobacı Oto), Amasya",
+      "operator": "eşarj",
+      "adres": "Taşova-erbaa Karayolu 5. Km Mahallesi Taşova / AMASYA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.732083,
+      "boylam": 36.372722,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23776",
+      "ad": "GÜMÜŞHACIKÖY ÖĞRETMENEVİ",
+      "operator": "KES",
+      "adres": "Artıkabat Mahallesi İmren Caddesi İmren Sokağı  No:6 Gümüşhacıköy / AMASYA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.880477,
+      "boylam": 35.218508,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 11,
+        "dc": 13,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12756",
+      "ad": "Opet Gezem Petrol",
+      "operator": "wat mobilite",
+      "adres": "Orman Bağları Mahallesi İpek Caddesi  No:43/D Merkez / AMASYA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.60612,
+      "boylam": 35.812179,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12759",
+      "ad": "Opet Pirinçci Petrol",
+      "operator": "wat mobilite",
+      "adres": "Pirinççi Mahallesi Mehmet Paşa Caddesi  No:66-1 Merkez / AMASYA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.656838,
+      "boylam": 35.835652,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12760",
+      "ad": "Opet Amasya Demirkayalar",
+      "operator": "wat mobilite",
+      "adres": "Göllü Bağları. Mahallesi Dereboyu. Karasu Caddesi  No:85 Merkez / AMASYA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.679467,
+      "boylam": 35.824484,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17314",
+      "ad": "Opet Natürel Petrol",
+      "operator": "wat mobilite",
+      "adres": "Çay Mahallesi İstanbul Caddesi  No:139 Gümüşhacıköy / AMASYA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 40.913363,
+      "boylam": 35.252892,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17167",
+      "ad": "Emre Mobilya Bellona",
+      "operator": "Trugo",
+      "adres": "Göllübağları Mahallesi Recep Tayyip Erdoğan Caddesi  No:13/A  A Blok Sitesi Bellona Merkez / AMASYA",
+      "ilce": null,
+      "gucKw": 90,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.6736,
+      "boylam": 35.8302,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/943",
+      "ad": "Amasya Park AVM",
+      "operator": "zes",
+      "adres": "Hacı İlyas Mahallesi Mustafa Kemal Paşa Caddesi  No:154 Merkez / AMASYA",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.65096,
+      "boylam": 35.821429,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21917",
+      "ad": "Otopratik (Makro), Amasya",
+      "operator": "eşarj",
+      "adres": "Hacılar Meydanı Mahallesi Merkez / AMASYA",
+      "ilce": null,
+      "gucKw": 44,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.64299,
+      "boylam": 35.80778,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5169",
+      "ad": "TATKÜPÜ OTOPARK /SULUOVA - AMASYA",
+      "operator": "INTERDATA",
+      "adres": "Kurnaz Mahallesi  Amasya Suluova Karayolu  Kurnaz Suluova / AMASYA",
+      "ilce": null,
+      "gucKw": 30,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.766211,
+      "boylam": 35.708594,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 6.1,
+        "dc": 7.7,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5565",
+      "ad": "TÜVTÜRK Araç Muayene İstasyonu-Merzifon/AMASYA",
+      "operator": "TÜVTURK",
+      "adres": "Buğdaylı Mahallesi  No:17 Merzifon / AMASYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.863801,
+      "boylam": 35.423612,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13527",
+      "ad": "KAHRA OTEL",
+      "operator": "MEHMETÇİK ENERJİ GRUBU",
+      "adres": "Yenidoğan Mahallesi Borsa Caddesi  No:25 Suluova / AMASYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 40.838622,
+      "boylam": 35.635263,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 10.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2738",
+      "ad": "Nusret Akaryakıt Gümüşhacıköy",
+      "operator": "zes",
+      "adres": "Çay Mahallesi  No:1 /1  Kadırga Küme Evleri Gümüşhacıköy / AMASYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.866663,
+      "boylam": 35.282263,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6551",
+      "ad": "Taşpet Petrol",
+      "operator": "zes",
+      "adres": "Sazlıca Köyü Mahallesi Çorum Karayolu 5. Km İlemi Çayırı Caddesi  No:4 Merzifon / AMASYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.820584,
+      "boylam": 35.458036,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5082",
+      "ad": "Turkish Oil Merzifon IMC Petrol",
+      "operator": "zes",
+      "adres": "Gökçebağ Mahallesi  No:117/2/1  Mücavir Merzifon / AMASYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.874591,
+      "boylam": 35.546135,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9125",
+      "ad": "Fimar Life Thermal Resort Hotel",
+      "operator": "zes",
+      "adres": "Çiviköy Mahallesi  No:53/G  Terziköy Kaplıca Merkez / AMASYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.472062,
+      "boylam": 35.704313,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8794",
+      "ad": "Mercedes-Benz Türk A.Ş. Bayii Ticari Araçlar Merkezi",
+      "operator": "zes",
+      "adres": "Sarıköy Mahallesi  No:86/1  Sarı Köyü Yolu-1 Merzifon / AMASYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.863469,
+      "boylam": 35.391445,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6550",
+      "ad": "Karpet Karataş Petrol Gümüşhacıköy",
+      "operator": "zes",
+      "adres": "Artıkabat Mahallesi İstanbul Caddesi  No:219 Gümüşhacıköy / AMASYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.893341,
+      "boylam": 35.192986,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2736",
+      "ad": "Alıcı Akaryakıt Merzifon",
+      "operator": "zes",
+      "adres": "Kümbet Hatun Mahallesi  No:32 /A  Çevreyolu Merzifon / AMASYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.864821,
+      "boylam": 35.492042,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6548",
+      "ad": "Erdemir Petrol Amasya",
+      "operator": "zes",
+      "adres": "Yeşil Yenice Mahallesi Filingiler Caddesi  No:42/A Merkez / AMASYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.687026,
+      "boylam": 35.913518,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6549",
+      "ad": "Fimar Petrol Amasya",
+      "operator": "zes",
+      "adres": "Mecitözü Karayolu 20. Km Caddesi Merkez / AMASYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.572553,
+      "boylam": 35.702051,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8870",
+      "ad": "Öz Petrol Best Oil",
+      "operator": "zes",
+      "adres": "Beyazıtpaşa Mahallesi İptekyolu Sokağı  No:99  Dadıköyü Küçük Sanayi Sitesi Merkez / AMASYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.565399,
+      "boylam": 35.788215,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10147",
+      "ad": "TP Amasya 05 Petrol",
+      "operator": "zes",
+      "adres": "Akbilek Mahallesi Alptekin Caddesi  No:2/A Merkez / AMASYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.653575,
+      "boylam": 35.808837,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2737",
+      "ad": "Ali Kaya Restaurant",
+      "operator": "zes",
+      "adres": "Çakallar Mahallesi Çakallar Caddesi  No:126 /A Merkez / AMASYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.645776,
+      "boylam": 35.827084,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8124",
+      "ad": "ALTAYHAN OTEL AMASYA",
+      "operator": "i-şarj",
+      "adres": "Hacılar Meydanı Mahallesi Yavuz Acar Caddesi  No:68 Merkez / AMASYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.64555,
+      "boylam": 35.81119,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.98,
+        "dc": 11.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12561",
+      "ad": "EMRE MOBİLYA - BELLONA-1",
+      "operator": "Trugo",
+      "adres": "Göllübağları Mahallesi Recep Tayyip Erdoğan Caddesi  No:13/A  A Blok Sitesi Bellona Merkez / AMASYA",
+      "ilce": null,
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.6736,
+      "boylam": 35.8287,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8856",
+      "ad": "Bol Et Mangal Akçabat Köfte",
+      "operator": "zes",
+      "adres": "Kümbet Hatun Mahallesi  No:71/1  Çevreyolu Merzifon / AMASYA",
+      "ilce": null,
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.866997,
+      "boylam": 35.493229,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8861",
+      "ad": "Erdemir Petrol",
+      "operator": "zes",
+      "adres": "Kapıkaya Mücavir Mahallesi Tokat Amasya Yolu Caddesi  No:56A Merkez / AMASYA",
+      "ilce": null,
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.559926,
+      "boylam": 35.800255,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8514",
+      "ad": "PERA KAFE & BİSTRO",
+      "operator": "VOLTRUN",
+      "adres": "Çakallar Mahallesi Çakallar Caddesi  No:133A Merkez / AMASYA",
+      "ilce": null,
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.647252,
+      "boylam": 35.820695,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    }
+  ]
+}

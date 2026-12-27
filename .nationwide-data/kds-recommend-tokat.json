@@ -1,0 +1,1248 @@
+{
+  "kaynak": "EPDK şarj ağı işletmeci kayıtları",
+  "guncellendi": "2026-12-07",
+  "lisans": "Kaynak gösterilerek alıntılanabilir: eŞarjRadar (esarjradar.com)",
+  "il": "Tokat",
+  "sayfa": "https://esarjradar.com/tokat-sarj-istasyonlari/",
+  "toplam": 59,
+  "istasyonlar": [
+    {
+      "epdkNo": "ŞRJ/20319",
+      "ad": "ÖZGÜR PETROL ERBAA DC 2",
+      "operator": "i-şarj",
+      "adres": "Kelkit Mahallesi  No:166-2 Erbaa / TOKAT",
+      "ilce": null,
+      "gucKw": 320,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.682519,
+      "boylam": 36.563921,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.98,
+        "dc": 11.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19542",
+      "ad": "DEDEMAN TOKAT HOTEL",
+      "operator": "NEVA ŞARJ",
+      "adres": "Merkez Karşıyaka Mahallesi Orhan Gazi 7 Sokağı  No:15/1 Merkez / TOKAT",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.342052,
+      "boylam": 36.544022,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20420",
+      "ad": "Grand Ali’N Hotel",
+      "operator": "Trugo",
+      "adres": "Yeniyurt Mahallesi  No:40/A Merkez / TOKAT",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.333081,
+      "boylam": 36.527876,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20813",
+      "ad": "ASTORŞARJ TOKAT MELEK BAHÇESİ RESTORAN",
+      "operator": "ASTOR",
+      "adres": "Doğancıbağları Mahallesi Talip Yener Caddesi  No:1/0 Merkez / TOKAT",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.33442,
+      "boylam": 36.592024,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6782",
+      "ad": "ZİLE LOPET AYTEMİZ PETROL",
+      "operator": "EN YAKIT",
+      "adres": "Zincirli Süfla Mahallesi Turhal Caddesi  No:25 Zile / TOKAT",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.310721,
+      "boylam": 35.914725,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11037",
+      "ad": "Niksar Şen Orman Ürünleri",
+      "operator": "Trugo",
+      "adres": "Fatih Mahallesi Şehitler Caddesi Niksar / TOKAT",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.5829,
+      "boylam": 36.9183,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19993",
+      "ad": "Tokat Novada AVM",
+      "operator": "Trugo",
+      "adres": "Yeşilırmak Mahallesi  No:3 Merkez / TOKAT",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.330613,
+      "boylam": 36.552463,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10583",
+      "ad": "Medical Park Tokat Hastanesi",
+      "operator": "eşarj",
+      "adres": "Yeşilırmak Mahallesi  No:29 Merkez / TOKAT",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.335531,
+      "boylam": 36.545758,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6994",
+      "ad": "ÖZGÜR PETROL ERBAA",
+      "operator": "i-şarj",
+      "adres": "Kelkit Mahallesi  No:166/2 Erbaa / TOKAT",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.68269,
+      "boylam": 36.56367,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.98,
+        "dc": 11.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14497",
+      "ad": "ERDOĞANLAR REŞADİYE",
+      "operator": "i-şarj",
+      "adres": "Emirşeyhyakup Mahallesi  No:48 Reşadiye / TOKAT",
+      "ilce": null,
+      "gucKw": 160,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 40.3859,
+      "boylam": 37.33447,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.98,
+        "dc": 11.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4651",
+      "ad": "ARATLAR PETROL",
+      "operator": "i-şarj",
+      "adres": "Yeniyurt Mahallesi  No:16 Merkez / TOKAT",
+      "ilce": null,
+      "gucKw": 150,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.33423,
+      "boylam": 36.53827,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.98,
+        "dc": 11.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20802",
+      "ad": "ARATLAR PETROL TOKAT DC 2",
+      "operator": "i-şarj",
+      "adres": "Yeniyurt Mahallesi  No:14 Merkez / TOKAT",
+      "ilce": null,
+      "gucKw": 150,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.334236,
+      "boylam": 36.538483,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.98,
+        "dc": 11.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4966",
+      "ad": "İso Gross, Turhal - DC",
+      "operator": "Otopriz",
+      "adres": "Güneş Mahallesi Gazi Osman Paşa Caddesi Turhal / TOKAT",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.360329,
+      "boylam": 36.106148,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4969",
+      "ad": "Başak Petrol, Erbaa - DC",
+      "operator": "Otopriz",
+      "adres": "Keltik Mahallesi Erek Caddesi Erbaa / TOKAT",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.68156,
+      "boylam": 36.552526,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4973",
+      "ad": "Yeşil Vadi, Tokat Merkez - DC",
+      "operator": "Otopriz",
+      "adres": "Büyükbeybağı Mahallesi  No:28 Merkez / TOKAT",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.28431,
+      "boylam": 36.550019,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4976",
+      "ad": "Şahinler, Niksar - DC",
+      "operator": "Otopriz",
+      "adres": "Fatih Mah. Mahallesi Niksar / TOKAT",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.57992,
+      "boylam": 36.924451,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4968",
+      "ad": "Müşüroğlu Petrol, Pazar - DC",
+      "operator": "Otopriz",
+      "adres": "Esentepe Mahallesi Atatürk Caddesi  No:271 Pazar / TOKAT",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.286536,
+      "boylam": 36.303903,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4964",
+      "ad": "Sevindir, Zile - DC",
+      "operator": "Otopriz",
+      "adres": "Tokat Turhal Yolu 1km Mahallesi Zile / TOKAT",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.309403,
+      "boylam": 35.906518,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6810",
+      "ad": "Coşaroğulları, Tokat Merkez - DC",
+      "operator": "Otopriz",
+      "adres": "Yeniyurt Mahallesi  No:51/G Merkez / TOKAT",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.333655,
+      "boylam": 36.53834,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19314",
+      "ad": "Ayvaz Park Otel",
+      "operator": "Trugo",
+      "adres": "Ayvaz Mahallesi Asil Nadir Sokağı  No:50 Niksar / TOKAT",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.580545,
+      "boylam": 36.95348,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20436",
+      "ad": "Niksar Şen Orman Ürünleri",
+      "operator": "Trugo",
+      "adres": "Fatih Mahallesi Şehitler Caddesi  No:21 Niksar / TOKAT",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.582838,
+      "boylam": 36.918262,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22836",
+      "ad": "Reşadiye Devlet Hastanesi",
+      "operator": "Trugo",
+      "adres": "Kayalık Mahallesi Sağlık Caddesi  No:56 Reşadiye / TOKAT",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.390706,
+      "boylam": 37.338971,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22874",
+      "ad": "Erbaa Devlet Hastanesi",
+      "operator": "Trugo",
+      "adres": "Yavuz Sultan Selim Mahallesi Yusuf Turgut Caddesi  No:135 Erbaa / TOKAT",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.67698,
+      "boylam": 36.526706,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22875",
+      "ad": "Almus Devlet Hastanesi",
+      "operator": "Trugo",
+      "adres": "İstiklal Mahallesi Kaymakam Ayhan Altın Caddesi Almus / TOKAT",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.374895,
+      "boylam": 36.893815,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22876",
+      "ad": "Niksar Devlet Hastanesi",
+      "operator": "Trugo",
+      "adres": "Ayvaz Mahallesi 3 Hızır Sokağı  No:3 Niksar / TOKAT",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.574501,
+      "boylam": 36.958633,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23410",
+      "ad": "Tokat Devlet Hastanesi",
+      "operator": "Trugo",
+      "adres": "Yeni Mahallesi Merkez / TOKAT",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.328195,
+      "boylam": 36.564757,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23411",
+      "ad": "Zile Devlet Hastanesi",
+      "operator": "Trugo",
+      "adres": "Kahya Mahallesi Ata Caddesi  No:1 Zile / TOKAT",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.308371,
+      "boylam": 35.902999,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20382",
+      "ad": "NUR PETROL OPET",
+      "operator": "ovolt",
+      "adres": "Yavuz Sultan Selim Mahallesi Samsun Yolu Caddesi  No:253 Erbaa / TOKAT",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.6808,
+      "boylam": 36.55043,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23825",
+      "ad": "ŞEN KARDEŞLER AKARYAKIT İSTASYONU ALMUS",
+      "operator": "KES",
+      "adres": "Esentepe Mahallesi Süleyman Arslan 1 Caddesi Süleyman Arslan 1 Sokağı  No:12 Almus / TOKAT",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.37749,
+      "boylam": 36.89533,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 11,
+        "dc": 13,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10216",
+      "ad": "Opet Yüzbaşıoğlu",
+      "operator": "wat mobilite",
+      "adres": "Kaleardı Mahallesi  No:32 Merkez / TOKAT",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.333089,
+      "boylam": 36.531057,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13078",
+      "ad": "OPET YÜZBAŞIOĞLU 3",
+      "operator": "wat mobilite",
+      "adres": "Celal Mahallesi Gültekin Topçam Caddesi Turhal / TOKAT",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.39084,
+      "boylam": 36.084204,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13019",
+      "ad": "Tokat Novada AVM",
+      "operator": "wat mobilite",
+      "adres": "Yeşilırmak Mahallesi  No:3 Merkez / TOKAT",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.330566,
+      "boylam": 36.552461,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/785",
+      "ad": "Dedeman Tokat Hotel",
+      "operator": "zes",
+      "adres": "Karşıyaka Mahallesi Orhangazi Caddesi  No:15 /1 Merkez / TOKAT",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.337727,
+      "boylam": 36.544264,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5350",
+      "ad": "ŞEN ORMAN ÜRÜNLERİ NİKSAR",
+      "operator": "i-şarj",
+      "adres": "Fatih Mahallesi Şehitler Caddesi Sanayi Sitesi Sokağı  No:21 Niksar / TOKAT",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 40.58282,
+      "boylam": 36.91828,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.98,
+        "dc": 11.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10550",
+      "ad": "Kadoil, Ekerler Akaryakıt, Tokat",
+      "operator": "eşarj",
+      "adres": "Çerçi Mahallesi  No:201  Dökmetepe Küme Evleri İdari Bina  Dökmetepe Turhal / TOKAT",
+      "ilce": null,
+      "gucKw": 30,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.310656,
+      "boylam": 36.286461,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7965",
+      "ad": "BEYTULLAH BAŞAK",
+      "operator": "ŞarjMatik",
+      "adres": "Yavuz Sultan Selim Mahallesi  No:265 Erbaa / TOKAT",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.675764,
+      "boylam": 36.539145,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/357",
+      "ad": "USTA OTOMOTİV PETROL",
+      "operator": "ovolt",
+      "adres": "Nakkaş Mahallesi Müftü Arif Kılıç Caddesi  No:1 Zile / TOKAT",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.297631,
+      "boylam": 35.89144,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1923",
+      "ad": "Çavuşoğlu Tower Otel",
+      "operator": "zes",
+      "adres": "Yarahmet Mahallesi  No:1 /A Merkez / TOKAT",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.315957,
+      "boylam": 36.552032,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/786",
+      "ad": "Grand Alin Hotel Tokat",
+      "operator": "zes",
+      "adres": "Yeniyurt Mahallesi  No:40 /A Merkez / TOKAT",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.333361,
+      "boylam": 36.527754,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4602",
+      "ad": "TOKAT NOVADA AVM",
+      "operator": "i-şarj",
+      "adres": "Yeşilırmak Mahallesi Vali Zekai Gümüşdiş Blv Caddesi  No:3 Merkez / TOKAT",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 40.3305,
+      "boylam": 36.55254,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.98,
+        "dc": 11.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5645",
+      "ad": "YEŞİL VADİ RESTORAN TOKAT",
+      "operator": "i-şarj",
+      "adres": "Beybağı Mahallesi Sivas Caddesi  No:372 Merkez / TOKAT",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.28447,
+      "boylam": 36.54982,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.98,
+        "dc": 11.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7119",
+      "ad": "İSPİRLİ GENEL MÜDÜRLÜK 1",
+      "operator": "i-şarj",
+      "adres": "Yeniyurt Mahallesi  No:12/3 Merkez / TOKAT",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.33518,
+      "boylam": 36.54094,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.98,
+        "dc": 11.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7121",
+      "ad": "İSPİRLİ GENEL MÜDÜRLÜK 2",
+      "operator": "i-şarj",
+      "adres": "Yeniyurt Mahallesi  No:12/3 Merkez / TOKAT",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.33518,
+      "boylam": 36.54094,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.98,
+        "dc": 11.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6341",
+      "ad": "GRAND ALİ'N HOTEL TOKAT",
+      "operator": "i-şarj",
+      "adres": "Yeniyurt Mah. Mahallesi  No:40/A Merkez / TOKAT",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.33334,
+      "boylam": 36.52788,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.98,
+        "dc": 11.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7139",
+      "ad": "AYVAZ PARK OTEL NİKSAR",
+      "operator": "i-şarj",
+      "adres": "Ayvaz Mahallesi Mahallesi Asil Nadir Sokak Sokağı  No:50 Niksar / TOKAT",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.58071,
+      "boylam": 36.9528,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.98,
+        "dc": 11.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6154",
+      "ad": "ZEKİ UÇAR PETROL ALMUS",
+      "operator": "i-şarj",
+      "adres": "Erek Mahallesi Çevreli Yolu Üzeri Caddesi  No:29 Almus / TOKAT",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.37024,
+      "boylam": 36.90591,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.98,
+        "dc": 11.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8030",
+      "ad": "SADIK AYTEN PETROL TURHAL",
+      "operator": "i-şarj",
+      "adres": "Meydan Mahallesi Gaziosmanpaşa Caddesi  No:67 Turhal / TOKAT",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.3811,
+      "boylam": 36.09233,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.98,
+        "dc": 11.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6342",
+      "ad": "GRAND ALİ'N HOTEL TURHAL",
+      "operator": "i-şarj",
+      "adres": "Celal Mahallesi Cumhuriyet Caddesi  No:45 Turhal / TOKAT",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.38755,
+      "boylam": 36.081,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.98,
+        "dc": 11.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5731",
+      "ad": "TOKAT TERMAL SULUSARAY KAPLICALARI",
+      "operator": "i-şarj",
+      "adres": "Fatih Mahallesi 15 Temmuz Şehitler Cad Caddesi  No:91 Sulusaray / TOKAT",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.9741,
+      "boylam": 36.05785,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.98,
+        "dc": 11.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5631",
+      "ad": "SAKLIBAHÇE",
+      "operator": "i-şarj",
+      "adres": "Beybağı Mahallesi Sivas Caddesi  No:376 Merkez / TOKAT",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.28816,
+      "boylam": 36.54955,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.98,
+        "dc": 11.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18757",
+      "ad": "ERBAA VADİ PETROL",
+      "operator": "i-şarj",
+      "adres": "Erek Mahallesi  No:12 Erbaa / TOKAT",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.68645,
+      "boylam": 36.573,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.98,
+        "dc": 11.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15201",
+      "ad": "ASİL NARİN MÜHENDİSLİK",
+      "operator": "i-şarj",
+      "adres": "Karşıyaka Mahallesi Fatih Caddesi  No:159/A Merkez / TOKAT",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.34382,
+      "boylam": 36.54963,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.98,
+        "dc": 11.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7122",
+      "ad": "İSPİRLİ GENEL MÜDÜRLÜK 3",
+      "operator": "i-şarj",
+      "adres": "Yeniyurt Mah. Mahallesi  No:12/3 Merkez / TOKAT",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.33518,
+      "boylam": 36.54094,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.98,
+        "dc": 11.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21122",
+      "ad": "GÜNER OTOMOTİV",
+      "operator": "i-şarj",
+      "adres": "İstasyon Mahallesi 15 Temmuz Şehitler Caddesi  No:46  Belediye 2 Nolu Pasajı Artova / TOKAT",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.114325,
+      "boylam": 36.30013,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.98,
+        "dc": 11.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23653",
+      "ad": "G.O.P. ÜNİVERSİTESİ REKTÖRLÜK",
+      "operator": "i-şarj",
+      "adres": "- Mahallesi - Caddesi  Gazi Osman Paşa Üniversitesi İçi  Taşlıçiftlik Merkez / TOKAT",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.331994,
+      "boylam": 36.481177,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.98,
+        "dc": 11.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23682",
+      "ad": "G.O.P. ÜNİVERİSTESİ MERKEZİ YEMEKHANE",
+      "operator": "i-şarj",
+      "adres": "- Mahallesi - Caddesi  Merkezi Yemekhane Önü  Taşlıçiftlik Köyü Merkez / TOKAT",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.32809,
+      "boylam": 36.476726,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.98,
+        "dc": 11.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23683",
+      "ad": "G.O.P. ÜNİVERSİTESİ İLAHİYAT FAKÜLTESİ",
+      "operator": "i-şarj",
+      "adres": "- Mahallesi - Caddesi  Taşlıçiftlik Köyü Merkez / TOKAT",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.330615,
+      "boylam": 36.484701,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.98,
+        "dc": 11.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12747",
+      "ad": "ALİOĞLU RESİDANCE TOKAT",
+      "operator": "i-şarj",
+      "adres": "Bahçelievler Mahallesi Akpınar Sokağı  No:20 Merkez / TOKAT",
+      "ilce": null,
+      "gucKw": 20,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.34922,
+      "boylam": 36.5524,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.98,
+        "dc": 11.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14318",
+      "ad": "SABUNCUOĞLU SEVEN TOWERS",
+      "operator": "i-şarj",
+      "adres": "Kaşıkcıbağları Mahallesi Vali Ayhan Çevik Caddesi  No:61/3 Merkez / TOKAT",
+      "ilce": null,
+      "gucKw": 10,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.34619,
+      "boylam": 36.54234,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.98,
+        "dc": 11.5,
+        "birim": "TL/kWh"
+      }
+    }
+  ]
+}

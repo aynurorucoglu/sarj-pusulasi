@@ -1,0 +1,1936 @@
+{
+  "kaynak": "EPDK şarj ağı işletmeci kayıtları",
+  "guncellendi": "2026-12-07",
+  "lisans": "Kaynak gösterilerek alıntılanabilir: eŞarjRadar (esarjradar.com)",
+  "il": "Sivas",
+  "sayfa": "https://esarjradar.com/sivas-sarj-istasyonlari/",
+  "toplam": 91,
+  "istasyonlar": [
+    {
+      "epdkNo": "ŞRJ/16505",
+      "ad": "Yıldız Dinlenme Tesisi",
+      "operator": "zes",
+      "adres": "Fevzi Çakmak Mahallesi Nazmi Yaraş Caddesi  No:49 Yıldızeli / SİVAS",
+      "ilce": null,
+      "gucKw": 400,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.869602,
+      "boylam": 36.624161,
+      "yesilEnerji": true,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12254",
+      "ad": "ASTORŞARJ SİVAS YERLİYURT AKARYAKIT",
+      "operator": "ASTOR",
+      "adres": "İmaret Mahallesi Merkez / SİVAS",
+      "ilce": null,
+      "gucKw": 300,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.6898,
+      "boylam": 37.00824,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20742",
+      "ad": "ASTORŞARJ GÖLPINAR DİNLENME TESİSLERİ",
+      "operator": "ASTOR",
+      "adres": "Karayar Mahallesi Pembe Gül Sokağı Gürün / SİVAS",
+      "ilce": null,
+      "gucKw": 300,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.7222,
+      "boylam": 37.259897,
+      "yesilEnerji": false,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19198",
+      "ad": "Opet Sidaş Akaryakıt İstasyonu-2",
+      "operator": "Trugo",
+      "adres": "Kılavuz Mahallesi Emirpaşa Caddesi Merkez / SİVAS",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.7653,
+      "boylam": 37.0554,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21430",
+      "ad": "TÜRASAŞ SİVAS OTOPARK",
+      "operator": "U-ŞARJ",
+      "adres": "Kadıburhanettin Mahallesi Fabrika Caddesi  No:12 Merkez / SİVAS",
+      "ilce": null,
+      "gucKw": 200,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.739526,
+      "boylam": 37.010893,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.29,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18876",
+      "ad": "İmranlı İşleyen Tesisleri-1",
+      "operator": "enertürk rhg enerji",
+      "adres": "Erzincan Karayolu Üzeri Caddesi  Erzincan Karayolu Üzeri İmranlı / SİVAS",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.872295,
+      "boylam": 38.107054,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12685",
+      "ad": "NİCER HOTEL KANGAL",
+      "operator": "EN YAKIT",
+      "adres": "Karşıyaka Mahallesi 4.çevreyolu Caddesi  No:1 Kangal / SİVAS",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.22094,
+      "boylam": 37.37077,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15690",
+      "ad": "Gültekin Dinlenme Tesisi",
+      "operator": "EN YAKIT",
+      "adres": "İstiklal Mahallesi 2. Küme Evleri Sokağı  No:36  Sivas Yolu Üzeri Şarkışla / SİVAS",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.341827,
+      "boylam": 36.382633,
+      "yesilEnerji": false,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12868",
+      "ad": "Otojet - TotalEnergies Yurtay Petrol",
+      "operator": "Otojet",
+      "adres": "Yenişehir Mahallesi Kayseri Caddesi  No:25 Merkez / SİVAS",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.727678,
+      "boylam": 37.014275,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21336",
+      "ad": "Özberat Petrol, Şarkışla - DC",
+      "operator": "Otopriz",
+      "adres": "Kale Mahallesi Sivas Çevre Yolu Caddesi  No:24 Şarkışla / SİVAS",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.372252,
+      "boylam": 36.439786,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8997",
+      "ad": "GARDEN ZARA DC-1",
+      "operator": "beefull",
+      "adres": "Ahmet Başyurt Mahallesi Dr. Mustafa Zengin Caddesi  No:1 Zara / SİVAS",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.885881,
+      "boylam": 37.734309,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5805",
+      "ad": "Yıldızeli Dinlenme Tesisleri",
+      "operator": "Trugo",
+      "adres": "Fevziçakmak Mahallesi Nazmi Yaraş Caddesi Yıldızeli / SİVAS",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.869519,
+      "boylam": 36.624297,
+      "yesilEnerji": true,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6938",
+      "ad": "Sidaş Opet",
+      "operator": "Trugo",
+      "adres": "Şeyh Şamil Mahallesi Rasim Başar Caddesi  No:3 Merkez / SİVAS",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.765297,
+      "boylam": 37.055489,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7461",
+      "ad": "Divriği Sunpet",
+      "operator": "Trugo",
+      "adres": "Güllübağ Mahallesi Divriği / SİVAS",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.38797,
+      "boylam": 38.10994,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9192",
+      "ad": "Shell Sivas Zara",
+      "operator": "Trugo",
+      "adres": "Ekinli Mahallesi  Sivar Erzincan Yolu Zara / SİVAS",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.879,
+      "boylam": 37.7018,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9194",
+      "ad": "Shell Gemerek",
+      "operator": "Trugo",
+      "adres": "Fevzi Çakmak Mahallesi  No:12 Gemerek / SİVAS",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.180569,
+      "boylam": 36.083286,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9195",
+      "ad": "Shell Osman Paşa",
+      "operator": "Trugo",
+      "adres": "Esenyurt Mahallesi Sivas Kayseri Caddesi  No:3 Merkez / SİVAS",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.670171,
+      "boylam": 37.007221,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9196",
+      "ad": "Shell Sivas-Ankara Yolu",
+      "operator": "Trugo",
+      "adres": "Danişment Gazi Mahallesi Ankara Bulvarı Caddesi  No:8 Merkez / SİVAS",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.722401,
+      "boylam": 36.953141,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5845",
+      "ad": "Sivas Merkez Migros",
+      "operator": "Trugo",
+      "adres": "Kaleardı Mahallesi Kemal İbni Hümam Caddesi  No:3 Merkez / SİVAS",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.739871,
+      "boylam": 37.016848,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18877",
+      "ad": "İmranlı Dinlenme Tesisi",
+      "operator": "Trugo",
+      "adres": "Erzincan Karayolu Üzeri Caddesi  Erzincan Karayolu Üzeri İmranlı / SİVAS",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.872293,
+      "boylam": 38.107013,
+      "yesilEnerji": true,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19342",
+      "ad": "Abbasoğlu Plaza",
+      "operator": "Trugo",
+      "adres": "Kılavuz Mahallesi Merkez / SİVAS",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.755692,
+      "boylam": 37.06245,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18298",
+      "ad": "Gölpınar Dinlenme Tesisi",
+      "operator": "Trugo",
+      "adres": "Kavakköy Mahallesi  Kayseri Malatya Yolu Gürün / SİVAS",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.722164,
+      "boylam": 37.259598,
+      "yesilEnerji": true,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21018",
+      "ad": "ASTORŞARJ SİVAS HİLTON GARDEN INN",
+      "operator": "ASTOR",
+      "adres": "Kadı Burhanettin Mahallesi Toptancılar Caddesi  No:1 Merkez / SİVAS",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 39.735957,
+      "boylam": 36.996304,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23596",
+      "ad": "ASTORŞARJ SİVAS MEKA 1 AKARYAKIT",
+      "operator": "ASTOR",
+      "adres": "Kadı Burhanettin Mahallesi Toptancılar Sokağı  No:1 Merkez / SİVAS",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.729267,
+      "boylam": 37.006479,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3882",
+      "ad": "ASTORŞARJ SİVAS İVAPARK AVM",
+      "operator": "ASTOR",
+      "adres": "Gültepe Mahallesi Merkez / SİVAS",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 39.750545,
+      "boylam": 37.01502,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10619",
+      "ad": "HAS DÖNER",
+      "operator": "EN YAKIT",
+      "adres": "Gültepe Mahallesi 23 Sokağı  No:3 /1 Merkez / SİVAS",
+      "ilce": null,
+      "gucKw": 159,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.728724,
+      "boylam": 37.004008,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8689",
+      "ad": "SİVAS OSB",
+      "operator": "MULTI FORCE",
+      "adres": "Ahmetturangazi Osb Mahallesi Klavuz Osb 5. Caddesi Merkez / SİVAS",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 8,
+      "enlem": 39.78539,
+      "boylam": 37.08666,
+      "yesilEnerji": false,
+      "mekanTuru": "sanayi",
+      "fiyat": {
+        "ac": 10.5,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7436",
+      "ad": "BAŞERLER TARIM - KANGAL",
+      "operator": "MULTI FORCE",
+      "adres": "Karşıyaka Mahallesi Kangal / SİVAS",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 39.174651,
+      "boylam": 37.34086,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.5,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7912",
+      "ad": "SİVAS TSO",
+      "operator": "MULTI FORCE",
+      "adres": "Kaleardı Mahallesi Zihni Taştan Sokağı Merkez / SİVAS",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 39.74248,
+      "boylam": 37.014992,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.5,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7438",
+      "ad": "TOTAL PETROL - KAVLAK",
+      "operator": "MULTI FORCE",
+      "adres": "Eskikale Mahallesi Sirer Caddesi Merkez / SİVAS",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 39.74902,
+      "boylam": 37.016375,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.5,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9731",
+      "ad": "AYTEMİZ AY YILDIZ",
+      "operator": "Rst ChargePoint",
+      "adres": "Fatih Sultan Mehmet Mahallesi Yıldızeli / SİVAS",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.8695,
+      "boylam": 36.5913,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 5.9,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9732",
+      "ad": "DEVECİLER AKARYAKIT",
+      "operator": "Rst ChargePoint",
+      "adres": "Kızılırmak Mahallesi Merkez / SİVAS",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.7433,
+      "boylam": 37.0267,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 5.9,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9733",
+      "ad": "LUKOİL MM ENS",
+      "operator": "Rst ChargePoint",
+      "adres": "Çay Mahallesi Hafik / SİVAS",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.8608,
+      "boylam": 37.4097,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 5.9,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9734",
+      "ad": "ÖZKAN KALAYCI",
+      "operator": "Rst ChargePoint",
+      "adres": "Kılavuz Mahallesi  Halfelik Merkez / SİVAS",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.7448,
+      "boylam": 37.0312,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 5.9,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9735",
+      "ad": "SUNPET SS",
+      "operator": "Rst ChargePoint",
+      "adres": "Arhusu Mahallesi Divriği / SİVAS",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.3887,
+      "boylam": 38.1099,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 5.9,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8916",
+      "ad": "GÜRÜN AKTAŞ TESİSLERİ",
+      "operator": "ŞS ŞARJSTOP Güvenli Şarj Noktası",
+      "adres": "Pınarönü Mahallesi Gürün / SİVAS",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.721033,
+      "boylam": 37.276111,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 14.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7921",
+      "ad": "İSKAMALL",
+      "operator": "EN YAKIT",
+      "adres": "Yenişehir Mahallesi İskamall Yaşam Merkezi Caddesi Üstad Sokağı Merkez / SİVAS",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.715202,
+      "boylam": 37.040745,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22686",
+      "ad": "Ekenler Petrol, Sivas Merkez - DC",
+      "operator": "Otopriz",
+      "adres": "Mescitli Mahallesi  No:192 Merkez / SİVAS",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.6583,
+      "boylam": 37.0091,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19312",
+      "ad": "Suşehri Devlet Hastanesi",
+      "operator": "Trugo",
+      "adres": "Yalnız Bağlar Mahallesi Hekim Sokağı Suşehri / SİVAS",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.169787,
+      "boylam": 38.082446,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17172",
+      "ad": "27 Haziran Öğretmenler Otoparkı",
+      "operator": "Trugo",
+      "adres": "Yüceyurt Mahallesi Rahmi Günay Caddesi Merkez / SİVAS",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.768159,
+      "boylam": 36.994892,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21188",
+      "ad": "Sivas Numune Hastanesi",
+      "operator": "Trugo",
+      "adres": "Yeşilyurt Mahallesi Şifa Caddesi  No:4 Merkez / SİVAS",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 39.739712,
+      "boylam": 37.039492,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15791",
+      "ad": "HB İNOTO SİVAS",
+      "operator": "Trugo",
+      "adres": "Gültepe Mahallesi Ankara Yolu 3.km Üç Yıldız Caddesi  No:15 Merkez / SİVAS",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.722431,
+      "boylam": 36.984607,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10544",
+      "ad": "Aytemiz, Tuğut Petrol, Sivas",
+      "operator": "eşarj",
+      "adres": "Kardeşler Mahallesi  No:32/1 Merkez / SİVAS",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.737736,
+      "boylam": 37.032044,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12224",
+      "ad": "Mypower - 4 Eylül San. - Sivas",
+      "operator": "MYPOWER",
+      "adres": "Gültepe Mahallesi 53-2 Sokak Sokağı Merkez / SİVAS",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 39.72746,
+      "boylam": 37.00577,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 11.5,
+        "dc": 13.6,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22562",
+      "ad": "ASTORŞARJ SİVAS MEKA 2 AKARYAKIT",
+      "operator": "ASTOR",
+      "adres": "Yeşilyurt Mahallesi Merkez / SİVAS",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.753589,
+      "boylam": 37.055814,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17940",
+      "ad": "KOYULHİSAR ÇELİKLER PETROL",
+      "operator": "QC QUIKŞARJ",
+      "adres": "Aşağıkale Köyü Tokat Yolu Üzeri Mahallesi Türkiye Petrolleri Caddesi Koyulhisar / SİVAS",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.293,
+      "boylam": 37.7995,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2901",
+      "ad": "Opet Kale Petrol",
+      "operator": "wat mobilite",
+      "adres": "Danişmentgazi Mahallesi  No:37/Z1 Merkez / SİVAS",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.720557,
+      "boylam": 36.93394,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9539",
+      "ad": "Opet Sidaş Petrol",
+      "operator": "wat mobilite",
+      "adres": "Şeyh Şamil Mahallesi Emirpaşa Caddesi  No:66A Merkez / SİVAS",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.765289,
+      "boylam": 37.055483,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13043",
+      "ad": "OPET YERLİYURT",
+      "operator": "wat mobilite",
+      "adres": "Esenyurt Mahallesi Sivas Kayseri Karayolu Caddesi  No:8 Merkez / SİVAS",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.689967,
+      "boylam": 37.008081,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12966",
+      "ad": "Opet Ta-ne Petrol",
+      "operator": "wat mobilite",
+      "adres": "Gaziosmanpaşa Mahallesi Sivas Caddesi  No:181 Gemerek / SİVAS",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.218147,
+      "boylam": 36.110146,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7437",
+      "ad": "ÖZYILMAZLAR-KAYSERİ BLV",
+      "operator": "MULTI FORCE",
+      "adres": "Yenişehir Mahallesi Kayseri Caddesi Merkez / SİVAS",
+      "ilce": null,
+      "gucKw": 90,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.750545,
+      "boylam": 37.015021,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.5,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7909",
+      "ad": "LEZZETÇİ ÇAMLIK",
+      "operator": "MULTI FORCE",
+      "adres": "Danişment Gazi Mahallesi Merkez / SİVAS",
+      "ilce": null,
+      "gucKw": 90,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.933363,
+      "boylam": 32.85974,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.5,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12474",
+      "ad": "OFZ Otomotiv, Sivas",
+      "operator": "eşarj",
+      "adres": "Yeşilyurt Mahallesi  No:86 Merkez / SİVAS",
+      "ilce": null,
+      "gucKw": 90,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.755631,
+      "boylam": 37.061375,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13069",
+      "ad": "Çit Keçi Çiftliği",
+      "operator": "POWERŞARJ",
+      "adres": "Çukuryurt Köyü Mahallesi  No:83  Sivas Erzincan Yolu Üzeri İmranlı / SİVAS",
+      "ilce": null,
+      "gucKw": 80,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.87188,
+      "boylam": 38.18085,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23142",
+      "ad": "SİVAS MEHMETPAŞA MÜHİM DC-1, DC-2",
+      "operator": "beefull",
+      "adres": "Yüceyurt Mahallesi Hastane Sokağı  No:27 Merkez / SİVAS",
+      "ilce": null,
+      "gucKw": 80,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.752366,
+      "boylam": 37.011863,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7799",
+      "ad": "MİLLET BAHÇESİ DC-1",
+      "operator": "beefull",
+      "adres": "Kadı Burhanettin Mahallesi 54-2 Sokağı  No:1 Merkez / SİVAS",
+      "ilce": null,
+      "gucKw": 80,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.7407,
+      "boylam": 37.0015,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7800",
+      "ad": "SİVAS PAŞABAHÇE MESİRE ALANI AC-1, DC-1",
+      "operator": "beefull",
+      "adres": "Akdeğirmen Mahallesi  Tavra Deresi Bölgesi Paşabahçe Mesire Alanı Merkez / SİVAS",
+      "ilce": null,
+      "gucKw": 80,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 39.7895,
+      "boylam": 37.0015,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17941",
+      "ad": "AKINCILAR VADİPARK TESİSLERİ",
+      "operator": "QC QUIKŞARJ",
+      "adres": "Gönen, Kıraçköy Mevki Mahallesi Cumhuriyet Caddesi  No:108-1 Akıncılar / SİVAS",
+      "ilce": null,
+      "gucKw": 80,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.1064,
+      "boylam": 38.3683,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8460",
+      "ad": "SİVAS TED KOLEJİ",
+      "operator": "MULTI FORCE",
+      "adres": "Ted Koleji Orhangazi Mahallesi  No:120 Merkez / SİVAS",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.49008,
+      "boylam": 29.308805,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.5,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19794",
+      "ad": "SİVAS 27 HAZİRAN MİLLET BAHÇESİ AC-1, AC-2, DC-1",
+      "operator": "beefull",
+      "adres": "Yüceyurt Mahallesi Hastane Caddesi  27 Haziran Millet Bahçesi Merkez / SİVAS",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.752568,
+      "boylam": 37.012833,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23685",
+      "ad": "FİDAN YAZICIOĞLU KÜLTÜR MERKEZİ DC-1, DC-2, AC-1, AC-2",
+      "operator": "beefull",
+      "adres": "Halil Rıfat Paşa Mahallesi Ş. Hasan Şahbaz Sokağı  Fidan Yazıcıoğlu Kültür Merkezi Merkez / SİVAS",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 39.7452,
+      "boylam": 37.0093,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22385",
+      "ad": "Bekir Latife Şahin İlkokulu Kapalı Otopark",
+      "operator": "Trugo",
+      "adres": "Küçükminare Mahallesi 25.1 Sokağı  No:1 Merkez / SİVAS",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 39.7522,
+      "boylam": 37.0211,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12470",
+      "ad": "Topçular Petrol, Sivas",
+      "operator": "eşarj",
+      "adres": "Ankara Asfaltı Caddesi  No:19/B  Sıcak Çermik Yıldızeli / SİVAS",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.781219,
+      "boylam": 36.737036,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17468",
+      "ad": "İvapark AVM Sivas",
+      "operator": "zes",
+      "adres": "Gültepe, Mahallesi Farabi Caddesi  No:22 Merkez / SİVAS",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 39.730036,
+      "boylam": 36.992214,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17662",
+      "ad": "SUŞEHRİ YÜCELER PETROL",
+      "operator": "QC QUIKŞARJ",
+      "adres": "Kemalpaşa Mahallesi Tokat Erzincan Caddesi  No:35/1 Suşehri / SİVAS",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.1702,
+      "boylam": 38.1117,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22778",
+      "ad": "Turanoğlu Western Sitesi",
+      "operator": "ÇELİKLER ENERJİ",
+      "adres": "Kızılırmak Mahallesi 30-18 Sokağı Merkez / SİVAS",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.741003,
+      "boylam": 37.027527,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 11.6,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8998",
+      "ad": "15 TEMMUZ KAPALI OTOPARKI DC-1, AC-1, AC-2",
+      "operator": "beefull",
+      "adres": "Sularbaşı Mahallesi Ali Ağa Camisi Sokağı  Belediye Yanı Kapalı Otopark Merkez / SİVAS",
+      "ilce": null,
+      "gucKw": 50,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.751651,
+      "boylam": 37.015457,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/187",
+      "ad": "Mengerler, Sivas",
+      "operator": "eşarj",
+      "adres": "Gültepe Mahallesi Küçük San. Caddesi  No:11 Merkez / SİVAS",
+      "ilce": null,
+      "gucKw": 50,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.727168,
+      "boylam": 37.000716,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12473",
+      "ad": "Altınsoy, Sivas",
+      "operator": "eşarj",
+      "adres": "Yenişehir Mahallesi  No:10 Merkez / SİVAS",
+      "ilce": null,
+      "gucKw": 30,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.732492,
+      "boylam": 37.020589,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8253",
+      "ad": "ALTUNUGLU TP - YILDIZELİ",
+      "operator": "MULTI FORCE",
+      "adres": "Şeyhhalil Mahallesi  Sivas Ankara Karayolu Üzeri  Aşağıekecik Yıldızeli / SİVAS",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.805611,
+      "boylam": 36.15062,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.5,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8917",
+      "ad": "KANGAL BALIKLI TERMAL OTEL",
+      "operator": "ŞS ŞARJSTOP Güvenli Şarj Noktası",
+      "adres": "Kavak Köyü Mahallesi Kangal / SİVAS",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.313341,
+      "boylam": 37.46882,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 14.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12111",
+      "ad": "SELÇUK GIDA TURİZM",
+      "operator": "ŞarjMatik",
+      "adres": "Sularbaşı Mahallesi Otopark Hanımın Cami Yanı Sokağı Merkez / SİVAS",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.752804,
+      "boylam": 37.015583,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/4347",
+      "ad": "Petrol Ofisi - Yavşanlı",
+      "operator": "e-POwer",
+      "adres": "Danişmentgazi Mahallesi  No:30A Merkez / SİVAS",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.726548,
+      "boylam": 36.903025,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 8.49,
+        "dc": 10.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15908",
+      "ad": "MİGROS SİVAS MM",
+      "operator": "MİGGO",
+      "adres": "Kaleardı Mahallesi Turgut Özal Caddesi  No:29/A Merkez / SİVAS",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.73989,
+      "boylam": 37.016408,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5628",
+      "ad": "TÜVTÜRK Araç Muayene İstasyonu-Merkez/SİVAS",
+      "operator": "TÜVTURK",
+      "adres": "Uzuntepe Mahallesi  No:190 Merkez / SİVAS",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.76816,
+      "boylam": 37.08287,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5635",
+      "ad": "TÜVTÜRK Araç Muayene İstasyonu-Suşehri/SİVAS",
+      "operator": "TÜVTURK",
+      "adres": "Bostancık Mahallesi Suşehri Erzincan Caddesi Suşehri / SİVAS",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.14461,
+      "boylam": 38.17002,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5486",
+      "ad": "KRC TERMAL OTEL",
+      "operator": "carbonage",
+      "adres": "Mumcuçiftliği Mahallesi Gazi Mustafa Kemal Sokağı  No:10 Yıldızeli / SİVAS",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.7589,
+      "boylam": 36.752,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5098",
+      "ad": "SURTAŞ Mehmet Akif Ersoy",
+      "operator": "G-Charge",
+      "adres": "Mehmet Akif Ersoy Mahallesi  No:41 Merkez / SİVAS",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.741855,
+      "boylam": 37.034899,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5359",
+      "ad": "SURTAŞ Gültepe",
+      "operator": "G-Charge",
+      "adres": "Gültepe Mah. Mahallesi Toptancılar Cad. Caddesi  No:3 Merkez / SİVAS",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.732431,
+      "boylam": 37.000897,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7671",
+      "ad": "SİVAS RAMADA OTEL AC-1",
+      "operator": "beefull",
+      "adres": "Yeşilyurt Mahallesi Erzurum-erzincan Çevre Yolu Caddesi  No:74 Merkez / SİVAS",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.750322,
+      "boylam": 37.048349,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8999",
+      "ad": "SİVAS HASDÖNER AC-1",
+      "operator": "beefull",
+      "adres": "Gültepe Mahallesi 23. Sokağı  No:3 Merkez / SİVAS",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.728611,
+      "boylam": 37.003443,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9000",
+      "ad": "TP BENZİNLİK AC-1",
+      "operator": "beefull",
+      "adres": "Huzur Mahallesi İstiklal Caddesi  No:28 Merkez / SİVAS",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.754444,
+      "boylam": 37.03567,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16259",
+      "ad": "27 Haziran Öğretmenler Otoparkı",
+      "operator": "evbee",
+      "adres": "Yüceyurt Mahallesi Rahmi Günay Caddesi Merkez / SİVAS",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 12,
+      "enlem": 39.7529,
+      "boylam": 37.0131,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8853",
+      "ad": "Gürün Aktaş Otel",
+      "operator": "zes",
+      "adres": "Pınarönü Mahallesi  No:225 Gürün / SİVAS",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.720813,
+      "boylam": 37.275188,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2643",
+      "ad": "BG Grup Enerji",
+      "operator": "zes",
+      "adres": "Uzuntepe Mahallesi  No:208 Merkez / SİVAS",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.774283,
+      "boylam": 37.086236,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2647",
+      "ad": "Evser Mobilya",
+      "operator": "zes",
+      "adres": "Yenişehir Mahallesi  No:16 Merkez / SİVAS",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.732792,
+      "boylam": 37.02258,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7127",
+      "ad": "Sivas Migros",
+      "operator": "zes",
+      "adres": "Kaleardı Mahallesi Kemal İbni Humam Caddesi  No:3 Merkez / SİVAS",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.740081,
+      "boylam": 37.016292,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1925",
+      "ad": "Sivas Revag Hotel",
+      "operator": "zes",
+      "adres": "Pulur Mahallesi Atatürk Caddesi  No:91  Kepçeli Mevkii Merkez / SİVAS",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.7469,
+      "boylam": 37.0236,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6507",
+      "ad": "PİLOT GARAGE OTO EKSPERTİZ KERESTECİLER",
+      "operator": "VOLTRUN",
+      "adres": "Gültepe Mahallesi Keresteciler Caddesi  No:26 Merkez / SİVAS",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.729483,
+      "boylam": 37.010416,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7689",
+      "ad": "CRT YÜKSEK ELEKTRİK",
+      "operator": "VOLTRUN",
+      "adres": "4 Eylül Küçük Sanayi Mahallesi Keresteciler Sokağı  No:2 Merkez / SİVAS",
+      "ilce": null,
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.726255,
+      "boylam": 37.009349,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9932",
+      "ad": "Zeplin Sivas",
+      "operator": "ZEPLİN CAR rental",
+      "adres": "Örtülüpınar Mahallesi Evliya Caddesi  No:11 /ARAL Merkez / SİVAS",
+      "ilce": null,
+      "gucKw": 7,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.747442,
+      "boylam": 37.011007,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.5,
+        "dc": 10.3,
+        "birim": "TL/kWh"
+      }
+    }
+  ]
+}

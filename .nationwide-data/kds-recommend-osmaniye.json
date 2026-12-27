@@ -1,0 +1,684 @@
+{
+  "kaynak": "EPDK şarj ağı işletmeci kayıtları",
+  "guncellendi": "2026-12-07",
+  "lisans": "Kaynak gösterilerek alıntılanabilir: eŞarjRadar (esarjradar.com)",
+  "il": "Osmaniye",
+  "sayfa": "https://esarjradar.com/osmaniye-sarj-istasyonlari/",
+  "toplam": 32,
+  "istasyonlar": [
+    {
+      "epdkNo": "ŞRJ/6648",
+      "ad": "ASTORŞARJ OSMANİYE TUFAN TESİSLERİ",
+      "operator": "ASTOR",
+      "adres": "Yaverpaşa Mahallesi Bucak Merkez Caddesi Merkez / OSMANİYE",
+      "ilce": null,
+      "gucKw": 300,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 8,
+      "enlem": 37.090547,
+      "boylam": 36.206796,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11308",
+      "ad": "YILMAZER YER FISTIK",
+      "operator": "EN YAKIT",
+      "adres": "Kumarlı Mahallesi Devlet Hastanesi Caddesi  No:81/1  Kumarlı Merkez / OSMANİYE",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.056431,
+      "boylam": 36.178886,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11166",
+      "ad": "Osmaniye Binboğa Fıstık Satış Mağazası",
+      "operator": "Trugo",
+      "adres": "Akyar Mahallesi Devlet Hastanesi Caddesi  No:5 Merkez / OSMANİYE",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.056238,
+      "boylam": 36.176691,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8039",
+      "ad": "Osmaniye Adnan Menderes",
+      "operator": "Trugo",
+      "adres": "Adnan Menderes Mahallesi Musa Şahin Sokağı  No:60 Merkez / OSMANİYE",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.065627,
+      "boylam": 36.2334,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11695",
+      "ad": "Osmaniye Park328 Avm",
+      "operator": "Trugo",
+      "adres": "Adnan Menderes Mahallesi Adnan Menderes Sokağı  No:59/1 Merkez / OSMANİYE",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.064423,
+      "boylam": 36.234712,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8630",
+      "ad": "Binboğa Fıstık, Osmaniye",
+      "operator": "eşarj",
+      "adres": "Kumarlı Mahallesi Devlet Hastanesi Caddesi  No:5/A Toprakkale / OSMANİYE",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.056381,
+      "boylam": 36.176317,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20437",
+      "ad": "ASTORŞARJ OSMANİYE ENFES KURUYEMİŞ",
+      "operator": "ASTOR",
+      "adres": "Kumarlı Mahallesi 64 Sokağı Toprakkale / OSMANİYE",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.055263,
+      "boylam": 36.164302,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1204",
+      "ad": "Park 328 AVM Osmaniye",
+      "operator": "zes",
+      "adres": "Adnan Menderes Mahallesi  No:17 Merkez / OSMANİYE",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.064297,
+      "boylam": 36.234545,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14327",
+      "ad": "Sincer, Osmaniye Merkez - DC",
+      "operator": "Otopriz",
+      "adres": "Yeşiltepe Mahallesi Mahallesi Merkez / OSMANİYE",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.118414,
+      "boylam": 36.219885,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15821",
+      "ad": "SMA Karakaya Petrol, Osmaniye Merkez - DC",
+      "operator": "Otopriz",
+      "adres": "Dr.ihsan Göknal Mahallesi 46 Sokağı Merkez / OSMANİYE",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.081838,
+      "boylam": 36.231038,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22041",
+      "ad": "Kadoil Petrol Osmaniye",
+      "operator": "Trugo",
+      "adres": "Uzun Banı Mahallesi Muhsin Yazıcıoğlu Sokağı  No:184 Düziçi / OSMANİYE",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.242137,
+      "boylam": 36.431034,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10569",
+      "ad": "Enerjisa, Osmaniye",
+      "operator": "eşarj",
+      "adres": "Fakıuşağı Mahallesi 45006 Sokağı  No:8 Merkez / OSMANİYE",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.044883,
+      "boylam": 36.227031,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16384",
+      "ad": "Toyota Plaza Özdemir, Osmaniye",
+      "operator": "eşarj",
+      "adres": "Yıldırım Beyazıt Mahallesi  No:33 Merkez / OSMANİYE",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.062849,
+      "boylam": 36.223419,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18592",
+      "ad": "Kadoil, Şen Petrol, (Üzümlü) Osmaniye",
+      "operator": "eşarj",
+      "adres": "Uzunbanı Mahallesi Refik Cesur Sokağı  No:199 Düziçi / OSMANİYE",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.2368,
+      "boylam": 36.4494,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18111",
+      "ad": "Kadoil, Şen Petrol, (Uzunbanı) Osmaniye",
+      "operator": "eşarj",
+      "adres": "Uzun Banı Mahallesi Çevre Yolu 1 Sokağı  No:128 Düziçi / OSMANİYE",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.241969,
+      "boylam": 36.430871,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24013",
+      "ad": "OSMANİYE DC1 PTT",
+      "operator": "EKA ENERJİ",
+      "adres": "Esenevler Mahallesi Musa Şahin Sokağı  No:351 Merkez / OSMANİYE",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.075017,
+      "boylam": 36.246817,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.49,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24014",
+      "ad": "OSMANİYE DC02",
+      "operator": "EKA ENERJİ",
+      "adres": "Alibeyli Mahallesi Dr.ahmet Alkan Sokağı  No:8 Merkez / OSMANİYE",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.07374,
+      "boylam": 36.24748,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.49,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24015",
+      "ad": "OSMANİYE DC03",
+      "operator": "EKA ENERJİ",
+      "adres": "Esenevler Mahallesi Musa Şahin Sokağı  No:226F Merkez / OSMANİYE",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.075424,
+      "boylam": 36.248252,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.49,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24016",
+      "ad": "OSMANİYE DC04",
+      "operator": "EKA ENERJİ",
+      "adres": "Esenevler Mahallesi Şht. Asb. Kemal Yapar Sokağı  No:4 Merkez / OSMANİYE",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.074107,
+      "boylam": 36.243365,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.49,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8051",
+      "ad": "Osmaniye OSB Bölge Müdürlüğü Otoparkı",
+      "operator": "VOLTGO",
+      "adres": "- Mahallesi Ayhan Tosyalı Caddesi  No:20 Toprakkale / OSMANİYE",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.00874,
+      "boylam": 36.110002,
+      "yesilEnerji": false,
+      "mekanTuru": "sanayi",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.4,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8052",
+      "ad": "Osmaniye OSB İŞGEM Otoparkı",
+      "operator": "VOLTGO",
+      "adres": "Büyük Tüysüz Mahallesi Şehit Ömer Halisdemir Caddesi  No:1 Toprakkale / OSMANİYE",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.011856,
+      "boylam": 36.102784,
+      "yesilEnerji": false,
+      "mekanTuru": "sanayi",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.4,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11168",
+      "ad": "Düziçi Çamiçi Bezirganlar Petrol Otoparkı",
+      "operator": "VOLTGO",
+      "adres": "Çamiçi Köyü Mahallesi 286 Sokağı Düziçi / OSMANİYE",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.227125,
+      "boylam": 36.442679,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.4,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11252",
+      "ad": "Veli Fidan Tarım",
+      "operator": "ACROBAT",
+      "adres": "Büyüktüysüz Mahallesi Çelik Sokağı  No:7  Türkmen Toprakkale / OSMANİYE",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 7,
+      "enlem": 37.050884,
+      "boylam": 36.116229,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9,
+        "dc": 11,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11249",
+      "ad": "GO Düziçi",
+      "operator": "ACROBAT",
+      "adres": "Uzunbanı Mahallesi  No:279 Düziçi / OSMANİYE",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 10,
+      "enlem": 37.23928,
+      "boylam": 36.452127,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9,
+        "dc": 11,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5707",
+      "ad": "Otojet - Yusuf Baysal Osmaniye",
+      "operator": "Otojet",
+      "adres": "Şirinevler Mahallesi  No:1 Merkez / OSMANİYE",
+      "ilce": null,
+      "gucKw": 30,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.06047,
+      "boylam": 36.21875,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19899",
+      "ad": "MİGROS OSMANİYE MM",
+      "operator": "MİGGO",
+      "adres": "Rahime Hatun Mahallesi  No:329/A Merkez / OSMANİYE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.077111,
+      "boylam": 36.251059,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14204",
+      "ad": "Sağlık Enerji, Osmaniye",
+      "operator": "eşarj",
+      "adres": "Akyar Mahallesi Atatürk Caddesi Merkez / OSMANİYE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.061364,
+      "boylam": 36.196478,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7715",
+      "ad": "Saray Pastanesi",
+      "operator": "zes",
+      "adres": "Yıldırım Beyazıt Mahallesi 14066 Sokağı  No:2/A Merkez / OSMANİYE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.066123,
+      "boylam": 36.229392,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7718",
+      "ad": "Seyirtepe Restoran Osmaniye",
+      "operator": "zes",
+      "adres": "Karacalar Mahallesi Karacalar Sokağı  No:140  Seyirtepe Merkez / OSMANİYE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.044527,
+      "boylam": 36.269638,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11250",
+      "ad": "Bpet Düziçi",
+      "operator": "ACROBAT",
+      "adres": "Çevlik Mahallesi Mimar Sinan Caddesi  No:129 Düziçi / OSMANİYE",
+      "ilce": null,
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.208031,
+      "boylam": 36.401244,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9,
+        "dc": 11,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11251",
+      "ad": "Gani Oğulları",
+      "operator": "ACROBAT",
+      "adres": "Fatih Mahallesi Karalar Sokağı  No:16  Türkmen Toprakkale / OSMANİYE",
+      "ilce": null,
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 9,
+      "enlem": 37.032175,
+      "boylam": 36.079144,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9,
+        "dc": 11,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11022",
+      "ad": "ASİLTÜRK OTO YIKAMA",
+      "operator": "VOLTRUN",
+      "adres": "Şirinevler Mahallesi Yusuf Çenet Sokağı  No:158/1 Merkez / OSMANİYE",
+      "ilce": null,
+      "gucKw": 7.4,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.063506,
+      "boylam": 36.22279,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    }
+  ]
+}

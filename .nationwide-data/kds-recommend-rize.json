@@ -1,0 +1,1254 @@
+{
+  "kaynak": "EPDK şarj ağı işletmeci kayıtları",
+  "guncellendi": "2026-12-07",
+  "lisans": "Kaynak gösterilerek alıntılanabilir: eŞarjRadar (esarjradar.com)",
+  "il": "Rize",
+  "sayfa": "https://esarjradar.com/rize-sarj-istasyonlari/",
+  "toplam": 59,
+  "istasyonlar": [
+    {
+      "epdkNo": "ŞRJ/15005",
+      "ad": "YAVUZ PLAZA",
+      "operator": "VOLTRUN",
+      "adres": "Eminettin Mahallesi  No:0 Merkez / RİZE",
+      "ilce": null,
+      "gucKw": 200,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.02798,
+      "boylam": 40.516624,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11183",
+      "ad": "Voskar Rize - Volkswagen",
+      "operator": "D-Charge",
+      "adres": "Hamidiye Mahallesi Gündoğdu Caddesi  No:13 Merkez / RİZE",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 41.048927,
+      "boylam": 40.609505,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11329",
+      "ad": "TİMYA OUTLET AVM",
+      "operator": "EN YAKIT",
+      "adres": "Yeniköy Mahallesi Mostar Caddesi  No:17 Merkez / RİZE",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.016942,
+      "boylam": 40.515211,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5808",
+      "ad": "Rize Ticaret Borsası",
+      "operator": "Trugo",
+      "adres": "İslampaşa Mahallesi Merkez / RİZE",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.03489,
+      "boylam": 40.561591,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11188",
+      "ad": "Ekol Petrol",
+      "operator": "Trugo",
+      "adres": "Deniz Mahallesi Ardeşen / RİZE",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.1894,
+      "boylam": 40.9649,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11872",
+      "ad": "Shell Çamlıhemşin",
+      "operator": "Trugo",
+      "adres": "Aşağıçamlıca Mahallesi  No:7  Ardeşen Çamlıhemşin Yolu Çamlıhemşin / RİZE",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 41.0583,
+      "boylam": 41.0058,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10011",
+      "ad": "Rize Belediyesi Kapalı Otoparkı",
+      "operator": "Trugo",
+      "adres": "Piriçelebi Mahallesi Adliye Caddesi  No:10 Merkez / RİZE",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.0256,
+      "boylam": 40.5161,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10365",
+      "ad": "Rize Çay Bardağı Çarşısı",
+      "operator": "Trugo",
+      "adres": "Eminettin Mahallesi Merkez / RİZE",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.0286,
+      "boylam": 40.5174,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23957",
+      "ad": "Ayder Yaylası Kapalı Otoparkı",
+      "operator": "Trugo",
+      "adres": "Ayder Mahallesi  Kaplıca, Kapalı Otopark Çamlıhemşin / RİZE",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 40.9574,
+      "boylam": 41.0916,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8033",
+      "ad": "ASTORŞARJ RİZE TİMYA AVM",
+      "operator": "ASTOR",
+      "adres": "Yeniköy Mahallesi Mostar Caddesi  No:17 Merkez / RİZE",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.01698,
+      "boylam": 40.51469,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23974",
+      "ad": "ASTORŞARJ FINDIKLI RAMADA BY WYNDHAM",
+      "operator": "ASTOR",
+      "adres": "Merkez Mahallesi 2 Caddesi 1023 Sokağı  No:9 Fındıklı / RİZE",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.272809,
+      "boylam": 41.142047,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4253",
+      "ad": "RAMADA BY WYNDHAM RİZE FINDIKLI",
+      "operator": "zes",
+      "adres": "Merkez Mahallesi Sakıp Sabancı Caddesi  No:15 Fındıklı / RİZE",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 41.273079,
+      "boylam": 41.14219,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2805",
+      "ad": "KALEVİUM AVM",
+      "operator": "EN YAKIT",
+      "adres": "Mermerdelen Mahallesi Merkez / RİZE",
+      "ilce": null,
+      "gucKw": 150,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.035362,
+      "boylam": 40.509571,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7492",
+      "ad": "Ridos Thermal Hotel & Spa, Rize",
+      "operator": "eşarj",
+      "adres": "Ilıcaköy Mahallesi  Ridos Termal Otel İkizdere / RİZE",
+      "ilce": null,
+      "gucKw": 150,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 40.783944,
+      "boylam": 40.607778,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23390",
+      "ad": "Aytemiz,Şar Petrol, Rize",
+      "operator": "eşarj",
+      "adres": "Taşlıdere Mahallesi  Eski Rize Hopa Yolu Merkez / RİZE",
+      "ilce": null,
+      "gucKw": 150,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.044706,
+      "boylam": 40.592161,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22698",
+      "ad": "RTE ÜNİ. ZİHNİ DERİN KAMPÜS",
+      "operator": "TORA",
+      "adres": "Fener Mahallesi Merkez / RİZE",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.037476,
+      "boylam": 40.495601,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22699",
+      "ad": "RTE ÜNİ. GÜNEYSU LOJMAN",
+      "operator": "TORA",
+      "adres": "Güneysu Mahallesi  Adacami Güneysu / RİZE",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.994901,
+      "boylam": 40.601734,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22695",
+      "ad": "DORUKON PETROL",
+      "operator": "TORA",
+      "adres": "Taşlıdere Mahallesi  No:638A Merkez / RİZE",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.044168,
+      "boylam": 40.584462,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7340",
+      "ad": "ÇAY İŞLETMELERİ GENEL MÜDÜRLÜĞÜ",
+      "operator": "AKSA ŞARJ",
+      "adres": "Müftü Mahallesi  No:530 Merkez / RİZE",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 41.0251,
+      "boylam": 40.5316,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6769",
+      "ad": "BABILLON HOTEL & SPA & RESTAURANT",
+      "operator": "AKSA ŞARJ",
+      "adres": "Fıçıtaşı Mahallesi 3.küme Küme Evleri Caddesi  No:79 İyidere / RİZE",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 41.01315,
+      "boylam": 40.3584,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2054",
+      "ad": "RİZE ŞİMAL AVM",
+      "operator": "AKSA ŞARJ",
+      "adres": "Müftü Mahallesi Atatürk Caddesi  No:548 Merkez / RİZE",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 41.02413,
+      "boylam": 40.53219,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12401",
+      "ad": "Kardelen Restaurant",
+      "operator": "GREEN SCIENCE",
+      "adres": "Hazar Mahallesi  No:4 İyidere / RİZE",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.997274,
+      "boylam": 40.339353,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 7.7,
+        "dc": 9.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12407",
+      "ad": "Bilgemar Market",
+      "operator": "GREEN SCIENCE",
+      "adres": "Pazar Mahallesi  No:11/A Pazar / RİZE",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.179969,
+      "boylam": 40.90685,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 7.7,
+        "dc": 9.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12404",
+      "ad": "Şelale Otel",
+      "operator": "GREEN SCIENCE",
+      "adres": "Yeniköy Mahallesi  No:8/1  Yeniköy Yolu Deniz Ardeşen / RİZE",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.237987,
+      "boylam": 41.093741,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 7.7,
+        "dc": 9.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11228",
+      "ad": "Timya Outlet AVM",
+      "operator": "wat mobilite",
+      "adres": "Yeniköy Mahallesi Mostar Caddesi  No:17 Merkez / RİZE",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.016844,
+      "boylam": 40.514782,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12191",
+      "ad": "Opet Ekol Petrol",
+      "operator": "wat mobilite",
+      "adres": "Deniz Mahallesi  No:7 Ardeşen / RİZE",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.189417,
+      "boylam": 40.965669,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12192",
+      "ad": "Opet Sevimli",
+      "operator": "wat mobilite",
+      "adres": "Portakallık, Mahallesi Merkez / RİZE",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.031639,
+      "boylam": 40.555355,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12864",
+      "ad": "PARK ARDEŞEN AVM",
+      "operator": "wat mobilite",
+      "adres": "Cumhuriyet Mahallesi Atatürk Caddesi  No:227 Ardeşen / RİZE",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.191406,
+      "boylam": 40.986978,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17492",
+      "ad": "ÇAYLA RİZE",
+      "operator": "AKSA ŞARJ",
+      "adres": "At Meydanı Mahallesi Ziraat Sokağı Merkez / RİZE",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.021036,
+      "boylam": 40.511604,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23504",
+      "ad": "PAZAR BELEDİYESİ SOSYAL TESİSLERİ",
+      "operator": "AKSA ŞARJ",
+      "adres": "Ocak Mahallesi Eski Rize Hopa Yolu Caddesi  No:8A Pazar / RİZE",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.176276,
+      "boylam": 40.925222,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15669",
+      "ad": "Rize Belediyesi Çarşısı",
+      "operator": "zes",
+      "adres": "Çarşı Mahallesi Tevfik İleri Caddesi  No:2/1 Merkez / RİZE",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.02561,
+      "boylam": 40.51993,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16216",
+      "ad": "ÇAYELİ BELEDİYESİ ÇAY PARK",
+      "operator": "ŞARJON",
+      "adres": "Yaka Mahallesi Çayeli / RİZE",
+      "ilce": null,
+      "gucKw": 50,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.08172,
+      "boylam": 40.70666,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14530",
+      "ad": "Limanköy Petrol",
+      "operator": "ovolt",
+      "adres": "Limanköy Mahallesi Hopa Caddesi  No:263 Çayeli / RİZE",
+      "ilce": null,
+      "gucKw": 50,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.075788,
+      "boylam": 40.686993,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5625",
+      "ad": "TÜVTÜRK Araç Muayene İstasyonu-Ardeşen/RİZE",
+      "operator": "TÜVTURK",
+      "adres": "Fırtına Mahallesi Terzioğlu Caddesi  No:5 Ardeşen / RİZE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.18703,
+      "boylam": 40.96725,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19985",
+      "ad": "RTE Üniversitesi Sağlık Bilimleri Fakültesi",
+      "operator": "AOSTECHNOLOGY",
+      "adres": "İslampaşa Mahallesi Merkez / RİZE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 41.038222,
+      "boylam": 40.569077,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.8,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19986",
+      "ad": "RTE Üniversitesi Eğitim Fakültesi",
+      "operator": "AOSTECHNOLOGY",
+      "adres": "Yenipazar Mahallesi Ali Okumuş Caddesi  No:14 Çayeli / RİZE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.090885,
+      "boylam": 40.73237,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.8,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22696",
+      "ad": "RTE ÜNİ. ZİHNİ DERİN İKTİSAT FAK.",
+      "operator": "TORA",
+      "adres": "Fener Mahallesi Merkez / RİZE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.037476,
+      "boylam": 40.495601,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22697",
+      "ad": "RTE ÜNİ. ZİHNİ DERİN İLAHİYAT FAK.",
+      "operator": "TORA",
+      "adres": "Fener Mahallesi Merkez / RİZE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.037476,
+      "boylam": 40.495601,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15007",
+      "ad": "100. Yıl Şehitler Parkı Çayeli Belediyesi",
+      "operator": "ŞARJON",
+      "adres": "Eskipazar Mahallesi 4 Sokağı Çayeli / RİZE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.08726,
+      "boylam": 40.719301,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7932",
+      "ad": "ŞARJON ALPET PAZAR ESKİÇIRAK ŞARJ İSTASYONU-2",
+      "operator": "ŞARJON",
+      "adres": "Hamidiye Köyü Mahallesi Kaçkar Sokağı  No:64 Pazar / RİZE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.180435,
+      "boylam": 40.946948,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8199",
+      "ad": "Şarjon Alpet Ardeşen Eskiçırak",
+      "operator": "ŞARJON",
+      "adres": "Elmalık Mahallesi  No:21  Ayder Yolu Küme Evler Ardeşen / RİZE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.170904,
+      "boylam": 40.976653,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8198",
+      "ad": "Şarjon The Old Apprentice Ardeşen Eskiçırak",
+      "operator": "ŞARJON",
+      "adres": "Elmalık Mahallesi  No:22  Ayder Yolu Küme Evler Ardeşen / RİZE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.170829,
+      "boylam": 40.977372,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8934",
+      "ad": "YAKAMOZ RESTAURANT",
+      "operator": "AKSA ŞARJ",
+      "adres": "Tophane Mahallesi Sahil Sosyal Yaşam Alanı Caddesi  No:89 Merkez / RİZE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.027,
+      "boylam": 40.5239,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9624",
+      "ad": "AKSA ÇORUH RİZE",
+      "operator": "AKSA ŞARJ",
+      "adres": "Portakallık Mahallesi Çınar Sokağı  No:31-1 Merkez / RİZE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.0282,
+      "boylam": 40.5543,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10628",
+      "ad": "RİZE TİCARET VE SANAYİ ODASI",
+      "operator": "AKSA ŞARJ",
+      "adres": "Tophane Mahallesi Atatürk Caddesi  No:359 Merkez / RİZE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.0244,
+      "boylam": 40.5246,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13670",
+      "ad": "KAÇKAR RESORT HOTEL",
+      "operator": "AKSA ŞARJ",
+      "adres": "Kaplıca Mahallesi Kaplıca Caddesi  No:4  Kaçkar Dağları Millî Parkı Çamlıhemşin / RİZE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.9547,
+      "boylam": 41.0936,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13671",
+      "ad": "AYDER HAŞİMOĞLU SPA OTEL",
+      "operator": "AKSA ŞARJ",
+      "adres": "Kaplıca Mahallesi  No:118  Ayder Yaylası Aşağı Ambarlık Çamlıhemşin / RİZE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.9544,
+      "boylam": 41.0981,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14117",
+      "ad": "RİZE OSB",
+      "operator": "AKSA ŞARJ",
+      "adres": "Aksu Osb Mahallesi 2 Nolu Caddesi  No:6 Kalkandere / RİZE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.02446,
+      "boylam": 40.52439,
+      "yesilEnerji": true,
+      "mekanTuru": "sanayi",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18601",
+      "ad": "RTE ÜNİ. ZİHNİ DERİN YERLEŞKESİ 1",
+      "operator": "AKSA ŞARJ",
+      "adres": "Fener Mahallesi Merkez / RİZE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.03824,
+      "boylam": 40.49322,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18602",
+      "ad": "RTE ÜNİ. ARDEŞEN YERLEŞKESİ",
+      "operator": "AKSA ŞARJ",
+      "adres": "Fatih Mahallesi Atatürk Caddesi  No:244 Ardeşen / RİZE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.19179,
+      "boylam": 40.98321,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7345",
+      "ad": "DORUKON GIDA",
+      "operator": "ovolt",
+      "adres": "Engindere Mahallesi  No:638-A Merkez / RİZE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.04232,
+      "boylam": 40.576649,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5008",
+      "ad": "Grand Şelale Hotel",
+      "operator": "zes",
+      "adres": "Köprübaşı Mahallesi  No:33  Siranlık Çayeli / RİZE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 41.044989,
+      "boylam": 40.807285,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6735",
+      "ad": "Ramada By Wyndham Rize Fındıklı Kapalı Otopark",
+      "operator": "zes",
+      "adres": "Merkez Mahallesi Sakıp Sabancı Caddesi  No:15 Fındıklı / RİZE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.273116,
+      "boylam": 41.142239,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6736",
+      "ad": "Rize Belediyesi Isırlık Sosyal Tesisleri",
+      "operator": "zes",
+      "adres": "Fakülte Mahallesi  Isırlık Tabiat Parkı Merkez / RİZE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.991366,
+      "boylam": 40.514026,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19959",
+      "ad": "Zilkale Kaledibi Cafe",
+      "operator": "Teknus",
+      "adres": "Üskürt Mahallesi  Mollaveyis Çamlıhemşin / RİZE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.9586,
+      "boylam": 40.9629,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/8035",
+      "ad": "ŞARJON ALPET PAZAR ESKİÇIRAK ŞARJ İSTASYONU",
+      "operator": "ŞARJON",
+      "adres": "Hamidiye Köyü Mahallesi Kaçkar Sokağı  No:64 Pazar / RİZE",
+      "ilce": null,
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.180435,
+      "boylam": 40.946948,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22316",
+      "ad": "KALKANDERE BELEDİYESİ",
+      "operator": "AKSA ŞARJ",
+      "adres": "Menderes Mahallesi Rize Caddesi Kalkandere / RİZE",
+      "ilce": null,
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.92853,
+      "boylam": 40.44243,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10531",
+      "ad": "Ramada By Wyndham Rize",
+      "operator": "zes",
+      "adres": "Engindere Mahallesi Sevgi Caddesi  No:18 Merkez / RİZE",
+      "ilce": null,
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 41.046139,
+      "boylam": 40.582764,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17914",
+      "ad": "YALI RESTORAN",
+      "operator": "VOLTRUN",
+      "adres": "Eriklimanı Mahallesi  No:2 Derepazarı / RİZE",
+      "ilce": null,
+      "gucKw": 7,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.026423,
+      "boylam": 40.428966,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    }
+  ]
+}

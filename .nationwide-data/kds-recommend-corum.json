@@ -1,0 +1,1503 @@
+{
+  "kaynak": "EPDK şarj ağı işletmeci kayıtları",
+  "guncellendi": "2026-12-07",
+  "lisans": "Kaynak gösterilerek alıntılanabilir: eŞarjRadar (esarjradar.com)",
+  "il": "Çorum",
+  "sayfa": "https://esarjradar.com/corum-sarj-istasyonlari/",
+  "toplam": 71,
+  "istasyonlar": [
+    {
+      "epdkNo": "ŞRJ/18868",
+      "ad": "Kahve Orman",
+      "operator": "zes",
+      "adres": "Sıklık Mahallesi Merkez / ÇORUM",
+      "ilce": null,
+      "gucKw": 400,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.576309,
+      "boylam": 35.02327,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15883",
+      "ad": "Ahlatcı Çorum - Skoda",
+      "operator": "D-Charge",
+      "adres": "Mimar Sinan Mahallesi  No:65 Merkez / ÇORUM",
+      "ilce": null,
+      "gucKw": 360,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.501635,
+      "boylam": 34.908083,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10472",
+      "ad": "ASTORŞARJ OSMANCIK PARK GANİTA TESİSLERİ",
+      "operator": "ASTOR",
+      "adres": "Sarıalan Mahallesi Osmancık / ÇORUM",
+      "ilce": null,
+      "gucKw": 300,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 41.05649,
+      "boylam": 34.54343,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10846",
+      "ad": "ASTORŞARJ ÇORUM ÇİTLEKÇİ",
+      "operator": "ASTOR",
+      "adres": "Çepni Mahallesi Kubbeli 1 Sokağı  No:5 Merkez / ÇORUM",
+      "ilce": null,
+      "gucKw": 300,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.55167,
+      "boylam": 34.92937,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7048",
+      "ad": "ASTORŞARJ ÇORUM AHL PARK",
+      "operator": "ASTOR",
+      "adres": "Çepni Mahallesi Kerebi Gazi 1 Caddesi  No:7 Merkez / ÇORUM",
+      "ilce": null,
+      "gucKw": 300,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.544326,
+      "boylam": 34.946703,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23913",
+      "ad": "Ekmekçioğlu Dinlenme Tesisi",
+      "operator": "Trugo",
+      "adres": "Hacıhamza Mahallesi Fabrika Sokağı  Özeller Çel Tik Kargı / ÇORUM",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 10,
+      "enlem": 41.0797,
+      "boylam": 34.4463,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16589",
+      "ad": "ASTORŞARJ ÇORUM KARATAŞ OTOMOTİV",
+      "operator": "ASTOR",
+      "adres": "Mimar Sinan Mahallesi Merkez / ÇORUM",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.52307,
+      "boylam": 34.915997,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22657",
+      "ad": "ASTORŞARJ KARGI ÇELİKLER AKARYAKIT",
+      "operator": "ASTOR",
+      "adres": "Bahçelievler Mahallesi Kargı / ÇORUM",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.134717,
+      "boylam": 34.461436,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15881",
+      "ad": "Ahlatcı Çorum - Cupra",
+      "operator": "D-Charge",
+      "adres": "Mimar Sinan Mahallesi  No:65 Merkez / ÇORUM",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 40.501509,
+      "boylam": 34.908898,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11333",
+      "ad": "ULUSOY SUNGURLU DAĞ TESİSLERİ",
+      "operator": "EN YAKIT",
+      "adres": "Örnekevler Mahallesi  No:70/C  Ankara-samsun Yolu 20.km Sungurlu / ÇORUM",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.258899,
+      "boylam": 34.62041,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17019",
+      "ad": "Osmancık Asya Tesisleri",
+      "operator": "EN YAKIT",
+      "adres": "Gürleyik Mahallesi Kurupınar Uzunkavak Sokağı  No:28-1 Osmancık / ÇORUM",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.977176,
+      "boylam": 34.771833,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20486",
+      "ad": "Otojet - TotalEnergies Kartallar Petrol",
+      "operator": "Otojet",
+      "adres": "Çepni Mahallesi 207 Sokağı Merkez / ÇORUM",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.551135,
+      "boylam": 34.930279,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9351",
+      "ad": "Shell Çorum Merkez Çevreyolu",
+      "operator": "Trugo",
+      "adres": "Ulukavak Mahallesi Osmancık Caddesi Merkez / ÇORUM",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.564365,
+      "boylam": 34.946232,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9893",
+      "ad": "Shell Handeresi",
+      "operator": "Trugo",
+      "adres": "Karakaya Mahallesi  Handeresi Sungurlu / ÇORUM",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.2591,
+      "boylam": 34.6218,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9907",
+      "ad": "Shell Çorum Ankara Çıkışı",
+      "operator": "Trugo",
+      "adres": "Akkent Mahallesi  No:136 Merkez / ÇORUM",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.47185,
+      "boylam": 34.87647,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12020",
+      "ad": "Shell Kalelibağ",
+      "operator": "Trugo",
+      "adres": "Güney Mahallesi Osmancık / ÇORUM",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.9704,
+      "boylam": 34.8418,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9942",
+      "ad": "Çorum Ticaret ve Sanayi Odası",
+      "operator": "Trugo",
+      "adres": "Karakeçili Mahallesi Fuar Caddesi  No:2 Merkez / ÇORUM",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.5597,
+      "boylam": 34.972118,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6941",
+      "ad": "Anitta Otel",
+      "operator": "Trugo",
+      "adres": "Çepni Mahallesi İnönü Caddesi  No:80 Merkez / ÇORUM",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.542847,
+      "boylam": 34.948528,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15063",
+      "ad": "Shell Çorum Merkez Çevreyolu-2",
+      "operator": "Trugo",
+      "adres": "Çepni Mahallesi Merkez / ÇORUM",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.5442,
+      "boylam": 34.9267,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9174",
+      "ad": "Shell Çorum Sungurlu",
+      "operator": "Trugo",
+      "adres": "Karakaya Mahallesi  Handeresi Sungurlu / ÇORUM",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.2591,
+      "boylam": 34.6218,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19681",
+      "ad": "Çorum Hopstop",
+      "operator": "Trugo",
+      "adres": "Yeşilçatma Mahallesi  No:2 Osmancık / ÇORUM",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.9791,
+      "boylam": 34.7793,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21448",
+      "ad": "Hasan Zahir Et Lokantası",
+      "operator": "Trugo",
+      "adres": "Yeniyol Mahallesi  No:186  Samsun Yolu Merkez / ÇORUM",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.582305,
+      "boylam": 35.03663,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20432",
+      "ad": "ASTORŞARJ ÇORUM SEYYAHPARK",
+      "operator": "ASTOR",
+      "adres": "Üçtutlar Mahallesi  No:13 Merkez / ÇORUM",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.572097,
+      "boylam": 34.992799,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7937",
+      "ad": "Otojet - Beka Mer Mermer",
+      "operator": "Otojet",
+      "adres": "Çepni Mahallesi Fen Lisesi Caddesi  No:36/A Merkez / ÇORUM",
+      "ilce": null,
+      "gucKw": 150,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.53651,
+      "boylam": 34.92364,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/524",
+      "ad": "AHL Park AVM, Çorum",
+      "operator": "eşarj",
+      "adres": "Çepni Mahallesi 1. Caddesi  No:7 Merkez / ÇORUM",
+      "ilce": null,
+      "gucKw": 150,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 40.544773,
+      "boylam": 34.947739,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11947",
+      "ad": "OCAKLI TESİSLERİ SUNGURLU",
+      "operator": "i-şarj",
+      "adres": "Örnekevler Mahallesi 1038 . Sokağı  No:5  Ocaklı Dinlenme Tesisleri Sungurlu / ÇORUM",
+      "ilce": null,
+      "gucKw": 150,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.15788,
+      "boylam": 34.36312,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.98,
+        "dc": 11.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6620",
+      "ad": "Sultan Sofrası, Osmancık - DC",
+      "operator": "Otopriz",
+      "adres": "Çiftlikler Mahallesi Gökbel Sokağı  No:35/1 Osmancık / ÇORUM",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.971461,
+      "boylam": 34.848997,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6622",
+      "ad": "Baykallar Petrol, İskilip - DC",
+      "operator": "Otopriz",
+      "adres": "Kaleboğazı Mahallesi Semerciler Caddesi  No:27/B İskilip / ÇORUM",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.712346,
+      "boylam": 34.484805,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6812",
+      "ad": "Hışıroğlu, Çorum Merkez - DC",
+      "operator": "Otopriz",
+      "adres": "Ulukavak Mahallesi  No:130 Merkez / ÇORUM",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.56175,
+      "boylam": 34.944073,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6815",
+      "ad": "Özseda Petrol, Çorum Merkez - DC",
+      "operator": "Otopriz",
+      "adres": "Ankara Yolu Caddesi  Kadıkırı Merkez / ÇORUM",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.466106,
+      "boylam": 34.862596,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6619",
+      "ad": "Özgür, Sungurlu - DC",
+      "operator": "Otopriz",
+      "adres": "Yenihayat Mahallesi Ankara Samsun Caddesi Caddesi  No:363/A Sungurlu / ÇORUM",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.172903,
+      "boylam": 34.403059,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6623",
+      "ad": "Hanedan, Osmancık - DC",
+      "operator": "Otopriz",
+      "adres": "Yeşilçatma Mahallesi  Yeşilkent Sitesi B Blok Osmancık / ÇORUM",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.977809,
+      "boylam": 34.781513,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17079",
+      "ad": "Çorum AHL Park AVM Açık Otopark",
+      "operator": "Trugo",
+      "adres": "Çepni Mahallesi Kerebi Gazi Caddesi 1. Sokağı  No:7 Merkez / ÇORUM",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.5441,
+      "boylam": 34.9485,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22047",
+      "ad": "Birlik Petrol İskilip",
+      "operator": "Trugo",
+      "adres": "Hacıpiri Mahallesi  Çorum Kastamonu Yolu İskilip / ÇORUM",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.703885,
+      "boylam": 34.490356,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22835",
+      "ad": "Çorum Center Point",
+      "operator": "Trugo",
+      "adres": "Kunduzhan Mahallesi Farabi Caddesi Merkez / ÇORUM",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.55069,
+      "boylam": 34.94732,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10269",
+      "ad": "Erdem Oto (Propratik), Çorum",
+      "operator": "eşarj",
+      "adres": "Mimar Sinan Mahallesi  No:43 Merkez / ÇORUM",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.510997,
+      "boylam": 34.912044,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10399",
+      "ad": "Otopratik (Ses Oto), Çorum",
+      "operator": "eşarj",
+      "adres": "Mimarsinan Mahallesi Ankara Yolu 5 Caddesi  No:34 Merkez / ÇORUM",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.518236,
+      "boylam": 34.918503,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14126",
+      "ad": "Carrefoursa, Çorum",
+      "operator": "eşarj",
+      "adres": "Üçtutlar Mahallesi Eşref Hoca Caddesi  No:48 Merkez / ÇORUM",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 40.564528,
+      "boylam": 34.962389,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23774",
+      "ad": "ALACA KAĞIZMAN PETROL",
+      "operator": "KES",
+      "adres": "Günhan Mahallesi Yozgat Caddesi Yozgat Sokağı  No:125 Alaca / ÇORUM",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.158527,
+      "boylam": 34.84931,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 11,
+        "dc": 13,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23796",
+      "ad": "CEMAL BOYACI PARKI ORTAKÖY",
+      "operator": "KES",
+      "adres": "Cumhuriyet Mahallesi İsmet İnönü Caddesi İsmet İnönü Sokağı  No:19950 Ortaköy / ÇORUM",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.880477,
+      "boylam": 35.218508,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 11,
+        "dc": 13,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10670",
+      "ad": "Opet Sezginler",
+      "operator": "wat mobilite",
+      "adres": "Bahşılı Köyü Samsun Karayolu Ankara Asfaltı 20. Km. Mahallesi  Dedeyurdu Mevki Sungurlu / ÇORUM",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.095537,
+      "boylam": 34.130572,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12761",
+      "ad": "Ford Evlüce Çorum",
+      "operator": "wat mobilite",
+      "adres": "Akkent Mahallesi  No:82 Merkez / ÇORUM",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.493735,
+      "boylam": 34.902491,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13012",
+      "ad": "Çitlekçi Çorum",
+      "operator": "wat mobilite",
+      "adres": "Ak Kent Mahallesi İskilip Caddesi  No:184/1 B Merkez / ÇORUM",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.552901,
+      "boylam": 34.929928,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12959",
+      "ad": "Opet Fimar",
+      "operator": "wat mobilite",
+      "adres": "Üçtutlar Mahallesi  No:9 Merkez / ÇORUM",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.572062,
+      "boylam": 34.99081,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18971",
+      "ad": "CORUMBEL-DC",
+      "operator": "EKA ENERJİ",
+      "adres": "Karakeçili Mahallesi Recep Tayyip Erdoğan Caddesi  No:10 Merkez / ÇORUM",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.5527,
+      "boylam": 34.9567,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.49,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17398",
+      "ad": "Zeplin Ulusoy Akaryakıt",
+      "operator": "ZEPLİN CAR rental",
+      "adres": "Fatih Mahallesi Ankara Samsun Caddesi  No:108/0 Sungurlu / ÇORUM",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.160926,
+      "boylam": 34.379556,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 8.5,
+        "dc": 10.3,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6001",
+      "ad": "Toyota Plaza Şamlıoğlu, Çorum",
+      "operator": "eşarj",
+      "adres": "Mimar Sinan Mahallesi  No:27 Merkez / ÇORUM",
+      "ilce": null,
+      "gucKw": 90,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.5165,
+      "boylam": 34.913731,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14603",
+      "ad": "EKMEKÇİOĞLU DİNLENME TESİSİ",
+      "operator": "Q Charge",
+      "adres": "Hacıhamza Mahallesi Özeller Çeltik Fabrikası Sokağı  No:1991018  Hacıhamza Kargı / ÇORUM",
+      "ilce": null,
+      "gucKw": 70,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.079739,
+      "boylam": 34.446301,
+      "yesilEnerji": false,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4731",
+      "ad": "DİZSAN OTOMOTİV - FZY 05",
+      "operator": "FZYENERGY",
+      "adres": "Mimar Sinan Mahallesi Merkez / ÇORUM",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 40.491813,
+      "boylam": 34.90234,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.3,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20287",
+      "ad": "Safir İş Merkezi, Çorum",
+      "operator": "eşarj",
+      "adres": "Üçtutlar Mahallesi Binevler 9. Sokağı  No:1 Merkez / ÇORUM",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.574789,
+      "boylam": 34.964172,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15627",
+      "ad": "MERENSE PETROL",
+      "operator": "ovolt",
+      "adres": "Gürleyik Mahallesi  No:153 Osmancık / ÇORUM",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.046148,
+      "boylam": 34.560582,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13998",
+      "ad": "Sungurlu Ali Osman Ulusoy Çorum",
+      "operator": "zes",
+      "adres": "Örnekevler Mahallesi Sungurlu / ÇORUM",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "CHAdeMO",
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 40.15501,
+      "boylam": 34.337326,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24186",
+      "ad": "Zeplin Çorum Bayat Belediyesi",
+      "operator": "ZEPLİN CAR rental",
+      "adres": "Yeni Mahalle Mahallesi Çorum Caddesi Bayat / ÇORUM",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.644326,
+      "boylam": 34.25686,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.5,
+        "dc": 10.3,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17098",
+      "ad": "Bestoil Alaca",
+      "operator": "getacharge",
+      "adres": "Günhan Mahallesi Zile Caddesi  No:66 Alaca / ÇORUM",
+      "ilce": null,
+      "gucKw": 40,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.169439,
+      "boylam": 34.848959,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5173",
+      "ad": "ULUSALOĞLU PETROL İSTASYONU / SUNGURLU - ÇORUM",
+      "operator": "INTERDATA",
+      "adres": "Hacettepe Mahallesi  Kırıkkale Çorum Yolu Sungurlu / ÇORUM",
+      "ilce": null,
+      "gucKw": 30,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 40.16453,
+      "boylam": 34.38595,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 6.1,
+        "dc": 7.7,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4932",
+      "ad": "BAHTİYARLAR ÇİFTLİK / SUNGURLU",
+      "operator": "INTERDATA",
+      "adres": "Sungurlu Mahallesi  Çiftlik Köyü Önü Samsun-ankara Asfaltı  Çiftlikköy Sungurlu / ÇORUM",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.145541,
+      "boylam": 34.284968,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 6.1,
+        "dc": 7.7,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4345",
+      "ad": "Petrol Ofisi - Osmancık",
+      "operator": "e-POwer",
+      "adres": "Bayat Mahallesi Osmancık Caddesi  No:469 Merkez / ÇORUM",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.583992,
+      "boylam": 34.929193,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 8.49,
+        "dc": 10.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7397",
+      "ad": "OSMANCIK DOST OTEL",
+      "operator": "Tripy",
+      "adres": "Koyunbaba Mah. Mahallesi Osmancık / ÇORUM",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.9794,
+      "boylam": 34.7904,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 7.8,
+        "dc": 11,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4911",
+      "ad": "BAHTİYAR HALISAHA",
+      "operator": "Fast-Go",
+      "adres": "Turan Mahallesi Sungurlu / ÇORUM",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.169451,
+      "boylam": 34.359211,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15279",
+      "ad": "Ahlatcı Çorum - Volkswagen",
+      "operator": "D-Charge",
+      "adres": "Karaca Mahallesi  7. Km Merkez / ÇORUM",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.490784,
+      "boylam": 34.899428,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4010",
+      "ad": "B-CHARGE - ARMİNA OTEL",
+      "operator": "B-CHARGE",
+      "adres": "Sıklık Mevki Mahallesi Samsun Yolu 2. Km Sokağı Merkez / ÇORUM",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.5699,
+      "boylam": 34.9891,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 11.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4012",
+      "ad": "B-CHARGE - HUNTER LASTİK",
+      "operator": "B-CHARGE",
+      "adres": "Mimar Sinan Mahallesi 11 Caddesi  No:2  Çorum Sanayi Sitesi Merkez / ÇORUM",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.5207,
+      "boylam": 34.9412,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 11.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2739",
+      "ad": "Anitta Otel",
+      "operator": "zes",
+      "adres": "Çepni Mahallesi İnönü Caddesi  No:80 Merkez / ÇORUM",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.542741,
+      "boylam": 34.948419,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/946",
+      "ad": "Koloğlu Petrol Çorum",
+      "operator": "zes",
+      "adres": "Akkent Mahallesi  No:50  6.km Merkez / ÇORUM",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.507465,
+      "boylam": 34.910343,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5003",
+      "ad": "Fimar Petrol Çorum",
+      "operator": "zes",
+      "adres": "Üçtutlar Mahallesi  No:9 Merkez / ÇORUM",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.571584,
+      "boylam": 34.991066,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2740",
+      "ad": "Greyder Outlet & Cafe",
+      "operator": "zes",
+      "adres": "Mimar Sinan Mahallesi  No:87  7.km Merkez / ÇORUM",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.494145,
+      "boylam": 34.90467,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6344",
+      "ad": "Sima Otomotiv Renault&Dacia",
+      "operator": "zes",
+      "adres": "Çepni Mahallesi İnönü Caddesi Ankara Yolu 4. Km Sokağı  No:180 Merkez / ÇORUM",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.531647,
+      "boylam": 34.92527,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7006",
+      "ad": "KALELİ PETROL ÇORUM",
+      "operator": "i-şarj",
+      "adres": "Ak Kent Mah Mahallesi  No:30 Merkez / ÇORUM",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.51476,
+      "boylam": 34.91211,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.98,
+        "dc": 11.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19063",
+      "ad": "CORUMBEL-AC",
+      "operator": "EKA ENERJİ",
+      "adres": "Karakeçili Mahallesi Recep Tayyip Erdoğan Caddesi  No:10 Merkez / ÇORUM",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 40.5527,
+      "boylam": 34.9567,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.49,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13437",
+      "ad": "Anitta Otel-2",
+      "operator": "Teknus",
+      "adres": "Çepni Mahallesi İnönü Caddesi Merkez / ÇORUM",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.542846,
+      "boylam": 34.948632,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/9750",
+      "ad": "SABANCI GARDEN CAFE & RESTAURANT",
+      "operator": "VOLTRUN",
+      "adres": "Üçtutlar Mahallesi  No:29 Merkez / ÇORUM",
+      "ilce": null,
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.575947,
+      "boylam": 35.009906,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    }
+  ]
+}

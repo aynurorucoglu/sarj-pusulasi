@@ -1,0 +1,3847 @@
+{
+  "kaynak": "EPDK şarj ağı işletmeci kayıtları",
+  "guncellendi": "2026-12-07",
+  "lisans": "Kaynak gösterilerek alıntılanabilir: eŞarjRadar (esarjradar.com)",
+  "il": "Manisa",
+  "sayfa": "https://esarjradar.com/manisa-sarj-istasyonlari/",
+  "toplam": 183,
+  "istasyonlar": [
+    {
+      "epdkNo": "ŞRJ/1709",
+      "ad": "Oksijen O375 İzmir Yönü",
+      "operator": "zes",
+      "adres": "İstanbul-izmir Otoyolu 375.km Mahallesi Şehzadeler / MANİSA",
+      "ilce": null,
+      "gucKw": 720,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 12,
+      "enlem": 38.4875,
+      "boylam": 27.5731,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/909",
+      "ad": "Oksijen O375 İstanbul Yönü",
+      "operator": "zes",
+      "adres": "İstanbul Yönü Mahallesi  İstanbul Yönü Şehzadeler / MANİSA",
+      "ilce": null,
+      "gucKw": 720,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 11,
+      "enlem": 38.487599,
+      "boylam": 27.575972,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22313",
+      "ad": "O375 OKSİJEN İZMİR YÖNÜ",
+      "operator": "AKSA ŞARJ",
+      "adres": "Sancaklı İğdecik Mahallesi  Nilçayı Şehzadeler / MANİSA",
+      "ilce": null,
+      "gucKw": 400,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 8,
+      "enlem": 38.48799,
+      "boylam": 27.57346,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22314",
+      "ad": "O375 OKSİJEN İSTANBUL YÖNÜ",
+      "operator": "AKSA ŞARJ",
+      "adres": "Sancaklı İğdecik Mahallesi Şehzadeler / MANİSA",
+      "ilce": null,
+      "gucKw": 400,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 8,
+      "enlem": 38.48735,
+      "boylam": 27.57475,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14968",
+      "ad": "Akdoğan Petrol",
+      "operator": "zes",
+      "adres": "Zaferiye Mahallesi  No:6  Kayrak Mevkii Kula / MANİSA",
+      "ilce": null,
+      "gucKw": 400,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 8,
+      "enlem": 38.549657,
+      "boylam": 28.675797,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23378",
+      "ad": "Özdilek Manisa Turgutlu AVM",
+      "operator": "zes",
+      "adres": "Selvilitepe Mahallesi Kemalpaşa Sokağı  No:2 Turgutlu / MANİSA",
+      "ilce": null,
+      "gucKw": 400,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 12,
+      "enlem": 38.487452,
+      "boylam": 27.692755,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20973",
+      "ad": "45-MANİSA-O375-İSTANBULYÖNÜ",
+      "operator": "LUMİCLE",
+      "adres": "Sancaklı İğdecik Mahallesi  No:33  Nilçayı Mevki No:33 Şehzadeler / MANİSA",
+      "ilce": null,
+      "gucKw": 360,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 38.48693,
+      "boylam": 27.5751,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20974",
+      "ad": "45-MANİSA-O375-İZMİRYÖNÜ",
+      "operator": "LUMİCLE",
+      "adres": "Sancaklı İğdecik Mahallesi  No:33  Nilçayı Şehzadeler / MANİSA",
+      "ilce": null,
+      "gucKw": 360,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 38.48722,
+      "boylam": 27.57347,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16737",
+      "ad": "Demoto Manisa - Skoda",
+      "operator": "D-Charge",
+      "adres": "Kuşlubahçe Mah. Mahallesi  No:65/A Şehzadeler / MANİSA",
+      "ilce": null,
+      "gucKw": 360,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.632229,
+      "boylam": 27.436956,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22451",
+      "ad": "Otojet - O375 İzmir Yönü",
+      "operator": "Otojet",
+      "adres": "Sancaklı İğdecik Mahallesi Şehzadeler / MANİSA",
+      "ilce": null,
+      "gucKw": 360,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 8,
+      "enlem": 38.488139,
+      "boylam": 27.574056,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22453",
+      "ad": "Otojet - O375 İstanbul Yönü",
+      "operator": "Otojet",
+      "adres": "Sancaklı İğdecik Mahallesi Şehzadeler / MANİSA",
+      "ilce": null,
+      "gucKw": 360,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 8,
+      "enlem": 38.487125,
+      "boylam": 27.57506,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21081",
+      "ad": "Oksijen 375 İstanbul Yönü, Manisa",
+      "operator": "eşarj",
+      "adres": "Oksijen 375 İstanbul Yönü Mahallesi Şehzadeler / MANİSA",
+      "ilce": null,
+      "gucKw": 360,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 38.487528,
+      "boylam": 27.575389,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21082",
+      "ad": "Oksijen 375 İzmir Yönü, Manisa",
+      "operator": "eşarj",
+      "adres": "Sancaklı İğdecik Mahallesi  No:33  Nilçayı Şehzadeler / MANİSA",
+      "ilce": null,
+      "gucKw": 360,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 38.486667,
+      "boylam": 27.57328,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21981",
+      "ad": "Oksijen O 375 İstanbul Yönü",
+      "operator": "wat mobilite",
+      "adres": "Sancaklıiğdecik Mahallesi İstanbul Yönü Caddesi  No:33  Nilçayı Mevkii Şehzadeler / MANİSA",
+      "ilce": null,
+      "gucKw": 360,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.487144,
+      "boylam": 27.57492,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21982",
+      "ad": "Oksijen O375 İzmir Yönü",
+      "operator": "wat mobilite",
+      "adres": "Sancaklı İğdecik Mahallesi İzmir Yönü Caddesi  No:33  Nilçayi Mevki Şehzadeler / MANİSA",
+      "ilce": null,
+      "gucKw": 360,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.488,
+      "boylam": 27.573726,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21015",
+      "ad": "O 375 Oksijen Manisa OHT BATI",
+      "operator": "oncharge",
+      "adres": "Sancaklıiğdecik Mahallesi  No:33  Nilçayı Mevkii Şehzadeler / MANİSA",
+      "ilce": null,
+      "gucKw": 320,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.486866,
+      "boylam": 27.573492,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21016",
+      "ad": "O 375 Oksijen Manisa OHT Doğu",
+      "operator": "oncharge",
+      "adres": "Sancaklıiğdecik Mahallesi Şehzadeler / MANİSA",
+      "ilce": null,
+      "gucKw": 320,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.487331,
+      "boylam": 27.575014,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20999",
+      "ad": "Oksijen O375 İzmir  Yönü",
+      "operator": "EN YAKIT",
+      "adres": "Sancaklı Iğdecik Mahallesi  No:33  Nilçayı Mevkii Şehzadeler / MANİSA",
+      "ilce": null,
+      "gucKw": 320,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.487244,
+      "boylam": 27.573829,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21002",
+      "ad": "Oksijen O375 İstanbul Yönü",
+      "operator": "EN YAKIT",
+      "adres": "Sancakli İğdecik Mahallesi  No:33  Nilçayı Şehzadeler / MANİSA",
+      "ilce": null,
+      "gucKw": 320,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.487265,
+      "boylam": 27.575011,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10661",
+      "ad": "ASTORŞARJ KULA METRO EGEPARK DİNLENME TESİSİ",
+      "operator": "ASTOR",
+      "adres": "Sandal Mahallesi Kula / MANİSA",
+      "ilce": null,
+      "gucKw": 300,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.56443,
+      "boylam": 28.58901,
+      "yesilEnerji": false,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21046",
+      "ad": "O375 Oksijen Manisa İzmir Yönü",
+      "operator": "Trugo",
+      "adres": "Sancaklı İğdecik Mahallesi  No:33  Nilçayı Şehzadeler / MANİSA",
+      "ilce": null,
+      "gucKw": 300,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.487918,
+      "boylam": 27.573663,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21047",
+      "ad": "O375 Oksijen Manisa İstanbul Yönü",
+      "operator": "Trugo",
+      "adres": "Aşağıçobanisa Mahallesi  No:28  Nilçayı Şehzadeler / MANİSA",
+      "ilce": null,
+      "gucKw": 300,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.486524,
+      "boylam": 27.574393,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20572",
+      "ad": "ASTORŞARJ TURGUTLU MUZAFFEROĞULLARI AKARYAKIT",
+      "operator": "ASTOR",
+      "adres": "Akçapınar Mahallesi  No:11 Turgutlu / MANİSA",
+      "ilce": null,
+      "gucKw": 300,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.48437,
+      "boylam": 27.823482,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8937",
+      "ad": "Akhisar O320 İzmir yönü",
+      "operator": "TESLA",
+      "adres": "İzmir-istanbul Otoyolu Mahallesi O-5 Caddesi 16. Sokak Sokağı  No:16  Ballıca Mevkî Akhisar / MANİSA",
+      "ilce": null,
+      "gucKw": 250,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 8,
+      "enlem": 38.930226,
+      "boylam": 27.703573,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/9630",
+      "ad": "AKHİSAR O320 İSTANBUL YÖNÜ",
+      "operator": "TESLA",
+      "adres": "İzmir-istanbul Otoyolu Mahallesi  Ballıca Mevkii Akhisar / MANİSA",
+      "ilce": null,
+      "gucKw": 250,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 8,
+      "enlem": 38.927785,
+      "boylam": 27.703211,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/15947",
+      "ad": "Can Deluxe Otel",
+      "operator": "Trugo",
+      "adres": "İstasyon Mahallesi Şehit Komiser Süleyman Avşar Sokağı  No:1 Alaşehir / MANİSA",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.360426,
+      "boylam": 28.519758,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23645",
+      "ad": "Opet Cankar",
+      "operator": "wat mobilite",
+      "adres": "Beşeylül Mahallesi Alaşehir / MANİSA",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.351805,
+      "boylam": 28.522907,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22912",
+      "ad": "DEDE PETROL DEMİRCİ",
+      "operator": "sunlight",
+      "adres": "Doktor Mehmet Akarsu Mh Mahallesi Nurullah Doğruer Bul Caddesi  No:No:26 Z01 Demirci / MANİSA",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 39.028847,
+      "boylam": 28.642233,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.5,
+        "dc": 13.8,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11831",
+      "ad": "Shell Alaşehir Manisa",
+      "operator": "SHELL",
+      "adres": "Barış Mahallesi  No:65  Denizli Karayolları Küme Evler Alaşehir / MANİSA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.359559,
+      "boylam": 28.532874,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/24048",
+      "ad": "Shell Kula Merkez",
+      "operator": "SHELL",
+      "adres": "4 Eylül Mahallesi  No:1 Kula / MANİSA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.541041,
+      "boylam": 28.638737,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/20622",
+      "ad": "MANİSA CELAL BAYAR ÜNİVERSİTESİ MERKEZ KAMPÜS",
+      "operator": "AOSTECHNOLOGY",
+      "adres": "Muradiye Mahallesi Yunusemre / MANİSA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 38.678671,
+      "boylam": 27.306252,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.8,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24532",
+      "ad": "Yunusemre Belediye Binası Otoparkı",
+      "operator": "AOSTECHNOLOGY",
+      "adres": "Akmescit Mahallesi İzmir Caddesi  No:315 Yunusemre / MANİSA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 38.614577,
+      "boylam": 27.402168,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.8,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16736",
+      "ad": "Demoto Manisa - Volkswagen",
+      "operator": "D-Charge",
+      "adres": "Kuşlubahçe Mah. Mahallesi  No:65/A Şehzadeler / MANİSA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 38.631992,
+      "boylam": 27.437847,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7980",
+      "ad": "ÜÇEL OUTLET",
+      "operator": "EN YAKIT",
+      "adres": "Veziroğlu Mahallesi 1. Sokağı  No:3/B Şehzadeler / MANİSA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.674549,
+      "boylam": 27.47025,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11092",
+      "ad": "ADAL GROSS MARKET KULA",
+      "operator": "EN YAKIT",
+      "adres": "4 Eylül Mahallesi Kurtuluş Caddesi  No:11/38 Kula / MANİSA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.542426,
+      "boylam": 28.634936,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15689",
+      "ad": "Adal Gross Market Turgutlu",
+      "operator": "EN YAKIT",
+      "adres": "Selvilitepe Mahallesi İzmir Yolu Caddesi  No:43 Turgutlu / MANİSA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.491644,
+      "boylam": 27.665422,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14932",
+      "ad": "Otojet - Rainbow AVM",
+      "operator": "Otojet",
+      "adres": "Muradiye Mahallesi Manolya Sokağı  No:228/5 Yunusemre / MANİSA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.648394,
+      "boylam": 27.349026,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21942",
+      "ad": "Otojet - Oksijen O337 İzmir İstanbulYönü",
+      "operator": "Otojet",
+      "adres": "Koyuncu Mahallesi Saruhanlı / MANİSA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.780495,
+      "boylam": 27.657565,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21943",
+      "ad": "Otojet - Oksijen O337 İstanbul İzmir Yönü",
+      "operator": "Otojet",
+      "adres": "Koyuncu Mahallesi Saruhanlı / MANİSA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.780663,
+      "boylam": 27.659737,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21509",
+      "ad": "Kayıklar Petrol, Turgutlu - DC",
+      "operator": "Otopriz",
+      "adres": "Seviltepe Mahallesi Av. Raşit Akan Sokağı  No:34 Turgutlu / MANİSA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.490378,
+      "boylam": 27.706672,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3849",
+      "ad": "Yapınet Yapı Market",
+      "operator": "otoWATT",
+      "adres": "Muradiye Mahallesi Manolya Sokağı  No:238/A Yunusemre / MANİSA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.647748,
+      "boylam": 27.354781,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10607",
+      "ad": "Ramada by Wyndham Soma Hotel",
+      "operator": "Trugo",
+      "adres": "Turgutalp Mahallesi Bergama Caddesi  No:306 Soma / MANİSA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.18449,
+      "boylam": 27.54897,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10641",
+      "ad": "Shell Gelenbe Doğu",
+      "operator": "Trugo",
+      "adres": "Kınık Mahallesi  Balıkesir Manisa Yolu Kırkağaç / MANİSA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.193571,
+      "boylam": 27.854281,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6925",
+      "ad": "Atatürk Kent Parkı",
+      "operator": "Trugo",
+      "adres": "Güzelyurt Mahallesi  No:19/A Yunusemre / MANİSA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.631284,
+      "boylam": 27.385142,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6926",
+      "ad": "Atatürk Gençlik Merkezi",
+      "operator": "Trugo",
+      "adres": "Mesir Mahallesi 5109 Sokağı  No:28 Merkez / MANİSA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.62133,
+      "boylam": 27.40057,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6928",
+      "ad": "Manisa Şehirlerarası Otobüs Terminali",
+      "operator": "Trugo",
+      "adres": "Güzelköy Mahallesi  No:45040 Şehzadeler / MANİSA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.63758,
+      "boylam": 27.44565,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19508",
+      "ad": "Shell Sardes",
+      "operator": "Trugo",
+      "adres": "Sart Mahallesi Salihli / MANİSA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.496626,
+      "boylam": 28.021613,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20421",
+      "ad": "Gönül Parke",
+      "operator": "Trugo",
+      "adres": "75. Yıl Mahallesi 5304 Sokağı  No:36 Yunusemre / MANİSA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.618852,
+      "boylam": 27.378365,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21192",
+      "ad": "Shell Turgutlu Girişi",
+      "operator": "Trugo",
+      "adres": "Subaşı Mahallesi  İzmir Uşak Yolu Turgutlu / MANİSA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.492266,
+      "boylam": 27.664588,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18951",
+      "ad": "Manisa Prime AVM",
+      "operator": "Trugo",
+      "adres": "Laleli Mahallesi  No:242 Yunusemre / MANİSA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.615786,
+      "boylam": 27.397783,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21624",
+      "ad": "O 375 İzmir Yönü",
+      "operator": "Trugo",
+      "adres": "Sancaklıiğdecik Mahallesi Şehzadeler / MANİSA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.515568,
+      "boylam": 27.426543,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22160",
+      "ad": "O 375 İstanbul Yönü",
+      "operator": "Trugo",
+      "adres": "Sancaklıiğdecik Mahallesi İstanbul-izmir Otoyolu Caddesi Şehzadeler / MANİSA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.486508,
+      "boylam": 27.574362,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7606",
+      "ad": "Gönül Parke, Manisa",
+      "operator": "eşarj",
+      "adres": "75. Yıl Mahallesi 5327. Sokağı  No:1/A Yunusemre / MANİSA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.6185,
+      "boylam": 27.37819,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12445",
+      "ad": "Otopratik (F. Değer Oto) , Manisa",
+      "operator": "eşarj",
+      "adres": "2. Anafartalar Mahallesi Akhisar Caddesi  No:67/A Şehzadeler / MANİSA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.633333,
+      "boylam": 27.442139,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15828",
+      "ad": "Atak Elektrik, Manisa",
+      "operator": "eşarj",
+      "adres": "Güzelyurt Mahallesi 5775. Sokağı  No:70/A  Orta Ölçekli San. Bölgesi Yunusemre / MANİSA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.626472,
+      "boylam": 27.365444,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18031",
+      "ad": "The 45 Business Hotel & Spa, Manisa",
+      "operator": "eşarj",
+      "adres": "Keçiliköy Osb Mahallesi  No:7/1 Yunusemre / MANİSA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.616722,
+      "boylam": 27.36625,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7515",
+      "ad": "Oksijen O289 İstanbul Yönü",
+      "operator": "zes",
+      "adres": "Yırca Caddesi  No:222 Soma / MANİSA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.180875,
+      "boylam": 27.677934,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7516",
+      "ad": "Oksijen O289 İzmir Yönü",
+      "operator": "zes",
+      "adres": "Yırca Caddesi  No:221  Bursa İzmir Otoyolu Soma / MANİSA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.180234,
+      "boylam": 27.676258,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1696",
+      "ad": "Akhisar Novada Outlet",
+      "operator": "zes",
+      "adres": "Seyit Ahmet Mahallesi 787. Sokağı  No:5 Alaşehir / MANİSA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.942979,
+      "boylam": 27.833491,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14734",
+      "ad": "Manisa Tam Otomatik Katlı Otopark",
+      "operator": "zes",
+      "adres": "1. Anafartalar Mahallesi Cumhuriyet Caddesi  No:14/A Şehzadeler / MANİSA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.615419,
+      "boylam": 27.431191,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16044",
+      "ad": "Kayalı Akaryakıt Manisa",
+      "operator": "zes",
+      "adres": "Hürriyet Mahallesi 15 Sokağı  No:218/1 Akhisar / MANİSA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.900436,
+      "boylam": 27.836254,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18923",
+      "ad": "Ramiz Restaurant Akhisar",
+      "operator": "zes",
+      "adres": "Seyit Ahmet Mahallesi Orhan İlker Caddesi 1192 Sokağı  No:78 Akhisar / MANİSA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.947854,
+      "boylam": 27.83598,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12608",
+      "ad": "Ramiz Park",
+      "operator": "zes",
+      "adres": "Ulu Cami Mahallesi 374 Sokağı  No:140 Akhisar / MANİSA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.967104,
+      "boylam": 27.842152,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20798",
+      "ad": "Forum Magnesia AVM",
+      "operator": "zes",
+      "adres": "Laleli Mahallesi Ali Rıza Efendi Caddesi  No:4/9  Forum Magnesia Avm Yunusemre / MANİSA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 38.616342,
+      "boylam": 27.399446,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1698",
+      "ad": "Oksijen O320 İstanbul Yönü",
+      "operator": "zes",
+      "adres": "Ballıca Mahallesi 16. Sokağı  No:16 Akhisar / MANİSA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.927993,
+      "boylam": 27.70282,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2455",
+      "ad": "Oksijen O320 İzmir Yönü",
+      "operator": "zes",
+      "adres": "Ballıca Mahallesi Ballıca Sokağı  No:16 Akhisar / MANİSA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.930311,
+      "boylam": 27.703305,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21638",
+      "ad": "CV Charging- Seramiksan Akhisar",
+      "operator": "CHARGING VEHICLES CV",
+      "adres": "Hürriyet Mahallesi 151. Caddesi  No:103 Akhisar / MANİSA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.912654,
+      "boylam": 27.825342,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12248",
+      "ad": "GİRGİNLER RESTAURANT BEST ŞARJ İSTASYONU",
+      "operator": "ORBİT ENERJİ HAB. TEK. SAN. VE TİC. A.Ş.",
+      "adres": "Caferbey Mahallesi 1004 Sokağı  No:1/1 Salihli / MANİSA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.4767,
+      "boylam": 28.0951,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.6,
+        "dc": 13.69,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14524",
+      "ad": "PO Şehzadeler (Şenaylar)",
+      "operator": "5 şarj",
+      "adres": "Veziroğlu Mahallesi Şehzadeler / MANİSA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.663261,
+      "boylam": 27.450736,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14838",
+      "ad": "PO Salihli (Salihli Egemen)",
+      "operator": "5 şarj",
+      "adres": "Çaltılı Mahallesi Çaltılı Sokağı  No:99 Salihli / MANİSA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.487664,
+      "boylam": 28.059674,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14879",
+      "ad": "PO Salihli (Gür Çelik)",
+      "operator": "5 şarj",
+      "adres": "Çökelek Mahallesi Salihli / MANİSA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.5358,
+      "boylam": 28.1025,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16839",
+      "ad": "PO Kaya Motorlu-Turgutlu",
+      "operator": "5 şarj",
+      "adres": "Selvilitepe Mahallesi İzmir Uşak Yolu Caddesi  No:19 Turgutlu / MANİSA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.492436,
+      "boylam": 27.674835,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18699",
+      "ad": "PO Manisa OSB-1",
+      "operator": "5 şarj",
+      "adres": "Manisa Osb Mahallesi Batı Çevre Yolu Caddesi  No:20 Yunusemre / MANİSA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.619814,
+      "boylam": 27.357017,
+      "yesilEnerji": true,
+      "mekanTuru": "sanayi",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18701",
+      "ad": "PO Manisa OSB-2",
+      "operator": "5 şarj",
+      "adres": "Manisa Osb Mahallesi  No:22 Yunusemre / MANİSA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.613796,
+      "boylam": 27.380265,
+      "yesilEnerji": true,
+      "mekanTuru": "sanayi",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19016",
+      "ad": "PO Alaşehir-Yanıklar Petrol",
+      "operator": "5 şarj",
+      "adres": "Delemenler Mahallesi Alaşehir / MANİSA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.27363,
+      "boylam": 28.62117,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19494",
+      "ad": "PO Sarıgöl-Günerler",
+      "operator": "5 şarj",
+      "adres": "Ahmetağa Mahallesi Mahallesi Yeni Caddesi Caddesi  No:12/2 Sarıgöl / MANİSA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.253868,
+      "boylam": 28.659727,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23909",
+      "ad": "PO Yunusemre-Niobe",
+      "operator": "5 şarj",
+      "adres": "Muradiye Mahallesi Manolya Sokağı  No:244 Yunusemre / MANİSA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.646554,
+      "boylam": 27.354697,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15091",
+      "ad": "Double Tree Hilton Manisa",
+      "operator": "wat mobilite",
+      "adres": "Laleli Mahallesi  No:242 Yunusemre / MANİSA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.615704,
+      "boylam": 27.39965,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24280",
+      "ad": "VoltUp Antoto Manisa Plaza",
+      "operator": "VOLTUP",
+      "adres": "2.anafartalar Mahallesi Halil Erdoğan Caddesi  No:79/1 Şehzadeler / MANİSA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.637431,
+      "boylam": 27.442656,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 7.8,
+        "dc": 9.8,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3475",
+      "ad": "Otojet - Ünlü Petrol",
+      "operator": "Otojet",
+      "adres": "Atatürk Mahallesi İzmir Bursa Sürat Yolu Üzeri Caddesi Küme Evleri Sokağı  No:2 Merkez / MANİSA",
+      "ilce": null,
+      "gucKw": 150,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.692389,
+      "boylam": 27.505653,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11708",
+      "ad": "Otojet - Manisa Meydan AVM",
+      "operator": "Otojet",
+      "adres": "Uncubozköy Mahallesi 5515 Sokağı Yunusemre / MANİSA",
+      "ilce": null,
+      "gucKw": 150,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 38.611205,
+      "boylam": 27.383645,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23804",
+      "ad": "ASTORŞARJ AHMETLİ ÇAMLIK DİNLENME ALANI",
+      "operator": "ASTOR",
+      "adres": "Ulu Cami Mahallesi Gence Sokağı Ahmetli / MANİSA",
+      "ilce": null,
+      "gucKw": 150,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.513133,
+      "boylam": 27.93366,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23893",
+      "ad": "PO Gölmarmara-Erkan Pamuk",
+      "operator": "5 şarj",
+      "adres": "Atatürk Mahallesi Akpınar Sokağı  No:26 Gölmarmara / MANİSA",
+      "ilce": null,
+      "gucKw": 150,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.728609,
+      "boylam": 27.920871,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20043",
+      "ad": "Shell Akhisar OSB",
+      "operator": "Trugo",
+      "adres": "Kayalıoğlu Mahallesi Ovaevler Sokağı  No:4 Akhisar / MANİSA",
+      "ilce": null,
+      "gucKw": 140,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.884393,
+      "boylam": 27.761174,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21623",
+      "ad": "Kayıklar Petrol, Ahmetli - DC",
+      "operator": "Otopriz",
+      "adres": "Gökkaya Mahallesi Gül_1 Sokağı  No:16 Ahmetli / MANİSA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.503117,
+      "boylam": 27.877856,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18398",
+      "ad": "Statü Çarşı AVM Önü",
+      "operator": "otoWATT",
+      "adres": "Güzelyurt Mahallesi 5785 Sokağı Yunusemre / MANİSA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.628865,
+      "boylam": 27.373067,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19662",
+      "ad": "Aytemiz Barmanlar",
+      "operator": "otoWATT",
+      "adres": "Ergenekon Mahallesi Millet Caddesi  No:46 Turgutlu / MANİSA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.495368,
+      "boylam": 27.732493,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19344",
+      "ad": "FORUM MAGNESİA",
+      "operator": "TORA",
+      "adres": "Ali Rıza Efendi Caddesi  No:4 Merkez / MANİSA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.616245,
+      "boylam": 27.399653,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19396",
+      "ad": "Manisa Forum AVM",
+      "operator": "Trugo",
+      "adres": "Laleli Mahallesi Ali Rıza Efendi Caddesi  No:4 Yunusemre / MANİSA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.616931,
+      "boylam": 27.400129,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2770",
+      "ad": "Eurorepar Üstün Oto, Manisa",
+      "operator": "eşarj",
+      "adres": "75. Yıl Mahallesi 5337 Sokağı  No:2 Yunusemre / MANİSA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.620389,
+      "boylam": 27.381389,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3846",
+      "ad": "İncim Otomotiv, Manisa",
+      "operator": "eşarj",
+      "adres": "75. Yıl Mahallesi 5317. Sokağı  No:32 Yunusemre / MANİSA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.616972,
+      "boylam": 27.378583,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7154",
+      "ad": "Üçel, Manisa",
+      "operator": "eşarj",
+      "adres": "Veziroğlu Mahallesi  No:1  Manisa Akhisar Yolu Şehzadeler / MANİSA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.674694,
+      "boylam": 27.470556,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12444",
+      "ad": "Aytemiz, Ercoş Enerji, Manisa",
+      "operator": "eşarj",
+      "adres": "Aşağıçobanisa Mahallesi 1 Caddesi  No:40 Şehzadeler / MANİSA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.556667,
+      "boylam": 27.564278,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9078",
+      "ad": "Anemon Diyaliz, Manisa",
+      "operator": "eşarj",
+      "adres": "Güzelyurt Mahallesi Mehmet Akif Ersoy Caddesi Yunusemre / MANİSA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 38.624917,
+      "boylam": 27.363833,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20080",
+      "ad": "MAGNESİA 120KW",
+      "operator": "Plug&drive",
+      "adres": "Merkez Mahallesi Ali Rıza Efendi Caddesi  No:4 Yunusemre / MANİSA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.6166,
+      "boylam": 27.4001,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20737",
+      "ad": "SÖNMEZ PETROL OPET",
+      "operator": "ovolt",
+      "adres": "Barış İzmir Asfaltı Caddesi  No:16 Salihli / MANİSA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.476645,
+      "boylam": 28.100469,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10093",
+      "ad": "REY MANES HOTEL",
+      "operator": "HIZZLAN Charge N'Drive",
+      "adres": "Yeşilyurt Mahallesi  No:1 Salihli / MANİSA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.476589,
+      "boylam": 28.113173,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10108",
+      "ad": "ORUÇOĞLU OREKO OTEL",
+      "operator": "HIZZLAN Charge N'Drive",
+      "adres": "1 Caddesi Merkez / MANİSA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.628026,
+      "boylam": 27.435784,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10111",
+      "ad": "TATLICI KENAN DÜĞÜN SALONLARI",
+      "operator": "HIZZLAN Charge N'Drive",
+      "adres": "Baklacı Mahallesi  Alaşehir Kula Yolu 45600 Alaşehir / MANİSA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.373457,
+      "boylam": 28.529305,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10113",
+      "ad": "TAYLAN RESTAURANT",
+      "operator": "HIZZLAN Charge N'Drive",
+      "adres": "Uncubozköy Mahallesi  No:209 Yunusemre / MANİSA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.611875,
+      "boylam": 27.371512,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10124",
+      "ad": "THE GREEN PARK HOTEL TURGUTLU",
+      "operator": "HIZZLAN Charge N'Drive",
+      "adres": "Avşar Mahallesi Avşar Sokağı  No:1252/1  Avşar Turgutlu / MANİSA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 8,
+      "enlem": 38.494982,
+      "boylam": 27.754479,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10478",
+      "ad": "PALMCİTY OTEL AKHİSAR",
+      "operator": "HIZZLAN Charge N'Drive",
+      "adres": "Ulucamii Mahallesi 374 Sokağı  No:82 Akhisar / MANİSA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.9363,
+      "boylam": 27.8355,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11769",
+      "ad": "KURŞUNLU KAPLICALARI",
+      "operator": "HIZZLAN Charge N'Drive",
+      "adres": "Allahdiyen Mahallesi  Kurşunlu Kaplıcaları Salihli / MANİSA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.4503,
+      "boylam": 28.1142,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11909",
+      "ad": "MURADİYE OSB 2",
+      "operator": "HIZZLAN Charge N'Drive",
+      "adres": "Yunusemre Mahallesi 33 Sokağı Yunusemre / MANİSA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.636477,
+      "boylam": 27.335461,
+      "yesilEnerji": false,
+      "mekanTuru": "sanayi",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12573",
+      "ad": "SALİHLİ ATATÜRK KAPALI SPOR SALONU",
+      "operator": "HIZZLAN Charge N'Drive",
+      "adres": "Şehitler Mahallesi 123 Sokağı Salihli / MANİSA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.4819,
+      "boylam": 28.1247,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11905",
+      "ad": "MURADİYE OSB 1",
+      "operator": "HIZZLAN Charge N'Drive",
+      "adres": "Muradiye Mahallesi 10 Sokağı Yunusemre / MANİSA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.64194,
+      "boylam": 27.350528,
+      "yesilEnerji": false,
+      "mekanTuru": "sanayi",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12182",
+      "ad": "TURGUTLU PALM CİTY OTEL",
+      "operator": "HIZZLAN Charge N'Drive",
+      "adres": "Subaşı Mahallesi  No:256 Turgutlu / MANİSA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.4909,
+      "boylam": 27.7019,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14411",
+      "ad": "PO Kula (İsa ve Cengiz Mert)",
+      "operator": "5 şarj",
+      "adres": "Balıbey Mahallesi  No:3 Kula / MANİSA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.540747,
+      "boylam": 28.64043,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14521",
+      "ad": "PO Akhisar (Kaya Motorlu)",
+      "operator": "5 şarj",
+      "adres": "Kethüda Mahallesi 21. Cadde Caddesi Akhisar / MANİSA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.923595,
+      "boylam": 27.834557,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2899",
+      "ad": "Opet Endülüs Petrol",
+      "operator": "wat mobilite",
+      "adres": "Hürriyet Mahallesi Rüzgar Sokağı  No:6/1 Soma / MANİSA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 39.183006,
+      "boylam": 27.626059,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14131",
+      "ad": "Opet Salihli Petrol",
+      "operator": "wat mobilite",
+      "adres": "Sarıpınar Mahallesi 1079 Sokağı  No:51 Salihli / MANİSA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.49537,
+      "boylam": 28.181042,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18324",
+      "ad": "Zeplin Statü Çarşı",
+      "operator": "ZEPLİN CAR rental",
+      "adres": "Güzelyurt Mahallesi 5744 Sokağı  No:8 Yunusemre / MANİSA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.626726,
+      "boylam": 27.372653,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.5,
+        "dc": 10.3,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22377",
+      "ad": "Celal Bayar Üniversitesi Sağlık Bilimleri Fakültesi",
+      "operator": "AOSTECHNOLOGY",
+      "adres": "Uncubozköy Mahallesi 5526 Sokağı  No:8 Merkez / MANİSA",
+      "ilce": null,
+      "gucKw": 110,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.610923,
+      "boylam": 27.379928,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.8,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14399",
+      "ad": "Otojet - TotalEnergies Ercoş Petrol",
+      "operator": "Otojet",
+      "adres": "Muradiye Mahallesi Sanatkarlar Caddesi  No:42 Yunusemre / MANİSA",
+      "ilce": null,
+      "gucKw": 110,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.634302,
+      "boylam": 27.358561,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13776",
+      "ad": "PO Saruhanlı (Atlı Petrol)",
+      "operator": "5 şarj",
+      "adres": "Hacırahmanlı Mahallesi İstanbul İzmir Otoyolu Caddesi Caddesi  No:1 Saruhanlı / MANİSA",
+      "ilce": null,
+      "gucKw": 100,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.741212,
+      "boylam": 27.604663,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12181",
+      "ad": "Lukoil Saruhanlı",
+      "operator": "otoWATT",
+      "adres": "İstasyon Mahallesi İzmir İstanbul Yolu Caddesi  No:15 Saruhanlı / MANİSA",
+      "ilce": null,
+      "gucKw": 80,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.726908,
+      "boylam": 27.575237,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22666",
+      "ad": "Soma Bel./Değirmen Kafe Çakıllı Otopark",
+      "operator": "otoWATT",
+      "adres": "İnönü Mahallesi Gazi Osman Paşa Caddesi  No:152 Soma / MANİSA",
+      "ilce": null,
+      "gucKw": 80,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.188963,
+      "boylam": 27.590083,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22668",
+      "ad": "Soma Bel./Gündüz Beder Kültür Merkezi",
+      "operator": "otoWATT",
+      "adres": "Hamidiye Mahallesi Gazi Osman Paşa Caddesi  No:165 Soma / MANİSA",
+      "ilce": null,
+      "gucKw": 80,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.188621,
+      "boylam": 27.589578,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22902",
+      "ad": "Atatürk Kent Park Otoparkı",
+      "operator": "otoWATT",
+      "adres": "Güzelyurt Mahallesi Gözlem Sitesi Sokağı  No:10 Merkez / MANİSA",
+      "ilce": null,
+      "gucKw": 80,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.629763,
+      "boylam": 27.383687,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11773",
+      "ad": "Bod-Room Petrol Akhisar",
+      "operator": "varr TM",
+      "adres": "Medar Mahallesi Süleymanlı Asfaltı Caddesi  No:160 Akhisar / MANİSA",
+      "ilce": null,
+      "gucKw": 80,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.96568,
+      "boylam": 27.807988,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19513",
+      "ad": "Manulaş Şarj İstasyonu",
+      "operator": "ORBİT ENERJİ HAB. TEK. SAN. VE TİC. A.Ş.",
+      "adres": "Tevfikiye Mahallesi 3813 Sokağı  No:12 Yunusemre / MANİSA",
+      "ilce": null,
+      "gucKw": 80,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.613859,
+      "boylam": 27.414492,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.6,
+        "dc": 13.69,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10345",
+      "ad": "Otojet - Sanpa Total Salihli",
+      "operator": "Otojet",
+      "adres": "Atatürk Mahallesi Orhaniye Caddesi  No:2 Salihli / MANİSA",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.481753,
+      "boylam": 28.067839,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16630",
+      "ad": "Otojet - TotalEnergies Gölmarmara",
+      "operator": "Otojet",
+      "adres": "İsmetpaşa Mahallesi Başöğretmen Sabri Bulut Caddesi  No:205 Gölmarmara / MANİSA",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 38.67839,
+      "boylam": 27.945944,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19575",
+      "ad": "Pekdemir Turgutlu AVM DC",
+      "operator": "otoWATT",
+      "adres": "Ergenekon Mahallesi Fatih Caddesi Turgutlu / MANİSA",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.494523,
+      "boylam": 27.721272,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10308",
+      "ad": "Alacity AVM",
+      "operator": "zes",
+      "adres": "Kurtuluş Mahallesi Deniz Yolu Caddesi  No:2 Alaşehir / MANİSA",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.361511,
+      "boylam": 28.521659,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1703",
+      "ad": "Holiday lnn Express Manisa",
+      "operator": "zes",
+      "adres": "Keçili Mahallesi 5608. Sokağı  No:5  Keçili Yunusemre / MANİSA",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.606528,
+      "boylam": 27.367331,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20739",
+      "ad": "Manisa Prime AVM Açık Otopark",
+      "operator": "zes",
+      "adres": "Laleli Mahallesi  No:242 Yunusemre / MANİSA",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.616258,
+      "boylam": 27.398743,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19406",
+      "ad": "Statü Çarşı Cep Otoparkları",
+      "operator": "zes",
+      "adres": "Güzelyurt Mahallesi 5785 Sokağı  No:47A Yunusemre / MANİSA",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 38.629031,
+      "boylam": 27.373303,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19763",
+      "ad": "Magnesia AVM",
+      "operator": "ŞARJON",
+      "adres": "Laleli Mahallesi Ali Rıza Efendi Caddesi Yunusemre / MANİSA",
+      "ilce": null,
+      "gucKw": 50,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.616833,
+      "boylam": 27.400861,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20214",
+      "ad": "Millet Çarşısı",
+      "operator": "ŞARJON",
+      "adres": "Güzelyurt Mahallesi Yunusemre / MANİSA",
+      "ilce": null,
+      "gucKw": 50,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.628558,
+      "boylam": 27.390033,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10926",
+      "ad": "EKOŞARJ - Hamzaoğlu Petrol",
+      "operator": "ekoşarj en ekonomik, en ekolojik şekil",
+      "adres": "Gaziler Mahallesi Salihli / MANİSA",
+      "ilce": null,
+      "gucKw": 50,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.4907,
+      "boylam": 28.1449,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 7.9,
+        "dc": 9.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8850",
+      "ad": "Ege Sevilen Otel",
+      "operator": "zes",
+      "adres": "Ergenekon Mahallesi Ankara Asfaltı Caddesi  No:84 Turgutlu / MANİSA",
+      "ilce": null,
+      "gucKw": 33,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 38.495493,
+      "boylam": 27.735739,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5071",
+      "ad": "Salihli OSB Yönetim Şarj İstasyonu",
+      "operator": "TÜRKŞARJ",
+      "adres": "Salihli Osb Mahallesi  No:1  Uşak Yolu Salihli / MANİSA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.51143,
+      "boylam": 28.322018,
+      "yesilEnerji": false,
+      "mekanTuru": "sanayi",
+      "fiyat": {
+        "ac": 8.4,
+        "dc": 10.4,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5257",
+      "ad": "Başaran Teknik Şarj İstasyonu",
+      "operator": "TÜRKŞARJ",
+      "adres": "Selvilitepe Mahallesi İzmir Yolu Caddesi  No:35 Turgutlu / MANİSA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.49244,
+      "boylam": 27.672638,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.4,
+        "dc": 10.4,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8899",
+      "ad": "SÜMERPARK SPOR KOMPLEKSİ",
+      "operator": "E-mod Mobil Şarj İstasyonu",
+      "adres": "2.anafartalar Mahallesi  No:24 Şehzadeler / MANİSA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.6279,
+      "boylam": 27.4372,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 11.11,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6554",
+      "ad": "MANİSA KARAKUŞLAR FABRİKA",
+      "operator": "ŞS ŞARJSTOP Güvenli Şarj Noktası",
+      "adres": "Doktor Mehmet Akarsu Mahallesi İstiklal Caddesi  No:7 Demirci / MANİSA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.033321,
+      "boylam": 28.653051,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 14.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3467",
+      "ad": "Sedat Altay Zeytinyağ ZeytinÜrünleriGıda Petrol San. Tic. Ltd. Şti",
+      "operator": "Elaris Elektrikli Araç Şarj Hizmetleri",
+      "adres": "Bakır Mahallesi 42. Sokağı  No:2 /1 Kırkağaç / MANİSA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.083817,
+      "boylam": 27.71201,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 10,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4335",
+      "ad": "Petrol Ofisi - Çökelek Mah.",
+      "operator": "e-POwer",
+      "adres": "Çökelek Mahallesi Çökelek Sokağı  No:1 Salihli / MANİSA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.535809,
+      "boylam": 28.103125,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 8.49,
+        "dc": 10.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5496",
+      "ad": "CEMAL ÇELİK-FUAR HALI MOBİLYA",
+      "operator": "enertürk rhg enerji",
+      "adres": "Yeşilyurt Mahallesi 797 Sokağı  No:10 Salihli / MANİSA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.4835,
+      "boylam": 28.13481,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4061",
+      "ad": "Pekdemir Turgutlu AVM",
+      "operator": "otoWATT",
+      "adres": "Ergenekon Mahallesi Barbaros Hayrettin Paşa Sokağı  No:8 Turgutlu / MANİSA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.494639,
+      "boylam": 27.720583,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3248",
+      "ad": "Lidya Sardes Hotel Thermal & Spa",
+      "operator": "otoWATT",
+      "adres": "Yeşilyurt Mahallesi Kurşunlu Kaplıcaları Yolu Caddesi 904 Sokağı Salihli / MANİSA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.473634,
+      "boylam": 28.109281,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19627",
+      "ad": "Yunusemre Belediyesi Bozköy Taksi",
+      "operator": "ŞARJON",
+      "adres": "Uncubozköy Mahallesi Cemal Ergün Caddesi Yunusemre / MANİSA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.608481,
+      "boylam": 27.387651,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19628",
+      "ad": "Yunusemre Belediye Ek Hizmet Binası",
+      "operator": "ŞARJON",
+      "adres": "Muradiye Mahallesi Cambaz Sokağı Yunusemre / MANİSA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.659813,
+      "boylam": 27.336157,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19630",
+      "ad": "Yunusemre Belediyesi 4741. Sokak",
+      "operator": "ŞARJON",
+      "adres": "Yenimahalle Mahallesi 4741 Sokağı Yunusemre / MANİSA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.6215,
+      "boylam": 27.41528,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19701",
+      "ad": "Adliye",
+      "operator": "ŞARJON",
+      "adres": "Uncubozköy Mahallesi Yunusemre / MANİSA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.612456,
+      "boylam": 27.381558,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20057",
+      "ad": "Uğur Mumcu Kütüphanesi",
+      "operator": "ŞARJON",
+      "adres": "Kaynak Mahallesi 3505 Sokağı Yunusemre / MANİSA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.608348,
+      "boylam": 27.415413,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19700",
+      "ad": "Güngörler Traktör",
+      "operator": "Trugo",
+      "adres": "Beşeylül Mahallesi 539. Sokağı  No:19 Salihli / MANİSA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.490279,
+      "boylam": 28.145993,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12236",
+      "ad": "SARILAR ÇIRÇIR ŞARJ İSTASYONU",
+      "operator": "ORBİT ENERJİ HAB. TEK. SAN. VE TİC. A.Ş.",
+      "adres": "Hacıhaliller Mahallesi İstiklal Caddesi  No:12 Şehzadeler / MANİSA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 38.5938,
+      "boylam": 27.5895,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.6,
+        "dc": 13.69,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12239",
+      "ad": "BEREKET TARIM ŞARJ İSTASYONU",
+      "operator": "ORBİT ENERJİ HAB. TEK. SAN. VE TİC. A.Ş.",
+      "adres": "Yenidoğan Mahallesi Akhisar / MANİSA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 38.8768,
+      "boylam": 27.8679,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.6,
+        "dc": 13.69,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12251",
+      "ad": "İBRAHİM AKTAŞ ŞARJ İSTASYONU",
+      "operator": "ORBİT ENERJİ HAB. TEK. SAN. VE TİC. A.Ş.",
+      "adres": "Çökelek Mahallesi  No:429 Salihli / MANİSA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 38.5272,
+      "boylam": 28.0935,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.6,
+        "dc": 13.69,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1694",
+      "ad": "AKGÜL PETROL 1",
+      "operator": "zes",
+      "adres": "İstasyon Mahallesi Adnan Menderes Caddesi  No:72 Alaşehir / MANİSA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.358943,
+      "boylam": 28.519362,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1700",
+      "ad": "Anemon Otel Kula",
+      "operator": "zes",
+      "adres": "Atatürk Mahallesi Merkez Caddesi  No:317  Sandal Belediyesi Kula / MANİSA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.566199,
+      "boylam": 28.599405,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1701",
+      "ad": "cihan petrol ahmetli",
+      "operator": "zes",
+      "adres": "Alahıdır Mahallesi  No:483 /A/2 Ahmetli / MANİSA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.508475,
+      "boylam": 27.901902,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1702",
+      "ad": "Çözel Otomotiv Bosch Araç Servisi Manisa",
+      "operator": "zes",
+      "adres": "2.anafartalar Mahallesi  No:36 /A Şehzadeler / MANİSA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.633489,
+      "boylam": 27.439663,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1704",
+      "ad": "Hotel La Bella Alaşehir",
+      "operator": "zes",
+      "adres": "Yeni Mahallesi  No:376 Alaşehir / MANİSA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.3454,
+      "boylam": 28.5379,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1705",
+      "ad": "Hotel La Bella Soma",
+      "operator": "zes",
+      "adres": "İnönü Mahallesi Bergama Caddesi  No:14 Soma / MANİSA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.190591,
+      "boylam": 27.587262,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1706",
+      "ad": "Hotel Palm City Akhisar",
+      "operator": "zes",
+      "adres": "Ulu Camii Mahallesi 374. Sokağı  No:82 Akhisar / MANİSA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.936343,
+      "boylam": 27.835569,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1707",
+      "ad": "Manisa 45 Park AVM",
+      "operator": "zes",
+      "adres": "Güzelyurt Mahallesi 5737. Sokağı  No:3 Yunusemre / MANİSA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.62941,
+      "boylam": 27.38735,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1708",
+      "ad": "Manisa Zorpet",
+      "operator": "zes",
+      "adres": "75.yıl Mahallesi 5305. Sokağı  No:3 Yunusemre / MANİSA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.613981,
+      "boylam": 27.380495,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1710",
+      "ad": "Özdemir Petrol Manisa",
+      "operator": "zes",
+      "adres": "İstasyon Mahallesi  No:116  Manisa Akhisar Yolu Alaşehir / MANİSA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.371049,
+      "boylam": 28.504369,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1711",
+      "ad": "Palmcity Hotel Turgutlu Manisa",
+      "operator": "zes",
+      "adres": "Subaşı Mahallesi  No:256 Turgutlu / MANİSA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.490664,
+      "boylam": 27.701723,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1712",
+      "ad": "Ramada by Wyndham Soma",
+      "operator": "zes",
+      "adres": "Kozanlı Mahallesi Bergama Caddesi Soma / MANİSA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.184314,
+      "boylam": 27.548794,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1713",
+      "ad": "Salihli Petrol",
+      "operator": "zes",
+      "adres": "Durasalı Mahallesi 92. Sokağı  No:44 /1 Salihli / MANİSA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.507532,
+      "boylam": 28.246165,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1714",
+      "ad": "Suresto Salihli",
+      "operator": "zes",
+      "adres": "Yeşilyurt Mahallesi 797. Sokağı  No:51 /1 Salihli / MANİSA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.476979,
+      "boylam": 28.112253,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1715",
+      "ad": "TP İmza Akaryakıt Manisa",
+      "operator": "zes",
+      "adres": "Güldede Mahallesi Gazi Caddesi  No:199 /A Ahmetli / MANİSA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.51578,
+      "boylam": 27.955332,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2680",
+      "ad": "Cihan Petrol Akhisar",
+      "operator": "zes",
+      "adres": "Kayaoğlu Mahallesi İstiklal Caddesi  No:201 Akhisar / MANİSA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.89488,
+      "boylam": 27.783825,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2685",
+      "ad": "Saruhan Otel",
+      "operator": "zes",
+      "adres": "Laleli Mahallesi Nusret Köklü Caddesi  No:4 Yunusemre / MANİSA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.616085,
+      "boylam": 27.395729,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2688",
+      "ad": "Üçel AVM",
+      "operator": "zes",
+      "adres": "Veziroğlu Mahallesi 1. Sokağı  No:3 /A Şehzadeler / MANİSA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.674637,
+      "boylam": 27.470966,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6547",
+      "ad": "Reta Mühendislik",
+      "operator": "zes",
+      "adres": "Muradiye Mahallesi Osb 10 Sokağı  No:30 Yunusemre / MANİSA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.641414,
+      "boylam": 27.34034,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6869",
+      "ad": "Double Tree Otel Manisa",
+      "operator": "zes",
+      "adres": "Laleli Mahallesi  No:242 Yunusemre / MANİSA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.615526,
+      "boylam": 27.398886,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7514",
+      "ad": "Meta Nikel Misafirhane",
+      "operator": "zes",
+      "adres": "Adnan Menderes Mahallesi  Kabakoz Köyü Meta Nikel Fabrika Gördes / MANİSA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.936237,
+      "boylam": 28.283124,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8851",
+      "ad": "Ünallar Otomotiv",
+      "operator": "zes",
+      "adres": "Evrenos Mahallesi  No:34  Evrenos Küme Evler Yunusemre / MANİSA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.636374,
+      "boylam": 27.361926,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1699",
+      "ad": "Anemon Manisa",
+      "operator": "zes",
+      "adres": "Kuvay-i Milliye Mahallesi  No:284 /A  Kuvay-i Milliye Anıt Yunusemre / MANİSA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.606844,
+      "boylam": 27.361957,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2687",
+      "ad": "Şahh Akaryakıt",
+      "operator": "zes",
+      "adres": "İshak Çelebi Mahallesi Cengiz Topel Caddesi  No:23 Saruhanlı / MANİSA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.75981,
+      "boylam": 27.641874,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5711",
+      "ad": "CW Enerji Mühendislik Tic. ve San A.Ş./CV Enerji",
+      "operator": "CHARGING VEHICLES CV",
+      "adres": "Evrenos Mahallesi Evrenos Kümeevler Sokağı  No:84A Yunusemre / MANİSA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.632999,
+      "boylam": 27.361461,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14526",
+      "ad": "MANİSA TURGUTLU TİCARET VE SANAYİ ODASI",
+      "operator": "VOLTRUN",
+      "adres": "Ergenekon Mahallesi Fatih Caddesi  No:2/1 Turgutlu / MANİSA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.285684,
+      "boylam": 27.125781,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17427",
+      "ad": "Zeplin Malta Otopark",
+      "operator": "ZEPLİN CAR rental",
+      "adres": "Tevfikiye Mahallesi 3813 Sokağı  No:12 Yunusemre / MANİSA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.613646,
+      "boylam": 27.414687,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.5,
+        "dc": 10.3,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15805",
+      "ad": "GÖLMARMARA OTOPARK",
+      "operator": "Greenwatt",
+      "adres": "Yeni Cami Mahallesi Vali Niyazi Aras Caddesi  No:182911 Gölmarmara / MANİSA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.713642,
+      "boylam": 27.918353,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/4554",
+      "ad": "Maya Gurme",
+      "operator": "carbonage",
+      "adres": "Barış Mahallesi 899 Sokağı  No:20/1 Salihli / MANİSA",
+      "ilce": null,
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.47609,
+      "boylam": 28.10413,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17449",
+      "ad": "Levent Akçalı Bilişim AC",
+      "operator": "pluginn",
+      "adres": "Saruhan Mahallesi 2102 Sokağı  No:36A Şehzadeler / MANİSA",
+      "ilce": null,
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.610605,
+      "boylam": 27.428782,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.5,
+        "dc": 9.2,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13909",
+      "ad": "GERDAN GURME",
+      "operator": "sunlight",
+      "adres": "Bağyolu Mahallesi Bağyolu Caddesi  No:300 Yunusemre / MANİSA",
+      "ilce": null,
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.711218,
+      "boylam": 27.326394,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.5,
+        "dc": 13.8,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5345",
+      "ad": "Zeplin Manisa",
+      "operator": "ZEPLİN CAR rental",
+      "adres": "Yeni Mahallesi 4724 Sokağı  No:8 /A Yunusemre / MANİSA",
+      "ilce": null,
+      "gucKw": 7,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.618284,
+      "boylam": 27.414006,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.5,
+        "dc": 10.3,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10986",
+      "ad": "HAS ŞİRİNLER",
+      "operator": "enertürk rhg enerji",
+      "adres": "Selvilitepe Mahallesi İzmir Yolu Caddesi  No:11 Turgutlu / MANİSA",
+      "ilce": null,
+      "gucKw": 6,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.491008,
+      "boylam": 27.681958,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    }
+  ]
+}

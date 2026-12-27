@@ -1,0 +1,468 @@
+{
+  "kaynak": "EPDK şarj ağı işletmeci kayıtları",
+  "guncellendi": "2026-12-07",
+  "lisans": "Kaynak gösterilerek alıntılanabilir: eŞarjRadar (esarjradar.com)",
+  "il": "Bitlis",
+  "sayfa": "https://esarjradar.com/bitlis-sarj-istasyonlari/",
+  "toplam": 22,
+  "istasyonlar": [
+    {
+      "epdkNo": "ŞRJ/5644",
+      "ad": "Bitlis Tatlısu Total Energies",
+      "operator": "Trugo",
+      "adres": "Tunus Mahallesi Ahlat / BİTLİS",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.7576,
+      "boylam": 42.5201,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6462",
+      "ad": "Shell Tatvan",
+      "operator": "Trugo",
+      "adres": "Benekli Mahallesi Tatvan / BİTLİS",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.50689,
+      "boylam": 42.2266,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8000",
+      "ad": "Tatvan Piroğlu Petrol",
+      "operator": "Trugo",
+      "adres": "Yeşilmezra Mahallesi Efe Sokağı Tatvan / BİTLİS",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.4651,
+      "boylam": 42.3166,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5858",
+      "ad": "Bitlis Valilik",
+      "operator": "Trugo",
+      "adres": "Beşminare Mahallesi  Valilik Merkez / BİTLİS",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.44553,
+      "boylam": 42.15582,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17786",
+      "ad": "ASTORŞARJ TATVAN ADABAĞLI DİNLENME TESİSİ",
+      "operator": "ASTOR",
+      "adres": "Fatih Mahallesi Bitlis Yolu Caddesi  No:399 Tatvan / BİTLİS",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.503411,
+      "boylam": 42.22063,
+      "yesilEnerji": false,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14532",
+      "ad": "Otojet - TotalEnergies My Yaşarlar Bitlis",
+      "operator": "Otojet",
+      "adres": "İşletme Mahallesi  No:529-531 Tatvan / BİTLİS",
+      "ilce": null,
+      "gucKw": 150,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.4844,
+      "boylam": 42.2997,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5450",
+      "ad": "Kardelen, Tatvan - DC",
+      "operator": "Otopriz",
+      "adres": "Tuğ Mahallesi Tatvan / BİTLİS",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.494154,
+      "boylam": 42.285288,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5453",
+      "ad": "2A Gross, Tatvan - DC",
+      "operator": "Otopriz",
+      "adres": "Aydınlar Mahallesi  No:13200 Tatvan / BİTLİS",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.511718,
+      "boylam": 42.27783,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5502",
+      "ad": "Buzlupınar, Bitlis Merkez - DC",
+      "operator": "Otopriz",
+      "adres": "1300 Mahallesi 1300 Caddesi  No:13000 Merkez / BİTLİS",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.297962,
+      "boylam": 42.000628,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5503",
+      "ad": "Yeşilırmak, Bitlis Merkez - DC",
+      "operator": "Otopriz",
+      "adres": "Beş Minares Mahallesi  No:1 Merkez / BİTLİS",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.485685,
+      "boylam": 42.175523,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5446",
+      "ad": "Seyr-i Cevaz, Adilcevaz - DC",
+      "operator": "Otopriz",
+      "adres": "Kaleboynu Mahallesi  No:13500 Adilcevaz / BİTLİS",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.793467,
+      "boylam": 42.711211,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5454",
+      "ad": "Doğu Pasifik, Güroymak - DC",
+      "operator": "Otopriz",
+      "adres": "Bağlar Mahallesi  No:104 Güroymak / BİTLİS",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.579966,
+      "boylam": 42.013922,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8411",
+      "ad": "Gürsu Dinlenme Tesisi",
+      "operator": "GREEN SCIENCE",
+      "adres": ". Mahallesi . Caddesi  Tatvan Yolu Üzeri 35. Km Tatvan / BİTLİS",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.458178,
+      "boylam": 42.541233,
+      "yesilEnerji": false,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 7.7,
+        "dc": 9.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8451",
+      "ad": "Arıkbaş Petrol",
+      "operator": "GREEN SCIENCE",
+      "adres": "Saray Mahallesi . Caddesi  Bitlis Diyarbakır Yolu Merkez / BİTLİS",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.359028,
+      "boylam": 42.071275,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 7.7,
+        "dc": 9.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12258",
+      "ad": "Blue Petrol",
+      "operator": "GREEN SCIENCE",
+      "adres": "Sarıkum Mahallesi  No:1 /Küme Evler  Sarıkum  Sarıkum Tatvan / BİTLİS",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.608829,
+      "boylam": 42.395151,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 7.7,
+        "dc": 9.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9080",
+      "ad": "Öz Çavuşoğlu Otel, Bitlis",
+      "operator": "eşarj",
+      "adres": "Saray Mahallesi Veysel Karani Caddesi  No:159 Merkez / BİTLİS",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.386583,
+      "boylam": 42.103639,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11211",
+      "ad": "EKOŞARJ - Cancolar",
+      "operator": "ekoşarj en ekonomik, en ekolojik şekil",
+      "adres": "Gazibey Mahallesi Merkez / BİTLİS",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.4001,
+      "boylam": 42.1065,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 7.9,
+        "dc": 9.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4989",
+      "ad": "Cayhan Petrol",
+      "operator": "zes",
+      "adres": "Beşminare Mahallesi Bitlis Diyarbakır Yolu Caddesi  No:2 Merkez / BİTLİS",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.448563,
+      "boylam": 42.147688,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10944",
+      "ad": "TATVAN FORD PLAZA AC",
+      "operator": "Greendrive",
+      "adres": "Karşıyaka Mahallesi  No:92  Rahva 2. Km Tatvan / BİTLİS",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.52119,
+      "boylam": 42.261167,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 6,
+        "dc": 9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16113",
+      "ad": "Güroymak Öğretmenevi",
+      "operator": "Teknus",
+      "adres": "Bağlar Mahallesi Özgürlük Caddesi  No:29 Güroymak / BİTLİS",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.5802,
+      "boylam": 42.021,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/6471",
+      "ad": "AUTO KİNG TATVAN",
+      "operator": "VOLTRUN",
+      "adres": "Fatih Mahallesi . Caddesi 142 Sokağı  No:13/A Tatvan / BİTLİS",
+      "ilce": null,
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.521211,
+      "boylam": 42.267369,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10347",
+      "ad": "BOSCH CAR SERVİCE TATVAN",
+      "operator": "VOLTRUN",
+      "adres": "Fatih Mahallesi Sanayi Sitesi E/2 Blok Sokağı  No:54 Tatvan / BİTLİS",
+      "ilce": null,
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.521211,
+      "boylam": 42.267369,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    }
+  ]
+}

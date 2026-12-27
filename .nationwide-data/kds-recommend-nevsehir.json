@@ -1,0 +1,2782 @@
+{
+  "kaynak": "EPDK şarj ağı işletmeci kayıtları",
+  "guncellendi": "2026-12-07",
+  "lisans": "Kaynak gösterilerek alıntılanabilir: eŞarjRadar (esarjradar.com)",
+  "il": "Nevşehir",
+  "sayfa": "https://esarjradar.com/nevsehir-sarj-istasyonlari/",
+  "toplam": 133,
+  "istasyonlar": [
+    {
+      "epdkNo": "ŞRJ/7976",
+      "ad": "ASTORŞARJ NEVŞEHİR ACER PETROL",
+      "operator": "ASTOR",
+      "adres": "2000 Evler Mahallesi 73 Caddesi  No:17 Merkez / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 300,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.67372,
+      "boylam": 34.75453,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24499",
+      "ad": "DEDEMAN OTEL NEVŞEHİR",
+      "operator": "MKS-ŞARJ",
+      "adres": "2000 Evler Mahallesi Zübeyde Hanım Caddesi Merkez / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.670571,
+      "boylam": 34.741175,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22742",
+      "ad": "CNS NEVŞEHİR FORM KAPADOKYA",
+      "operator": "CNS Solar ŞARJ",
+      "adres": "Bahçelievler Mahallesi Merkez / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.636559,
+      "boylam": 34.710575,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22822",
+      "ad": "CNS SEBZE HALİ",
+      "operator": "CNS Solar ŞARJ",
+      "adres": "Sümer Mahallesi Merkez / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.59485,
+      "boylam": 34.673108,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23813",
+      "ad": "DOĞANLAR KURUYEMİŞ NEVŞEHİR",
+      "operator": "MKS-ŞARJ",
+      "adres": "Acıgöl Mahallesi Acıgöl Caddesi Acıgöl / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 200,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.557603,
+      "boylam": 34.608883,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21117",
+      "ad": "Nevşehir Hacı Bektaş Veli Üniversitesi",
+      "operator": "AOSTECHNOLOGY",
+      "adres": "2000 Evler Mahallesi Zübeyde Hanım Caddesi Merkez / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.675093,
+      "boylam": 34.742316,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.8,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23511",
+      "ad": "Kapadokya Hill Hotel & Spa",
+      "operator": "EN YAKIT",
+      "adres": "Afetevleri Mahallesi Niğde Caddesi  No:5 Merkez / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.594278,
+      "boylam": 34.718293,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18884",
+      "ad": "Ramada by Wyndham, Ürgüp - DC",
+      "operator": "Otopriz",
+      "adres": "Bahçelievler Mahallesi Nevşehir Caddesi  No:1 Ürgüp / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.63215,
+      "boylam": 34.859139,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11167",
+      "ad": "Shell Nevşehir",
+      "operator": "Trugo",
+      "adres": "Güzelyurt Mahallesi Zübeyde Hanım Caddesi  No:88 Merkez / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.644945,
+      "boylam": 34.731907,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5802",
+      "ad": "Nevşehir 2000 Evler Üniversite",
+      "operator": "Trugo",
+      "adres": "350 Evler Mahallesi Yeni Kayseri Caddesi  Hükümet Konağı Merkez / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.626887,
+      "boylam": 34.721422,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12606",
+      "ad": "Avanos Belediyesi",
+      "operator": "Trugo",
+      "adres": "Yukarı Mahallesi Vatan Caddesi  No:1 Avanos / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.718817,
+      "boylam": 34.849105,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16446",
+      "ad": "Shell Peribacaları",
+      "operator": "Trugo",
+      "adres": "Aşağı Mahallesi Adnan Menderes Caddesi  No:2/1 Merkez / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.611813,
+      "boylam": 34.800314,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21465",
+      "ad": "FORUM KAPADOKYA AVM 180KW",
+      "operator": "Plug&drive",
+      "adres": "Bahçelievler Mahallesi Mustafa Parmaksız Caddesi  No:56 Merkez / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.635861,
+      "boylam": 34.709433,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21360",
+      "ad": "UÇHİSAR BELEDİYE ÖNÜ",
+      "operator": "MKS-ŞARJ",
+      "adres": "Yukarı Mahallesi Fatih Caddesi  No:4 Merkez / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.627367,
+      "boylam": 34.804312,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20024",
+      "ad": "Cappadocia Marriott Hotel, Nevşehir Merkez - AC 1, AC 2, AC 3, DC",
+      "operator": "Otopriz",
+      "adres": "Esentepe Mahallesi Ürgüp Caddesi  No:98 Merkez / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 160,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 38.631508,
+      "boylam": 34.751356,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21325",
+      "ad": "ALPET ­ ACIGÖL",
+      "operator": "MKS-ŞARJ",
+      "adres": "Bahçeli Mahallesi Aksaray Nevşehir Yolu Caddesi  No:2 Acıgöl / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 160,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.551957,
+      "boylam": 34.536622,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22821",
+      "ad": "CNS 2000 EVLER",
+      "operator": "CNS Solar ŞARJ",
+      "adres": "Merkez Mahallesi Merkez / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 160,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.670044,
+      "boylam": 34.739357,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22823",
+      "ad": "CNS GÜZELYURT",
+      "operator": "CNS Solar ŞARJ",
+      "adres": "Güzelyurt Mahallesi Merkez / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 160,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.632236,
+      "boylam": 34.745666,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22743",
+      "ad": "CNS NEVŞEHİR KAYAŞEHİR SPOR SALONU",
+      "operator": "CNS Solar ŞARJ",
+      "adres": "Raşitbey Mahallesi Merkez / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 159,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.615116,
+      "boylam": 34.717865,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17560",
+      "ad": "Hanem Art Center",
+      "operator": "EN YAKIT",
+      "adres": "Tekelli Mahallesi Alibey Caddesi  No:60/1 Merkez / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 150,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.631676,
+      "boylam": 34.795817,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4088",
+      "ad": "Swapp43",
+      "operator": "SWAPP",
+      "adres": "Cumhuriyet Mahallesi  No:40  Sulusaray Merkez / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 10,
+      "enlem": 38.692587,
+      "boylam": 34.755686,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8,
+        "dc": 10,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17736",
+      "ad": "Avanos Köprü",
+      "operator": "getacharge",
+      "adres": "Cumhuriyet Mahallesi Zelve Caddesi  No:2 Avanos / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 38.715227,
+      "boylam": 34.843254,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20939",
+      "ad": "Forum Kapadokya AVM",
+      "operator": "oncharge",
+      "adres": "Bahçelievler Mahallesi Mustafa Parmaksız Caddesi  No:56 Merkez / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 38.635556,
+      "boylam": 34.709397,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10452",
+      "ad": "Arcona / Hekimoğlu Yapı Market",
+      "operator": "AARCONA",
+      "adres": "Yeni Mahalle Mahallesi Mustafa Kemal Caddesi  No:45 Avanos / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.713816,
+      "boylam": 34.836602,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.95,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18776",
+      "ad": "Forum Kapadokya",
+      "operator": "Trugo",
+      "adres": "Bahçelievler Mahallesi Mustafa Parmaksız Caddesi  No:56 Merkez / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.635534,
+      "boylam": 34.709547,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6630",
+      "ad": "Aytemiz, Ertaş, Nevşehir",
+      "operator": "eşarj",
+      "adres": "Kasapoğlu Mahallesi  No:34 Merkez / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.567925,
+      "boylam": 34.70171,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12931",
+      "ad": "Kadoil, Birbims Akaryakıt, Nevşehir",
+      "operator": "eşarj",
+      "adres": "Bahçelievler Mahallesi  No:5/A Acıgöl / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.552119,
+      "boylam": 34.565072,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21355",
+      "ad": "NEVŞEHİR ÖĞRETMENEVİ",
+      "operator": "MKS-ŞARJ",
+      "adres": "2000 Evler Mahallesi 77. Caddesi  No:1 Merkez / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.67438,
+      "boylam": 34.75566,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21357",
+      "ad": "NAR BELEDİYESİ ÇAT KAVŞAĞI",
+      "operator": "MKS-ŞARJ",
+      "adres": "Yeni Mahallesi Adnan Menderes Caddesi  No:KAVŞAK Merkez / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.641166,
+      "boylam": 34.700349,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21900",
+      "ad": "GÖREME FESTİVAL ALANI",
+      "operator": "MKS-ŞARJ",
+      "adres": "İsali Mahallesi Bilal Eroğlu Caddesi  No:60 Merkez / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.654102,
+      "boylam": 34.836617,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21901",
+      "ad": "GÖREME AÇIK HAVA MÜZESİ",
+      "operator": "MKS-ŞARJ",
+      "adres": "İsali Mahallesi Müze Caddesi  No:66/2 Merkez / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.642139,
+      "boylam": 34.84261,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23812",
+      "ad": "ALAÇATI MUHALLEBİCİSİ NEVŞEHİR",
+      "operator": "MKS-ŞARJ",
+      "adres": "Güzelyurt Mahallesi Zübeyde Hanım Caddesi  No:88 Merkez / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 38.643298,
+      "boylam": 34.73153,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10114",
+      "ad": "SUHAN CAPPADOCIA HOTEL&SPA",
+      "operator": "VOLTRUN",
+      "adres": "Yeni Mahallesi Kızılırmak Caddesi  No:10 Avanos / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.715069,
+      "boylam": 34.83692,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15550",
+      "ad": "Ürgüp Kapalı Otopark",
+      "operator": "wat mobilite",
+      "adres": "Cumhuriyet Mahallesi Güllüce Caddesi  No:1 Ürgüp / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 38.631482,
+      "boylam": 34.914786,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15552",
+      "ad": "Turasan Şarapçılık",
+      "operator": "wat mobilite",
+      "adres": "Temenni Mahallesi Tevfik Fikret Caddesi  No:39 Ürgüp / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.633232,
+      "boylam": 34.903541,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16877",
+      "ad": "Opet ERG Otoyolu 230. Km Ankara Yönü",
+      "operator": "wat mobilite",
+      "adres": "Köyün Kendisi Mahallesi Gülpınar Caddesi Gülşehir / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.445472,
+      "boylam": 34.43133,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7570",
+      "ad": "NEVŞEHİR EMNİYET",
+      "operator": "ŞarjMatik",
+      "adres": "Sümer Mahallesi Sümer Caddesi  No:50040 Merkez / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 90,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.601927,
+      "boylam": 34.66906,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/11465",
+      "ad": "Arcona / RAMADA HOTEL",
+      "operator": "AARCONA",
+      "adres": "Bahçelievler Mahallesi Nevşehir Caddesi  No:1 Ürgüp / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 90,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.632407,
+      "boylam": 34.859597,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.95,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13177",
+      "ad": "Aytemiz, Mıhçılar, Nevşehir",
+      "operator": "eşarj",
+      "adres": "Emek Mahallesi  No:1 Merkez / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 90,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.630417,
+      "boylam": 34.726333,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24394",
+      "ad": "İşbilir Petrol Akaryakıt İstasyonu",
+      "operator": "Trugo",
+      "adres": "Kasapoğlu Mahallesi Niğde /2 Caddesi  No:1 Merkez / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 80,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.5783,
+      "boylam": 34.7277,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15208",
+      "ad": "BARCELO CAPPADOCİA HOTEL",
+      "operator": "EPSIS",
+      "adres": "Bahçelievler Mahallesi Nevşehir Caddesi Ürgüp / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 80,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.629129,
+      "boylam": 34.855856,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 10.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13779",
+      "ad": "Mustafa Cappadocia Resort",
+      "operator": "varr TM",
+      "adres": "Fatih Mahallesi Mehmet Dinler Caddesi  No:17 Ürgüp / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 80,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.634176,
+      "boylam": 34.925918,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23545",
+      "ad": "CNS ÜRGÜP 1.ETAP TOKİ-1",
+      "operator": "CNS Solar ŞARJ",
+      "adres": "15 Temmuz Mahallesi Ürgüp / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 80,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.661142,
+      "boylam": 34.922089,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6056",
+      "ad": "Otojet - Pe-Ma Akaryakıt",
+      "operator": "Otojet",
+      "adres": "Bahçelievler Mahallesi Zelve Caddesi  No:3 Avanos / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.71404,
+      "boylam": 34.84426,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11310",
+      "ad": "Otojet - TotalEnergies Tek-Yıl Akaryakıt",
+      "operator": "Otojet",
+      "adres": "Sümer Mahallesi Fevzi Çakmak Caddesi  No:102 Merkez / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 38.6124,
+      "boylam": 34.694,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4310",
+      "ad": "Arcona / Millocal Restorant",
+      "operator": "AARCONA",
+      "adres": "Tekelli Mahallesi Karlık Sokağı  No:2 Merkez / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.63072,
+      "boylam": 34.80053,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.95,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21371",
+      "ad": "FORUM KAPADOKYA",
+      "operator": "TORA",
+      "adres": "Bahçelievler Mahallesi Mustafa Parmaksız Caddesi  No:56 Merkez / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "CHAdeMO",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 38.635828,
+      "boylam": 34.709267,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7572",
+      "ad": "Nevşehir Ticaret ve Sanayi Odası",
+      "operator": "Trugo",
+      "adres": "Kapucubaşı Mahallesi Millet Caddesi  No:2 Merkez / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.617978,
+      "boylam": 34.705411,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15827",
+      "ad": "Alica Castle House, Kapadokya",
+      "operator": "eşarj",
+      "adres": "Yukarı Mahallesi Hacı Alibey Caddesi  No:45 Merkez / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.631556,
+      "boylam": 34.795667,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19259",
+      "ad": "NAR BELEDİYESİ HASBİHAL KAFE",
+      "operator": "MKS-ŞARJ",
+      "adres": "Baş Mahallesi Nevşehir Caddesi  No:27 Merkez / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 38.6375,
+      "boylam": 34.713056,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21356",
+      "ad": "NAR BELEDİYESİ OTEL ÖNÜ",
+      "operator": "MKS-ŞARJ",
+      "adres": "Baş Mahallesi Demirli Kapı Caddesi  No:2 Merkez / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.64033,
+      "boylam": 34.71639,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21902",
+      "ad": "GÖREME TERMİNAL",
+      "operator": "MKS-ŞARJ",
+      "adres": "İsali Mahallesi Turgut Özal Caddesi  No:6 Merkez / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.643591,
+      "boylam": 34.830056,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22363",
+      "ad": "GÖREME TOPLANTI SALONU ÖNÜ",
+      "operator": "MKS-ŞARJ",
+      "adres": "Aydınlı Mahallesi Adnan Menderes Caddesi  No:2/3 Merkez / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.644734,
+      "boylam": 34.828659,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1171",
+      "ad": "Nissara AVM Nevşehir",
+      "operator": "zes",
+      "adres": "Yeni Mahallesi Milli İrade Caddesi  No:2 /14 Merkez / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.6246,
+      "boylam": 34.7152,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21001",
+      "ad": "YAŞAR BABA",
+      "operator": "SWAPP",
+      "adres": "Uçhisar Mahallesi Başoğlu Caddesi  No:45 Merkez / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.63232,
+      "boylam": 34.790135,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8,
+        "dc": 10,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15733",
+      "ad": "Simurg Cave House",
+      "operator": "QC QUIKŞARJ",
+      "adres": "Köyün Kendi Mahallesi Ulaşlı Caddesi 164 Sokağı  Simurg Cappadocıa Otel Ürgüp / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 40,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.671027,
+      "boylam": 34.954861,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18816",
+      "ad": "Nevşehir-Merkez - Breeze Otel",
+      "operator": "VOLTGO",
+      "adres": "Aşağı Mahallesi Adnan Menderes Caddesi Adnan Menderes Sokağı  No:2 Merkez / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 40,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.626415,
+      "boylam": 34.8044,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.4,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6945",
+      "ad": "Otojet - Nevşehir Göreme Petrol",
+      "operator": "Otojet",
+      "adres": "Nevşehir Yolu Mahallesi 4.km Caddesi  Avanos Merkez / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 30,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.67785,
+      "boylam": 34.783544,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/393",
+      "ad": "Petra Inn Cappadocia",
+      "operator": "eşarj",
+      "adres": "Aşağı Mahallesi Gedik Sokağı  No:53  Uçhisar Merkez / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 30,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.628952,
+      "boylam": 34.806403,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17015",
+      "ad": "ÜRGÜP KRAL OTEL",
+      "operator": "Plug&drive",
+      "adres": "Fatih Mahallesi  No:5 Ürgüp / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 30,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.633,
+      "boylam": 34.9206,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4082",
+      "ad": "Swapp21",
+      "operator": "SWAPP",
+      "adres": "Güzelyurt Mahallesi Zübeyde Hanım Caddesi  No:22 Merkez / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.637314,
+      "boylam": 34.730877,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8,
+        "dc": 10,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4085",
+      "ad": "Swapp23",
+      "operator": "SWAPP",
+      "adres": "Cumhuriyet Mahallesi  No:40  Sulusaray Merkez / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 38.692587,
+      "boylam": 34.755686,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8,
+        "dc": 10,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4086",
+      "ad": "Swapp22",
+      "operator": "SWAPP",
+      "adres": "350 Evler Mahallesi Milli İrade Caddesi  No:58 Merkez / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.628186,
+      "boylam": 34.724348,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8,
+        "dc": 10,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4089",
+      "ad": "Seyir Terası",
+      "operator": "SWAPP",
+      "adres": "Ortahisar Mahallesi  Ortahisar Köyü İç Yolu Balonlu Park Ürgüp / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.618566,
+      "boylam": 34.86786,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8,
+        "dc": 10,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4090",
+      "ad": "Seyir Terası",
+      "operator": "SWAPP",
+      "adres": "Ortahisar Mahallesi  Yukarı Kızılçukur Vadisi Ürgüp / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.644688,
+      "boylam": 34.862777,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8,
+        "dc": 10,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4091",
+      "ad": "Swapp4",
+      "operator": "SWAPP",
+      "adres": "Ortahisar Mahallesi Hüseyin Galip Efendi Caddesi  Ortahisar Belediye Başkanlığı Karşısı Ürgüp / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.62213,
+      "boylam": 34.86545,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8,
+        "dc": 10,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4092",
+      "ad": "Swapp3",
+      "operator": "SWAPP",
+      "adres": "Ortahisar Mahallesi Hüseyin Galip Efendi Caddesi  Ortahisar Belediye Başkanlığı Karşısı Ürgüp / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.62214,
+      "boylam": 34.86546,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8,
+        "dc": 10,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4095",
+      "ad": "Swapp54",
+      "operator": "SWAPP",
+      "adres": "Cumhuriyet Mahallesi 2. Caddesi  No:87 Ürgüp / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.625819,
+      "boylam": 34.91619,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8,
+        "dc": 10,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4096",
+      "ad": "Swapp28",
+      "operator": "SWAPP",
+      "adres": "Güzelyurt Mahallesi Zübeyde Hanım Caddesi  No:22 Merkez / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.637314,
+      "boylam": 34.730877,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8,
+        "dc": 10,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4097",
+      "ad": "Swapp16",
+      "operator": "SWAPP",
+      "adres": "Cumhuriyet Mahallesi  No:40  Sulusaray Merkez / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 38.692587,
+      "boylam": 34.755686,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8,
+        "dc": 10,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4098",
+      "ad": "Swapp29",
+      "operator": "SWAPP",
+      "adres": "350 Evler Mahallesi Milli İrade Caddesi  No:58 Merkez / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.628186,
+      "boylam": 34.724348,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8,
+        "dc": 10,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16494",
+      "ad": "DERGAH TAKSİ",
+      "operator": "ŞS ŞARJSTOP Güvenli Şarj Noktası",
+      "adres": "Zir Mahallesi Atatürk Caddesi Hacıbektaş / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.941351,
+      "boylam": 34.559236,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 14.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16495",
+      "ad": "BEKTAŞ EFENDİ",
+      "operator": "ŞS ŞARJSTOP Güvenli Şarj Noktası",
+      "adres": "Bala Mahallesi Atatürk Caddesi Hacıbektaş / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.94155,
+      "boylam": 34.559098,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 14.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8990",
+      "ad": "DİVADİNLENMETESİSİ_AVANOS_ŞARJMATİK",
+      "operator": "ŞarjMatik",
+      "adres": "Topaklı Mahallesi Kayseri Sokağı  No:32  Yeni Avanos / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 38.720668,
+      "boylam": 35.482359,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/12106",
+      "ad": "HAZİM YENİ",
+      "operator": "ŞarjMatik",
+      "adres": "Sümer Mahallesi Lale San. 1. Ek Blok Sokağı  No:8 Merkez / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.6131,
+      "boylam": 34.6913,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/9033",
+      "ad": "KROMSAN_NEVŞEHİR",
+      "operator": "ŞarjMatik",
+      "adres": "Organize Sanayi Bölgesi Mahallesi 1. Caddesi  No:14 /1 Acıgöl / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.532529,
+      "boylam": 34.436462,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/8154",
+      "ad": "BİMTAŞ MOBİLYA",
+      "operator": "enertürk rhg enerji",
+      "adres": "Emek Mahallesi Saatçi Hoca Caddesi  No:57 Merkez / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.62933,
+      "boylam": 34.720826,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5623",
+      "ad": "TÜVTÜRK Araç Muayene İstasyonu-Merkez/NEVŞEHİR",
+      "operator": "TÜVTURK",
+      "adres": "Bekdik Mahallesi  No:29 Merkez / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.5839,
+      "boylam": 34.66595,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5222",
+      "ad": "CAPPADOCIA PLUS HOTEL",
+      "operator": "volti",
+      "adres": "Cumhuriyet Mahallesi Ümit Caddesi  No:50 Gülşehir / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 38.741909,
+      "boylam": 34.617696,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4354",
+      "ad": "Emin Koçak",
+      "operator": "getacharge",
+      "adres": "Yukari Mevkii Mahallesi Turizm Caddesi  No:No:10 Ürgüp / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.591317,
+      "boylam": 34.895401,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4359",
+      "ad": "Saruhan Kültür Merkezi",
+      "operator": "getacharge",
+      "adres": "Aktepe Mahallesi Yeni Kayseri Caddesi Avanos / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.711646,
+      "boylam": 34.909912,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7210",
+      "ad": "Kapadokya Ennar Cave",
+      "operator": "tunçmatik",
+      "adres": "Orta Mahallesi Çavuş Sokağı  No:3 Merkez / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.641379,
+      "boylam": 34.715601,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24121",
+      "ad": "Pearl of Cappadocia, Avanos - AC 1, AC 2",
+      "operator": "Otopriz",
+      "adres": "Bahçelievler Mahallesi Zelve Caddesi  No:61 Avanos / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.7088,
+      "boylam": 34.8512,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10681",
+      "ad": "Arcona / Espressolab Ürgüp",
+      "operator": "AARCONA",
+      "adres": "Duayeri Mahallesi İstiklal Caddesi  No:31/1 Ürgüp / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.620407,
+      "boylam": 34.864774,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.95,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10683",
+      "ad": "Arcona / Sur Balık",
+      "operator": "AARCONA",
+      "adres": "Yukarı Mahallesi İnönü Caddesi Avanos / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.717761,
+      "boylam": 34.850062,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.95,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10685",
+      "ad": "Arcona / Sacred Mansion Hotel",
+      "operator": "AARCONA",
+      "adres": "Aydınlı Mahallesi Uzundere Caddesi  No:43 Merkez / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.641323,
+      "boylam": 34.825058,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.95,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10554",
+      "ad": "Arcona / Espresso Lab",
+      "operator": "AARCONA",
+      "adres": "Duayeri Mahallesi İstiklal Caddesi  No:31/1 Ürgüp / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.620407,
+      "boylam": 34.864774,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.95,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6828",
+      "ad": "SANİTAŞ TERMAL OTEL",
+      "operator": "MYCHARGE",
+      "adres": "Buruncuk Mahallesi Kaplıcalar Caddesi  No:201  Kaplıcalar Kozaklı / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.21758,
+      "boylam": 34.8646,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 10.65,
+        "dc": 15,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7009",
+      "ad": "DİVA İSİB TERMAL OTEL",
+      "operator": "MYCHARGE",
+      "adres": "Emek Mahallesi 248 Sokağı  No:3 Kozaklı / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.21205,
+      "boylam": 34.86779,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 10.65,
+        "dc": 15,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/389",
+      "ad": "Kapadokya Hill Hotel, Nevşehir",
+      "operator": "eşarj",
+      "adres": "Afetevleri Mahallesi  No:1  Niğde Yolu 4. Km Merkez / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.594025,
+      "boylam": 34.718216,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10409",
+      "ad": "Avanos Pazar Yeri Açık Otopark",
+      "operator": "evbee",
+      "adres": "Bahçelievler Mahallesi Açık Pazar Yeri Caddesi  No:9 Avanos / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.715051,
+      "boylam": 34.844079,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10404",
+      "ad": "Avanos Yeni Adliye Önü Otopark",
+      "operator": "evbee",
+      "adres": "Yukarı Mahallesi İnönü Caddesi  No:10 Avanos / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.719551,
+      "boylam": 34.849454,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9",
+      "ad": "BÜYÜKAĞA PETROL",
+      "operator": "ovolt",
+      "adres": "Camikebir Mahallesi Atatürk Caddesi  No:56  Kaymaklı Kasabası Merkez / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.463832,
+      "boylam": 34.751584,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19260",
+      "ad": "NAR BELEDİYESİ ÖNÜ",
+      "operator": "MKS-ŞARJ",
+      "adres": "Baş Mahallesi Demirkapı Caddesi  No:4 Merkez / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.640105,
+      "boylam": 34.716,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6856",
+      "ad": "ASTORŞARJ ACER CAVE HOTEL",
+      "operator": "ASTOR",
+      "adres": "Eski Mahallesi Selimbey Caddesi  No:50 Ürgüp / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.62476,
+      "boylam": 34.8648,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4255",
+      "ad": "Sinasos Hotel Nevşehir",
+      "operator": "zes",
+      "adres": "Mustafapaşa Mahallesi Zafer Sokağı  No:11  Mustafapaşa Ürgüp / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.582191,
+      "boylam": 34.896678,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4995",
+      "ad": "Kempar Makina",
+      "operator": "zes",
+      "adres": "Boğaz Köyü Mahallesi Organize Sanayi Bölgesi Caddesi  No:16 Merkez / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.555709,
+      "boylam": 34.627277,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4998",
+      "ad": "Birbims Petrol Kadoil",
+      "operator": "zes",
+      "adres": "Bahçelievler Mahallesi Nevşehir Caddesi  No:300 Acıgöl / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.552059,
+      "boylam": 34.565156,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5000",
+      "ad": "Museum Otel",
+      "operator": "zes",
+      "adres": "Tekeli Mahallesi  No:1 Merkez / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.633488,
+      "boylam": 34.806489,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1143",
+      "ad": "Ajwa Kapadokya Hotel",
+      "operator": "zes",
+      "adres": "Yeni Mahallesi Ürgüp Caddesi  No:11 Ürgüp / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.594107,
+      "boylam": 34.905073,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1176",
+      "ad": "Ramada by Wyndham Cappadocia",
+      "operator": "zes",
+      "adres": "Bahçelievler Mahallesi Nevşehir Caddesi  No:1  Karataş Ürgüp / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.632388,
+      "boylam": 34.859698,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6315",
+      "ad": "Ahiyan Otel",
+      "operator": "zes",
+      "adres": "Yukarı Mahallesi Kadı Burhanettin Sokağı  No:8 Merkez / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.627973,
+      "boylam": 34.801169,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15619",
+      "ad": "Cordial Cappadocia Hotel",
+      "operator": "zes",
+      "adres": "Esentepe Mahallesi Ali Yüksel 2 Cad Caddesi  No:10 Ürgüp / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.624698,
+      "boylam": 34.853847,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1149",
+      "ad": "Crowne Plaza Kapadokya",
+      "operator": "zes",
+      "adres": "Yeni Mahallesi Milli İrade Caddesi  No:2 /1 Merkez / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.624389,
+      "boylam": 34.716054,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1152",
+      "ad": "Dinler Otel Ürgüp",
+      "operator": "zes",
+      "adres": "Fatih Mahallesi  No:15 Ürgüp / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.634371,
+      "boylam": 34.924426,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1154",
+      "ad": "DoubleTree by Hilton Hotel Avanos",
+      "operator": "zes",
+      "adres": "Yeni Mahallesi Kızılırmak Caddesi  No:1 Avanos / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.714946,
+      "boylam": 34.830237,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1163",
+      "ad": "Kayakapı Premium Caves Hotel Nevşehir",
+      "operator": "zes",
+      "adres": "Kayakapı Mahallesi Kuşcular Sokağı  No:43 Ürgüp / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.637786,
+      "boylam": 34.902346,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1170",
+      "ad": "Nevşehir Kral Bosch Araç Servisi",
+      "operator": "zes",
+      "adres": "Mehmet Akif Ersoy Mahallesi Fevzi Çakmak Caddesi  No:201 Merkez / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.601564,
+      "boylam": 34.686837,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2704",
+      "ad": "Saatçi Makina",
+      "operator": "zes",
+      "adres": "Kasapoğlu Mahallesi  No:67 /1 Merkez / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.555751,
+      "boylam": 34.714015,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1187",
+      "ad": "Utopia Cave Cappadocia Nevşehir",
+      "operator": "zes",
+      "adres": "Yeni Camii İstiklal Mahallesi 101. Sokağı  No:6 Ürgüp / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.629778,
+      "boylam": 34.903935,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1188",
+      "ad": "Venessa Seramik Nevşehir",
+      "operator": "zes",
+      "adres": "Cumhuriyet Mahallesi Kapadokya Caddesi  No:74 Avanos / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.702327,
+      "boylam": 34.842252,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8826",
+      "ad": "Sarıhan Petrol",
+      "operator": "zes",
+      "adres": "Kayserı Nevşehır Yolu Caddesi  Nevşehir-kayseri Yolu 20. Km Ürgüp / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.712322,
+      "boylam": 34.914494,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10445",
+      "ad": "Monark Hotel Nevşehir",
+      "operator": "zes",
+      "adres": "Esentepe Mahallesi Ürgüp Caddesi  No:72 Merkez / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 8,
+      "enlem": 38.63037,
+      "boylam": 34.74364,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5907",
+      "ad": "NEVŞEHİR GÖREME EMPİRE CAVE HOTEL",
+      "operator": "i-şarj",
+      "adres": "Aydınlı-orta Mahallesi Adnan Kahveci Caddesi  No:42  Göreme Merkez / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.64317,
+      "boylam": 34.82529,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.98,
+        "dc": 11.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3744",
+      "ad": "SUHAN CAPPADOCIA HOTEL",
+      "operator": "VOLTRUN",
+      "adres": "Yeni Mahallesi Kızılırmak Caddesi  No:15 Avanos / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.714681,
+      "boylam": 34.836734,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3746",
+      "ad": "AVRASYA OTEL",
+      "operator": "VOLTRUN",
+      "adres": "Yeni Mahallesi Kızılırmak Caddesi  No:12 Avanos / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.714875,
+      "boylam": 34.836153,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6959",
+      "ad": "MELİS CAVE HOTEL",
+      "operator": "VOLTRUN",
+      "adres": "Karağandere Mahallesi İstiklal Caddesi  No:75 Ürgüp / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.628942,
+      "boylam": 34.905065,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15549",
+      "ad": "Ürgüp Eski Pazar Yeri",
+      "operator": "wat mobilite",
+      "adres": "Cumhuriyet Mahallesi Adnan Kahveci Caddesi  No:32 Ürgüp / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 38.630783,
+      "boylam": 34.913946,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15551",
+      "ad": "Ürgüp Kentpark",
+      "operator": "wat mobilite",
+      "adres": "Bahçelievler Mahallesi 12. Caddesi Ürgüp / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 38.636334,
+      "boylam": 34.921691,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22824",
+      "ad": "CNS 1.ETAP TOKİ-2",
+      "operator": "CNS Solar ŞARJ",
+      "adres": "15 Temmuz Mahallesi Ürgüp / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.661656,
+      "boylam": 34.924789,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22825",
+      "ad": "CNS 1.ETAP TOKİ-3",
+      "operator": "CNS Solar ŞARJ",
+      "adres": "15 Temmuz Mahallesi Ürgüp / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.661531,
+      "boylam": 34.925022,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10405",
+      "ad": "Avanos Belediye Yanı Açık Otopark",
+      "operator": "Teknus",
+      "adres": "Orta Mahallesi Vatan Caddesi  No:6 Avanos / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 38.718198,
+      "boylam": 34.847006,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/10410",
+      "ad": "Avanos PTT Karşısı Otopark",
+      "operator": "Teknus",
+      "adres": "Yukarı Mahallesi İnönü Caddesi  No:4 Avanos / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.719378,
+      "boylam": 34.848497,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/10407",
+      "ad": "Avanos Heykel Arkası Çukur Camii Otopark",
+      "operator": "Teknus",
+      "adres": "Orta Mahallesi Atatürk Caddesi  No:2 Avanos / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.719282,
+      "boylam": 34.847336,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/10406",
+      "ad": "Avanos Cavuşin Köy Meydanı Otopark",
+      "operator": "Teknus",
+      "adres": "2. Küme Mahallesi 2. Küme Caddesi  No:56 Avanos / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.668237,
+      "boylam": 34.841476,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/10408",
+      "ad": "Avanos Orta Mahalle Camii Önü Otopark",
+      "operator": "Teknus",
+      "adres": "Orta Mahallesi 807 Sokağı  No:1 Avanos / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.716914,
+      "boylam": 34.842464,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/4309",
+      "ad": "Arcona / Milstone Otel",
+      "operator": "AARCONA",
+      "adres": "Uchisar Mahallesi Divanlı Sokağı  No:20 Merkez / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 15,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.631216,
+      "boylam": 34.808141,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.95,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4824",
+      "ad": "VİNG OTEL",
+      "operator": "volti",
+      "adres": "Üçhisar Mahallesi Tekeli Caddesi Derebağ Sokağı  No:9 Merkez / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.628916,
+      "boylam": 34.803883,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5299",
+      "ad": "MDC OTEL",
+      "operator": "volti",
+      "adres": "Karağandere Mahallesi Karağandere Sokağı  No:14 Ürgüp / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 38.628286,
+      "boylam": 34.905296,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20863",
+      "ad": "MY CAVE OTEL",
+      "operator": "MKS-ŞARJ",
+      "adres": "Aşağı Mahallesi Atatürk Caddesi  No:52/1 Merkez / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.64182,
+      "boylam": 34.717797,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8521",
+      "ad": "ÇAVUŞİN STONE HOUSE",
+      "operator": "VOLTRUN",
+      "adres": "Çavuşin Köyü Mahallesi 3. Küme Mevkii Caddesi 3.küme Evleri Sokağı  No:42 Avanos / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.673154,
+      "boylam": 34.839575,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7522",
+      "ad": "NEVŞEHİR BELEDİYESİ YER ALTI ŞEHRİ",
+      "operator": "VOLTRUN",
+      "adres": "Hatipoğlu Mahallesi Atatürk Caddesi  No:4 Merkez / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.459992,
+      "boylam": 34.752329,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6174",
+      "ad": "ORTAHİSAR CAVE HOTEL",
+      "operator": "VOLTRUN",
+      "adres": "Eski Mahallesi . Caddesi Mizanoğlu Ali Bey Sokağı  No:29 Ürgüp / NEVŞEHİR",
+      "ilce": null,
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.622767,
+      "boylam": 34.867128,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    }
+  ]
+}

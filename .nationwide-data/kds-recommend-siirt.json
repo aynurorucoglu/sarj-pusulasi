@@ -1,0 +1,262 @@
+{
+  "kaynak": "EPDK şarj ağı işletmeci kayıtları",
+  "guncellendi": "2026-12-07",
+  "lisans": "Kaynak gösterilerek alıntılanabilir: eŞarjRadar (esarjradar.com)",
+  "il": "Siirt",
+  "sayfa": "https://esarjradar.com/siirt-sarj-istasyonlari/",
+  "toplam": 12,
+  "istasyonlar": [
+    {
+      "epdkNo": "ŞRJ/7035",
+      "ad": "Siirt Kurtalan Yolu",
+      "operator": "Trugo",
+      "adres": "Kooperatif Mahallesi 1072 Sokağı Merkez / SİİRT",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.9378,
+      "boylam": 41.923,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17637",
+      "ad": "Siirt Park, Siirt Merkez - DC 2",
+      "operator": "Otopriz",
+      "adres": "Yeni Mahallesi Cengiz Topel Caddesi  No:61/1 Merkez / SİİRT",
+      "ilce": null,
+      "gucKw": 160,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.9367,
+      "boylam": 41.9258,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23878",
+      "ad": "Andera Park AVM, Siirt Merkez - DC",
+      "operator": "Otopriz",
+      "adres": "Yeni Mahallesi Cengiz Topel Caddesi  No:69 Merkez / SİİRT",
+      "ilce": null,
+      "gucKw": 160,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.94368,
+      "boylam": 37.93837,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6403",
+      "ad": "Siirt Park, Siirt Merkez - DC",
+      "operator": "Otopriz",
+      "adres": "Kooperatif Mahallesi 1757 Sokağı  No:10 /30 Merkez / SİİRT",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.936737,
+      "boylam": 41.925869,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4960",
+      "ad": "Palmiyem, Baykan - DC",
+      "operator": "Otopriz",
+      "adres": "Şeyhosman Mahallesi Kervan Caddesi Baykan / SİİRT",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.131026,
+      "boylam": 41.719323,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5533",
+      "ad": "Otogar, Kurtalan - DC",
+      "operator": "Otopriz",
+      "adres": "Yenidoğan Mahallesi 704 Caddesi  No:15 Kurtalan / SİİRT",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.927483,
+      "boylam": 41.703009,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4962",
+      "ad": "Murat Market, Siirt Merkez - DC",
+      "operator": "Otopriz",
+      "adres": "Fakirullah Mahallesi  No:60 Tillo / SİİRT",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.949262,
+      "boylam": 42.011765,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4961",
+      "ad": "Tillo Belediyesi, Tillo - DC",
+      "operator": "Otopriz",
+      "adres": "Bahçelievler Mahallesi Musa Atik Caddesi  No:1 Merkez / SİİRT",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.935839,
+      "boylam": 41.938114,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18454",
+      "ad": "Siirt Park AVM",
+      "operator": "Trugo",
+      "adres": "Kooperatif Mahallesi Hükümet Bulvarı Caddesi  No:88/1 Merkez / SİİRT",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.9367,
+      "boylam": 41.9259,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12345",
+      "ad": "Mis Paşa Bulgur",
+      "operator": "GREEN SCIENCE",
+      "adres": "Sümer Mahallesi Siirt Bulvarı Caddesi  No:115/1 Kurtalan / SİİRT",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.9328,
+      "boylam": 41.6987,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 7.7,
+        "dc": 9.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13484",
+      "ad": "Diyarbakır Sofra Salonu",
+      "operator": "GREEN SCIENCE",
+      "adres": "Atatürk Mahallesi Veysel Karani Caddesi  No:3/1 Baykan / SİİRT",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.1303,
+      "boylam": 41.7164,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 7.7,
+        "dc": 9.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/862",
+      "ad": "TP Uğur Petrol Siirt",
+      "operator": "zes",
+      "adres": "Doğan Mahallesi Eyhmusa Caddesi  No:22 Merkez / SİİRT",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.914001,
+      "boylam": 41.932324,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    }
+  ]
+}

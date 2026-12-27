@@ -1,0 +1,3415 @@
+{
+  "kaynak": "EPDK şarj ağı işletmeci kayıtları",
+  "guncellendi": "2026-12-07",
+  "lisans": "Kaynak gösterilerek alıntılanabilir: eŞarjRadar (esarjradar.com)",
+  "il": "Tekirdağ",
+  "sayfa": "https://esarjradar.com/tekirdag-sarj-istasyonlari/",
+  "toplam": 164,
+  "istasyonlar": [
+    {
+      "epdkNo": "ŞRJ/16497",
+      "ad": "Aydık Petrol Dinlenme Tesisleri",
+      "operator": "zes",
+      "adres": "Nusratlı Mahallesi  No:102 Süleymanpaşa / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 400,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.945903,
+      "boylam": 27.441748,
+      "yesilEnerji": true,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20765",
+      "ad": "Orion 2 AVM Çorlu",
+      "operator": "zes",
+      "adres": "Alipaşa Mahallesi Salih Omurtak Caddesi  No:9 Çorlu / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 400,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 8,
+      "enlem": 41.150596,
+      "boylam": 27.833594,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11490",
+      "ad": "Yüncüler Tekirdağ - Skoda",
+      "operator": "D-Charge",
+      "adres": "Namık Kemal Mahallesi Ali Avni Çelebi Caddesi  No:23 Süleymanpaşa / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 360,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 40.98836,
+      "boylam": 27.595962,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23248",
+      "ad": "UCR Çorlu - Skoda",
+      "operator": "D-Charge",
+      "adres": "Zafer Mahallesi Midilli Sokağı  No:23/1 Çorlu / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 360,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 41.141615,
+      "boylam": 27.863077,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20455",
+      "ad": "Şerafettin Çebi Petrol",
+      "operator": "Trugo",
+      "adres": "Hürriyet Mahallesi Gülpare Sokağı  No:36 Süleymanpaşa / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 300,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.98164,
+      "boylam": 27.5538,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12833",
+      "ad": "ASTORŞARJ ÇERKEZKÖY GÜNEY METRO DİNLENME TESİSLERİ",
+      "operator": "ASTOR",
+      "adres": "Karamehmet Mahallesi 1711 Caddesi Ergene / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 300,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 41.29048,
+      "boylam": 27.78029,
+      "yesilEnerji": false,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20570",
+      "ad": "ASTORŞARJ ÇORLU HYUNDAİ ATMAŞ",
+      "operator": "ASTOR",
+      "adres": "E-5 Karayolu Üzeri Mahallesi  Önerler Çorlu / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 300,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 41.139695,
+      "boylam": 27.868024,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18622",
+      "ad": "Süleymanpaşa Tekirdağ",
+      "operator": "TESLA",
+      "adres": "Değirmenaltı Mahallesi Yeşilçay Sokağı  No:24 Süleymanpaşa / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 250,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 8,
+      "enlem": 40.988848,
+      "boylam": 27.57719,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/20673",
+      "ad": "Trend Arena AVM-2",
+      "operator": "Trugo",
+      "adres": "Ali Paşa Mahallesi Salih Omurtak Caddesi  No:15 Çorlu / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.15188,
+      "boylam": 27.83139,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20961",
+      "ad": "Togg Deneyim Merkezi Çorlu",
+      "operator": "Trugo",
+      "adres": "Önerler Mahallesi İstanbul Caddesi  No:39 Çorlu / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 41.1419,
+      "boylam": 27.8643,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22107",
+      "ad": "MALKARA ERDİNÇ DENİZ AKARYAKIT",
+      "operator": "AKSA ŞARJ",
+      "adres": "Cami Atik Mahallesi Londra Asfaltı Yolu Caddesi  No:94/1 Malkara / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.883859,
+      "boylam": 26.922135,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23186",
+      "ad": "OPET ŞERAFETTİN ÇEBİ PETROL",
+      "operator": "ovolt",
+      "adres": "Hürriyet Mahallesi Gülpare Sokağı  No:36 Süleymanpaşa / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.981748,
+      "boylam": 27.554144,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23686",
+      "ad": "OPET ÖZTÜRKLER ENERJİ 2 (İSTANBUL YÖNÜ)",
+      "operator": "ovolt",
+      "adres": "Sultanköy Mahallesi Dişli Sokağı  No:9/1 Marmaraereğlisi / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 41.001368,
+      "boylam": 27.976187,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16261",
+      "ad": "ASTORŞARJ ERİŞ UN DİNLENME TESİSİ",
+      "operator": "ASTOR",
+      "adres": "Yenice Mahallesi  No:229 Çorlu / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.02542,
+      "boylam": 27.724883,
+      "yesilEnerji": false,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15734",
+      "ad": "PO Süleymanpaşa (Trakpet)",
+      "operator": "5 şarj",
+      "adres": "Bahçelievler Mahallesi  No:124  Karaevli Süleymanpaşa / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.998684,
+      "boylam": 27.652509,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24196",
+      "ad": "Orion 2 AVM",
+      "operator": "wat mobilite",
+      "adres": "Alipaşa Mahallesi Salih Omurtak Caddesi  No:13 Çorlu / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 41.150614,
+      "boylam": 27.833319,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14298",
+      "ad": "Çorlu Trakya Sanayi Sitesi",
+      "operator": "dgdoğuşgıda",
+      "adres": "Hatip Mahallesi 1705 Sokağı Çorlu / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 220,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 41.14075,
+      "boylam": 27.76693,
+      "yesilEnerji": false,
+      "mekanTuru": "sanayi",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23738",
+      "ad": "KREMPARK AVM - KAPAKLI/TEKİRDAĞ",
+      "operator": "Sepaş Akıllı Çözümler Anonim Şirketi",
+      "adres": "İnönü Mahallesi 28 Sokağı  No:2 Kapaklı / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 200,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 41.321159,
+      "boylam": 27.967177,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 10.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18265",
+      "ad": "Shell Nusratfakı",
+      "operator": "SHELL",
+      "adres": "Nusratfakı Mahallesi  No:234 Süleymanpaşa / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.943153,
+      "boylam": 27.31101,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/18273",
+      "ad": "Shell İnecik",
+      "operator": "SHELL",
+      "adres": "İnecik Mahallesi  No:291 Süleymanpaşa / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.934596,
+      "boylam": 27.287811,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/16834",
+      "ad": "Erişler Un Dinlenme Tesisleri",
+      "operator": "enertürk rhg enerji",
+      "adres": "Yenice Mahallesi  No:229 Çorlu / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.0264,
+      "boylam": 27.725,
+      "yesilEnerji": false,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22284",
+      "ad": "59-TEKİRDAĞ-MALKARA-İZMİRYÖNÜ",
+      "operator": "LUMİCLE",
+      "adres": "Balabancık Mahallesi 1675 Sokağı  No:65 Malkara / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.81101,
+      "boylam": 27.03616,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22303",
+      "ad": "59-TEKİRDAĞ-MALKARA-İSTANBULYÖNÜ",
+      "operator": "LUMİCLE",
+      "adres": "Balabancık Mahallesi 1685 Sokağı  No:65 Malkara / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.81136,
+      "boylam": 27.03814,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3249",
+      "ad": "TAMTEX TEKSTİL",
+      "operator": "G-Charge",
+      "adres": "Velimeşe Osb Mahallesi 3. Yanyol Caddesi  No:1 /8 Ergene / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.209098,
+      "boylam": 27.844295,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20263",
+      "ad": "Çalışkan Tekirdağ - Cupra",
+      "operator": "D-Charge",
+      "adres": "Kazımiye Mahallesi Salih Omurtak Caddesi  No:6 Çorlu / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 41.151611,
+      "boylam": 27.838661,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20264",
+      "ad": "Çalışkan Tekirdağ - Volkswagen",
+      "operator": "D-Charge",
+      "adres": "Kazımiye Mahallesi Salih Omurtak Caddesi  No:6 Çorlu / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 41.151425,
+      "boylam": 27.838083,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7977",
+      "ad": "İrmet Hospital",
+      "operator": "tunçmatik",
+      "adres": "Gazi Osman Paşa Mahallesi  No:17-21 /İrmet Hastanesi Çerkezköy / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.293701,
+      "boylam": 27.994859,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15968",
+      "ad": "Eriş Un, Tekirdağ - DC",
+      "operator": "Otopriz",
+      "adres": "Yenice Mahallesi  No:229 Çorlu / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.0258,
+      "boylam": 27.72506,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10732",
+      "ad": "Çorlu Hilton Garden INN",
+      "operator": "Trugo",
+      "adres": "Kazımiye Mahallesi Salih Omurtak Caddesi  No:2 Çorlu / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.151,
+      "boylam": 27.8396,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5869",
+      "ad": "Tekirdağ YSK AVM",
+      "operator": "Trugo",
+      "adres": "Değirmenaltı Mahallesi Yeşilçay Caddesi Süleymanpaşa / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.9886,
+      "boylam": 27.5761,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13876",
+      "ad": "Tekirdağ YSK AVM-2",
+      "operator": "Trugo",
+      "adres": "Değirmenaltı Mahallesi Yeşilçay Sokağı  No:24 Süleymanpaşa / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.9886,
+      "boylam": 27.5761,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10730",
+      "ad": "Çerkezköy Hampton By Hilton",
+      "operator": "Trugo",
+      "adres": "İstasyon Mahallesi Cengiz Topel Caddesi  No:121 Çerkezköy / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.289,
+      "boylam": 27.9909,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10731",
+      "ad": "Çorlu Trend Arena AVM",
+      "operator": "Trugo",
+      "adres": "Alipaşa Mahallesi Salih Omurtak Caddesi  No:15 Çorlu / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.152,
+      "boylam": 27.8314,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15939",
+      "ad": "Aydık Petrol Dinlenme Tesisleri",
+      "operator": "Trugo",
+      "adres": "Nusratlı Mahallesi  Malkara Yolu Üzeri 5. Km Süleymanpaşa / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.9461,
+      "boylam": 27.4413,
+      "yesilEnerji": true,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16245",
+      "ad": "Shell Yeniçiftlik",
+      "operator": "Trugo",
+      "adres": "Yeniçiftlik Mahallesi Millet Caddesi  No:129 Marmaraereğlisi / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.9948,
+      "boylam": 27.8358,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17078",
+      "ad": "Karadenizliler Derneği",
+      "operator": "Trugo",
+      "adres": "Karadeniz Mahallesi Hayrabolu Caddesi  No:96 Süleymanpaşa / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.9901,
+      "boylam": 27.484,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18030",
+      "ad": "Köfteci Yusuf Marmaraereğlisi",
+      "operator": "Trugo",
+      "adres": "Yeni Çiftlik Mahallesi Vatan Caddesi Marmaraereğlisi / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 41.00595,
+      "boylam": 27.8099,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19043",
+      "ad": "Eriş Un Dinlenme Tesisleri",
+      "operator": "Trugo",
+      "adres": "Yenice Mahallesi  No:229 Çorlu / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.02532,
+      "boylam": 27.724991,
+      "yesilEnerji": true,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23452",
+      "ad": "Çorlu Petrol Ofisi",
+      "operator": "Trugo",
+      "adres": "Hatip Mahallesi  No:TZ1 Çorlu / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.1531,
+      "boylam": 27.7786,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15235",
+      "ad": "Tekira AVM, Tekirdağ",
+      "operator": "eşarj",
+      "adres": "Aydoğdu Mahallesi Hükümet Caddesi  No:304 Süleymanpaşa / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 40.978199,
+      "boylam": 27.504007,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16324",
+      "ad": "Eriş Un Dinlenme Tesisi, Tekirdağ",
+      "operator": "eşarj",
+      "adres": "Yenice Mahallesi  No:227 Çorlu / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.0262,
+      "boylam": 27.7258,
+      "yesilEnerji": true,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18286",
+      "ad": "MALKARA SÜB",
+      "operator": "Plug&drive",
+      "adres": "Çavuşköy Mahallesi  No:1  İstanbul Yolu Üzeri Malkara / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.877928,
+      "boylam": 26.95947,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20446",
+      "ad": "ASTORŞARJ MALKARA ÜNAL PEYNİRCİLİK",
+      "operator": "ASTOR",
+      "adres": "Gazibey Mahallesi Londra Asfaltı Caddesi  No:73 Malkara / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.885374,
+      "boylam": 26.918253,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22801",
+      "ad": "ASTORŞARJ MURATLI SEVİNÇLER AKARYAKIT 2",
+      "operator": "ASTOR",
+      "adres": "Muradiye Mahallesi Mustafa Kemal Caddesi  No:59 Muratlı / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.10827,
+      "boylam": 26.67991,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22928",
+      "ad": "ASTORŞARJ SARAY WOODEN HOUSE",
+      "operator": "ASTOR",
+      "adres": "Pazarcık Mahallesi  No:1 Saray / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.452513,
+      "boylam": 27.935487,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7111",
+      "ad": "Batı Malkara",
+      "operator": "zes",
+      "adres": "Balabancık Mahallesi 1675 Caddesi  No:65  Malkara Çanakkale Otoyolu Malkara / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.810743,
+      "boylam": 27.035811,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7114",
+      "ad": "Doğu Malkara",
+      "operator": "zes",
+      "adres": "Balabancık Mahallesi Malkara Çanakkale Otoyolu Caddesi 1675 Sokağı  No:65 Malkara / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.81277,
+      "boylam": 27.038712,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1610",
+      "ad": "Tekira AVM",
+      "operator": "zes",
+      "adres": "Aydoğdu Mahallesi Hükümet Caddesi  No:304 Merkez / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.978094,
+      "boylam": 27.503627,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16184",
+      "ad": "YSK Center",
+      "operator": "zes",
+      "adres": "Değirmenaltı Mahallesi Yeşilçay Sokağı  No:24 Süleymanpaşa / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 40.988687,
+      "boylam": 27.576594,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1040",
+      "ad": "Krempark AVM Tekirdağ",
+      "operator": "zes",
+      "adres": "İnönü Mahallesi 28. Sokağı  No:1 /1 Kapaklı / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 41.3209,
+      "boylam": 27.967276,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16344",
+      "ad": "HILTON OTEL CORLU",
+      "operator": "Qopuz Energy proton neutron",
+      "adres": "Kazımiye Mahallesi Salih Omurtak Caddesi  No:2 Çorlu / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 41.151103,
+      "boylam": 27.839697,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.76,
+        "dc": 11.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9997",
+      "ad": "ZIRHLI MARKET ÇORLU",
+      "operator": "gotedygo",
+      "adres": "Önerler Mahallesi İstanbul Caddesi  No:55-1 Çorlu / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 41.140332,
+      "boylam": 27.86847,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16097",
+      "ad": "PO Süleymanpaşa (Darcanlar)",
+      "operator": "5 şarj",
+      "adres": "Bahçelievler Mahallesi İstanbul Caddesi  No:179 Süleymanpaşa / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.998198,
+      "boylam": 27.64481,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23087",
+      "ad": "PO Hayrabolu-Mehmet Başol",
+      "operator": "5 şarj",
+      "adres": "Hisar Mahallesi Tekirdağ Caddesi  No:107/1 Hayrabolu / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 41.209882,
+      "boylam": 27.11239,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10379",
+      "ad": "PO Seymenli (Saygıoğulları)",
+      "operator": "5 şarj",
+      "adres": "Seymenli Mahallesi  No:158  Malkara Yolu Üzeri 14.km Süleymanpaşa / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.96658,
+      "boylam": 27.375402,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22660",
+      "ad": "Ergene Vadisi DC",
+      "operator": "ADZE",
+      "adres": "Hürriyet Mahallesi Adnan Doğu Caddesi  No:18A Çorlu / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.154712,
+      "boylam": 27.846757,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 12.4,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10196",
+      "ad": "Orion AVM",
+      "operator": "wat mobilite",
+      "adres": "Alipaşa. Mahallesi Salih Omurtak Caddesi  No:9 Çorlu / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 41.149965,
+      "boylam": 27.834383,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19997",
+      "ad": "Opet Ömka",
+      "operator": "wat mobilite",
+      "adres": "Seymen Mahallesi İstanbul Caddesi  No:169 Çorlu / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.102277,
+      "boylam": 27.945606,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2895",
+      "ad": "06-Malkara Dinlenme Tesisi Çanakkale Yönü",
+      "operator": "wat mobilite",
+      "adres": "Balabancık Mahallesi 1685 Sokağı  No:64 Malkara / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.810287,
+      "boylam": 27.035573,
+      "yesilEnerji": true,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2896",
+      "ad": "06-Malkara Dinlenme Tesisi İstanbul Yönü",
+      "operator": "wat mobilite",
+      "adres": "Balabancık Mahallesi 1685 Sokağı  No:60 Malkara / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.811766,
+      "boylam": 27.038673,
+      "yesilEnerji": true,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9412",
+      "ad": "SsangYong Şahsuvaroğlu Tesisleri Çorlu",
+      "operator": "POWERŞARJ",
+      "adres": "Zafer Mahallesi Çorlu / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.14261,
+      "boylam": 27.85956,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23470",
+      "ad": "Kınık Gross, Çorlu - DC",
+      "operator": "Otopriz",
+      "adres": "Hatip Mahallesi  No:102 Çorlu / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 160,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.150144,
+      "boylam": 27.775667,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9944",
+      "ad": "ASTORŞARJ MALKARA OSB",
+      "operator": "ASTOR",
+      "adres": "Çavuşköy Mahallesi Ergenekon Caddesi  No:8 Malkara / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 160,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.88055,
+      "boylam": 27.00575,
+      "yesilEnerji": false,
+      "mekanTuru": "sanayi",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24528",
+      "ad": "ÖZCANLAR KÖFTE BEYAZKÖY - 2",
+      "operator": "ovolt",
+      "adres": "Bahçelievler Mahallesi Süleymanpaşa / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 160,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 10,
+      "enlem": 40.989644,
+      "boylam": 27.602012,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4606",
+      "ad": "ASTORŞARJ ÇERKEZKÖY TİCARET MERKEZİ",
+      "operator": "ASTOR",
+      "adres": "Cumhuriyet Mahallesi İnönü Caddesi  No:1 Çerkezköy / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 160,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 41.273826,
+      "boylam": 27.978749,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13229",
+      "ad": "Tekirdağ 1 – Erdemli Tesisleri",
+      "operator": "SOLARGIZE",
+      "adres": "Seymenli Mahallesi  No:162 Süleymanpaşa / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.965872,
+      "boylam": 27.372338,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13230",
+      "ad": "Tekirdağ 2 – Köşk Restoran",
+      "operator": "SOLARGIZE",
+      "adres": "Altınova Mahallesi Bağdaş Sokağı  No:1 Süleymanpaşa / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.946598,
+      "boylam": 27.46572,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13231",
+      "ad": "Tekirdağ 3 – Kasaba Et",
+      "operator": "SOLARGIZE",
+      "adres": "Dereağzı Mahallesi 5001 Sokağı  No:18 Marmaraereğlisi / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 40.980806,
+      "boylam": 27.865483,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20760",
+      "ad": "HAS CENTER GAYRİMENKUL",
+      "operator": "MAGIC LINE",
+      "adres": "İstasyon Mahallesi Cengiz Topal Caddesi  No:107 Çerkezköy / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.270736,
+      "boylam": 28.017253,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.2,
+        "dc": 9.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12518",
+      "ad": "Eksun, Muratlı - 1 DC, 2 AC",
+      "operator": "Otopriz",
+      "adres": "İstikllal Kurtpınar Osb Mahallesi Atatürk Caddesi  No:10/1 Muratlı / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 41.189649,
+      "boylam": 27.51226,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18271",
+      "ad": "Erensoy Petrol, Malkara - DC",
+      "operator": "Otopriz",
+      "adres": "Kavakçeşme Mahallesi Şarköy Caddesi  No:1/2 Malkara / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.868512,
+      "boylam": 27.023573,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20226",
+      "ad": "Maraş Akaryakıt, Şarköy - DC 1, DC 2",
+      "operator": "Otopriz",
+      "adres": "İstiklal Mahallesi İstanbul Caddesi  No:3/1 Şarköy / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.618042,
+      "boylam": 27.099168,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9152",
+      "ad": "ÇERKEZKÖY OSB",
+      "operator": "Otopriz",
+      "adres": "İsmetpaşa Mahallesi  No:6 Kapaklı / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.314716,
+      "boylam": 27.97925,
+      "yesilEnerji": false,
+      "mekanTuru": "sanayi",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18407",
+      "ad": "Hayrabolu OSB",
+      "operator": "Trugo",
+      "adres": "Hayrabolu Osb Mahallesi Fatih Caddesi Hayrabolu / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.2239,
+      "boylam": 27.0473,
+      "yesilEnerji": true,
+      "mekanTuru": "sanayi",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22872",
+      "ad": "Tekirdağ Saray Çelikkent Petrol",
+      "operator": "Trugo",
+      "adres": "Aziziye Mahallesi Atatürk Caddesi  No:98 A Saray / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 41.393764,
+      "boylam": 27.925639,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6016",
+      "ad": "ORİON AVM",
+      "operator": "AKSA ŞARJ",
+      "adres": "Ali Paşa Mahallesi Salih Omurtak Caddesi Çorlu / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.15,
+      "boylam": 27.833,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2869",
+      "ad": "Ramada by Wyndham, Tekirdağ",
+      "operator": "eşarj",
+      "adres": "Altınova Mahallesi  No:79 Süleymanpaşa / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.945583,
+      "boylam": 27.466528,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5976",
+      "ad": "Carrefoursa, Çorlu",
+      "operator": "eşarj",
+      "adres": "Kazimiye Mahallesi Salih Omurtak Caddesi  No:54/B Çorlu / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.154167,
+      "boylam": 27.824167,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6002",
+      "ad": "Trakman Otomotiv, Tekirdağ",
+      "operator": "eşarj",
+      "adres": "Velimeşe Osb Mahallesi 2. Yanyol Caddesi  No:8 Ergene / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.198028,
+      "boylam": 27.829639,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8609",
+      "ad": "Aytemiz, Tek Akaryakıt, Tekirdağ",
+      "operator": "eşarj",
+      "adres": "İnecik Mahallesi 279 Caddesi Süleymanpaşa / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.934917,
+      "boylam": 27.297639,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10545",
+      "ad": "TÜV SÜD D-Expert, Tekirdağ",
+      "operator": "eşarj",
+      "adres": "Zafer Mahallesi Sanayi Alt Yol Sokağı  No:27 Çorlu / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.143722,
+      "boylam": 27.839167,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10955",
+      "ad": "Özel Çorlu Vatan Hastanesi",
+      "operator": "eşarj",
+      "adres": "Esentepe Mahallesi Deva Sokağı  No:11/A Çorlu / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.149028,
+      "boylam": 27.849722,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16380",
+      "ad": "Wyndham Cerkezkoy, Tekirdağ",
+      "operator": "eşarj",
+      "adres": "Kızılpınar Mahallesi 221. Sokağı  No:11 Çerkezköy / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.2625,
+      "boylam": 27.9479,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11972",
+      "ad": "Demirkaya Plaza Avm",
+      "operator": "MYPOWER",
+      "adres": "Yenice Mahallesi İstiklal (demirkaya Plaza Girişi) Caddesi Çorlu / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 41.005252,
+      "boylam": 27.701933,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 11.5,
+        "dc": 13.6,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20440",
+      "ad": "ASTORŞARJ SÜLEYMANPAŞA SEVİNÇLER AKARYAKIT",
+      "operator": "ASTOR",
+      "adres": "Zafer Mahallesi Hayri Mumcuoğlu Caddesi  No:1 Süleymanpaşa / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.978895,
+      "boylam": 27.534482,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14451",
+      "ad": "PO Çerkezköy OSB  (Sivrioğlu)",
+      "operator": "5 şarj",
+      "adres": "Yıldırım Beyazıt Mahallesi  No:221 Çerkezköy / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.2836,
+      "boylam": 27.965,
+      "yesilEnerji": true,
+      "mekanTuru": "sanayi",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15998",
+      "ad": "PO Çorlu (Kaptanlar)",
+      "operator": "5 şarj",
+      "adres": "Kazımiye Mahallesi Salih Omurtak Caddesi  No:56A Çorlu / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.154421,
+      "boylam": 27.823431,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5189",
+      "ad": "Opet Öztürkler Petrol",
+      "operator": "wat mobilite",
+      "adres": "Sultanköy Mahallesi Ereğli Caddesi  No:57/1 Marmaraereğlisi / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 40.997223,
+      "boylam": 27.973442,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9851",
+      "ad": "Ceyport Feribot Terminali",
+      "operator": "wat mobilite",
+      "adres": "100.yıl Mahallesi Barbaros Caddesi  No:9/1 Süleymanpaşa / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.965977,
+      "boylam": 27.502286,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12200",
+      "ad": "Opet Kazım Yay Tesisleri",
+      "operator": "wat mobilite",
+      "adres": "Malkara Yolu Üzeri 16 Km Mahallesi Süleymanpaşa / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.939209,
+      "boylam": 27.305139,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12202",
+      "ad": "Opet Namık Kemal Tesisleri",
+      "operator": "wat mobilite",
+      "adres": "Nusratlı Köyü Mevkii Mahallesi Süleymanpaşa / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.946929,
+      "boylam": 27.444506,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12655",
+      "ad": "Piknik Restorant",
+      "operator": "wat mobilite",
+      "adres": "Önerler Mevkii Mahallesi İstanbul Caddesi  No:67/A Çorlu / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.138726,
+      "boylam": 27.877908,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12660",
+      "ad": "Opet Dempet Tekirdağ",
+      "operator": "wat mobilite",
+      "adres": "Bahçelievler Mahallesi  No:2-2 Süleymanpaşa / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.988633,
+      "boylam": 27.60015,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13018",
+      "ad": "Opet Öztürkler Petrol 2",
+      "operator": "wat mobilite",
+      "adres": "Marmaraereğlisi, Mahallesi Dereağzı Caddesi Marmaraereğlisi / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.00139,
+      "boylam": 27.97698,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12754",
+      "ad": "Çerkezköy Center AVM",
+      "operator": "wat mobilite",
+      "adres": "Gazi Mustafa Kemalpaşa. Mahallesi Kadife Sokağı  No:1 Çerkezköy / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 7,
+      "enlem": 41.296769,
+      "boylam": 28.0009,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9327",
+      "ad": "Çorlu Ticaret Sanayi Odası",
+      "operator": "ADZE",
+      "adres": "Zafer Mahallesi Şehiter Caddesi  No:6 Çorlu / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.148566,
+      "boylam": 27.835768,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 12.4,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18529",
+      "ad": "MİGROS YENİÇİFTLİK TEKİRDAĞ MM",
+      "operator": "MİGGO",
+      "adres": "Merkez Mahallesi Atatürk Caddesi  No:2/A Marmaraereğlisi / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.994281,
+      "boylam": 27.842536,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18673",
+      "ad": "MİGROS TEKİRDAĞ MM",
+      "operator": "MİGGO",
+      "adres": "Hürriyet Mahallesi Yahya Kemal Beyatlı Caddesi  No:2 Süleymanpaşa / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.983208,
+      "boylam": 27.555195,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5906",
+      "ad": "DES OTEL",
+      "operator": "AOSTECHNOLOGY",
+      "adres": "Yavuz Mahallesi Şaraphane Caddesi  No:33 Süleymanpaşa / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.972597,
+      "boylam": 27.502509,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.8,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11629",
+      "ad": "DC SOLAK GÜMRÜK",
+      "operator": "MYCHARGE",
+      "adres": "Velimeşe Mahallesi Kardelen Sokağı  No:15 Ergene / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.247285,
+      "boylam": 27.87338,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.65,
+        "dc": 15,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6649",
+      "ad": "Kadoil, Sağlık Akaryakıt, Tekirdağ",
+      "operator": "eşarj",
+      "adres": "Seymenli Mahallesi  No:207 Süleymanpaşa / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.965167,
+      "boylam": 27.373611,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4763",
+      "ad": "Masal Park Şarj İstasyonu",
+      "operator": "ECOCONNECT",
+      "adres": "Önerler Mahallesi Kültegin Sokağı  No:4/2 Çorlu / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.139046,
+      "boylam": 27.878306,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/6765",
+      "ad": "Orion AVM Çorlu",
+      "operator": "zes",
+      "adres": "Ali Paşa Mahallesi Alipaşa, Salih Omurtak Caddesi  No:9 Çorlu / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.150188,
+      "boylam": 27.83448,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10533",
+      "ad": "Trend Arena AVM",
+      "operator": "zes",
+      "adres": "Alipaşa Mahallesi Omurtak Caddesi  No:15 Çorlu / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 41.152043,
+      "boylam": 27.831273,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/509",
+      "ad": "Mengerler, Trakya",
+      "operator": "eşarj",
+      "adres": "Önerler Mahallesi  No:61/A  İstanbul Devlet Yolu Üzeri Çorlu / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 50,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.139182,
+      "boylam": 27.872569,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/251",
+      "ad": "ÖZCANLAR KÖFTE BEYAZKÖY-1",
+      "operator": "ovolt",
+      "adres": "Bahçelievler Mahallesi  No:10 Süleymanpaşa / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 50,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.989598,
+      "boylam": 27.60232,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4456",
+      "ad": "Borusan Oto Çorlu",
+      "operator": "5 şarj",
+      "adres": "Önerler Mahallesi İstanbul Caddesi  No:39-41 Çorlu / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 50,
+      "soketler": [
+        "CCS2",
+        "CHAdeMO"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.14252,
+      "boylam": 27.862936,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3684",
+      "ad": "Otojet - Buhari Merkez",
+      "operator": "Otojet",
+      "adres": "Namık Kemal Mahallesi  No:49 A Süleymanpaşa / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 30,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.988229,
+      "boylam": 27.596089,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5972",
+      "ad": "Aytemiz, Ballı, Tekirdağ",
+      "operator": "eşarj",
+      "adres": "E-84 Karayolu Üzeri Mahallesi  Alaybey Malkara / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 30,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.872889,
+      "boylam": 26.993778,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12198",
+      "ad": "Ted Koleji(TEKİRDAĞ)",
+      "operator": "MAGIC LINE",
+      "adres": "Bahçelievler Mahallesi Bahçelievler Caddesi İtina Sokağı  No:4 Süleymanpaşa / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.991189,
+      "boylam": 27.599825,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.2,
+        "dc": 9.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7829",
+      "ad": "Petrol Ofisi - Bahçelievler mah.",
+      "operator": "e-POwer",
+      "adres": "Bahçelievler Mahallesi  No:179 Süleymanpaşa / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.998021,
+      "boylam": 27.64492,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 8.49,
+        "dc": 10.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5632",
+      "ad": "TÜVTÜRK Araç Muayene İstasyonu-Çorlu/TEKİRDAĞ",
+      "operator": "TÜVTURK",
+      "adres": "Velimeşe Osb Mahallesi 205 Sokağı  No:5 Ergene / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.20711,
+      "boylam": 27.84732,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4627",
+      "ad": "ÇERKEZKÖY İSTASYON",
+      "operator": "onLIFE",
+      "adres": "İstasyon Mahallesi Mehmet Hikmet Uğraş Caddesi  No:6 Çerkezköy / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.279119,
+      "boylam": 28.002786,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4629",
+      "ad": "TEKİRDAĞ 100YIL",
+      "operator": "onLIFE",
+      "adres": "100 Yıl Mahallesi Şölen Caddesi  No:10/A Süleymanpaşa / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.965722,
+      "boylam": 27.489734,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4671",
+      "ad": "MALKARA",
+      "operator": "onLIFE",
+      "adres": "Cami Atik Mahallesi  No:24  Malkara Otogarı Malkara / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.891754,
+      "boylam": 26.909647,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9935",
+      "ad": "ÇORLU VENARA",
+      "operator": "onLIFE",
+      "adres": "Hürriyet Mahallesi Kemaller Caddesi  No:36/C Çorlu / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.16065,
+      "boylam": 27.84796,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2440",
+      "ad": "VZX YAMAN PEYNİRCİLİK / EDİRNE YOLU",
+      "operator": "VİZYONEKS",
+      "adres": "Izgar Mahallesi Köyyolu Sokağı  No:1 Malkara / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.88276,
+      "boylam": 26.88638,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2441",
+      "ad": "VZX YAMAN PEYNİRCİLİK / İSTANBUL YOLU",
+      "operator": "VİZYONEKS",
+      "adres": "Izgar Mahallesi Köyyolu Sokağı  No:1 Malkara / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.88125,
+      "boylam": 26.88627,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9260",
+      "ad": "ENERJİ PETROL-MARMARAEREĞLİSİ",
+      "operator": "energy enerjik",
+      "adres": "Dereağzı Mahallesi 3025 Sokağı  No:26 Marmaraereğlisi / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.970891,
+      "boylam": 27.882851,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 8.5,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9263",
+      "ad": "ENERJİ PETROL-ÇERKEZKÖY",
+      "operator": "energy enerjik",
+      "adres": "Gazi Mustafa Kemal Mahallesi Alageyik Sokağı  No:54 Çerkezköy / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.3078,
+      "boylam": 27.9996,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 8.5,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9269",
+      "ad": "ENERJİ PETROL-HAYRABOLU",
+      "operator": "energy enerjik",
+      "adres": "Alpullu Caddesi  No:96 Hayrabolu / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.22547,
+      "boylam": 27.117952,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 8.5,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4764",
+      "ad": "Kitap Kafe Şarj İstasyonu",
+      "operator": "ECOCONNECT",
+      "adres": "Kazımiye Mahallesi Salih Omurtak Caddesi  No:78/3 Çorlu / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.155671,
+      "boylam": 27.816726,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/4765",
+      "ad": "Trend Arena Arkası Şarj İstasyonu",
+      "operator": "ECOCONNECT",
+      "adres": "Alipaşa Mahallesi Kılıç Ali Paşa Caddesi  No:4/2 Çorlu / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.150985,
+      "boylam": 27.829598,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/4766",
+      "ad": "Belediye Kültür Merkezi Şarj İstasyonu",
+      "operator": "ECOCONNECT",
+      "adres": "Hatip Mahallesi  No:74/3 Çorlu / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.154578,
+      "boylam": 27.780523,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/4768",
+      "ad": "Esentepe Mahallesi Şarj İstasyonu",
+      "operator": "ECOCONNECT",
+      "adres": "Esentepe Mahallesi Adnan Doğu 1. Sokağı  No:2-4/1 Çorlu / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.155461,
+      "boylam": 27.838288,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/4770",
+      "ad": "Memduh Şevket Esendal Parkı",
+      "operator": "ECOCONNECT",
+      "adres": "Kazımiye Mahallesi Cahit Sıtkı Tarancı Caddesi  No:8/1 Çorlu / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.154046,
+      "boylam": 27.831315,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/4772",
+      "ad": "Pir Sultan Abdal Parkı Şarj İstasyonu",
+      "operator": "ECOCONNECT",
+      "adres": "Hürriyet Mahallesi  Villaların Yanı Pir Sultan Abdal Parkı Çorlu / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.157595,
+      "boylam": 27.853087,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/5258",
+      "ad": "Tahnit Müzesi Şarj İstasyonu",
+      "operator": "ECOCONNECT",
+      "adres": "Çobançeşme Mahallesi  No:122/2 Çorlu / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.143573,
+      "boylam": 27.799055,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/4769",
+      "ad": "Bisiklet Kafe Şarj İstasyonu",
+      "operator": "ECOCONNECT",
+      "adres": "Hürriyet Mahallesi Atılım Sokağı  No:1 Çorlu / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.159781,
+      "boylam": 27.840041,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/12531",
+      "ad": "Saray Pano Şarj İstasyonu",
+      "operator": "ECOCONNECT",
+      "adres": "Marmaracık Osb Mahallesi Seçkin Sokağı  No:2/1 Ergene / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.185394,
+      "boylam": 27.778233,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/3701",
+      "ad": "ALAMOS RESTAURANT",
+      "operator": "ovolt",
+      "adres": "Süleymanğaşa Mahallesi Altınova Caddesi Merkez / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.947204,
+      "boylam": 27.473386,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1607",
+      "ad": "Chataeu Kalpak Şarköy",
+      "operator": "zes",
+      "adres": "Gelibolu Yolu 7.km Mahallesi Şarköy / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.653905,
+      "boylam": 27.055097,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1609",
+      "ad": "Ramada by Wyndham Tekirdağ",
+      "operator": "zes",
+      "adres": "Nusratlı Mahallesi  No:21 Süleymanpaşa / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.945562,
+      "boylam": 27.466447,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2720",
+      "ad": "Çorlu Ticaret Borsası",
+      "operator": "zes",
+      "adres": "Hıdırağa Mahallesi  No:2 /A  Sinan Dede Küme Evleri Çorlu / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.182779,
+      "boylam": 27.812611,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2721",
+      "ad": "Pak Un",
+      "operator": "zes",
+      "adres": "Hıdırağa Mahallesi İstasyon Caddesi  No:10 Çorlu / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.172466,
+      "boylam": 27.781012,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2722",
+      "ad": "Auto King Araç Bakım Servisi Tekirdağ",
+      "operator": "zes",
+      "adres": "Zafer Mahallesi  No:1  Yeni Sanayi Sitesi Çorlu / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.146064,
+      "boylam": 27.849672,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2723",
+      "ad": "Öz-Saç",
+      "operator": "zes",
+      "adres": "Marmaracık Mahallesi 1984. Sokağı  No:9 /A Ergene / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.212066,
+      "boylam": 27.739337,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6758",
+      "ad": "Bisanthe Panaroma",
+      "operator": "zes",
+      "adres": "Kumbağ Mahallesi Belediye Caddesi  No:502-1 Süleymanpaşa / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.866864,
+      "boylam": 27.459899,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6760",
+      "ad": "Çorlu Ticaret Sanayi Odası",
+      "operator": "zes",
+      "adres": "Zafer Mahallesi Şehitler Caddesi  No:6 Çorlu / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.148641,
+      "boylam": 27.836887,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6761",
+      "ad": "DOĞTAŞ MOBİLYA ÇORLU ALTINSARAY",
+      "operator": "zes",
+      "adres": "Zafer Mahallesi İstanbul Caddesi  No:52/A Çorlu / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.13805,
+      "boylam": 27.872147,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6762",
+      "ad": "Golden Palas",
+      "operator": "zes",
+      "adres": "Gazi Osman Paşa Mahallesi Atatürk Caddesi  No:121 Çerkezköy / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.295561,
+      "boylam": 27.99718,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6766",
+      "ad": "Patron XL",
+      "operator": "zes",
+      "adres": "Hürriyet Mahallesi Akgün Sokağı  No:3 Süleymanpaşa / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.984013,
+      "boylam": 27.569812,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6767",
+      "ad": "Slingsan",
+      "operator": "zes",
+      "adres": "Köseilyas Mahallesi Akpınar Caddesi  No:42 Süleymanpaşa / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.008885,
+      "boylam": 27.576793,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6759",
+      "ad": "Çerkezköy Ticaret ve Sanayi Odası",
+      "operator": "zes",
+      "adres": "Gop Mahallesi Hayri Batur Caddesi  No:5/1 Çerkezköy / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.281611,
+      "boylam": 27.997884,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7367",
+      "ad": "Avantaj Outlet Center",
+      "operator": "zes",
+      "adres": "Velimeşe Osb Mah. Mahallesi Çorlu-çerkezköy Yolu Caddesi  No:12/3 Ergene / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.204665,
+      "boylam": 27.840103,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7368",
+      "ad": "Hattuşa Vacation Thermal Club Saray",
+      "operator": "zes",
+      "adres": "Ayaspaşa Mahallesi Depo Caddesi  No:55 Saray / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.436674,
+      "boylam": 27.92293,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1038",
+      "ad": "Cornerpark AVM Çerkezköy",
+      "operator": "zes",
+      "adres": "İsmetpaşa Mahallesi Levent Caddesi Çerkezköy / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.3189,
+      "boylam": 27.9792,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8846",
+      "ad": "Beyaz Çiftlik Otel&Restoran",
+      "operator": "zes",
+      "adres": "Pazarcık Mahallesi  No:1/1  Ayvacık Mevkii Küme Evleri Saray / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.471159,
+      "boylam": 27.93744,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11077",
+      "ad": "GKR Mesek Metal Fabrika",
+      "operator": "zes",
+      "adres": "Karaağaç Mahallesi Eski Bağlar Caddesi  No:9/1 Çerkezköy / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.274213,
+      "boylam": 27.944116,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22334",
+      "ad": "MEMDUH ŞEVKET ESENDAL PARKI",
+      "operator": "fixcharge",
+      "adres": "Kazimiye Mahallesi Cahit Sıtkı Tarancı Caddesi Çorlu / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.091297,
+      "boylam": 27.495337,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 11.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22379",
+      "ad": "ÇORLU KÜLTÜR MERKEZİ OTOPARK",
+      "operator": "fixcharge",
+      "adres": "Hatip Mah Mahallesi Ali Osman Çelebi Caddesi Çorlu / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.091732,
+      "boylam": 27.464,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 11.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22399",
+      "ad": "ÇORLU PİR SULTAN PARKI",
+      "operator": "fixcharge",
+      "adres": "Hürriyet Mahallesi Eski Bağlar Caddesi Çorlu / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.092919,
+      "boylam": 27.511268,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 11.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22463",
+      "ad": "ÇORLU MASAL PARK",
+      "operator": "fixcharge",
+      "adres": "Önerler Mah Mahallesi Külteğin Sok. Caddesi Çorlu / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.081,
+      "boylam": 27.52496,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 11.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18059",
+      "ad": "MODEL KAPAKLI SANAYİ SİTESİ",
+      "operator": "i-şarj",
+      "adres": "Fatih Mahallesi 105 Cd Caddesi  No:12/26 Çerkezköy / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.27897,
+      "boylam": 27.92837,
+      "yesilEnerji": true,
+      "mekanTuru": "sanayi",
+      "fiyat": {
+        "ac": 9.98,
+        "dc": 11.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/564",
+      "ad": "DES OTEL TEKİRDAĞ",
+      "operator": "VOLTRUN",
+      "adres": "Yavuz Mahallesi Şaraphane Caddesi  No:37 Süleymanpaşa / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.972926,
+      "boylam": 27.501924,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14057",
+      "ad": "Divan Çorlu Otel",
+      "operator": "wat mobilite",
+      "adres": "Kazımiye Mahallesi Salih Omurtak Caddesi  No:38 Çorlu / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.153016,
+      "boylam": 27.829647,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13931",
+      "ad": "Çorlu Hilton Garden INN-2",
+      "operator": "Teknus",
+      "adres": "Kazımiye Mahallesi Salih Omurtak Caddesi  No:1 Çorlu / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.151,
+      "boylam": 27.8396,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/8596",
+      "ad": "PİKAP & KÖFTECİ SERGEN",
+      "operator": "Incharge ELECTRIC VEHICLE CHARGING SYSTEMS",
+      "adres": "Hürriyet Mahallesi Mahallesi  No:NO:12 Süleymanpaşa / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.979375,
+      "boylam": 27.530768,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.9,
+        "dc": 13,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10808",
+      "ad": "Zeplin Çorlu",
+      "operator": "ZEPLİN CAR rental",
+      "adres": "Zafer Mahallesi Bakım Onarım 8. Sokağı  No:1 Çorlu / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.154326,
+      "boylam": 27.837054,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.5,
+        "dc": 10.3,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13797",
+      "ad": "RODOSTO OTEL TEKİRDAĞ",
+      "operator": "CTG ELEKTRİK ANONİM ŞİRKETİ",
+      "adres": "Yavuz Mahallesi Lise Caddesi  No:1 Süleymanpaşa / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.9767,
+      "boylam": 27.5155,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23212",
+      "ad": "Narin Park Evleri",
+      "operator": "wat mobilite",
+      "adres": "Gazi Mustafa Kemalpaşa Mahallesi Kadife Sokak Sokağı  No:1/T Çerkezköy / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 41.29618,
+      "boylam": 28.00219,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9717",
+      "ad": "Armada 2. Etap Alt Otopark",
+      "operator": "ADZE",
+      "adres": "Zafer Mahallesi  No:7  Mimart Çarşı 2 Çorlu / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 10.5,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.147,
+      "boylam": 27.8355,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 12.4,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4797",
+      "ad": "Zeplin Tekirdag",
+      "operator": "ZEPLİN CAR rental",
+      "adres": "100.yıl Mahallesi Hüseyin Rahmi Gürpınar Caddesi  No:19 /7 Süleymanpaşa / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 7,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.974287,
+      "boylam": 27.490148,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.5,
+        "dc": 10.3,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9716",
+      "ad": "Armada 2. Etap Üst Otopark",
+      "operator": "ADZE",
+      "adres": "Zafer Mahallesi  No:7  Mimart Çarşı 2 Çorlu / TEKİRDAĞ",
+      "ilce": null,
+      "gucKw": 5,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.1478,
+      "boylam": 27.8356,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 12.4,
+        "birim": "TL/kWh"
+      }
+    }
+  ]
+}

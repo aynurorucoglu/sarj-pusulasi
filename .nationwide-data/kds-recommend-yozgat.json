@@ -1,0 +1,994 @@
+{
+  "kaynak": "EPDK şarj ağı işletmeci kayıtları",
+  "guncellendi": "2026-12-07",
+  "lisans": "Kaynak gösterilerek alıntılanabilir: eŞarjRadar (esarjradar.com)",
+  "il": "Yozgat",
+  "sayfa": "https://esarjradar.com/yozgat-sarj-istasyonlari/",
+  "toplam": 47,
+  "istasyonlar": [
+    {
+      "epdkNo": "ŞRJ/22838",
+      "ad": "Doğanlar Dinlenme Tesisi",
+      "operator": "Trugo",
+      "adres": "Emek Mahallesi  Sivas Yozgat Yolu Akdağmadeni / YOZGAT",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.67267,
+      "boylam": 35.869846,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23139",
+      "ad": "Köfteci Yusuf Yerköy",
+      "operator": "Trugo",
+      "adres": "Yüzüncüyıl Mahallesi Yerköy / YOZGAT",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.6645,
+      "boylam": 34.50069,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13133",
+      "ad": "Selahattin Koçak Petrol",
+      "operator": "ovolt",
+      "adres": "Fevzi Çakmak Mahallesi Sarıkaya / YOZGAT",
+      "ilce": null,
+      "gucKw": 200,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.510516,
+      "boylam": 35.358713,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23314",
+      "ad": "Shell Boğazlıyan Çıkışı",
+      "operator": "SHELL",
+      "adres": "Kemaliye Mahallesi  No:165 Boğazlıyan / YOZGAT",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.2068,
+      "boylam": 35.2392,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/19477",
+      "ad": "Sorgun Safa Termal Hotel",
+      "operator": "EN YAKIT",
+      "adres": "Yeni Mahallesi  No:112  Safa Termal Otel Sorgun Sorgun / YOZGAT",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.803307,
+      "boylam": 35.207038,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5846",
+      "ad": "Şahbazlar Akaryakıt",
+      "operator": "Trugo",
+      "adres": "Çamsöğüt Mahallesi  Sivas Yolu 5.km Sorgun / YOZGAT",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.789509,
+      "boylam": 35.23217,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9651",
+      "ad": "Yerköy Esatbeyoğlu Petrol",
+      "operator": "Trugo",
+      "adres": "Haşim Kılıç Mahallesi  No:13/1 Yerköy / YOZGAT",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.6602,
+      "boylam": 34.5571,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11787",
+      "ad": "Ardıçlar Dinlenme Tesisleri",
+      "operator": "Trugo",
+      "adres": "Doğakent Mahallesi Sivas Caddesi  No:1 Sorgun / YOZGAT",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.6848,
+      "boylam": 35.4253,
+      "yesilEnerji": true,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9237",
+      "ad": "Yozgat Yimpaş AVM",
+      "operator": "Trugo",
+      "adres": "Karatepe Mahallesi Polis Okulu Caddesi Merkez / YOZGAT",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.8244,
+      "boylam": 34.8185,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5848",
+      "ad": "Safa Termal Otel",
+      "operator": "Trugo",
+      "adres": "Yeni Mahallesi  No:112 Sorgun / YOZGAT",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.803477,
+      "boylam": 35.207878,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12472",
+      "ad": "Aytemiz, Ardıçlar Akaryakıt, Yozgat",
+      "operator": "eşarj",
+      "adres": "Yeni Mahallesi  No:13/1-2 Sorgun / YOZGAT",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.684833,
+      "boylam": 35.424861,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24006",
+      "ad": "ASTORŞARJ SEKİLİ ATALAY AKARYAKIT",
+      "operator": "ASTOR",
+      "adres": "Sağlık Mahallesi Yerköy / YOZGAT",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.741794,
+      "boylam": 34.252339,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7565",
+      "ad": "ASTORŞARJ SELVİ KARDEŞLER AKARYAKIT",
+      "operator": "ASTOR",
+      "adres": "İnceçayır Mahallesi  No:18 Merkez / YOZGAT",
+      "ilce": null,
+      "gucKw": 160,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.83414,
+      "boylam": 35.00503,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19602",
+      "ad": "Opet Boğazlıyan Akaryakıt İstasyonu",
+      "operator": "Trugo",
+      "adres": "Çarşı Mahallesi  1. Km. Boğazlıyan / YOZGAT",
+      "ilce": null,
+      "gucKw": 150,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.176558,
+      "boylam": 35.235254,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5536",
+      "ad": "Grand Ser, Yozgat Merkez - DC",
+      "operator": "Otopriz",
+      "adres": "Şeyhosman Mahallesi  No:30 Merkez / YOZGAT",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.817163,
+      "boylam": 34.789701,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5540",
+      "ad": "Şahan Petrol, Yerköy - DC",
+      "operator": "Otopriz",
+      "adres": "Varlık Mahallesi  No:263  Sekili Yerköy / YOZGAT",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.740438,
+      "boylam": 34.253265,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6397",
+      "ad": "Ulusoy, Şefaatli - DC",
+      "operator": "Otopriz",
+      "adres": "Yeni Mah Mahallesi Hükümet Cad. Caddesi Şefaatli / YOZGAT",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.491766,
+      "boylam": 34.760031,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5537",
+      "ad": "Gala, Yozgat Merkez - DC",
+      "operator": "Otopriz",
+      "adres": "Çapanoğlu Mahallesi Cemil Çiçek Caddesi  No:52/A Merkez / YOZGAT",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.803025,
+      "boylam": 34.781143,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18772",
+      "ad": "Doğanlar Dinlenme Tesisi",
+      "operator": "Trugo",
+      "adres": "Emek Mahallesi  Sivas-yozgat Yolu Akdağmadeni / YOZGAT",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.67267,
+      "boylam": 35.869846,
+      "yesilEnerji": true,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19591",
+      "ad": "Yimpaş AVM Açık Otopark",
+      "operator": "Trugo",
+      "adres": "Medrese Mahallesi Merkez / YOZGAT",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 39.82452,
+      "boylam": 34.81859,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13412",
+      "ad": "NOVADA _AVM",
+      "operator": "Trugo",
+      "adres": "Fatih Mahallesi  No:184-A Merkez / YOZGAT",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.823875,
+      "boylam": 34.822052,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10585",
+      "ad": "Lider Tuğla, Yozgat",
+      "operator": "eşarj",
+      "adres": "Agahefendi Mahallesi  Yozgat Yolu 8. Km Sorgun / YOZGAT",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 39.822194,
+      "boylam": 35.080361,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23875",
+      "ad": "Çıtak Petrol İstasyonu",
+      "operator": "KES",
+      "adres": "Danlıdağ Mah. Mahallesi Kümbetova Caddesi Kümbetova Sokağı Aydıncık / YOZGAT",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.14003,
+      "boylam": 35.271395,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 11,
+        "dc": 13,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23886",
+      "ad": "Kadışehri Şimşekler Petrol",
+      "operator": "KES",
+      "adres": "Yenimahalle Mahallesi Cumhuriyet Caddesi Cumhuriyet Sokağı Kadışehri / YOZGAT",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.98809,
+      "boylam": 35.786624,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 11,
+        "dc": 13,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9537",
+      "ad": "Opet Coşarlar Petrol",
+      "operator": "wat mobilite",
+      "adres": "Çarşı Mahallesi  No:1.km Boğazlıyan / YOZGAT",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.176589,
+      "boylam": 35.235072,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9538",
+      "ad": "SAFA SORGUN THERMAL HOTEL",
+      "operator": "wat mobilite",
+      "adres": "Yeni Mahalle Mahallesi  No:112 Sorgun / YOZGAT",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.803305,
+      "boylam": 35.20797,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10671",
+      "ad": "Şahbazlar Dinlenme Tesisleri",
+      "operator": "wat mobilite",
+      "adres": "Sungur Mahallesi  No:İhlas Apt 68/A Sorgun / YOZGAT",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.790314,
+      "boylam": 35.231892,
+      "yesilEnerji": true,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12651",
+      "ad": "Yozgat Novada AVM",
+      "operator": "wat mobilite",
+      "adres": "Merkez Mahallesi Fatih Caddesi  No:182 B Merkez / YOZGAT",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.823712,
+      "boylam": 34.821408,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19711",
+      "ad": "Büyüközarslan Akaryakıt",
+      "operator": "solinved",
+      "adres": "Karşıyaka Mahallesi  No:2  Çiğdemli Sorgun / YOZGAT",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.79847,
+      "boylam": 35.275384,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17475",
+      "ad": "Novada Yozgat AVM",
+      "operator": "zes",
+      "adres": "Fatih Mahallesi  No:182 Merkez / YOZGAT",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.823875,
+      "boylam": 34.822267,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22684",
+      "ad": "Çamlık Otel",
+      "operator": "solinved",
+      "adres": "Develik Mahallesi Çamlık Caddesi  No:45 Merkez / YOZGAT",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.808063,
+      "boylam": 34.816938,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12471",
+      "ad": "Aytemiz, Hitit Ges, Yozgat",
+      "operator": "eşarj",
+      "adres": "Karatepe Mahallesi Belediye Caddesi  No:4/A  Belediye Terminali Yanı Merkez / YOZGAT",
+      "ilce": null,
+      "gucKw": 30,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.823944,
+      "boylam": 34.817778,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5464",
+      "ad": "Ahu Elektrik Şarj İstasyonu",
+      "operator": "TÜRKŞARJ",
+      "adres": "Yeni Camii Mahallesi Stadyum 1. Sokağı  No:42/A Merkez / YOZGAT",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.820268,
+      "boylam": 34.81726,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.4,
+        "dc": 10.4,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24291",
+      "ad": "Bozok Teknopark",
+      "operator": "TÜRKŞARJ",
+      "adres": "Divanlı Mahallesi  Bozok Üniversitesi Erdoğan Akdağ Kampüsü Merkez / YOZGAT",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.772949,
+      "boylam": 34.800562,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.4,
+        "dc": 10.4,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10968",
+      "ad": "YOZGAT OSB AC-1",
+      "operator": "beefull",
+      "adres": "1. Caddesi  No:1  Yozgat Osb Müdürlüğü Yerköy / YOZGAT",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.808377,
+      "boylam": 34.785885,
+      "yesilEnerji": true,
+      "mekanTuru": "sanayi",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5763",
+      "ad": "SORGUN BÜYÜK TERMAL",
+      "operator": "TORA",
+      "adres": "Yeni Mahallesi  No:112 Sorgun / YOZGAT",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.803412,
+      "boylam": 35.207042,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18921",
+      "ad": "Yimpaş AVM-AC",
+      "operator": "Trugo",
+      "adres": "Medrese Mahallesi  Terminal Yanı Merkez / YOZGAT",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.824916,
+      "boylam": 34.81857,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/784",
+      "ad": "Aycel Petrol Yozgat",
+      "operator": "zes",
+      "adres": "Kızıl Gedik Fabrika Sahası Mahallesi  Akpınar Köyü Yerköy / YOZGAT",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.6829,
+      "boylam": 34.45817,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/789",
+      "ad": "TP Şahbazlar Petrol Yozgat",
+      "operator": "zes",
+      "adres": "Yeni Mahallesi  No:172 /1 Sorgun / YOZGAT",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.78954,
+      "boylam": 35.232223,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8849",
+      "ad": "Teco Yeni Petrol Yozgat",
+      "operator": "zes",
+      "adres": "Agah Efendi Mahallesi  No:155 Sorgun / YOZGAT",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.811824,
+      "boylam": 35.158935,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/787",
+      "ad": "Kolatar İstikbal Yozgat",
+      "operator": "zes",
+      "adres": "Çapanoğlu Mahallesi Cemil Çiçek Caddesi  No:36 /4 Merkez / YOZGAT",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.805192,
+      "boylam": 34.782811,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2645",
+      "ad": "Çağrı Harikalar Diyarı",
+      "operator": "zes",
+      "adres": "Ankarayolu 6.km Mahallesi  Sarıhacılı Köyü Merkez / YOZGAT",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.780382,
+      "boylam": 34.752089,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9129",
+      "ad": "ETÇİ MÇ",
+      "operator": "VOLTRUN",
+      "adres": "Çapanoğlu Mahallesi Cemil Çiçek Caddesi  No:75/A Merkez / YOZGAT",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.80156,
+      "boylam": 34.780375,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19536",
+      "ad": "Sürmeli Et Mangal",
+      "operator": "solinved",
+      "adres": "Çapanoğlu Mahallesi  Güneş Evler Altı Merkez / YOZGAT",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.802657,
+      "boylam": 34.782135,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6819",
+      "ad": "GÜÇLÜ GROSS SORGUN",
+      "operator": "VOLTRUN",
+      "adres": "Aydınlıkevler Mahallesi  No:56 Sorgun / YOZGAT",
+      "ilce": null,
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.81428,
+      "boylam": 35.18286,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20642",
+      "ad": "Kale Petrol",
+      "operator": "solinved",
+      "adres": "Yeni Mahallesi Cezaevi Sokağı  No:21 Şefaatli / YOZGAT",
+      "ilce": null,
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.491022,
+      "boylam": 34.759835,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20910",
+      "ad": "Bünyamin'in Yer Et Lokantası",
+      "operator": "solinved",
+      "adres": "100. Yıl Mahallesi  No:1 Yerköy / YOZGAT",
+      "ilce": null,
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.665591,
+      "boylam": 34.494839,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    }
+  ]
+}

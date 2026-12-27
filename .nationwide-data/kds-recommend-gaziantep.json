@@ -1,0 +1,2522 @@
+{
+  "kaynak": "EPDK şarj ağı işletmeci kayıtları",
+  "guncellendi": "2026-12-07",
+  "lisans": "Kaynak gösterilerek alıntılanabilir: eŞarjRadar (esarjradar.com)",
+  "il": "Gaziantep",
+  "sayfa": "https://esarjradar.com/gaziantep-sarj-istasyonlari/",
+  "toplam": 119,
+  "istasyonlar": [
+    {
+      "epdkNo": "ŞRJ/15981",
+      "ad": "Vimsa Gaziantep - Skoda",
+      "operator": "D-Charge",
+      "adres": "Sanayi Mahallesi Durdu Yetkin Şekerci Sokağı  No:28 Şehitkamil / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 360,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 37.086073,
+      "boylam": 37.411085,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17925",
+      "ad": "Küsget Sanayi Girişi",
+      "operator": "EN YAKIT",
+      "adres": "Sanayi Mahallesi Sani Konukoğlu Sokağı  No:222 Şehitkamil / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 320,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.083653,
+      "boylam": 37.425983,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21611",
+      "ad": "Askoçlar Dinlenme Tesisi Güney Ş.urfa Yönü",
+      "operator": "EN YAKIT",
+      "adres": "Küllü Mahallesi 3 Sokağı  Adana Gaziantep Urfa Otoyolu Şehitkamil / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 320,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.054556,
+      "boylam": 37.541741,
+      "yesilEnerji": false,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21612",
+      "ad": "Askoçlar Dinlenme Tesisi Kuzey Gaziantep Yönü",
+      "operator": "EN YAKIT",
+      "adres": "Küllü Mahallesi 3 Sokağı  Dana Gaziantep Urfa Otoyolu Şehitkamil / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 320,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.056419,
+      "boylam": 37.541865,
+      "yesilEnerji": false,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17997",
+      "ad": "ASTORŞARJ ŞEHİTKAMİL BOSSAN HOSPİTAL",
+      "operator": "ASTOR",
+      "adres": "Atakent Mahallesi 2015 Caddesi 8 Sokağı Şehitkamil / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 300,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.087286,
+      "boylam": 37.426353,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23386",
+      "ad": "Otojet - Askoç Dinlenme Tesisleri Kuzey Yönü",
+      "operator": "Otojet",
+      "adres": "Küllü Mahallesi Şehitkamil / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.056004,
+      "boylam": 37.542794,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23387",
+      "ad": "Otojet - Askoç Dinlenme Tesisleri Güney Yönü",
+      "operator": "Otojet",
+      "adres": "Küllü Mahallesi Şehitkamil / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.054831,
+      "boylam": 37.54127,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22102",
+      "ad": "Togg Deneyim Merkezi Gaziantep",
+      "operator": "Trugo",
+      "adres": "Ağaçlı Boyno Mahallesi Ağaçlı Boyno Sokağı  No:83/1 Şehitkamil / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.185973,
+      "boylam": 37.273176,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22372",
+      "ad": "Askoç Dinlenme Tesisleri Şanlıurfa Yönü-2",
+      "operator": "Trugo",
+      "adres": "Küllü Mahallesi Urfa Sokağı  No:4 Şehitkamil / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 37.056346,
+      "boylam": 37.541795,
+      "yesilEnerji": true,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22373",
+      "ad": "Askoç Dinlenme Tesisleri Adana Yönü-2",
+      "operator": "Trugo",
+      "adres": "Küllü Mahallesi Urfa Sokağı  No:4 Şehitkamil / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 37.054519,
+      "boylam": 37.54159,
+      "yesilEnerji": true,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23635",
+      "ad": "Gaziantep Asas Mobilya",
+      "operator": "Trugo",
+      "adres": "İncili Pınar Mahallesi Nail Bilen Caddesi  No:20 Şehitkamil / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.069804,
+      "boylam": 37.371533,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23563",
+      "ad": "ASTORŞARJ ŞEHİTKAMİL ASKOÇ DİNLENME TESİSLERİ",
+      "operator": "ASTOR",
+      "adres": "Küllü Mahallesi Şehitkamil / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 8,
+      "enlem": 37.056392,
+      "boylam": 37.541854,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11962",
+      "ad": "AKCANLAR SHELL İBRAHİMLİ",
+      "operator": "EN YAKIT",
+      "adres": "Pancarlı Mahallesi  No:141  Metro Karşısı Şehitkamil / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 207,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 8,
+      "enlem": 37.063234,
+      "boylam": 37.33552,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21787",
+      "ad": "Akkent Millet Kütüphanesi",
+      "operator": "oncharge",
+      "adres": "Akkent Mah. Mahallesi Şahinbey / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 200,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.016342,
+      "boylam": 37.359611,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21788",
+      "ad": "Akkent Kongre Merkezi",
+      "operator": "oncharge",
+      "adres": "Akkent Mah. Mahallesi Şahinbey / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 200,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.013283,
+      "boylam": 37.359622,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21790",
+      "ad": "Şahinbey Millet Cami",
+      "operator": "oncharge",
+      "adres": "Karataş Mah. Mahallesi Şahinbey / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 200,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.016798,
+      "boylam": 37.365726,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21791",
+      "ad": "Akkent Spor Köyü",
+      "operator": "oncharge",
+      "adres": "Akkent Mah. Mahallesi Şahinbey / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 200,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.016342,
+      "boylam": 37.359611,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21792",
+      "ad": "İbni Sina Parkı",
+      "operator": "oncharge",
+      "adres": "İbni Sina Mah. Mahallesi Şahinbey / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 200,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.013239,
+      "boylam": 37.376733,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23592",
+      "ad": "Yeşilvadi At Binicilik Merkezi",
+      "operator": "oncharge",
+      "adres": "İbni Sina Mahallesi 190022 Sokağı  No:1/1 Şahinbey / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 200,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.0258,
+      "boylam": 37.379,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10251",
+      "ad": "Şahintaş Gaziantep - Cupra",
+      "operator": "D-Charge",
+      "adres": "Aydınlar Mahallesi  No:229 Şehitkamil / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.083619,
+      "boylam": 37.421977,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1718",
+      "ad": "AKCANLAR PETROL",
+      "operator": "EN YAKIT",
+      "adres": "Büyükpınar Mahallesi Şehitkamil / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.1404,
+      "boylam": 37.3002,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4650",
+      "ad": "DİVAN OTEL",
+      "operator": "EN YAKIT",
+      "adres": "Mücahitler Mahallesi Sani Konukoğlu Sokağı  No:92/1  Merkez Şehitkamil / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.077655,
+      "boylam": 37.368187,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7739",
+      "ad": "SKYWELL WIND FLEET OTOMOTİV",
+      "operator": "EN YAKIT",
+      "adres": "Karacaahmet Mahallesi 38004 Caddesi 7a 1 Önü Sokağı Şehitkamil / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.105032,
+      "boylam": 37.398263,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10325",
+      "ad": "GRAND HOTEL GAZİANTEP",
+      "operator": "EN YAKIT",
+      "adres": "Mücahitler Mahallesi Ali Fuat Cebesoy Sokağı  No:32 Şehitkamil / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.072442,
+      "boylam": 37.371814,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11085",
+      "ad": "BULLA RESTORAN",
+      "operator": "EN YAKIT",
+      "adres": "Büyükpınar Mahallesi Adana Yolu Caddesi 1/1 Sokağı Şehitkamil / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.124808,
+      "boylam": 37.307458,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9873",
+      "ad": "NİKOPOLİS OTEL",
+      "operator": "EN YAKIT",
+      "adres": "Değirmencik Mahallesi Beypınarı Sokağı  No:88/2  Merkez İslahiye / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.989182,
+      "boylam": 36.617687,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11946",
+      "ad": "OSB MÜDÜRLÜĞÜ",
+      "operator": "EN YAKIT",
+      "adres": "83120 Caddesi  No:7  Org.san.blg.  1.kısım Şehitkamil / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.14821,
+      "boylam": 37.295017,
+      "yesilEnerji": false,
+      "mekanTuru": "sanayi",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11948",
+      "ad": "NİZİP ADN HASTANESİ",
+      "operator": "EN YAKIT",
+      "adres": "Mimar Sinan Mahallesi Niğbolu Sokağı  No:1/1 Nizip / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.015521,
+      "boylam": 37.806899,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13569",
+      "ad": "OSB 4 ÇARŞI",
+      "operator": "EN YAKIT",
+      "adres": "Organize Sanayim Bölgesi Mahallesi 4.kısım Caddesi  Çarşı Ortak Alanı Şehitkamil / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.150719,
+      "boylam": 37.4002,
+      "yesilEnerji": false,
+      "mekanTuru": "sanayi",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14690",
+      "ad": "HİTİT KÜLTÜR KAPISI",
+      "operator": "EN YAKIT",
+      "adres": "Yalnızbağ Mahallesi 25035 Caddesi 1 Sokağı  No:9 Oğuzeli / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.98275,
+      "boylam": 37.459705,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13108",
+      "ad": "PROF.DR.ALAEDDİN YAVAŞCA EĞİT.SAN.MRK.",
+      "operator": "EN YAKIT",
+      "adres": "Şahintepe Mahallesi Adnan Menderes Sk Sokağı  No:104 Şahinbey / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.023625,
+      "boylam": 37.337358,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15258",
+      "ad": "PROF.DR.ALAEDDİN YAVAŞCA EĞİT.SAN.MRK. 2",
+      "operator": "EN YAKIT",
+      "adres": "Şahintepe Mahallesi Adnan Menderes Sk Sokağı  No:104 Şahinbey / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.023565,
+      "boylam": 37.337321,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16273",
+      "ad": "Kamil Ocak Millet Bahçesi",
+      "operator": "EN YAKIT",
+      "adres": "Değirmiçem Mahallesi 16041 Sokağı  Millet Bahçesi Şehitkamil / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.067551,
+      "boylam": 37.375633,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16274",
+      "ad": "Teymur Continental Hotel",
+      "operator": "EN YAKIT",
+      "adres": "Mücahitler Mahallesi Kudüs Sokağı  No:31 Şehitkamil / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.07621,
+      "boylam": 37.368141,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2637",
+      "ad": "İCONOVA",
+      "operator": "EN YAKIT",
+      "adres": "Güvenevler Mahallesi Prof.dr.necmettin Erbakan Caddesi Şehitkamil / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.054355,
+      "boylam": 37.3227,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12684",
+      "ad": "OSFİM 2. BÖLGE",
+      "operator": "EN YAKIT",
+      "adres": "Org.san.blg. Finans Merkezi Mahallesi 2.kısım Caddesi Şehitkamil / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.159287,
+      "boylam": 37.295412,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18114",
+      "ad": "Festival Park",
+      "operator": "EN YAKIT",
+      "adres": "Pancarlı Mahallesi Milli Egemenlik Caddesi 27060 Sokağı Şehitkamil / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.063437,
+      "boylam": 37.345915,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19359",
+      "ad": "FSM Beykent",
+      "operator": "EN YAKIT",
+      "adres": "Çamlıtepe Mahallesi 153106 Caddesi  No:2  Fsm Gasmek Önü Şehitkamil / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.130774,
+      "boylam": 37.426161,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19410",
+      "ad": "OSB 3.Kısım Teknik Bina",
+      "operator": "EN YAKIT",
+      "adres": "3.osb Mahallesi 83324 Caddesi  No:14 Şehitkamil / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.164943,
+      "boylam": 37.33903,
+      "yesilEnerji": false,
+      "mekanTuru": "sanayi",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19411",
+      "ad": "Osb 4.Kısım Elektrik Bölümü",
+      "operator": "EN YAKIT",
+      "adres": "Osb 4.kısım Mahallesi 83404 Caddesi  No:2/1 Şehitkamil / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.152381,
+      "boylam": 37.374511,
+      "yesilEnerji": false,
+      "mekanTuru": "sanayi",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19570",
+      "ad": "Gaziantep Üniversitesi Teknopark",
+      "operator": "EN YAKIT",
+      "adres": "Çamtepe Mahallesi  No:4A Şahinbey / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.027578,
+      "boylam": 37.306806,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19759",
+      "ad": "Gentaş Tower",
+      "operator": "EN YAKIT",
+      "adres": "Kayaönü Mahallesi Turgut Özal Sokağı  No:11 Şehitkamil / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.088628,
+      "boylam": 37.355944,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20661",
+      "ad": "Shimall Otel",
+      "operator": "EN YAKIT",
+      "adres": "Mücahitler Mahallesi Mahmut Ersoy Sokağı  No:6 Şehitkamil / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.082714,
+      "boylam": 37.354641,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21751",
+      "ad": "Akan Park Avm",
+      "operator": "EN YAKIT",
+      "adres": "15 Temmuz Mahallesi Şehit Fethi Sekin Caddesi  No:40D Şehitkamil / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.054912,
+      "boylam": 37.314208,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6306",
+      "ad": "Shell Küsget Sanayi Sitesi",
+      "operator": "Trugo",
+      "adres": "Sanayi Mahallesi  No:222 Şehitkamil / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.083774,
+      "boylam": 37.425674,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13785",
+      "ad": "Askoç Dinlenme Tesisleri Adana Yönü",
+      "operator": "Trugo",
+      "adres": "Küllü Mahallesi  No:43/1 Şehitkamil / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.056366,
+      "boylam": 37.541653,
+      "yesilEnerji": true,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13786",
+      "ad": "Askoç Dinlenme Tesisleri Şanlıurfa Yönü",
+      "operator": "Trugo",
+      "adres": "Küllü Mahallesi  No:37/1 Şehitkamil / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.05439,
+      "boylam": 37.54213,
+      "yesilEnerji": true,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14873",
+      "ad": "Gaziantep Ticaret Odası",
+      "operator": "Trugo",
+      "adres": "İncili Pınar Mahallesi Ali Fuat Cebesoy Sokağı  No:1 Şehitkamil / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.07135,
+      "boylam": 37.379581,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14894",
+      "ad": "Shell Başpınar",
+      "operator": "Trugo",
+      "adres": "Büyükpınar Mahallesi  No:124  E-90karayolu Üzeri Şehitkamil / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.1631,
+      "boylam": 37.2597,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11164",
+      "ad": "Gaziantep Bilim Merkezi",
+      "operator": "Trugo",
+      "adres": "15 Temmuz Mahallesi Üniversite Sokağı  No:320 Şehitkamil / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.027563,
+      "boylam": 37.310219,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15506",
+      "ad": "Nikopolis Dinlenme Tesisleri",
+      "operator": "Trugo",
+      "adres": "Değirmencik Mahallesi Beypazarı Sokağı  No:58 İslahiye / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.988694,
+      "boylam": 36.617548,
+      "yesilEnerji": true,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18252",
+      "ad": "Shell Dutlu",
+      "operator": "Trugo",
+      "adres": "Dutlu Mahallesi Dutlu Sokağı Nizip / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.009386,
+      "boylam": 37.849615,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18332",
+      "ad": "Gaziantep Sanat Merkezi",
+      "operator": "Trugo",
+      "adres": "Alaybey Mahallesi Hürriyet Sokağı  No:5A Şahinbey / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.061908,
+      "boylam": 37.37976,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23225",
+      "ad": "Askoç Dinlenme Tesisleri Şanlıurfa Yönü",
+      "operator": "Trugo",
+      "adres": "Küllü Mahallesi  Adana Gaziantep Yolu Şehitkamil / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.054397,
+      "boylam": 37.542074,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12455",
+      "ad": "Turkoteks, Gaziantep",
+      "operator": "eşarj",
+      "adres": "Kirazlıbahçe Mahallesi K.maras Caddesi  No:116 Şehitkamil / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.193986,
+      "boylam": 37.268228,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17585",
+      "ad": "Enerjisa Bölge Müdürlüğü, Gaziantep",
+      "operator": "eşarj",
+      "adres": "Zeytinli Mahallesi  No:11 Şehitkamil / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.0909,
+      "boylam": 37.358,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21211",
+      "ad": "ASTOŞARJ İSLAHİYE NİKOPOLİS DİNLENME TESİSİ",
+      "operator": "ASTOR",
+      "adres": "Değirmencik Mahallesi Beypınarı Sokağı  No:58 İslahiye / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.990002,
+      "boylam": 36.618195,
+      "yesilEnerji": false,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19423",
+      "ad": "Park Dedeman Gaziantep",
+      "operator": "zes",
+      "adres": "Mücahitler Mahallesi Kudüs Sokağı  No:30 Şehitkamil / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.07698,
+      "boylam": 37.36536,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1208",
+      "ad": "Sanko Park AVM Gaziantep",
+      "operator": "zes",
+      "adres": "Sarıgül Mahallesi  No:223 Şehitkamil / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 8,
+      "enlem": 37.063112,
+      "boylam": 37.361851,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2415",
+      "ad": "Metro Market Gaziantep",
+      "operator": "zes",
+      "adres": "Osmangazi Mahallesi Abdulkadir Aksu Blv. Caddesi  No:96 Şehitkamil / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 7,
+      "enlem": 37.06427,
+      "boylam": 37.334269,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22390",
+      "ad": "ASTORŞARJ NURDAĞI CANSA AKARYAKIT",
+      "operator": "ASTOR",
+      "adres": "Aslanlı Mahallesi Kahramanmaraş Sokağı  No:8/1 Nurdağı / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 140,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.175813,
+      "boylam": 36.742504,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9755",
+      "ad": "AVOS ESKİ ADANA YOLU ŞANTİYE",
+      "operator": "Rst ChargePoint",
+      "adres": "Büyükpınar Mahallesi Adana Yolu Sokağı Şehitkamil / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 37.16316,
+      "boylam": 37.259757,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 5.9,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9777",
+      "ad": "RST TEK.",
+      "operator": "Rst ChargePoint",
+      "adres": "İbrahimşehir Mahallesi Nizip Yolu Sokağı Şehitkamil / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.069304,
+      "boylam": 37.63161,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 5.9,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18221",
+      "ad": "Ayıntap Otomotiv Hyundai",
+      "operator": "enertürk rhg enerji",
+      "adres": "Mücahitler Mahallesi Kudüs Caddesi  No:30 Şehitkamil / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.0762,
+      "boylam": 37.368,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9188",
+      "ad": "27-ŞEHİTKAMİL-MÜCAHİTLER-DORU",
+      "operator": "LUMİCLE",
+      "adres": "Mücahitler Mahallesi Sani Konukoğlu Sokağı  No:80 Şehitkamil / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.07936,
+      "boylam": 37.365611,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10419",
+      "ad": "Acarsan Gaziantep - Audi",
+      "operator": "D-Charge",
+      "adres": "Aydınlar Mahallesi Durdu Yetkin Şekerci Caddesi  7 Şehitkamil / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.081184,
+      "boylam": 37.413875,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7482",
+      "ad": "Dünyagöz Gaziantep",
+      "operator": "Trugo",
+      "adres": "Mücahitler Mahallesi 86 Sokağı Şehitkamil / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.07886,
+      "boylam": 37.36668,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20835",
+      "ad": "Primemall AVM Gaziantep",
+      "operator": "Trugo",
+      "adres": "15 Temmuz Mahallesi Prof. Dr. Necmettin Erbakan Caddesi  No:71/33 Şehitkamil / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.05093,
+      "boylam": 37.320384,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/498",
+      "ad": "Küşleme Kebaphan, Gaziantep",
+      "operator": "eşarj",
+      "adres": "Büyükpınar Mahallesi  No:94 Şehitkamil / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 37.16316,
+      "boylam": 37.259757,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2650",
+      "ad": "Adım Otomotiv, Gaziantep",
+      "operator": "eşarj",
+      "adres": "Aydınlar Mahallesi  No:16 Şehitkamil / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.094506,
+      "boylam": 37.401131,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3311",
+      "ad": "The Green Park Hotel, Gaziantep",
+      "operator": "eşarj",
+      "adres": "Mithatpaşa Mahallesi Alibey Sokağı  No:1 Şehitkamil / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.076086,
+      "boylam": 37.387236,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10298",
+      "ad": "Özsarı Gıda, Gaziantep",
+      "operator": "eşarj",
+      "adres": "İstasyon Mahallesi Taşköprü Caddesi  No:83/A Nizip / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 36.996922,
+      "boylam": 37.774475,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13156",
+      "ad": "Parlar Aydınlar",
+      "operator": "eşarj",
+      "adres": "Sanayi Mahallesi Durdu Yetkin Şekerci Caddesi  No:14 Şehitkamil / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.083797,
+      "boylam": 37.412892,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14125",
+      "ad": "Çetinkaya AVM, Gaziantep",
+      "operator": "eşarj",
+      "adres": "Budak Mahallesi  No:40 Şehitkamil / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 37.073119,
+      "boylam": 37.367189,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14172",
+      "ad": "MMT Amerikan Hastanesi, Gaziantep",
+      "operator": "eşarj",
+      "adres": "Tepebaşı Mahallesi Emir Sokağı  No:3 / A Şahinbey / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.059803,
+      "boylam": 37.373556,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12834",
+      "ad": "GAZİANTEP ANPAGROSS 27 AVM",
+      "operator": "KES",
+      "adres": "Karacaahmet Mahallesi Şehit Ömer Halisdemir Sokağı  No:129 Şehitkamil / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.105608,
+      "boylam": 37.400787,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 11,
+        "dc": 13,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2495",
+      "ad": "Koluman, Gaziantep",
+      "operator": "eşarj",
+      "adres": "Aktoprak Mahallesi Kahramanmaraş Caddesi  No:70 Şehitkamil / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 90,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.186059,
+      "boylam": 37.283518,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3841",
+      "ad": "Teymur Otomotiv, Gaziantep",
+      "operator": "eşarj",
+      "adres": "Aydınlar Mahallesi 03041 Nolu Caddesi  No:13 Şehitkamil / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 90,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.080279,
+      "boylam": 37.434184,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24169",
+      "ad": "Çınarlı Otoparkı DC",
+      "operator": "AOSTECHNOLOGY",
+      "adres": "Bey Mahallesi Kemal Köker Caddesi Çınarlı Sokağı Şahinbey / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 80,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.063909,
+      "boylam": 37.377366,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.8,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10075",
+      "ad": "STFC Petrol",
+      "operator": "POWERŞARJ",
+      "adres": "Küçükkızılhisar Mahallesi Halep Sokağı  No:9/1 Şahinbey / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 70,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.02406,
+      "boylam": 37.3108,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9168",
+      "ad": "Kervancıoğlu Metal",
+      "operator": "TÜRKŞARJ",
+      "adres": "Sanayi Mahallesi  Bucak Şehitkamil / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.079998,
+      "boylam": 37.421449,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.4,
+        "dc": 10.4,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2038",
+      "ad": "Gaziantep Tenis Atıcılık Kulübü",
+      "operator": "oncharge",
+      "adres": "Pancarlı Mahallesi Bahriye Üçok Caddesi  No:37/1 Şehitkamil / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.061299,
+      "boylam": 37.342312,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2406",
+      "ad": "Hasan Kalyoncu Üniversitesi",
+      "operator": "oncharge",
+      "adres": "Havaalanı Yolu Üzeri 8. Km Mahallesi Şahinbey / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.004619,
+      "boylam": 37.438389,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15432",
+      "ad": "Hayad Restoran Gaziantep",
+      "operator": "tunçmatik",
+      "adres": "Kavaklık Mahallesi Kafeterya Caddesi 4 Sokağı Şahinbey / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 37.062899,
+      "boylam": 37.35463,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7302",
+      "ad": "Koluman İpekyolu, Gaziantep",
+      "operator": "eşarj",
+      "adres": "Zeytinli Mahallesi 79006 Sokağı  No:3 Şehitkamil / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.088236,
+      "boylam": 37.353411,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10394",
+      "ad": "Akgün Petrol, Gaziantep",
+      "operator": "eşarj",
+      "adres": "İstasyon Mahallesi İstasyon Caddesi Nizip / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.986425,
+      "boylam": 37.760522,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7365",
+      "ad": "Medical Point Gaziantep",
+      "operator": "zes",
+      "adres": "Mücahitler Mahallesi 52063 Sokağı  No:2 Şehitkamil / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.074893,
+      "boylam": 37.370821,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2717",
+      "ad": "Novotel Gaziantep",
+      "operator": "zes",
+      "adres": "Yaprak Mahallesi İstasyon Caddesi  No:80 Şehitkamil / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.070899,
+      "boylam": 37.380901,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13721",
+      "ad": "Oska – Kule Hotel",
+      "operator": "zes",
+      "adres": "Şahintepe Mahallesi 133380 Sokağı  No:1 Şahinbey / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 37.020967,
+      "boylam": 37.339784,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5491",
+      "ad": "Borusan Oto Gaziantep",
+      "operator": "5 şarj",
+      "adres": "15 Temmuz Mahallesi Prof.dr.necmettin Erbakan Sokağı  No:73-1 Şehitkamil / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 50,
+      "soketler": [
+        "CCS2",
+        "CHAdeMO"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.051717,
+      "boylam": 37.317649,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15976",
+      "ad": "Kadooğlu Emek, Gaziantep",
+      "operator": "eşarj",
+      "adres": "Emek Mahallesi 19017 Nolu Sokağı  No:1 Şehitkamil / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 30,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.0723,
+      "boylam": 37.3481,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5606",
+      "ad": "TÜVTÜRK Araç Muayene İstasyonu-Şehitkamil/GAZİANTEP",
+      "operator": "TÜVTURK",
+      "adres": "Sacır Mahallesi 147074 Sokağı  No:32  Merkez Şehitkamil / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.047889,
+      "boylam": 37.42727,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7746",
+      "ad": "VP-Zeugma Park Kafeterya",
+      "operator": "ar armaksis ar verdepunto",
+      "adres": "Binevler Mahallesi Üniversite Sokağı  No:240  Bucak Merkez Şahinbey / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.043351,
+      "boylam": 37.324121,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.25,
+        "dc": 9.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7749",
+      "ad": "VP-KAVAKLIK BARO LOKALİ",
+      "operator": "ar armaksis ar verdepunto",
+      "adres": "Kavaklık Mahallesi Kavaklık Sokağı  Parkiçi  Bucak Merkez Şehitkamil / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.061804,
+      "boylam": 37.355303,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.25,
+        "dc": 9.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7750",
+      "ad": "VP-NEY RESTAURANT",
+      "operator": "ar armaksis ar verdepunto",
+      "adres": "Osmangazi Mahallesi Abdulkadir Yüksel Sokağı  No:112/1 Şehitkamil / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.062069,
+      "boylam": 37.325905,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.25,
+        "dc": 9.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15015",
+      "ad": "Şahintaş Gaziantep - Volkswagen",
+      "operator": "D-Charge",
+      "adres": "Aydınlar Mahallesi Sani Konukoğlu Sokağı  No:229/2 Şehitkamil / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.083479,
+      "boylam": 37.421971,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2046",
+      "ad": "Kalyon Kavşağı",
+      "operator": "oncharge",
+      "adres": "Sarıgüllük Mahallesi Şehitkamil / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.073937,
+      "boylam": 37.356786,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19019",
+      "ad": "Hasan Kalyoncu Üniversitesi Starbucks",
+      "operator": "oncharge",
+      "adres": "Yeşilkent Mahallesi 267 Sokağı  Havaalanı Yolu 8.km Şahinbey / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.004876,
+      "boylam": 37.436409,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17111",
+      "ad": "S Class Hotel Gaziantep, Şehitkamil-AC 1, AC 2",
+      "operator": "Otopriz",
+      "adres": "Sanayi Mahallesi 60740 Sokağı  No:2 Şehitkamil / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.077919,
+      "boylam": 37.441458,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20019",
+      "ad": "Akaslan Petrol, Oğuzeli - AC",
+      "operator": "Otopriz",
+      "adres": "Mimar Sinan Mahallesi Halep Sokağı  No:562/0  Merkez Oğuzeli / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 36.9532,
+      "boylam": 37.3802,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14200",
+      "ad": "GGG OTOMOTİV TAŞIMACILIK SANAYİ VE TİCARET ANONİM ŞİRKETİ, Gaziantep",
+      "operator": "eşarj",
+      "adres": "Aydınlar Mahallesi 3050 Caddesi  No:15 Şehitkamil / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.091167,
+      "boylam": 37.417258,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11248",
+      "ad": "Brent Lojistik",
+      "operator": "ACROBAT",
+      "adres": "Çamtepe Mahallesi Mahmut  Tevfik Atay Sokağı  No:15 Şahinbey / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.02572,
+      "boylam": 37.299767,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9,
+        "dc": 11,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/258",
+      "ad": "HAYATKENT PETROL",
+      "operator": "ovolt",
+      "adres": "İncilikaya Mahallesi 37100. Caddesi  No:91 Şehitkamil / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.050469,
+      "boylam": 37.433601,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2095",
+      "ad": "ATA PETROL",
+      "operator": "ovolt",
+      "adres": "Akkent Mahallesi 400 No'lu Caddesi  No:43 Şahinbey / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.015496,
+      "boylam": 37.360066,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/217",
+      "ad": "TUĞCAN HOTEL",
+      "operator": "ovolt",
+      "adres": "Akyol Mahallesi  No:34 Şahinbey / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.062202,
+      "boylam": 37.371193,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9272",
+      "ad": "SEVGİ TARIM PETROL",
+      "operator": "ovolt",
+      "adres": "Yukarıbeylerbeyi Mahallesi 1 Nolu Caddesi  No:16 Şehitkamil / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.12046,
+      "boylam": 37.395431,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2715",
+      "ad": "TTGS Petrol",
+      "operator": "zes",
+      "adres": "Konak Mahallesi  No:3 /1 Şahinbey / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.057073,
+      "boylam": 37.345432,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2718",
+      "ad": "TP Çağpet Petrol Gaziantep",
+      "operator": "zes",
+      "adres": "Nesimi Mahallesi Kahramanmaraş Caddesi  No:46 Şehitkamil / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.181545,
+      "boylam": 37.27589,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2710",
+      "ad": "Deva Hastanesi",
+      "operator": "zes",
+      "adres": "Bekirbey Mahallesi  No:98 Şahinbey / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.064416,
+      "boylam": 37.395113,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2712",
+      "ad": "Deva Okulları Merkez Kampüsü",
+      "operator": "zes",
+      "adres": "İncirli Pınar Mahallesi Sabahat Gögüs Caddesi  No:7 Şehitkamil / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.070167,
+      "boylam": 37.377286,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10334",
+      "ad": "Elit Class Residence Hotel",
+      "operator": "zes",
+      "adres": "Zeytinli Mahallesi 79021 Sokağı  No:65 Şehitkamil / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.08161,
+      "boylam": 37.36359,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1205",
+      "ad": "Park Dedeman Gaziantep",
+      "operator": "zes",
+      "adres": "Mücahitler Mahallesi 9. Caddesi  No:30 Şehitkamil / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.075579,
+      "boylam": 37.368151,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21050",
+      "ad": "GAZİANTEP ÜNİVERSİTESİ",
+      "operator": "gotedygo",
+      "adres": "15 Temmuz Mahallesi  No:316 Şehitkamil / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.037568,
+      "boylam": 37.318863,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 8.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21051",
+      "ad": "GAZİANTEP ÜNİVERSİTESİ 1",
+      "operator": "gotedygo",
+      "adres": "15 Temmuz Mahallesi  No:316 Şehitkamil / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.032444,
+      "boylam": 37.312668,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 8.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21052",
+      "ad": "GAZİANTEP ÜNİVERSİTE 2",
+      "operator": "gotedygo",
+      "adres": "15 Temmuz Mahallesi  No:316 Şehitkamil / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.034339,
+      "boylam": 37.315109,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 8.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21053",
+      "ad": "GAZİANTEP ÜNİVERSİTESİ 3",
+      "operator": "gotedygo",
+      "adres": "15 Temmuz Mahallesi  No:316 Şehitkamil / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.036626,
+      "boylam": 37.315716,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 8.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9854",
+      "ad": "Alpaslan Otomotiv",
+      "operator": "MINUS ENERGY",
+      "adres": "Sanayi Mahallesi Sani Konukoğlu Sokağı  No:208 Şehitkamil / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.081505,
+      "boylam": 37.418093,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.2,
+        "dc": 9.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7398",
+      "ad": "GİZA YAPI",
+      "operator": "Tripy",
+      "adres": "Mücahitler Mahallesi 52046 Sokağı Şehitkamil / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 7.3,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.080406,
+      "boylam": 37.361387,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 7.8,
+        "dc": 11,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4665",
+      "ad": "MF Enerji",
+      "operator": "tunçmatik",
+      "adres": "Mücahitler Mahallesi 52024 Sokağı  No:15A Şehitkamil / GAZİANTEP",
+      "ilce": null,
+      "gucKw": 7,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.0699,
+      "boylam": 37.345202,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    }
+  ]
+}

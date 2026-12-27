@@ -1,0 +1,916 @@
+{
+  "kaynak": "EPDK şarj ağı işletmeci kayıtları",
+  "guncellendi": "2026-12-07",
+  "lisans": "Kaynak gösterilerek alıntılanabilir: eŞarjRadar (esarjradar.com)",
+  "il": "Burdur",
+  "sayfa": "https://esarjradar.com/burdur-sarj-istasyonlari/",
+  "toplam": 43,
+  "istasyonlar": [
+    {
+      "epdkNo": "ŞRJ/12296",
+      "ad": "Yılmaz Mayış Opet",
+      "operator": "zes",
+      "adres": "Konak Mahallesi  No:163 Çeltikçi / BURDUR",
+      "ilce": null,
+      "gucKw": 400,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 8,
+      "enlem": 37.518298,
+      "boylam": 30.526724,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1626",
+      "ad": "Gölbaşı Dinlenme Tesisleri",
+      "operator": "zes",
+      "adres": "Kargı Mahallesi  Kargı Bucak / BURDUR",
+      "ilce": null,
+      "gucKw": 400,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.312858,
+      "boylam": 30.813421,
+      "yesilEnerji": true,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15018",
+      "ad": "GÜÇLER PETROL",
+      "operator": "NEVA ŞARJ",
+      "adres": "Bayır Mahallesi  No:110  Çavdır Fetiye Yolu Çavdır / BURDUR",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.11569,
+      "boylam": 29.70931,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1722",
+      "ad": "SÖNMEZ PARK",
+      "operator": "EN YAKIT",
+      "adres": "Çamlıca Mahallesi  No:453 /1 Bucak / BURDUR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.4093,
+      "boylam": 30.54329,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11090",
+      "ad": "BEYAZ KÖŞLK DİNLENME TESİSİ SÖĞÜT",
+      "operator": "EN YAKIT",
+      "adres": "Fatih Mahallesi Antalya Caddesi  No:14  Kır  Söğüt Çavdır / BURDUR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.02316,
+      "boylam": 29.822312,
+      "yesilEnerji": false,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13563",
+      "ad": "SÖNMEZ PARK OPET PETROL / DİNLENME TESİSLERİ",
+      "operator": "EN YAKIT",
+      "adres": "Atilla Mahallesi  Bucak Antalya Karayolu Üzeri 6.km Bucak / BURDUR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.406336,
+      "boylam": 30.540376,
+      "yesilEnerji": false,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22111",
+      "ad": "Kurtlar PO Burdur",
+      "operator": "EN YAKIT",
+      "adres": "Şirinevler Mahallesi  No:1  Kurtlar Petrol Ofisi Merkez / BURDUR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.755508,
+      "boylam": 30.338137,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10701",
+      "ad": "Shell Bucak",
+      "operator": "Trugo",
+      "adres": "Mimar Sinan Mahallesi  Antalya Burdur Yolu Bucak / BURDUR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.4579,
+      "boylam": 30.5659,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10703",
+      "ad": "Shell Çeltikçi",
+      "operator": "Trugo",
+      "adres": "Konak Mahallesi  No:71 Bucak / BURDUR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.5276,
+      "boylam": 30.5002,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10702",
+      "ad": "Shell Çavdır",
+      "operator": "Trugo",
+      "adres": "Menevşelik Mahallesi  Antalya Deniz Yolu Çavdır / BURDUR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.1564,
+      "boylam": 29.6823,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10473",
+      "ad": "Shell Dağarcık",
+      "operator": "Trugo",
+      "adres": "Dağarcık Mahallesi  Antalya Burdur Bucak / BURDUR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.5145,
+      "boylam": 30.534,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5889",
+      "ad": "Lavanta Tepesi Otel",
+      "operator": "Trugo",
+      "adres": "İstiklal Yerleşkesi Mahallesi  Yakaköy Merkez / BURDUR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.6875,
+      "boylam": 30.3332,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9643",
+      "ad": "MAKÜ Diş Hekimliği Fakültesi",
+      "operator": "Trugo",
+      "adres": "Bahçelievler Mahallesi Mitat Paşa Caddesi Merkez / BURDUR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.715041,
+      "boylam": 30.271096,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10704",
+      "ad": "Shell Karamanlı",
+      "operator": "Trugo",
+      "adres": "Hürriyet Mahallesi Karamanlı / BURDUR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.3751,
+      "boylam": 29.8333,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18861",
+      "ad": "Coşkunlar Otomotiv Söğüt",
+      "operator": "zes",
+      "adres": "Söğüt - Çeşme Mahallesi Burdur Caddesi  No:11 Çavdır / BURDUR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.022531,
+      "boylam": 29.816663,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24214",
+      "ad": "Long Güneş Petrol Burdur",
+      "operator": "wat mobilite",
+      "adres": "Kum Mahallesi Mahallesi Ağlasun Caddesi  No:2 /Antalya Isparta Karayolu  Hanayiçi Merkez / BURDUR",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.610109,
+      "boylam": 30.51365,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15269",
+      "ad": "SÖNMEZ OPET PETROL",
+      "operator": "EN YAKIT",
+      "adres": "Sanayi Mahallesi  No:24 Bucak / BURDUR",
+      "ilce": null,
+      "gucKw": 140,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.465487,
+      "boylam": 30.569983,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21594",
+      "ad": "Gölpark Restaurant, Bucak - DC",
+      "operator": "Otopriz",
+      "adres": "Merkez Mahallesi  Kargı Bucak / BURDUR",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.31822,
+      "boylam": 30.813932,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18209",
+      "ad": "Kadoil, Melka Petrol, Burdur",
+      "operator": "eşarj",
+      "adres": "Karamanlı Burdur Mahallesi Burdur Fethiye Yolu Caddesi Karamanlı / BURDUR",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 37.424639,
+      "boylam": 29.972306,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10204",
+      "ad": "Opet Sönmez Pehlivan",
+      "operator": "wat mobilite",
+      "adres": "Atilla Mahallesi  No:588 Bucak / BURDUR",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.406288,
+      "boylam": 30.540249,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21326",
+      "ad": "Zeplin Seymen Oto",
+      "operator": "ZEPLİN CAR rental",
+      "adres": "Özgür Mahallesi Ototamirciler 1 Sokağı  No:0 Merkez / BURDUR",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.745337,
+      "boylam": 30.312794,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.5,
+        "dc": 10.3,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16288",
+      "ad": "Opet Bimtaş",
+      "operator": "wat mobilite",
+      "adres": "Emek Mahallesi  No:15 Merkez / BURDUR",
+      "ilce": null,
+      "gucKw": 100,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.714205,
+      "boylam": 30.249188,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9930",
+      "ad": "Zeplin Panorama Mermer",
+      "operator": "ZEPLİN CAR rental",
+      "adres": "Eşeler Mahallesi Yeşilova Caddesi  No:19 Karamanlı / BURDUR",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 9,
+      "enlem": 37.393789,
+      "boylam": 29.931912,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.5,
+        "dc": 10.3,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2574",
+      "ad": "Burdur Bahçeşehir Koleji",
+      "operator": "zes",
+      "adres": "Atatürk Mahallesi 12008. Sokağı  No:1 Merkez / BURDUR",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.708696,
+      "boylam": 30.226646,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13659",
+      "ad": "VoltUp Ağlasun Acarbey Long",
+      "operator": "VOLTUP",
+      "adres": "Antalya - Isparta Yolu Caddesi  Aşağı Yumrutaş Köyü Ağlasun / BURDUR",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.566103,
+      "boylam": 30.75267,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 7.8,
+        "dc": 9.8,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9278",
+      "ad": "TR-15-001 Bucak Sönmez Petrol (KY)",
+      "operator": "ŞARJPLUS",
+      "adres": "Bucak Mahallesi 6. Km Sokağı Bucak / BURDUR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.40594,
+      "boylam": 30.540422,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3902",
+      "ad": "Petrol Ofisi - Armağan Ilcı Blv. Şirinevler",
+      "operator": "e-POwer",
+      "adres": "Şirinevler Mahallesi  No:1/1  Özgür Merkez / BURDUR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.726863,
+      "boylam": 30.293571,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 8.49,
+        "dc": 10.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6673",
+      "ad": "Zeplin Bucak Milyos Otel",
+      "operator": "ZEPLİN CAR rental",
+      "adres": "Seki Avlığı Mahallesi  No:14  Ortaca  Kızılseki Bucak / BURDUR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.254976,
+      "boylam": 30.731143,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 8.5,
+        "dc": 10.3,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14905",
+      "ad": "Lavanta Tepesi Hotel-2",
+      "operator": "Trugo",
+      "adres": "Değirmenler Mahallesi  No:120/32 Merkez / BURDUR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.687755,
+      "boylam": 30.334583,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16404",
+      "ad": "Salda Gölü Beyaz Adalar Tesisi",
+      "operator": "Trugo",
+      "adres": "Aşağı Mahallesi İncebel Sokağı  No:46 Yeşilova / BURDUR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.524052,
+      "boylam": 29.637317,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16405",
+      "ad": "Salda Gölü Tesisi",
+      "operator": "Trugo",
+      "adres": "Kayadibi Mahallesi  No:21  2. Küme Evleri Yeşilova / BURDUR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.507726,
+      "boylam": 29.71084,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2578",
+      "ad": "Gökselkaya Mermer",
+      "operator": "zes",
+      "adres": "Eşeler Mahallesi Yeşilova Caddesi  No:113 Karamanlı / BURDUR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.39583,
+      "boylam": 29.830075,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2579",
+      "ad": "Gölpark Restoran",
+      "operator": "zes",
+      "adres": "Kargı Mahallesi  Kargı Bucak / BURDUR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.318217,
+      "boylam": 30.814211,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6330",
+      "ad": "Garden Terrace Otel",
+      "operator": "zes",
+      "adres": "Pazar Mahallesi 362 Sokağı  No:3 Gölhisar / BURDUR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.147473,
+      "boylam": 29.511968,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/677",
+      "ad": "Long Petrol Burdur",
+      "operator": "zes",
+      "adres": "Burdur-antalya Yolu Mahallesi  Burdur-antalya Yolu Bucak / BURDUR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.347983,
+      "boylam": 30.508695,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22166",
+      "ad": "001-002",
+      "operator": "windmark",
+      "adres": "Değirmenler Mahallesi  Mehmet Akif Ersoy Üniversitesi İktisadi Ve İdari Bilimler Fakültesi Otopark Alanı Merkez / BURDUR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.6944,
+      "boylam": 30.3473,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.9,
+        "dc": 9.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22167",
+      "ad": "003-004",
+      "operator": "windmark",
+      "adres": "Değirmenler Mahallesi  Mehmet Akif Ersoy Üniversitesi Sanat Ve Tasarım Fakültesi Otopark Alanı Merkez / BURDUR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.6891,
+      "boylam": 30.3404,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.9,
+        "dc": 9.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22168",
+      "ad": "005-006",
+      "operator": "windmark",
+      "adres": "Değirmenler Mahallesi  Mehmet Akif Ersoy Üniversitesi Fen-edebiyat Fakültesi Otopark Alanı Merkez / BURDUR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.692,
+      "boylam": 30.3402,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.9,
+        "dc": 9.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22212",
+      "ad": "007-008-009",
+      "operator": "windmark",
+      "adres": "Değirmenler Mahallesi  Mehmet Akif Ersoy Üniversitesi Rektörlük Otopark Alanı Merkez / BURDUR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.6951,
+      "boylam": 30.3392,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.9,
+        "dc": 9.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22645",
+      "ad": "0039-0040-0041",
+      "operator": "windmark",
+      "adres": "Değirmenler Mahallesi  Mehmet Akif Ersoy Üniversitesi Rektörlük C Blok Otopark Alanı Merkez / BURDUR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.6948,
+      "boylam": 30.339,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.9,
+        "dc": 9.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22857",
+      "ad": "0043-0044",
+      "operator": "windmark",
+      "adres": "Kayadibi Mahallesi 1.küme Evler Caddesi  No:55/1  Hotel Lago Di Salda Yeşilova / BURDUR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.5147,
+      "boylam": 29.6866,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.9,
+        "dc": 9.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23497",
+      "ad": "Windmark-0043-0044",
+      "operator": "windmark",
+      "adres": "Kayadibi Mahallesi 1.küme Evler Caddesi  No:55 /1  Hotel Lago Di Salda Yeşilova / BURDUR",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.5147,
+      "boylam": 29.6866,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.9,
+        "dc": 9.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9279",
+      "ad": "TR-15-004 Bucak Sönmez Petrol (PO)",
+      "operator": "ŞARJPLUS",
+      "adres": "Bucak Mahallesi 6. Km Sokağı Bucak / BURDUR",
+      "ilce": null,
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.409528,
+      "boylam": 30.543458,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    }
+  ]
+}

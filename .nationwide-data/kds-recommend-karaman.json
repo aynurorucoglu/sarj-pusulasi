@@ -1,0 +1,613 @@
+{
+  "kaynak": "EPDK şarj ağı işletmeci kayıtları",
+  "guncellendi": "2026-12-07",
+  "lisans": "Kaynak gösterilerek alıntılanabilir: eŞarjRadar (esarjradar.com)",
+  "il": "Karaman",
+  "sayfa": "https://esarjradar.com/karaman-sarj-istasyonlari/",
+  "toplam": 29,
+  "istasyonlar": [
+    {
+      "epdkNo": "ŞRJ/1880",
+      "ad": "WHITE ROSE FABRIKA",
+      "operator": "POWERŞARJ",
+      "adres": "Osb Mahallesi Mahallesi Merkez / KARAMAN",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.20643,
+      "boylam": 33.31332,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23301",
+      "ad": "Shell Karaman Ermenek",
+      "operator": "SHELL",
+      "adres": "Meydan Mahallesi Cumhuriyet Caddesi  No:151A Ermenek / KARAMAN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.64173,
+      "boylam": 32.866275,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/8640",
+      "ad": "ERMENEK SELÇUKLU OTEL & RESTAURANT",
+      "operator": "EN YAKIT",
+      "adres": "Seyran Mahallesi Ahmet Keleşoğlu Caddesi Ahmet Keleşoğlu Sokağı  No:28 Ermenek / KARAMAN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.628175,
+      "boylam": 32.904742,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17983",
+      "ad": "Sak Kaya Petrol, Karaman - DC",
+      "operator": "Otopriz",
+      "adres": "Siyahser Mahallesi Adnan Menderes Caddesi  No:96 Merkez / KARAMAN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.1533,
+      "boylam": 33.2185,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7870",
+      "ad": "Karaman Aktekke Millet Bahçesi",
+      "operator": "Trugo",
+      "adres": "İmaret Mahallesi 144 Sokağı Merkez / KARAMAN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.18272,
+      "boylam": 33.21075,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21672",
+      "ad": "ASTORŞARJ KARAMAN KAZIM KARABEKİR AKARYAKIT",
+      "operator": "ASTOR",
+      "adres": "Timsal Mahallesi Kazımkarabekir / KARAMAN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.573708,
+      "boylam": 32.123406,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12813",
+      "ad": "Özkurt Traktör Tarım",
+      "operator": "POWERŞARJ",
+      "adres": "Atatürk Mahallesi 1249 Sokağı  No:56 Merkez / KARAMAN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.18928,
+      "boylam": 33.17155,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2842",
+      "ad": "Karaman Üniversitesi",
+      "operator": "POWERŞARJ",
+      "adres": "Üniversite Mahallesi Merkez / KARAMAN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.18021,
+      "boylam": 33.24541,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8236",
+      "ad": "PARK KARAMAN AVM",
+      "operator": "MULTI FORCE",
+      "adres": "Fatih Mahallesi 1979. Caddesi Merkez / KARAMAN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.18389,
+      "boylam": 33.186908,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 10.5,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5981",
+      "ad": "Grand Karaman Otel, Karaman",
+      "operator": "eşarj",
+      "adres": "Ataturk Mahallesi  No:34 Merkez / KARAMAN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.187758,
+      "boylam": 33.179047,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5990",
+      "ad": "Masara Yöresel Köy Ürünleri, Karaman",
+      "operator": "eşarj",
+      "adres": "Karaman Konya Yolu 8. Km Caddesi  Bölükyazı Merkez / KARAMAN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.2024,
+      "boylam": 33.099756,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12203",
+      "ad": "Opet Nas Petrol",
+      "operator": "wat mobilite",
+      "adres": "Larende Mahallesi Ahmet Öktem Caddesi  No:4 Merkez / KARAMAN",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.195533,
+      "boylam": 33.212184,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13609",
+      "ad": "Kent Otel Karaman",
+      "operator": "POWERŞARJ",
+      "adres": "Fenari Mahallesi Kemal Kaynaş Caddesi  No:31 Merkez / KARAMAN",
+      "ilce": null,
+      "gucKw": 90,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.18547,
+      "boylam": 33.21917,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8995",
+      "ad": "EMARİNŞAAT_KARAMAN_ŞARJMATİK",
+      "operator": "ŞarjMatik",
+      "adres": "Fatih Mahallesi Konya Yolu Caddesi 1979 Sokağı  No:11 Merkez / KARAMAN",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 37.187439,
+      "boylam": 33.174964,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/3674",
+      "ad": "ÖZLEM KOKOREÇ NAZİF KARA",
+      "operator": "POWERŞARJ",
+      "adres": "Şeyh Şamil Mahallesi  No:82/1 Merkez / KARAMAN",
+      "ilce": null,
+      "gucKw": 50,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.19129,
+      "boylam": 33.20894,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6511",
+      "ad": "Karaman Ticaret Odası",
+      "operator": "POWERŞARJ",
+      "adres": "Yunuskent Mahallesi  No:2 Merkez / KARAMAN",
+      "ilce": null,
+      "gucKw": 50,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.16774,
+      "boylam": 33.223,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4087",
+      "ad": "Swapp31",
+      "operator": "SWAPP",
+      "adres": "Urgan Mahallesi 3059 Sokağı  No:7 Merkez / KARAMAN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 10,
+      "enlem": 37.181444,
+      "boylam": 33.303769,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8,
+        "dc": 10,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4537",
+      "ad": "NEW KARAMAN BEAUTY CENTER",
+      "operator": "Monokon elektrik",
+      "adres": "Gevher Hatun Mahallesi 1772. Sokağı  No:4C /Toki evleri sitesi C blok Merkez / KARAMAN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.16945,
+      "boylam": 33.249244,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.5,
+        "dc": 10.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1876",
+      "ad": "NEW KARAMAN",
+      "operator": "POWERŞARJ",
+      "adres": "Üniversite Mahallesi Merkez / KARAMAN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.17991,
+      "boylam": 33.24512,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1482",
+      "ad": "OSB OPET",
+      "operator": "POWERŞARJ",
+      "adres": "Osb Mahallesi Merkez / KARAMAN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.217942,
+      "boylam": 33.298,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1483",
+      "ad": "OPET URGAN",
+      "operator": "POWERŞARJ",
+      "adres": "Hamidiye Mahallesi Merkez / KARAMAN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.18019,
+      "boylam": 33.2623,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1878",
+      "ad": "KONYA YOLU OPET",
+      "operator": "POWERŞARJ",
+      "adres": "Atatürk Mahallesi Merkez / KARAMAN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.18685,
+      "boylam": 33.17941,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2845",
+      "ad": "KARAMAN OSB SOSYAL TESİS",
+      "operator": "POWERŞARJ",
+      "adres": "Karaman Osb Mahallesi Merkez / KARAMAN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 37.2192,
+      "boylam": 33.31426,
+      "yesilEnerji": false,
+      "mekanTuru": "sanayi",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4103",
+      "ad": "EVSolt - Urgan",
+      "operator": "EVSolt",
+      "adres": "Urgan Mahallesi 3059. Sokağı  No:7 Merkez / KARAMAN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.181374,
+      "boylam": 33.303749,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12937",
+      "ad": "SETA ELEKTRİK",
+      "operator": "EPSIS",
+      "adres": "Kirişçi Mahallesi 50. Caddesi Merkez / KARAMAN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.250656,
+      "boylam": 33.214212,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 10.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1681",
+      "ad": "Demosan Otel Karaman",
+      "operator": "zes",
+      "adres": "Yeşilada Mahallesi Mut Caddesi  No:107 Merkez / KARAMAN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.17904,
+      "boylam": 33.224929,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10825",
+      "ad": "Clean Bungalov Tatil Köyü Zeyve",
+      "operator": "zes",
+      "adres": "Yaylapazarı Caddesi  No:157/A Ermenek / KARAMAN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.493302,
+      "boylam": 32.942416,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18260",
+      "ad": "ÖZEL SELÇUKLU HASTANESİ",
+      "operator": "VOLTRUN",
+      "adres": "Sakabaşı Mahallesi 860 Caddesi  No:4 Merkez / KARAMAN",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.1733,
+      "boylam": 33.2226,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8502",
+      "ad": "KARAMAN OTO EKSPERTİZ",
+      "operator": "VOLTRUN",
+      "adres": "Hamidiye Mahallesi 680 Caddesi  No:29 Merkez / KARAMAN",
+      "ilce": null,
+      "gucKw": 7.4,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.181541,
+      "boylam": 33.236842,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    }
+  ]
+}

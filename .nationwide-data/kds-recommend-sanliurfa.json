@@ -1,0 +1,1640 @@
+{
+  "kaynak": "EPDK şarj ağı işletmeci kayıtları",
+  "guncellendi": "2026-12-07",
+  "lisans": "Kaynak gösterilerek alıntılanabilir: eŞarjRadar (esarjradar.com)",
+  "il": "Şanlıurfa",
+  "sayfa": "https://esarjradar.com/sanliurfa-sarj-istasyonlari/",
+  "toplam": 77,
+  "istasyonlar": [
+    {
+      "epdkNo": "ŞRJ/17087",
+      "ad": "Ramazan Acemoğlu - Skoda",
+      "operator": "D-Charge",
+      "adres": "Topçu Meydanı Mahallesi  Şanlıurfa-mardin Yolu 5.km Haliliye / ŞANLIURFA",
+      "ilce": null,
+      "gucKw": 360,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.1613,
+      "boylam": 38.8813,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12799",
+      "ad": "ASTORŞARJ ŞANLIURFA PARK HAYAT GÜNEY",
+      "operator": "ASTOR",
+      "adres": "Örcünlü Mahallesi Karaköprü / ŞANLIURFA",
+      "ilce": null,
+      "gucKw": 300,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.1968,
+      "boylam": 38.563,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12800",
+      "ad": "ASTORŞARJ ŞANLIURFA PARK HAYAT KUZEY",
+      "operator": "ASTOR",
+      "adres": "Örcün Mahallesi Karaköprü / ŞANLIURFA",
+      "ilce": null,
+      "gucKw": 300,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.1991,
+      "boylam": 38.5268,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16221",
+      "ad": "ASTORŞARJ BİRECİK PARK MİRKELAM GÜNEY",
+      "operator": "ASTOR",
+      "adres": "Kocaeli Mahallesi Kulaksız Sokağı  No:E90 Birecik / ŞANLIURFA",
+      "ilce": null,
+      "gucKw": 300,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.09849,
+      "boylam": 38.18927,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16222",
+      "ad": "ASTORŞARJ BİRECİK PARK MİRKELAM KUZEY",
+      "operator": "ASTOR",
+      "adres": "Kocaeli Mahallesi Kulaksız Sokağı  No:E90 Birecik / ŞANLIURFA",
+      "ilce": null,
+      "gucKw": 300,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.100489,
+      "boylam": 38.187692,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5487",
+      "ad": "ASTORŞARJ YÜKSELHAN HOTEL",
+      "operator": "ASTOR",
+      "adres": "Özal Mahallesi Viranşehir / ŞANLIURFA",
+      "ilce": null,
+      "gucKw": 300,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.22884,
+      "boylam": 39.77296,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2735",
+      "ad": "ASTORŞARJ İKRA PETROL",
+      "operator": "ASTOR",
+      "adres": "Şeyheliza Mahallesi  No:359 Karaköprü / ŞANLIURFA",
+      "ilce": null,
+      "gucKw": 300,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.394514,
+      "boylam": 38.864194,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10376",
+      "ad": "Vimsa Şanlıurfa - Cupra",
+      "operator": "D-Charge",
+      "adres": "Oğul Bey Mahallesi  No:392 Haliliye / ŞANLIURFA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.1608,
+      "boylam": 38.889931,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4463",
+      "ad": "ŞANLIURFA FORD OTO",
+      "operator": "EN YAKIT",
+      "adres": "Oğulbey Mahallesi  No:1 /386/A Haliliye / ŞANLIURFA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.160825,
+      "boylam": 38.876927,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11950",
+      "ad": "EMMOŞ BUCAK TESİSLERİ",
+      "operator": "EN YAKIT",
+      "adres": "Şeyh Zeliha Mahallesi Diyarbakır Urfa Karayolu Üzeri Caddesi  No:6  Havalimanı Karaköprü / ŞANLIURFA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.387266,
+      "boylam": 38.857326,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15390",
+      "ad": "Park Hayat(Güney) Ş.Urfa Yönü",
+      "operator": "EN YAKIT",
+      "adres": "Örcünlü Mahallesi İnanlı Sokağı  No:187/4 Karaköprü / ŞANLIURFA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.196682,
+      "boylam": 38.562977,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15391",
+      "ad": "Park Hayat(Kuzey) G.Antep Yönü",
+      "operator": "EN YAKIT",
+      "adres": "Örcünlü Mahallesi İnanlı Sokağı  No:187/4 Karaköprü / ŞANLIURFA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.198805,
+      "boylam": 38.562805,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10640",
+      "ad": "Otojet - Canbeyli Dcc",
+      "operator": "Otojet",
+      "adres": "Akpınar Mahallesi  No:330 Haliliye / ŞANLIURFA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.161502,
+      "boylam": 38.855274,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22727",
+      "ad": "Otojet - TotalEnergies Palmanak Petrol",
+      "operator": "Otojet",
+      "adres": "Yenişehir Mahallesi E-90-1 Caddesi  No:70/1 Viranşehir / ŞANLIURFA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.226291,
+      "boylam": 39.735423,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18958",
+      "ad": "HARRAN ÜNİVERSİTESİ",
+      "operator": "MYCHARGE",
+      "adres": "Gülveren Mahallesi Haliliye / ŞANLIURFA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.1689,
+      "boylam": 38.9896,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 10.65,
+        "dc": 15,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23239",
+      "ad": "HARRAN ÜNİVERSİTESİ EYYÜBİYE KAMPÜSÜ",
+      "operator": "MYCHARGE",
+      "adres": "Akçakale Caddesi Eyyübiye / ŞANLIURFA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.11943,
+      "boylam": 38.8202,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.65,
+        "dc": 15,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23240",
+      "ad": "HARRAN ÜNİVERSİTESİ YENİŞEHİR KAMPÜSÜ",
+      "operator": "MYCHARGE",
+      "adres": "Yenişehir Caddesi Haliliye / ŞANLIURFA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.17552,
+      "boylam": 38.80031,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.65,
+        "dc": 15,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5773",
+      "ad": "Hasanoğlu Petrol",
+      "operator": "Trugo",
+      "adres": "Yaylacık Mahallesi  Karaköprü Karaköprü / ŞANLIURFA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.27947,
+      "boylam": 38.79405,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5775",
+      "ad": "Demirol Dinlenme Tesisleri",
+      "operator": "Trugo",
+      "adres": "Kaynaklı Mahallesi  Mardin Yolu Üzeri 4. Km Haliliye / ŞANLIURFA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.14816,
+      "boylam": 39.10383,
+      "yesilEnerji": true,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5776",
+      "ad": "Dedeman Otel",
+      "operator": "Trugo",
+      "adres": "Atatürk Mahallesi Meteoroloji Caddesi  No:19 Haliliye / ŞANLIURFA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.15983,
+      "boylam": 38.78683,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6615",
+      "ad": "Şanlıurfa Merkür Petrol",
+      "operator": "Trugo",
+      "adres": "Kızılhüyük Mahallesi Gölen Sokağı  No:1 Suruç / ŞANLIURFA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.044136,
+      "boylam": 38.382067,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7955",
+      "ad": "Şanlıurfa Ural Petrol",
+      "operator": "Trugo",
+      "adres": "Yeşerti Mahallesi  No:265 Akçakale / ŞANLIURFA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.783298,
+      "boylam": 38.9446,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10937",
+      "ad": "Shell Hilvan",
+      "operator": "Trugo",
+      "adres": "Şanlıurfa Mahallesi  No:294/1  Şanlıurfa Diyarbakır Yolu Hilvan / ŞANLIURFA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.5933,
+      "boylam": 38.9719,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5772",
+      "ad": "ŞANLIURFA TİCARET VE SANAYİ ODASI",
+      "operator": "Trugo",
+      "adres": "Paşabağı Mahallesi Adalet Caddesi Merkez / ŞANLIURFA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.1577,
+      "boylam": 38.80078,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13540",
+      "ad": "Şanlıurfa Ticaret Borsası",
+      "operator": "Trugo",
+      "adres": "Paşabağı Mahallesi Zafer Caddesi  No:13 Merkez / ŞANLIURFA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.159161,
+      "boylam": 38.805216,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5771",
+      "ad": "Haliliye Mevlana Bulvarı",
+      "operator": "Trugo",
+      "adres": "Paşabağı Mahallesi  Haliliye Haliliye / ŞANLIURFA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.16087,
+      "boylam": 38.81032,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10938",
+      "ad": "Shell Siverek",
+      "operator": "Trugo",
+      "adres": "Gözelek Mahallesi Siverek / ŞANLIURFA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.7296,
+      "boylam": 39.2964,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18914",
+      "ad": "El-Ruha Hotel",
+      "operator": "Trugo",
+      "adres": "Yeni Mahallesi Haleplibahçe Caddesi  No:155/A Merkez / ŞANLIURFA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.1489,
+      "boylam": 38.7836,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5955",
+      "ad": "Şanlıurfa Piazza",
+      "operator": "RÖNESANS CHARGER",
+      "adres": "Karakoyunlu Mahallesi 11 Nisan Fuar Caddesi  No:42 Merkez / ŞANLIURFA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.156587,
+      "boylam": 38.78201,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21984",
+      "ad": "ASTORŞARJ HALİLİYE NEVALİ HOTEL",
+      "operator": "ASTOR",
+      "adres": "Bamsuyu Mahallesi Haliliye / ŞANLIURFA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.1659,
+      "boylam": 38.796,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22889",
+      "ad": "ASTORŞARJ URFA CİTY AVM",
+      "operator": "ASTOR",
+      "adres": "Esentepe Mahallesi Karaköprü / ŞANLIURFA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.18279,
+      "boylam": 38.80682,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11704",
+      "ad": "ASTORŞARJ SİVEREK ÇELEBİ PETROL",
+      "operator": "ASTOR",
+      "adres": "Aslanlı Mahallesi Hilvan / ŞANLIURFA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.6169,
+      "boylam": 39.1558,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20804",
+      "ad": "Urfa City AVM",
+      "operator": "zes",
+      "adres": "Refahiye Mahallesi Osmangazi Caddesi  No:11/A Haliliye / ŞANLIURFA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.182,
+      "boylam": 38.8068,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10847",
+      "ad": "ASTORŞARJ ŞANLIURFA ŞANSAL PETROL",
+      "operator": "ASTOR",
+      "adres": "Boztepe Mahallesi Küme Evler Sokağı Suruç / ŞANLIURFA",
+      "ilce": null,
+      "gucKw": 160,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.96135,
+      "boylam": 38.44896,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10893",
+      "ad": "ASTORŞARJ ŞANLIURFA OSB",
+      "operator": "ASTOR",
+      "adres": "Koçören Mahallesi 101 Caddesi  No:3 Eyyübiye / ŞANLIURFA",
+      "ilce": null,
+      "gucKw": 160,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.109,
+      "boylam": 38.64907,
+      "yesilEnerji": false,
+      "mekanTuru": "sanayi",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5474",
+      "ad": "ASTORŞARJ HASANOĞLU PETROL",
+      "operator": "ASTOR",
+      "adres": "Yaylacık Mahallesi Karaköprü / ŞANLIURFA",
+      "ilce": null,
+      "gucKw": 160,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.27941,
+      "boylam": 38.793883,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6194",
+      "ad": "ASTORŞARJ URFA CİTY AVM",
+      "operator": "ASTOR",
+      "adres": "Esentepe Mahallesi Osmangazi Caddesi Karaköprü / ŞANLIURFA",
+      "ilce": null,
+      "gucKw": 160,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.18279,
+      "boylam": 38.80862,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8106",
+      "ad": "ASTORŞARJ BOZOVA GAP AKARYAKIT",
+      "operator": "ASTOR",
+      "adres": "Eskin Mahallesi Şanlıurfa-adıyaman Caddesi  No:130 /ÇETİNER PETROL Bozova / ŞANLIURFA",
+      "ilce": null,
+      "gucKw": 160,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.44973,
+      "boylam": 38.32735,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7728",
+      "ad": "SANLIURFA 01 - ASLAN PETROL",
+      "operator": "SOLARGIZE",
+      "adres": "Küçükalanlı Mahallesi Şanlıurfa Suruç Yolu Caddesi  No:75 Karaköprü / ŞANLIURFA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.127403,
+      "boylam": 38.681414,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7791",
+      "ad": "SANLIURFA 02 – GO KURAN PETROL",
+      "operator": "SOLARGIZE",
+      "adres": "Urfa Yolu 5 Km Caddesi Viranşehir / ŞANLIURFA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.230263,
+      "boylam": 39.693086,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8635",
+      "ad": "ŞANLIURFA 04 – İZPET BOZOVA PETROL",
+      "operator": "SOLARGIZE",
+      "adres": "Yaslıca Mah Mahallesi Şanlıurfa Adıyaman Cad Caddesi  No:1 Bozova / ŞANLIURFA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.417139,
+      "boylam": 38.399563,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7788",
+      "ad": "SANLIURFA 03 – ÇİFTÇİ PETROL",
+      "operator": "SOLARGIZE",
+      "adres": "Diyarbakır Caddesi Caddesi  No:349 /1  Yaylacık Köyü Karaköprü / ŞANLIURFA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.273429,
+      "boylam": 38.795486,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10375",
+      "ad": "Vimsa Şanlıurfa - Audi",
+      "operator": "D-Charge",
+      "adres": "Oğul Bey Mahallesi  No:392/1 Haliliye / ŞANLIURFA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.160811,
+      "boylam": 38.890271,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7464",
+      "ad": "Eroğlu Petrol, Hilvan - DC",
+      "operator": "Otopriz",
+      "adres": "Yeni Mahallesi Hilvan / ŞANLIURFA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.569157,
+      "boylam": 38.939303,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20783",
+      "ad": "Belediye Sosyal Tesisleri, Suruç - DC",
+      "operator": "Otopriz",
+      "adres": "Atatürk Mahallesi Akçakale Suruç Yolu Caddesi  No:2 Suruç / ŞANLIURFA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.987567,
+      "boylam": 38.42557,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19339",
+      "ad": "UrfaCity AVM",
+      "operator": "Trugo",
+      "adres": "Esentepe Mahallesi Osmangazi Caddesi Karaköprü / ŞANLIURFA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.1821,
+      "boylam": 38.8073,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23517",
+      "ad": "Şanlıurfa Arkeoloji Müzesi",
+      "operator": "Trugo",
+      "adres": "Haleplibahçe Mahallesi 2372. Caddesi  No:74/1 Eyyübiye / ŞANLIURFA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.78131,
+      "boylam": 37.15298,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24176",
+      "ad": "Göbeklitepe Ören Yeri",
+      "operator": "Trugo",
+      "adres": "Örencik Mahallesi  Göbeklitepe Açık Otopark Merkez / ŞANLIURFA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.93698,
+      "boylam": 37.20414,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16641",
+      "ad": "ŞANLIURFA BÜYÜKŞEHİR BELEDİYESİ",
+      "operator": "AKSA ŞARJ",
+      "adres": "Bamyasuyu Mahallesi 154 Sokağı  No:2 Haliliye / ŞANLIURFA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 37.1618,
+      "boylam": 38.7957,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10597",
+      "ad": "DoubleTree by Hilton Sanliurfa",
+      "operator": "eşarj",
+      "adres": "Esentepe Mahallesi Vatan Caddesi  No:6 Karaköprü / ŞANLIURFA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.181414,
+      "boylam": 38.807275,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6567",
+      "ad": "Gapel Otomotiv, Şanlıurfa",
+      "operator": "eşarj",
+      "adres": "Asya Mahallesi Akcakale Caddesi  No:544 Eyyübiye / ŞANLIURFA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.10806,
+      "boylam": 38.825294,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18545",
+      "ad": "ALAADDİN ÇATALTAŞ PETROL",
+      "operator": "ovolt",
+      "adres": "Karşıyaka Mahallesi  No:344 Merkez / ŞANLIURFA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.162813,
+      "boylam": 38.828773,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6146",
+      "ad": "NOVADA AVM ŞANLIURFA",
+      "operator": "VOLTRUN",
+      "adres": "Bamyasuyu Mahallesi 18 Mart Çanakkale Caddesi  No:6 Haliliye / ŞANLIURFA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.16306,
+      "boylam": 38.794804,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14478",
+      "ad": "Opet Alaaddin Çataltaş Petrol",
+      "operator": "wat mobilite",
+      "adres": "Akpınar Mahallesi  No:342 Haliliye / ŞANLIURFA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.161,
+      "boylam": 38.859,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23889",
+      "ad": "KARAKÖPRÜ BELEDİYESİ",
+      "operator": "AKSA ŞARJ",
+      "adres": "Çankaya Mahallesi  No:201-3a Karaköprü / ŞANLIURFA",
+      "ilce": null,
+      "gucKw": 80,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 38.79877,
+      "boylam": 37.21299,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16642",
+      "ad": "ŞANLIURFA BİLİM MERKEZİ",
+      "operator": "AKSA ŞARJ",
+      "adres": "Karşıyaka Mahallesi 8023 Sokağı  No:24/B Haliliye / ŞANLIURFA",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.1715,
+      "boylam": 38.8433,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16647",
+      "ad": "ŞANLIURFA ŞANBEL ENERJİ",
+      "operator": "AKSA ŞARJ",
+      "adres": "Hamidiye Mahallesi 266 Sokağı Merkez / ŞANLIURFA",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.1729,
+      "boylam": 38.8061,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16645",
+      "ad": "ŞANLIURFA FUAR MERKEZİ",
+      "operator": "AKSA ŞARJ",
+      "adres": "Batıkent Mahallesi Karaköprü / ŞANLIURFA",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 37.2248,
+      "boylam": 38.792,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6635",
+      "ad": "Toyota Plaza Çayırcıoğlu, Şanlıurfa",
+      "operator": "eşarj",
+      "adres": "Akpınar Mahallesi  No:338 Haliliye / ŞANLIURFA",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.161414,
+      "boylam": 38.85701,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9072",
+      "ad": "Erik Nissan, Şanlıurfa",
+      "operator": "eşarj",
+      "adres": "Sırrın Mahallesi 16010 Sokağı  No:1/A Haliliye / ŞANLIURFA",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.161939,
+      "boylam": 38.834044,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19447",
+      "ad": "Ssangyong Erkaya Otomotiv Teknik Servis",
+      "operator": "GezCar",
+      "adres": "8728 Caddesi 8728 Sokağı  No:20  Kadıkendi Eyyübiye / ŞANLIURFA",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.1507,
+      "boylam": 38.7184,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19450",
+      "ad": "Ssangyong Erkaya Otomotiv Bayi",
+      "operator": "GezCar",
+      "adres": "Atakent Mahallesi 6052 Sokağı  No:1  Atakent Karaköprü / ŞANLIURFA",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.2343,
+      "boylam": 38.7957,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10508",
+      "ad": "Çulcuoğlu Baklava&Restaurant",
+      "operator": "zes",
+      "adres": "Selahaddin Eyyübi Mahallesi  No:13 Haliliye / ŞANLIURFA",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.1674,
+      "boylam": 38.7986,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19633",
+      "ad": "Hilton Garden Inn Şanlıurfa",
+      "operator": "zes",
+      "adres": "Karakoyunlu Mahallesi 1403 Sokağı  No:2 Eyyübiye / ŞANLIURFA",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 37.15557,
+      "boylam": 38.778909,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7904",
+      "ad": "Otojet - Fırat Otomotiv",
+      "operator": "Otojet",
+      "adres": "Asya Mahallesi Akçakale Caddesi  No:285 Eyyübiye / ŞANLIURFA",
+      "ilce": null,
+      "gucKw": 30,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.108284,
+      "boylam": 38.826702,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17587",
+      "ad": "Kadoil, Selim Sabaz, Şanlıurfa",
+      "operator": "eşarj",
+      "adres": "Burç Mahallesi Demirciyolu Caddesi Viranşehir / ŞANLIURFA",
+      "ilce": null,
+      "gucKw": 30,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.261222,
+      "boylam": 39.769472,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5629",
+      "ad": "TÜVTÜRK Araç Muayene İstasyonu-Viranşehir/ŞANLIURFA",
+      "operator": "TÜVTURK",
+      "adres": "Anıt Mahallesi  No:222 Viranşehir / ŞANLIURFA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.22477,
+      "boylam": 39.84048,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15277",
+      "ad": "Vimsa Şanlıurfa - Volkswagen",
+      "operator": "D-Charge",
+      "adres": "Oğulbey Mahallesi  No:392/1 Haliliye / ŞANLIURFA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.16098,
+      "boylam": 38.889641,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16646",
+      "ad": "ŞANLIURFA GAP SU-KAY PARK",
+      "operator": "AKSA ŞARJ",
+      "adres": "Karşıyaka Mahallesi Haliliye / ŞANLIURFA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.1697,
+      "boylam": 38.8472,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16648",
+      "ad": "ŞANLIURFA TENİS DÜNYASI",
+      "operator": "AKSA ŞARJ",
+      "adres": "Mehmetçik Mahallesi Karaköprü / ŞANLIURFA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.201,
+      "boylam": 38.7757,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6886",
+      "ad": "Şanlıurfa Büyükşehir Belediyesi - GAP Vadisi Tünel Park Mesire Alanı",
+      "operator": "zes",
+      "adres": "Ertuğrul Gazi Mahallesi  Gap Vadisi 3. Etap Sosyal Tesisleri Haliliye / ŞANLIURFA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.184869,
+      "boylam": 38.81718,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6888",
+      "ad": "Şanlıurfa Büyükşehir Belediyesi Cumhuriyet Parkı Sosyal Tesisleri",
+      "operator": "zes",
+      "adres": "Karşıyaka Mahallesi Recep Tayyip Erdoğan Caddesi  No:263 Haliliye / ŞANLIURFA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.165993,
+      "boylam": 38.845502,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/857",
+      "ad": "Memoil Hacıbaba Petrol Gaziantep",
+      "operator": "zes",
+      "adres": "E-90 Karayolu Üzeri Mahallesi  Almaşar Mevkii 9.km Birecik / ŞANLIURFA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.048963,
+      "boylam": 38.072357,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/853",
+      "ad": "Bölge Petrol",
+      "operator": "zes",
+      "adres": "Kızılhüyük Mahallesi Kızılhüyük Sokağı  No:43 /1 Merkez / ŞANLIURFA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.0436,
+      "boylam": 38.382609,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20520",
+      "ad": "Zeplin Şanlurfa TJK - H",
+      "operator": "ZEPLİN CAR rental",
+      "adres": "Osmanbey Mahallesi Hipodrom Sokağı Haliliye / ŞANLIURFA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.1748,
+      "boylam": 38.9731,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.5,
+        "dc": 10.3,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8869",
+      "ad": "Vehbi Melik Petrol Şanlıurfa",
+      "operator": "zes",
+      "adres": "İmam Bakır Mahallesi Haliliye / ŞANLIURFA",
+      "ilce": null,
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.162834,
+      "boylam": 38.818172,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6312",
+      "ad": "Yılmaz Petrol Halfeti",
+      "operator": "VALE",
+      "adres": "Karaotlak Mahallesi İnönü Caddesi Halfeti / ŞANLIURFA",
+      "ilce": null,
+      "gucKw": 6,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.232395,
+      "boylam": 37.943455,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 11.49,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    }
+  ]
+}

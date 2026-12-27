@@ -1,0 +1,1549 @@
+{
+  "kaynak": "EPDK şarj ağı işletmeci kayıtları",
+  "guncellendi": "2026-12-07",
+  "lisans": "Kaynak gösterilerek alıntılanabilir: eŞarjRadar (esarjradar.com)",
+  "il": "Erzurum",
+  "sayfa": "https://esarjradar.com/erzurum-sarj-istasyonlari/",
+  "toplam": 73,
+  "istasyonlar": [
+    {
+      "epdkNo": "ŞRJ/15054",
+      "ad": "Yılmaz Yılmazlar - Skoda",
+      "operator": "D-Charge",
+      "adres": "Şükrüpaşa Mahallesi Tortum Yolu Caddesi  3. Km Yakutiye / ERZURUM",
+      "ilce": null,
+      "gucKw": 360,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.951704,
+      "boylam": 41.292926,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20066",
+      "ad": "Erzurum Hizmet İçi Eğitim Enstitüsü Oteli Otoparkı",
+      "operator": "Trugo",
+      "adres": "Ömertepe Mahallesi  No:29B Aziziye / ERZURUM",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.937998,
+      "boylam": 41.126329,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20912",
+      "ad": "Cafe 25 Palandöken",
+      "operator": "Trugo",
+      "adres": "Osman Bektaş Mahallesi  Ebb Cafe25 Sosyal Tesisleri Otoparkı Palandöken / ERZURUM",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 39.869115,
+      "boylam": 41.274468,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20832",
+      "ad": "Kombina Parkı",
+      "operator": "Trugo",
+      "adres": "Ömer Nasuhi Bilmen Mahallesi Korg. Zekai Aksakallı Caddesi  No:16/B Yakutiye / ERZURUM",
+      "ilce": null,
+      "gucKw": 200,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.920065,
+      "boylam": 41.263846,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21386",
+      "ad": "Oltu Kapalı Pazar Alanı",
+      "operator": "Trugo",
+      "adres": "Gönen Caddesi  No:5 Oltu / ERZURUM",
+      "ilce": null,
+      "gucKw": 200,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.542214,
+      "boylam": 41.992898,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22601",
+      "ad": "Kervansaray AVM",
+      "operator": "Trugo",
+      "adres": "Hüseyin Avni Ulaş Mahallesi Palandöken / ERZURUM",
+      "ilce": null,
+      "gucKw": 200,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.879344,
+      "boylam": 41.243858,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20776",
+      "ad": "AKÇELİK AKARYAKIT OPET",
+      "operator": "ovolt",
+      "adres": "Aşağı Özbağ Mahallesi  No:422 /1  Aşağı Özbay Merkez Opet İspir / ERZURUM",
+      "ilce": null,
+      "gucKw": 200,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.469248,
+      "boylam": 40.979037,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17913",
+      "ad": "KERVANSARAY AVM",
+      "operator": "VOLTRUN",
+      "adres": "Adnan Menderes Mahallesi 200. Caddesi Palandöken / ERZURUM",
+      "ilce": null,
+      "gucKw": 200,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.879753,
+      "boylam": 41.24129,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13573",
+      "ad": "Erzurum-1",
+      "operator": "LUMİCLE",
+      "adres": "Hüseyin Avni Ulaş Mahallesi  Bellona Satış Noktası Palandöken / ERZURUM",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.880293,
+      "boylam": 41.244494,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8394",
+      "ad": "Erzurum MNG AVM",
+      "operator": "oncharge",
+      "adres": "Lalapaşa Mahallesi Terminal Caddesi  No:45 Yakutiye / ERZURUM",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.91161,
+      "boylam": 41.251734,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12260",
+      "ad": "Palan Otel",
+      "operator": "oncharge",
+      "adres": "Yunusemre Mahallesi Kayak Tesisleri Sokağı  No:3 Palandöken / ERZURUM",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 39.862346,
+      "boylam": 41.275556,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12375",
+      "ad": "Arzen Park",
+      "operator": "oncharge",
+      "adres": "E80 Karayolu Üzeri 5.km Mahallesi  No:40/3 Aziziye / ERZURUM",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.922052,
+      "boylam": 41.193485,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9960",
+      "ad": "POLAT PALANDÖKEN HOTEL",
+      "operator": "EN YAKIT",
+      "adres": "İbrahim Polat Caddesi  Teleferik Önü Palandöken / ERZURUM",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.865706,
+      "boylam": 41.274536,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6940",
+      "ad": "Tortum Bizim Petrol",
+      "operator": "Trugo",
+      "adres": "Söğütlü Mahallesi  Kaşar Tortum / ERZURUM",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.279644,
+      "boylam": 41.557347,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8002",
+      "ad": "Horasan Mevlana Petrol",
+      "operator": "Trugo",
+      "adres": "Dalbaşı Mahallesi Erzurum Caddesi  No:190 Horasan / ERZURUM",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.0311,
+      "boylam": 42.1353,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9331",
+      "ad": "Shell Aşkale",
+      "operator": "Trugo",
+      "adres": "Bahçelievler Mahallesi Erzurum Caddesi Aşkale / ERZURUM",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.919,
+      "boylam": 40.68778,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11873",
+      "ad": "Çakır Palace Otel",
+      "operator": "Trugo",
+      "adres": "Aşağı Özbağ Mahallesi  Rize Yol Ayrımı İspir / ERZURUM",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.459186,
+      "boylam": 40.964192,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9041",
+      "ad": "Oltu Şimşekler Petrol",
+      "operator": "Trugo",
+      "adres": "Altınova Mahallesi  Çiftlik Oltu / ERZURUM",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.665659,
+      "boylam": 42.190318,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5783",
+      "ad": "Erzurum Valilik",
+      "operator": "Trugo",
+      "adres": "Muratpaşa Mahallesi  Valilik Yakutiye / ERZURUM",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.8996,
+      "boylam": 41.263559,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6997",
+      "ad": "Erzurum Özel Buhara Hastanesi",
+      "operator": "Trugo",
+      "adres": "Palandöken Kavşağı Mahallesi  No:3 Palandöken / ERZURUM",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.896339,
+      "boylam": 41.272649,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9176",
+      "ad": "Togg Store Erzurum",
+      "operator": "Trugo",
+      "adres": "Şıh Mahallesi Yakutiye / ERZURUM",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.936408,
+      "boylam": 41.284193,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9334",
+      "ad": "ETÜ Edebiyat Fakültesi",
+      "operator": "Trugo",
+      "adres": "Ömer Nasuhi Bilmen Mahallesi  No:12 Yakutiye / ERZURUM",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.91742,
+      "boylam": 41.2357,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17074",
+      "ad": "Atatürk Üniversitesi Kalp Hastanesi",
+      "operator": "Trugo",
+      "adres": "Atatürk Mahallesi  No:82  Atatürk Üniversitesi Yakutiye / ERZURUM",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.8965,
+      "boylam": 41.2394,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17075",
+      "ad": "Atatürk Üniversitesi Hemşirelik Hastanesi",
+      "operator": "Trugo",
+      "adres": "Atatürk Mahallesi  No:82  Atatürk Üniversitesi Yakutiye / ERZURUM",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.899,
+      "boylam": 41.2395,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17077",
+      "ad": "MNG AVM",
+      "operator": "Trugo",
+      "adres": "Lalapaşa Somunoğlu Caddesi  No:83 Yakutiye / ERZURUM",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.911461,
+      "boylam": 41.251583,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21194",
+      "ad": "Uzundere Belediye Otoparkı",
+      "operator": "Trugo",
+      "adres": "Merkez Mahallesi Halis Özsoy Caddesi Merkez / ERZURUM",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.531211,
+      "boylam": 41.547354,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23409",
+      "ad": "Shell Pasinler",
+      "operator": "Trugo",
+      "adres": "Üğümü Mahallesi  Horasan Yolu Üzeri 3. Km Pasinler / ERZURUM",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.990102,
+      "boylam": 41.737405,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9333",
+      "ad": "Shell Karskapı",
+      "operator": "Trugo",
+      "adres": "Ömer Nasuhi Bilmen Mahallesi  No:12 Yakutiye / ERZURUM",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.908389,
+      "boylam": 41.288882,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21472",
+      "ad": "ASTORŞARJ ERZURUM HYUNDAI CİHAN",
+      "operator": "ASTOR",
+      "adres": "Çağlayan Mahallesi Yakutiye / ERZURUM",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.93641,
+      "boylam": 41.28429,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18182",
+      "ad": "Çakır QPLUS, Aziziye - DC, AC",
+      "operator": "Otopriz",
+      "adres": "Gezköyü Osb Mahallesi 6. Sanayi Sokağı Aziziye / ERZURUM",
+      "ilce": null,
+      "gucKw": 160,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 39.9258,
+      "boylam": 41.1787,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24548",
+      "ad": "Yoncalık Petrol Akaryakıt İstasyonu",
+      "operator": "Trugo",
+      "adres": "Ali Ravi Mahallesi Yoncalık Caddesi Yakutiye / ERZURUM",
+      "ilce": null,
+      "gucKw": 160,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.902847,
+      "boylam": 41.275128,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7281",
+      "ad": "YMY Ssangyong Şahsuvaroğlu Erzurum",
+      "operator": "POWERŞARJ",
+      "adres": "Kurtuluş Mah Mahallesi Tortum Yolu Cad Caddesi Yakutiye / ERZURUM",
+      "ilce": null,
+      "gucKw": 160,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.94228,
+      "boylam": 41.28785,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11338",
+      "ad": "Erz Erzurum",
+      "operator": "D-Charge",
+      "adres": "Ilıca Mahallesi  No:90 Merkez / ERZURUM",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 39.93585,
+      "boylam": 41.141758,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12040",
+      "ad": "Ak Özdemir Dinlenme Tesisi",
+      "operator": "oncharge",
+      "adres": "Büyüktuy Mahallesi Büyüktuy Caddesi  No:134 Pasinler / ERZURUM",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.970732,
+      "boylam": 41.426858,
+      "yesilEnerji": true,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12376",
+      "ad": "Horasan Mevlana Petrol",
+      "operator": "oncharge",
+      "adres": "Adnan Menderes Mahallesi Erzurum Caddesi  No:171/1 Horasan / ERZURUM",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.031355,
+      "boylam": 42.135289,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3685",
+      "ad": "Otojet - Doğumak Renault",
+      "operator": "Otojet",
+      "adres": "Renault Plaza Tortum Yolu Caddesi  No:163 Yakutiye / ERZURUM",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.93867,
+      "boylam": 41.28522,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15001",
+      "ad": "Adil Cam, Yakutiye - DC",
+      "operator": "Otopriz",
+      "adres": "Soğuk Çermik Mahallesi Yakutiye / ERZURUM",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.958814,
+      "boylam": 41.297772,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7880",
+      "ad": "GARDEN INN HILTON ERZURUM",
+      "operator": "VOLTRUN",
+      "adres": "Ömer Nasuhi Bilmen Mahallesi Açelya Sokağı  No:4 Yakutiye / ERZURUM",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.916304,
+      "boylam": 41.250521,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17076",
+      "ad": "Atatürk Üniversitesi Rektörlük",
+      "operator": "Trugo",
+      "adres": "Atatürk Mahallesi  No:82  Atatürk Üniversitesi Yakutiye / ERZURUM",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.9025,
+      "boylam": 41.2481,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17081",
+      "ad": "Atatürk Üniversitesi Havuz",
+      "operator": "Trugo",
+      "adres": "Atatürk Mahallesi  No:82  Atatürk Üniversitesi Yakutiye / ERZURUM",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.900957,
+      "boylam": 41.256847,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16988",
+      "ad": "Atatürk Üniversite Lojmanları",
+      "operator": "Trugo",
+      "adres": "Atatürk Mahallesi  No:82  Atatürk Üniversitesi Yakutiye / ERZURUM",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.900957,
+      "boylam": 41.2567,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20684",
+      "ad": "Forum AVM Erzurum",
+      "operator": "Trugo",
+      "adres": "Müftü Solakzade Mahallesi  No:43 Palandöken / ERZURUM",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.890528,
+      "boylam": 41.266964,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22834",
+      "ad": "Yıldızkent Petrol Akaryakıt İstasyonu",
+      "operator": "Trugo",
+      "adres": "Hüseyin Avni Ulaş Mahallesi 13. Ara Sokağı Palandöken / ERZURUM",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.8678,
+      "boylam": 41.2436,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23066",
+      "ad": "Atatürk Üniversitesi Rektörlük",
+      "operator": "Trugo",
+      "adres": "Üniversite Mahallesi  Atatürk Üniversitesi Yakutiye / ERZURUM",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.902588,
+      "boylam": 41.248241,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14627",
+      "ad": "Ramada By Wyndham Erzurum",
+      "operator": "Trugo",
+      "adres": "Hüseyin Avni Ulaş Mahallesi Şehir Hastanesi Karşısı Çat Yolu Üzeri Caddesi Palandöken / ERZURUM",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.88538,
+      "boylam": 41.237512,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22827",
+      "ad": "OPET İNDEX PETROL",
+      "operator": "ovolt",
+      "adres": "Hüseyin Avni Ulaş Mahallesi Çat Yolu Caddesi  No:59/B Palandöken / ERZURUM",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.878174,
+      "boylam": 41.227017,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18307",
+      "ad": "DÖNERCİ BEY RESTORAN",
+      "operator": "VOLTRUN",
+      "adres": "Adnan Menderes Mahallesi Çat Yolu Caddesi Palandöken / ERZURUM",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.8907,
+      "boylam": 41.2424,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12794",
+      "ad": "Nurettinoglu Petrol",
+      "operator": "GREEN SCIENCE",
+      "adres": "Adnan Menderes Mahallesi Ağrı Caddesi  No:54/b /Nurettinoğlu Petrol Horasan / ERZURUM",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.03721,
+      "boylam": 42.17164,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 7.7,
+        "dc": 9.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12795",
+      "ad": "Şehzade Cafe",
+      "operator": "GREEN SCIENCE",
+      "adres": "Kethuda Mahallesi Şehit İshak Çelik Caddesi  No:Şehzade kongre toplantı  düğün Pasinler / ERZURUM",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.97967,
+      "boylam": 41.691534,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 7.7,
+        "dc": 9.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15670",
+      "ad": "Sönmezler İsuzu Erzurum",
+      "operator": "zes",
+      "adres": "Kurtuluş Mahallesi Tortum Yolu Caddesi  No:78 Yakutiye / ERZURUM",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.9346,
+      "boylam": 41.28445,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12562",
+      "ad": "Volvo Cindilli Erzurum",
+      "operator": "B-FORCE",
+      "adres": "Tortum Yolu Caddesi Caddesi  No:Cindilli Volvo Plaza Yakutiye / ERZURUM",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.949763,
+      "boylam": 41.292327,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13434",
+      "ad": "Gülperi Otel",
+      "operator": "GREEN SCIENCE",
+      "adres": "Tuzla Mahallesi Atatürk Caddesi  No:67 Narman / ERZURUM",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.35844,
+      "boylam": 41.92013,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 7.7,
+        "dc": 9.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9017",
+      "ad": "Çimenler Otomotiv, Şükrüpaşa, Erzurum",
+      "operator": "eşarj",
+      "adres": "Şükrüpaşa Mahallesi  No:1 Yakutiye / ERZURUM",
+      "ilce": null,
+      "gucKw": 30,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.957458,
+      "boylam": 41.294294,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19231",
+      "ad": "Çimenler Otomotiv, Lalapaşa, Erzurum",
+      "operator": "eşarj",
+      "adres": "Lalapaşa Mahallesi Fuar Yolu Caddesi  No:3 Yakutiye / ERZURUM",
+      "ilce": null,
+      "gucKw": 30,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.910242,
+      "boylam": 41.258408,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20629",
+      "ad": "Şafak Bilgi Teknolojileri Şarj İstasyonu",
+      "operator": "TÜRKŞARJ",
+      "adres": "Rabia Ana Mahallesi Kars Kapı Caddesi  No:B-4 BLOK 96 Yakutiye / ERZURUM",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.904564,
+      "boylam": 41.284523,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.4,
+        "dc": 10.4,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5636",
+      "ad": "TÜVTÜRK Araç Muayene İstasyonu-Merkez/ERZURUM",
+      "operator": "TÜVTURK",
+      "adres": "Şükrüpaşa Mahallesi Tortum Yolu Caddesi  No:279 Yakutiye / ERZURUM",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.95745,
+      "boylam": 41.29399,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20433",
+      "ad": "Havuzbaşı Otoparkı",
+      "operator": "Trugo",
+      "adres": "Muratpaşa Mahallesi Cumhuriyet Caddesi  No:131 Yakutiye / ERZURUM",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.9053,
+      "boylam": 41.2667,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20434",
+      "ad": "Yakutiye Kaymakamlık Binası",
+      "operator": "Trugo",
+      "adres": "Ali Paşa Mahallesi Fetvacıoğlu Sokağı  No:29 Yakutiye / ERZURUM",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.916875,
+      "boylam": 41.279572,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21385",
+      "ad": "Numune Belediye Otoparkı",
+      "operator": "Trugo",
+      "adres": "Gez Mahallesi Kara Veli Sokağı  No:11 Yakutiye / ERZURUM",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.908349,
+      "boylam": 41.26626,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22831",
+      "ad": "Demirciler Otopark",
+      "operator": "Trugo",
+      "adres": "Kazım Karabekir Paşa Mahallesi Filiz Sokağı Yakutiye / ERZURUM",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.914039,
+      "boylam": 41.272326,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22832",
+      "ad": "Cedit Otopark",
+      "operator": "Trugo",
+      "adres": "Rabia Ana Mahallesi Cedit Sokağı  No:12 Yakutiye / ERZURUM",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.909771,
+      "boylam": 41.278164,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23043",
+      "ad": "Atatürk Üniversitesi Edebiyat Fakültesi",
+      "operator": "Trugo",
+      "adres": "Atatürk Mahallesi  No:38  Atatürk Üniversitesi Yakutiye / ERZURUM",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.89462,
+      "boylam": 41.225691,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23512",
+      "ad": "Erzurum Olimpiyat Parkı",
+      "operator": "Trugo",
+      "adres": "Lalapaşa Mahallesi  Erzurum Havaalanı Yolu Yakutiye / ERZURUM",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 39.915479,
+      "boylam": 41.246172,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4548",
+      "ad": "B-CHARGE - İPRA TEKSTİL",
+      "operator": "B-CHARGE",
+      "adres": "Bahçelievler Mahallesi Transit Caddesi Pasinler / ERZURUM",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 39.9771,
+      "boylam": 41.657,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 11.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9636",
+      "ad": "B-CHARGE - ŞAHİKA GROUP",
+      "operator": "B-CHARGE",
+      "adres": "Kurtuluş Mahallesi Tortum Yolu Caddesi  No:256 Yakutiye / ERZURUM",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.95299,
+      "boylam": 41.294,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 11.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/778",
+      "ad": "DEDEMAN SKİ LODGE",
+      "operator": "zes",
+      "adres": "Yunusemre Mahallesi Kayat Tesisleri Sokağı  No:3 Palandöken / ERZURUM",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.860247,
+      "boylam": 41.27453,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12262",
+      "ad": "Hilton Garden Inn Erzurum",
+      "operator": "zes",
+      "adres": "Ömer Nasuhi Bilmen Mahallesi Hava Alanı Yolu Caddesi Yakutiye / ERZURUM",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.916229,
+      "boylam": 41.250517,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15971",
+      "ad": "ARZEN CAFE RESTAURANT",
+      "operator": "VOLTRUN",
+      "adres": "E80 Karayolu Mahallesi Dadaşkent Sokağı  No:5KM Aziziye / ERZURUM",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.92209,
+      "boylam": 41.19317,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20370",
+      "ad": "HİZMETİÇİ EĞİTİM ENSTİTÜSÜ",
+      "operator": "VOLTRUN",
+      "adres": "Ilıca Mahallesi  No:29 Aziziye / ERZURUM",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.938291,
+      "boylam": 41.126769,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22529",
+      "ad": "HINIS ATALAN PETROL OFİSİ",
+      "operator": "VOLTRUN",
+      "adres": "Aşağı Kayabaşı Mahallesi Cumhuriyet Caddesi  No:0 Hınıs / ERZURUM",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.350666,
+      "boylam": 41.711734,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23419",
+      "ad": "SWAY HOTELS",
+      "operator": "VOLTRUN",
+      "adres": "Yunus Emre Mahallesi  No:5  2. Kayak Tesisleri Palandöken / ERZURUM",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.867201,
+      "boylam": 41.273803,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22291",
+      "ad": "Erzurum-Yakutiye- Erzurum Teknik Üniversitesi Otoparkı",
+      "operator": "VOLTGO",
+      "adres": "Ömer Nasuhi Bilmen Mahallesi Havaalanı Yolu Caddesi  No:36 Yakutiye / ERZURUM",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 39.926331,
+      "boylam": 41.24065,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.4,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23435",
+      "ad": "Üsküdar Sitesi",
+      "operator": "Electrise",
+      "adres": "Lalapaşa Mahallesi Terminal Caddesi  No:ÜSKÜDAR SİTESİ D BLOK /4/3 Yakutiye / ERZURUM",
+      "ilce": null,
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.91145,
+      "boylam": 41.25793,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.5,
+        "dc": 10,
+        "birim": "TL/kWh"
+      }
+    }
+  ]
+}

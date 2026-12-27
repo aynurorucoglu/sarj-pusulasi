@@ -1,0 +1,81 @@
+﻿ŞARJ AĞI PLANLAMA | 18 DAKİKALIK SUNUM REHBERİ
+Aynur Oruçoğlu, Tuğçe Yıldız, Sümeyye Demirkıran
+
+Önerilen dağılımda kişi başı 6 dakika vardır. Sorular için 18 dakikalık akıştan sonra zaman bırakın. PowerPoint’te her slaytın konuşmacı notu bulunur.
+
+AYNUR | SLAYT 1–6 | 00:00–06:00
+00:00–00:30 • 1. Açılış. “Yakın bir istasyon aracımıza uygun değilse ne yaparız? Bir ilçeye yeni istasyon eklemek istesek ilk nereye bakarız?” İki soruyla giriş yap.
+00:30–01:30 • 2. Problemi anlat. Sürücünün soket, güç, mesafe ve fiyat ihtiyacı var. Planlayıcı mevcut ağda erişim mesafesini ve aday yerleri karşılaştırıyor.
+01:30–02:30 • 3. Kaynakları göster. eŞarjRadar istasyon kaydı, il-ilçe veri seti merkez koordinatı, OpenStreetMap aday tesis ve harita sağlar. Sürücü verisi 10, yatırım verisi 7 ili kapsar.
+02:30–03:30 • 4. Akışı anlat. Node.js hazırlıkta ve yerel sunucuda, JavaScript tarayıcıdaki hesapta, HTML/CSS ve Leaflet arayüzde kullanılır. OSRM isteğe bağlı yol hesabı yapar.
+03:30–04:45 • 5. Gerçek sürücü ekranında haritadaki başlangıcı, istasyonları ve sonuç kartını göster.
+04:45–06:00 • 6. VS Code’da driver.js:26–29. Büyük eşittir ile güç kontrolünü, includes ile soket kontrolünü göster. Kod Demosu’nda Uyumluluk → 50 kW’tan 100 kW’a geç. Örnek A ve C’den yalnız C kalır. Tuğçe’ye geç.
+
+TUĞÇE | SLAYT 7–12 | 06:00–12:00
+06:00–07:00 • 7. driver.js:113–116. minKm en yakın, minCost en ucuz karşılaştırılabilir kayıttan gelir. İki katsayı %50; sıralama yüksek puandan başlar. Bu bir kural tabanlı öneridir.
+07:00–08:00 • 8. Gerçek öneri kartını oku. Muğla örneğinde kayıtlı 12,50 TL/kWh × 30 kWh = 375 TL. Ekrandaki 4,1 km, kuş uçuşu mesafe. Fiyat örneğindeki tarife güncel fiyat garantisi vermez.
+08:00–09:00 • 9. Haversine ve OSRM. Haversine iki koordinat arasında yaklaşık kuş uçuşu kilometreyi verir. OSRM yol ağı üzerinden mesafe ve süre döndürür. Bağlantı uygunsa yol hesabını canlı demoda göster.
+09:00–10:00 • 10. Sürücü demosu. Önceden seçilmiş Muğla konumunda aynı soket ve gücü koru. En yakın, en düşük ücret ve dengeli modları sırayla dene. Gerçek sonuç aynı çıkarsa, Kod Demosu → Dengeli öneri’de A’dan B’ye geçişi aç.
+10:00–11:00 • 11. Yatırım paneline geç. Muğla örneğinde 13 ilçe merkezi, ildeki 212 uygun DC kaydı ve hedefi aşan bir merkez var. Bu sayılar ekrandaki 50 kW senaryosuna ait.
+11:00–12:00 • 12. Çubukları karşılaştır. Kavaklıdere 22,06 km ve Ortaca 2,98 km. 15 km çizgisini göster. “Hedefi değiştirirsek aynı mesafe nasıl değerlendirilir?” diyerek Sümeyye’ye geç.
+
+SÜMEYYE | SLAYT 13–17 | 12:00–18:00
+12:00–13:15 • 13. Gerçek aday tablosu. Kavaklıdere’de mevcut uygun istasyon 22,1 km, aday tesis 3,9 km, potansiyel kazanım 18,2 km. Tesis kaydının kaynağını ve saha doğrulaması gereğini göster.
+13:15–14:30 • 14. province.js:115–122. Mesafe, süre ve belgelenmiş kullanım bilgisinin katsayılarını göster. Kod Demosu → Tesis puanı seçeneğinde yol ağı 0,370 ve kuş uçuşu 0,415 değerlerini karşılaştır.
+14:30–15:45 • 15. app.js:67–76. p ideal en iyiye, n ideal en kötüye uzaklık. Örnek puan 0,6 / (0,2 + 0,6) = 0,75. Vakit varsa Kod Demosu → TOPSİS bölümünde kapsama ağırlığını %70’ten %30’a değiştirip sıralamanın A’dan B’ye geçişini göster. Bu deney ayrı bir iki aday örneğidir.
+15:45–17:15 • 16. Yatırım demosu. Muğla → Kavaklıdere → 50 kW. 15 km ile “Hedefi aşıyor”, 25 km ile “Hedef içinde”. Sonra 15 km’ye geri dön. Sayfanın ağı aksarsa Kod Demosu → Mesafe ve eşik ile aynı karşılaştırmayı göster.
+17:15–18:00 • 17. Kapanış. “Sürücüye gerekçeli öneri, yatırım planlayıcısına incelenecek adaylar sunuyoruz.” Güncel veri ve saha kontrolü sınırlarını söyle, ardından soruları al.
+
+SUNUMDAN ÖNCE
+• PowerPoint’i, Kod Demosu.html dosyasını ve VS Code’da üç JavaScript dosyasını açık tutun.
+• Projeyi Ac.cmd üzerinden başlatın. Sürücü: http://127.0.0.1:8765/?il=mugla   Yatırım: http://127.0.0.1:8765/province.html?il=mugla
+• Sürücü ekranında başlangıç seçin ve 30 kWh girin. Yatırımda Kavaklıdere’yi seçin ve 15 km’den başlayın.
+• Projeksiyonda kodu yakınlaştırın. İnternet sorunu olursa sunumdaki gerçek ekran görüntülerine ve çevrimdışı kod deneylerine geçin.
+
+
+NELERİ BİLMENİZ GEREKİYOR?
+
+1. Veri canlı mı?
+Hazırlama aşamasında alınan kaynak kayıtları proje içindeki JavaScript veri dosyalarına dönüştürülür. Tarayıcı, her öneri sırasında istasyon envanterini yeniden çekmez. Yol hesabı istenirse OSRM’ye koordinatlar gönderilir. OpenStreetMap harita görselleri de internetten gelir. Canlı müsaitliği sistem ölçmez.
+
+2. Teknolojiler neden kullanıldı?
+HTML form ve tabloları kurar. CSS yerleşimi ve görünümü düzenler. JavaScript tarayıcıda filtre, mesafe, puan ve sıralamayı hesaplar. Node.js kaynak verileri dönüştüren betikleri ve yerel sunucuyu çalıştırır. Leaflet harita arayüzünü, OpenStreetMap harita altlığını, OSRM yol ağı hesabını sağlar. CSV çıktısı tabloyu sonradan incelemeyi sağlar.
+
+3. kW ve kWh farkı nedir?
+kW güçtür ve istasyon filtresinde kullanılır. kWh alınacak enerji miktarıdır ve ücret hesabına girer. Örnek: 30 kWh × 10 TL/kWh = 300 TL. Bu yalnızca formülü göstermek için örnektir. Type 2 seçilirse AC, CCS2 veya CHAdeMO seçilirse DC tarife kullanılır. Kayıtlı azami güç gerçek seans gücünü garanti etmez.
+
+4. Haversine ve OSRM nasıl ayrılır?
+Haversine iki koordinatın yaklaşık kuş uçuşu mesafesini verir ve ön taramayı hızlı yapar. OSRM yol ağı üzerinden mesafe ve süre tahmini verir. Sürücü ekranında yol hesabı mevcut ön sıralamadaki ilk 16 adaya uygulanır. Yatırım ekranında kuş uçuşu en yakın sekiz referans kayıt ve gösterilen aday tesisler yol ağıyla karşılaştırılır. Bu yüzden sonuç, bütün ağın tüm yollarının tarandığı anlamına gelmez.
+
+5. Dengeli puanın içindeki terimler ne?
+dist/driver.js → matching(), rankCandidates(), showRecommendation().
+Mesafe terimi (en küçük km + 1) / (aday km + 1), fiyat terimi en düşük birim tarife / aday tarifesi. Her terimin ağırlığı %50. +1, sıfıra yakın mesafelerde oranı tanımlı tutar. Büyük puan daha iyi sıradır. Fiyatı eksik istasyon yakınlık sırasına girebilir. Fiyat ve dengeli sıralamaya alınmaz.
+Örnek: A 2 km ve 12 TL/kWh, B 5 km ve 8 TL/kWh. A ≈ 0,833, B = 0,750. Dengeli seçim A, en düşük ücret seçimi B. Sayılar örnek amaçlıdır.
+
+6. Yatırım adayları nasıl bulunuyor ve puanlanıyor?
+dist/province.js → buildRows(), candidateSites(), render().
+Ön tarama ilçe merkezi ve uygun CCS2 istasyonlarının konumuyla başlar. Adaylar arasında mevcut istasyona 200 metreden yakın tesisler ve 60 metreden yakın tekrarlar elenir. Kazanım, adayın erişim mesafesinin mevcut uygun istasyona göre ne kadar azaldığıdır. Yol modunda puan %55 göreli mesafe kazanımı, %30 göreli süre kazanımı, %15 belgelenmiş kullanım kolaylığıdır. Açık erişim ve 24/7 kayıtları kullanım kolaylığı puanına eşit katkı yapar. Kuş uçuşu modunda mesafe %85, kullanım bilgisi %15 ağırlığındadır. Bunlar proje varsayımlarıdır.
+
+7. TOPSİS nedir?
+dist/app.js → topsis(), rank().
+Çok ölçütlü karar verme yöntemidir. Ölçütler normalize edilir, ağırlıklar uygulanır. Adayın ideal en iyi noktaya uzaklığı p, ideal en kötü noktaya uzaklığı n ise puan n / (p + n). Pilot koridor uygulamasında kapsama iyileşmesi, ek uğrama ve varsa trafik değerlendirilir. Güncel ilçe ekranının puanlama formülü province.js dosyasındadır.
+
+8. Model eğitmeden nasıl öneri üretiyor?
+Soket ve güç kuralları uyumlu adayları seçer. Sıralama formülü uygun veriyi kullanıcı tercihiyle birleştirir. Aynı girdiler ve aynı veriyle aynı öneri çıkar. Veriden öğrenilen ağırlık, eğitim veri seti veya model doğruluğu metriği kullanılmaz. Uygulamanın yaklaşımını “kural tabanlı öneri sistemi” olarak adlandırın.
+
+HOCA SORARSA
+• Neden 15 km? İlçe merkezi erişimi için seçilen değiştirilebilir senaryo eşiği. İlçe ekranında 15 ve 25 km örneğini gösteriyoruz.
+• Neden ağırlıklar böyle? Projede öncelikleri görünür kılan tercihler. Mesafe ve fiyatı dengeli modda eşit tutuyoruz. Yatırım yol modunda mesafeye daha yüksek ağırlık verdik.
+• TOPSİS ile ilçe paneli aynı mı? Koridor pilotunda TOPSİS var. İlçe paneli göreli kazanımları ve belgelenmiş erişimi ağırlıklı toplamla puanlıyor.
+• Başarısını nasıl kontrol ettiniz? Demo sırasında sabit girdilerle öncelikleri değiştirip sıralama gerekçesini, ilçe panelinde ise aynı mesafede değişen eşik durumunu kontrol ediyoruz. Projede ayrıca CSV doğrulama betikleri var. Model eğitimi metriği kullanılmıyor.
+• Yeni tesis kesin kurulabilir mi? Saha erişimi, gerçek talep, mülkiyet, şebeke bağlantı kapasitesi ve maliyet ayrıca incelenmelidir.
+• İnternet giderse ne olur? Tarayıcıya yüklenmiş yerel veriyle kuş uçuşu hesapları yapılabilir. Harita altlığı, Leaflet’in CDN’den yüklenmesi ve OSRM internet bağlantısına bağlıdır. Slaytlardaki kod ve Muğla karşılaştırmasıyla anlatıma devam edin.
+
+PROJE KAYNAKLARI
+• Proje README.md ve dist/district-coverage.csv
+• eŞarjRadar — https://www.esarjradar.com/veri/
+• İlçe koordinatları — https://github.com/AEKHer/il-ilce-koordinat
+• OpenStreetMap — https://www.openstreetmap.org/copyright
+• OSRM — https://project-osrm.org/
+
+

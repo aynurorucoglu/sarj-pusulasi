@@ -1,0 +1,3407 @@
+{
+  "kaynak": "EPDK şarj ağı işletmeci kayıtları",
+  "guncellendi": "2026-12-07",
+  "lisans": "Kaynak gösterilerek alıntılanabilir: eŞarjRadar (esarjradar.com)",
+  "il": "Çanakkale",
+  "sayfa": "https://esarjradar.com/canakkale-sarj-istasyonlari/",
+  "toplam": 161,
+  "istasyonlar": [
+    {
+      "epdkNo": "ŞRJ/17698",
+      "ad": "Karpaş Ticaret Merkezi",
+      "operator": "zes",
+      "adres": "Cumhuriyet Mahallesi Uğur Mumcu Caddesi  No:13/2 Merkez / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 400,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 8,
+      "enlem": 40.0969,
+      "boylam": 26.4037,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16487",
+      "ad": "Avek Çanakkale - Skoda",
+      "operator": "D-Charge",
+      "adres": "Merkez Mahallesi 2.sok Sokağı  No:2  Testicikırı Mevkii  Karacaören Köyü Merkez / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 360,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.155472,
+      "boylam": 26.458245,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24088",
+      "ad": "17-ÇANAKKALE-BİGA-BOYSİM",
+      "operator": "LUMİCLE",
+      "adres": "Hamdibey Mahallesi Bandırma Caddesi  No:19 Biga / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 40.237652,
+      "boylam": 27.237437,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9850",
+      "ad": "Opet Yeni Truva Petrol",
+      "operator": "wat mobilite",
+      "adres": "İzmir Yolu 9.km Mahallesi Merkez / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.070108,
+      "boylam": 26.372498,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21232",
+      "ad": "Shell Lapseki",
+      "operator": "SHELL",
+      "adres": "Gazi Süleyman Paşa Mahallesi Çanakkale Caddesi  No:100 Lapseki / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.337721,
+      "boylam": 26.674852,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/12945",
+      "ad": "17-ÇANAKKALE 1915 BATI",
+      "operator": "LUMİCLE",
+      "adres": "Cevizli Köyü Mahallesi Gelibolu / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.39816,
+      "boylam": 26.61496,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12962",
+      "ad": "17-Çanakkale 1915 DOĞU",
+      "operator": "LUMİCLE",
+      "adres": "Cevizli Köyü Mahallesi Gelibolu / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.39945,
+      "boylam": 26.617121,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16488",
+      "ad": "Avek Çanakkale - Cupra",
+      "operator": "D-Charge",
+      "adres": "Merkez Mahallesi 2.sok Sokağı  No:2  Testicikırı Mevkii  Karacaören Köyü Merkez / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 40.155221,
+      "boylam": 26.458255,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6035",
+      "ad": "UMURBEY N0 42 RESTAURANT",
+      "operator": "EN YAKIT",
+      "adres": "Umurbey Mahallesi Çanakkale Bursa Otoyolu Caddesi  No:23/2 Lapseki / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.26516,
+      "boylam": 26.592894,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6094",
+      "ad": "GELİBOLU DOĞU (OPET)",
+      "operator": "EN YAKIT",
+      "adres": "1915 Çanakkale Köprüsü Gelibolu Sol Doğu Ekseni Otoyol Hizmeti Tesisi Mahallesi Gelibolu / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.40004,
+      "boylam": 26.61746,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6137",
+      "ad": "GELİBOLU BATI (OPET)",
+      "operator": "EN YAKIT",
+      "adres": "1915 Çanakkale Köprüsü Gelibolu Sağ Batı Ekseni Otoyol Hizmeti Tesisi Mahallesi Gelibolu / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.39985,
+      "boylam": 26.61512,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18520",
+      "ad": "Troya Dinlenme Tesisleri",
+      "operator": "EN YAKIT",
+      "adres": "Gökçalı Mahallesi  No:221  İzmir Yolu 25. Km Merkez / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.949577,
+      "boylam": 26.292982,
+      "yesilEnerji": false,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6076",
+      "ad": "Otojet - 1915 Çanakkale Köprüsü",
+      "operator": "Otojet",
+      "adres": "Kavakköy Hürriyet Mahallesi Gelibolu / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.603049,
+      "boylam": 26.90221,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6077",
+      "ad": "Otojet - 1915 Çanakkale Köprüsü",
+      "operator": "Otojet",
+      "adres": "Kavakköy Hürriyet Mahallesi Gelibolu / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.60224,
+      "boylam": 26.90569,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15729",
+      "ad": "Otojet - TotalEnergies Çanakkale Erenköy",
+      "operator": "Otojet",
+      "adres": "İzmir Çanakkale Yolu Caddesi  No:3  Erenköy Yeni Mevkii Merkez / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.995529,
+      "boylam": 26.31169,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10618",
+      "ad": "Çanakkale Ticaret Borsası",
+      "operator": "Trugo",
+      "adres": "İsmetpaşa Mahallesi 60. Sokağı  No:6/2B Merkez / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.149442,
+      "boylam": 26.435506,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13926",
+      "ad": "Shell Umurbey",
+      "operator": "Trugo",
+      "adres": "Umurbey Mahallesi Koşuyolu Sokağı  No:2/1 Lapseki / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.260764,
+      "boylam": 26.586741,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13927",
+      "ad": "Shell Ezine",
+      "operator": "Trugo",
+      "adres": "Gazi Mahallesi  Sepetçiyeri Mevkii İzmir/çanakkale Yolu Ezine / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.828611,
+      "boylam": 26.325221,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9875",
+      "ad": "Çanakkale Truva",
+      "operator": "Trugo",
+      "adres": "Kayserili Ahmet Paşa Mahallesi  No:26  Hükümet Konağı Merkez / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.151965,
+      "boylam": 26.406253,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9876",
+      "ad": "Çanakkale 18 Mart 1915",
+      "operator": "Trugo",
+      "adres": "Barbaros Mahallesi Atatürk Caddesi  No:215 Merkez / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.121095,
+      "boylam": 26.4119,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11871",
+      "ad": "Çanakkale Ticaret ve Sanayi Odası",
+      "operator": "Trugo",
+      "adres": "Karacaören Mahallesi  No:1  Bursa Yolu 7.km Merkez / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.1574,
+      "boylam": 26.4621,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15574",
+      "ad": "Shell Sürekovası",
+      "operator": "Trugo",
+      "adres": "Yazıcızade Mahallesi  No:41  Edirne-çanakkale Yolu Gelibolu / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.443361,
+      "boylam": 26.676831,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17166",
+      "ad": "Doğtaş Fabrika",
+      "operator": "Trugo",
+      "adres": "Şirintepe Mahallesi Bandırma Caddesi  No:29 Biga / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.247092,
+      "boylam": 27.2858,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17563",
+      "ad": "Pakt AVM",
+      "operator": "Trugo",
+      "adres": "Sakarya Mahallesi Turgut Özal Caddesi  No:1-3 Biga / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.226146,
+      "boylam": 27.247645,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20837",
+      "ad": "Ezine Yükseloğulları Peynircilik",
+      "operator": "Trugo",
+      "adres": "Bozeli Mahallesi  İzmir Asfaltı Üzeri Ezine / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.706749,
+      "boylam": 26.376846,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21451",
+      "ad": "Çan Alpet Petrol",
+      "operator": "Trugo",
+      "adres": "Çan Yolu Mahallesi  No:5300 Çan / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.050662,
+      "boylam": 27.101764,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12661",
+      "ad": "1915 ÇANAKKALE GELİBOLU DOĞU TESİSİ (İSTANBUL YÖNÜ)",
+      "operator": "AKSA ŞARJ",
+      "adres": "Malkara Çanakkale Otoyolu Caddesi  Cevizli Gelibolu / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.39914,
+      "boylam": 26.61691,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12662",
+      "ad": "1915 ÇANAKKALE GELİBOLU BATI TESİSİ (ÇANAKKALE YÖNÜ)",
+      "operator": "AKSA ŞARJ",
+      "adres": "Malkara Çanakkale Otoyolu Caddesi  Cevizli Gelibolu / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.3991,
+      "boylam": 26.6147,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2025",
+      "ad": "Gelibolu Otoyol Servis Alanı (Doğu), Çanakkale",
+      "operator": "eşarj",
+      "adres": "Malkara-çanakkale Yolu Caddesi  Gelibolu Otoyol Servis Alanı  Cevizli Gelibolu / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.399563,
+      "boylam": 26.617138,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2026",
+      "ad": "Gelibolu Otoyol Servis Alanı (Batı), Çanakkale",
+      "operator": "eşarj",
+      "adres": "Malkara-çanakkale Yolu Caddesi  Gelibolu Otoyol Servis Alanı Gelibolu / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.397938,
+      "boylam": 26.614998,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2027",
+      "ad": "Kavakköy Otoyol Servis Alanı (Batı), Çanakkale",
+      "operator": "eşarj",
+      "adres": "Hürriyet Mahallesi Gelibolu / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.603283,
+      "boylam": 26.902912,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2028",
+      "ad": "Kavakköy Otoyol Servis Alanı (Doğu), Çanakkale",
+      "operator": "eşarj",
+      "adres": "Hürriyet Mahallesi Gelibolu / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.602253,
+      "boylam": 26.904741,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2029",
+      "ad": "Lapseki Otoyol Servis Alanı (Batı), Çanakkale",
+      "operator": "eşarj",
+      "adres": "Lapseki Otoyol Servis Alanı Caddesi  Suluca Lapseki / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.275936,
+      "boylam": 26.625397,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2030",
+      "ad": "Lapseki Otoyol Servis Alanı (Doğu), Çanakkale",
+      "operator": "eşarj",
+      "adres": "Malkara-çanakkale Yolu Caddesi  Suluca Lapseki / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.275723,
+      "boylam": 26.627846,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7583",
+      "ad": "Mezre Süt Sanayi, Çanakkale",
+      "operator": "eşarj",
+      "adres": "Kurtuluş Mahallesi Balikesir Asfalti Uzeri Caddesi Yenice / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 39.935361,
+      "boylam": 27.262944,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10818",
+      "ad": "Çanakkale OSB",
+      "operator": "eşarj",
+      "adres": "Çanakkale - Bursa Karayolu 6. Km Mahallesi Merkez / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 40.1565,
+      "boylam": 26.461778,
+      "yesilEnerji": true,
+      "mekanTuru": "sanayi",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16375",
+      "ad": "Troya Dinlenme Tesisleri, Çanakkale",
+      "operator": "eşarj",
+      "adres": "İzmir Yolu 25. Km Caddesi  Ambartarla Merkez / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.9493,
+      "boylam": 26.2928,
+      "yesilEnerji": true,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24025",
+      "ad": "ASTORŞARJ EZİNE PAMAK AKARYAKIT",
+      "operator": "ASTOR",
+      "adres": "Gazi Mahallesi Atatürk Caddesi  No:2B Ezine / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.796521,
+      "boylam": 26.337918,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9104",
+      "ad": "Batı Lapseki - Çanakkale Yönü",
+      "operator": "zes",
+      "adres": "Suluca Mahallesi  Çanakkale Yönü - 1915 Çanakkale Lapseki Hizmet Tesisi Lapseki / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.275695,
+      "boylam": 26.625292,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10333",
+      "ad": "Doğu Lapseki - İstanbul Yönü",
+      "operator": "zes",
+      "adres": "Malkara Çanakkale Otoyolu Caddesi  1915 Çanakkale Lapseki Hizmet Tesisi Malkara Çanakkale Otoyolu Lapseki / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.275891,
+      "boylam": 26.628381,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23817",
+      "ad": "Yükseloğulları Peynircilik",
+      "operator": "zes",
+      "adres": "Bozeli Mahallesi  No:1  İzmir Asfaltı Üzeri Ezine / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.784453,
+      "boylam": 26.343742,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22868",
+      "ad": "PO Ezine-Uysal",
+      "operator": "5 şarj",
+      "adres": "Camikebir Mahallesi  No:85 Ezine / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.777301,
+      "boylam": 26.34841,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13041",
+      "ad": "ÇANAKKALE OTOYOLU GELİBOLU İSTANBUL YÖNÜ",
+      "operator": "wat mobilite",
+      "adres": "Cevizli Mahallesi  No:164 Gelibolu / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.39947,
+      "boylam": 26.61705,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13038",
+      "ad": "ÇANAKKALE OTOYOLU GELİBOLU ÇANAKKALE YÖNÜ",
+      "operator": "wat mobilite",
+      "adres": "Cevizli Mahallesi  No:164 Gelibolu / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.39802,
+      "boylam": 26.61507,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17319",
+      "ad": "Opet Yanmazlar Petrol",
+      "operator": "wat mobilite",
+      "adres": "Camikebir Mah Mahallesi Mersin Caddesi Çeşmeli Sokağı Ezine / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.765737,
+      "boylam": 26.351496,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20872",
+      "ad": "ASTORŞARJ YIKAPARK 17",
+      "operator": "ASTOR",
+      "adres": "Arslanca Mahallesi Merkez / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 160,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.149587,
+      "boylam": 26.431956,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23566",
+      "ad": "DoubleTree by Hilton Çanakkale",
+      "operator": "zes",
+      "adres": "Barbaros Mahallesi Atatürk Caddesi  No:306 Merkez / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 160,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.128193,
+      "boylam": 26.409097,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21820",
+      "ad": "AKTÜRK GIDA",
+      "operator": "ŞARJSTART",
+      "adres": "Gazi Mahallesi  No:66 Ezine / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 160,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.811154,
+      "boylam": 26.33231,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.75,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23437",
+      "ad": "Otojet - Konakkale Bosphorus Sitesi AVM",
+      "operator": "Otojet",
+      "adres": "Boğazkent Fatih Toki Mahallesi 960 Konut Sokağı Merkez / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 150,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.099883,
+      "boylam": 26.411357,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14002",
+      "ad": "PO Çanakkale (Erdem Petrol)",
+      "operator": "5 şarj",
+      "adres": "Yazıcızade Mahallesi Güneyli Sanayi Sokağı  No:60 Gelibolu / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 150,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.438487,
+      "boylam": 26.676238,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13956",
+      "ad": "PO Çanakkale (Temiz Nakliyat 2)",
+      "operator": "5 şarj",
+      "adres": "İntepe Mahallesi Yeni İzmir Yolu Caddesi Merkez / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 133,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.0139,
+      "boylam": 26.328,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13483",
+      "ad": "PO Çanakkale (Temiz Nakliyat)",
+      "operator": "5 şarj",
+      "adres": "Kepez Mahallesi Atatürk Caddesi  No:59 Merkez / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 133,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.1061,
+      "boylam": 26.4026,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6152",
+      "ad": "Çanakkale Kolin Otel",
+      "operator": "FORTIS ENERJİ",
+      "adres": "Boğazkent Mahallesi Atatürk Caddesi  No:2/1  Kepez Merkez / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.113541,
+      "boylam": 26.407248,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14224",
+      "ad": "Çanakkale 1 – Dardanos Go Petrol",
+      "operator": "SOLARGIZE",
+      "adres": "Musaköy Mahallesi Köy Sokağı Sokağı  No:124/1  Musaköy Merkez / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.1923,
+      "boylam": 26.5108,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3005",
+      "ad": "KIYI AVM DC",
+      "operator": "getacharge",
+      "adres": "Barbaros Mahallesi Atatürk Caddesi  No:318 /1 Merkez / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.122788,
+      "boylam": 26.409886,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16489",
+      "ad": "Avek Çanakkale - Audi",
+      "operator": "D-Charge",
+      "adres": "Merkez Mahallesi 2.sok Sokağı  No:2  Testicikırı Mevkii  Karacaören Köyü Merkez / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.154708,
+      "boylam": 26.457553,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10718",
+      "ad": "Otojet - Hilton Çanakkale",
+      "operator": "Otojet",
+      "adres": "Barbaros Mahallesi Atatürk Caddesi  No:306 Merkez / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 40.127498,
+      "boylam": 26.408921,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22689",
+      "ad": "Alis Farm Hotel, Ayvacık - DC",
+      "operator": "Otopriz",
+      "adres": "Sivrice Mahallesi  Sahil  Balabanlı Ayvacık / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.479587,
+      "boylam": 26.234623,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10175",
+      "ad": "17 BURDA AVM",
+      "operator": "VOLTRUN",
+      "adres": "Barbaros Mahallesi Atatürk Caddesi  No:207 Merkez / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.12356,
+      "boylam": 26.41034,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18409",
+      "ad": "Sergis Otel",
+      "operator": "Trugo",
+      "adres": "İstiklal Mahallesi  No:5  Çevre Yolu Çan / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.027944,
+      "boylam": 27.054494,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21321",
+      "ad": "Gastroport AVM",
+      "operator": "Trugo",
+      "adres": "Barbaros Mahallesi Atatürk Caddesi  Kolin Othel Yanı Merkez / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.114682,
+      "boylam": 26.408153,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22346",
+      "ad": "5M Migros Çanakkale",
+      "operator": "Trugo",
+      "adres": "Barbaros Mahallesi Atatürk Caddesi Merkez / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.113688,
+      "boylam": 26.408879,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8153",
+      "ad": "EZINE PEYMAR",
+      "operator": "Trugo",
+      "adres": "İzmir Asfaltı Üzeri 10. Km Caddesi  Bahçeli Köyü Ezine / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 39.697325,
+      "boylam": 26.385885,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3310",
+      "ad": "Aydoğan Otomotiv, Çanakkale",
+      "operator": "eşarj",
+      "adres": "Armutlu Mahallesi 12. Sokağı  No:16/1  Armutlu  Çınarlı Merkez / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.080389,
+      "boylam": 26.384611,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7605",
+      "ad": "Aytemiz, Assos Ay-toklar Petrol, Çanakkale",
+      "operator": "eşarj",
+      "adres": "Büyükhusun Mahallesi  No:27  Sazak  Büyükhusun Ayvacık / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.508667,
+      "boylam": 26.385278,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10591",
+      "ad": "Panaya Hotel, Gökçeada",
+      "operator": "eşarj",
+      "adres": "Çınarlı Mahallesi Orman Sokağı  No:6/1 Gökçeada / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.192542,
+      "boylam": 25.904616,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17217",
+      "ad": "DR. LAVENDER ÜRETİM TESİSİ",
+      "operator": "VOLTRUN",
+      "adres": "Cumhuriyet Mahallesi Kazımkarabekir Caddesi  No:22/2 Gelibolu / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 40.609823,
+      "boylam": 26.88208,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12622",
+      "ad": "Çanakkale 17 Burda AVM",
+      "operator": "wat mobilite",
+      "adres": "Barbaros Mahallesi Atatürk Caddesi  No:207 Merkez / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.123383,
+      "boylam": 26.410191,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10734",
+      "ad": "Pakt Plus AVM",
+      "operator": "wat mobilite",
+      "adres": "Sakarya Mahallesi Turgut Özal Caddesi  No:1-3/49 Biga / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.22603,
+      "boylam": 27.24774,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5123",
+      "ad": "Troypark AVM",
+      "operator": "wat mobilite",
+      "adres": "Barbaros Troya Caddesi  No:2 Merkez / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.128061,
+      "boylam": 26.411023,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10200",
+      "ad": "Opet Özpet Özdemireller Petrol",
+      "operator": "wat mobilite",
+      "adres": "Testicikırı Mahallesi 2. Sokağı  No:1  Karacaören Köyü Merkez / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.155928,
+      "boylam": 26.458673,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21352",
+      "ad": "Gastroport",
+      "operator": "wat mobilite",
+      "adres": "Barbaros Mahallesi Atatürk Caddesi  No:350/27 Merkez / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 40.114864,
+      "boylam": 26.408248,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14288",
+      "ad": "Otojet - TotalEnergies Ventus Petrol",
+      "operator": "Otojet",
+      "adres": "İstiklal Mahallesi Çevre Yolu Caddesi  No:10 Çan / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 90,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.031257,
+      "boylam": 27.060783,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21044",
+      "ad": "Troya Müzesi",
+      "operator": "Trugo",
+      "adres": "Tevfikiye Mahallesi  İzmir Yolu Merkez / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 90,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.955414,
+      "boylam": 26.249354,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10595",
+      "ad": "Sönmezler Oto, Çanakkale",
+      "operator": "eşarj",
+      "adres": "Armutlu Mahallesi  No:1  Armutlu Merkez / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 90,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.071222,
+      "boylam": 26.373833,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22925",
+      "ad": "ROYAL HASTANELERİ BİGA",
+      "operator": "TORA",
+      "adres": "Şehit Uzman Onbaşı Ulaş Şirintepe Mahallesi Açıkgöz Caddesi  No:3 Biga / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 80,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.239328,
+      "boylam": 27.242445,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11353",
+      "ad": "ÇANAKKALE 18 MART ÜNİVERSİTESİ",
+      "operator": "AKSA ŞARJ",
+      "adres": "Barbaros Mahallesi Merkez / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 80,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 40.1134,
+      "boylam": 26.4241,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22814",
+      "ad": "KIRLANGIÇ VADİSİ SİTESİ 2",
+      "operator": "AKSA ŞARJ",
+      "adres": "Hamidiye Mahallesi Rauf Denktaş Caddesi  No:19/B Merkez / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 80,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.097294,
+      "boylam": 26.418316,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14111",
+      "ad": "Tuna Otel",
+      "operator": "varr TM",
+      "adres": "Alaaddin Mahallesi Kore Kahraman Caddesi  No:59 Gelibolu / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 80,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.408355,
+      "boylam": 26.661736,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16803",
+      "ad": "Rizom Village Assos Resort Hotel",
+      "operator": "varr TM",
+      "adres": "Akçakeçili Mahallesi  No:1  Gülpınar Sahil Yolu Ezine / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 80,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.716995,
+      "boylam": 26.162098,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2967",
+      "ad": "KİPA ÇANAKKALE AVM",
+      "operator": "MİGGO",
+      "adres": "Barbaros Mahallesi Atatürk Caddesi  No:245 Merkez / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 40.113511,
+      "boylam": 26.409102,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20240",
+      "ad": "17-ÇANAKKALE-ÇAN MİRAP",
+      "operator": "LUMİCLE",
+      "adres": "İstiklal Mahallesi Biga Yolu 2.km Caddesi Çan / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.037425,
+      "boylam": 27.075405,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11079",
+      "ad": "Troy Beach",
+      "operator": "tunçmatik",
+      "adres": "Behram Mahallesi Ayvacık / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.488445,
+      "boylam": 26.368408,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18424",
+      "ad": "Çanakkale Belediyesi",
+      "operator": "tunçmatik",
+      "adres": "İsmetpaşa Mahallesi Atatürk Caddesi  No:39 Merkez / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.147212,
+      "boylam": 26.409502,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17740",
+      "ad": "Dizem Organik Zeytinyağı&Kozmetik",
+      "operator": "GEL DOL",
+      "adres": "Atatürk Mahallesi Cumhuriyet Caddesi  No:10/A  Gülpınar Bel. Ayvacık / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.54375,
+      "boylam": 26.1227,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10300",
+      "ad": "TP, Meşe Akaryakıt, Çanakkale",
+      "operator": "eşarj",
+      "adres": "Hacılar Mahallesi  No:5300  Biga Çan Yolu Çan / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.050972,
+      "boylam": 27.101667,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14211",
+      "ad": "Kazdağları Karye Müze Otel, Çanakkale",
+      "operator": "eşarj",
+      "adres": "Köyiçi Mahallesi  No:246  Kazdağları  Küçükkuyu Yeşilyurt Ayvacık / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.556556,
+      "boylam": 26.567361,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16361",
+      "ad": "Başaran Otomotiv, Çanakkale",
+      "operator": "eşarj",
+      "adres": "Boğazkent Mahallesi Kamelya Sok 4. Km Sokağı  No:2/2  İzmir Çanakkale Yolu Merkez / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.099167,
+      "boylam": 26.402778,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12772",
+      "ad": "ASTORŞARJ ECEABAT KUM HOTEL",
+      "operator": "ASTOR",
+      "adres": "Kabatepe Limanı Mevkii Mahallesi Eceabat / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.1602,
+      "boylam": 26.246,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14623",
+      "ad": "ASTORŞARJ OYTUN PARK OTEL",
+      "operator": "ASTOR",
+      "adres": "İsmetpaşa Mahallesi Troya Caddesi  No:142 Merkez / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 40.15108,
+      "boylam": 26.42203,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/578",
+      "ad": "17 Burda AVM Çanakkale",
+      "operator": "zes",
+      "adres": "Barbaros Mahallesi Atatürk Caddesi 207 Sokağı Merkez / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.125192,
+      "boylam": 26.410754,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1096",
+      "ad": "Pakt Plus AVM Biga",
+      "operator": "zes",
+      "adres": "Sakarya Mahallesi Terminal Caddesi  No:27 /1-3 Biga / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 40.225876,
+      "boylam": 27.24782,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1954",
+      "ad": "Çanakkale Teknopark",
+      "operator": "zes",
+      "adres": "Sarıcaeli Mahallesi  No:29 /2  Sarıcaeli Merkez / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 40.127935,
+      "boylam": 26.435613,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6774",
+      "ad": "Çanakkale Kipa",
+      "operator": "zes",
+      "adres": "Barbaros Mahallesi Atatürk Caddesi  No:221 Merkez / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.114465,
+      "boylam": 26.408958,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21808",
+      "ad": "Blueinn Hotel Gökçeada",
+      "operator": "zes",
+      "adres": "Cevat Paşa Mahallesi 16 Sokağı  No:2 Merkez / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 40.131879,
+      "boylam": 25.941256,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6778",
+      "ad": "Troya Hotel Geyikli",
+      "operator": "zes",
+      "adres": "Hürriyet Mahallesi Odunlu İskelesi Caddesi  No:100 Ezine / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.783146,
+      "boylam": 26.170238,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13044",
+      "ad": "OPET ÇANAKKALE BOĞAZ PETROL",
+      "operator": "wat mobilite",
+      "adres": "Lapseki-ezine Karayolu Üzeri Caddesi  Sarıcaeli Merkez / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.13207,
+      "boylam": 26.44013,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15509",
+      "ad": "Flora Hotel",
+      "operator": "varr TM",
+      "adres": "E-24 Gelibolu-eceabat Karayolu Caddesi  No:37  Sütlüce Köyü Gelibolu / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 40,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.331976,
+      "boylam": 26.595649,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16532",
+      "ad": "Kotinos Beach Hotel",
+      "operator": "varr TM",
+      "adres": "Çınarlı Mahallesi  No:17 /Küme Evleri  Aydıncık Gökçeada / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 40,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.131092,
+      "boylam": 25.940458,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22630",
+      "ad": "Tayyare Pizza Bozcaada",
+      "operator": "tunçmatik",
+      "adres": "Cumhuriyet Mahallesi  Ayazama Yolu Bozcaada / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 30,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.830417,
+      "boylam": 26.04581,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6634",
+      "ad": "Aytemiz, Esit Petrol, Bozcaada",
+      "operator": "eşarj",
+      "adres": "Cumhuriyet Mahallesi  No:80  Çaykır Bozcaada / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 30,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.830389,
+      "boylam": 26.045806,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14207",
+      "ad": "Çetmihan Hotel, Çanakkale",
+      "operator": "eşarj",
+      "adres": "Ayvacık Yeşiyurt Köyü Mahallesi Ayvacık / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 30,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.557917,
+      "boylam": 26.571111,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6283",
+      "ad": "ASOS ZEYTİNHAN OTEL",
+      "operator": "ŞS ŞARJSTOP Güvenli Şarj Noktası",
+      "adres": "Balabanlı Mahallesi Sokakağzı Sokağı  No:56 Ayvacık / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.4709,
+      "boylam": 26.21359,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 14.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3901",
+      "ad": "Petrol Ofisi - İzmir Caddesi Merkez",
+      "operator": "e-POwer",
+      "adres": "Merkez Mahallesi İzmir Caddesi  No:38  İntepe Merkez / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.005551,
+      "boylam": 26.322575,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 8.49,
+        "dc": 10.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5601",
+      "ad": "TÜVTÜRK Araç Muayene İstasyonu-Merkez/ÇANAKKALE",
+      "operator": "TÜVTURK",
+      "adres": "İsmetpaşa Mahallesi Atıkhisar Caddesi  No:112 Merkez / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.149427,
+      "boylam": 26.439279,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10675",
+      "ad": "GELİBOLU",
+      "operator": "onLIFE",
+      "adres": "Yazıcızade Mahallesi Mevlevihane Caddesi  No:22-24 A BLOK Gelibolu / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.41974,
+      "boylam": 26.67477,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3953",
+      "ad": "Bahçeşehir Koleji Çanakkale",
+      "operator": "solarşarj",
+      "adres": "Sarıcaeli Mahallesi  Sarıcaeli Merkez / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.127625,
+      "boylam": 26.435769,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.89,
+        "dc": 13.89,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17679",
+      "ad": "Köşdere Otel",
+      "operator": "solarşarj",
+      "adres": "Kıbrıs Şehitleri Caddesi  Stadyum Yanı Biga / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.23201,
+      "boylam": 27.256622,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 10.89,
+        "dc": 13.89,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5196",
+      "ad": "Kıyı AVM AC",
+      "operator": "getacharge",
+      "adres": "Barbaros Mahallesi Atatürk Caddesi  No:318 Merkez / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.123013,
+      "boylam": 26.410026,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16614",
+      "ad": "Avek Çanakkale - Volkswagen",
+      "operator": "D-Charge",
+      "adres": "Merkez Mahallesi 2.sok Sokağı  No:2  Testicikırı Mevkii  Karacaören Köyü Merkez / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.15506,
+      "boylam": 26.457999,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10053",
+      "ad": "Assos Hunters Hotel",
+      "operator": "tunçmatik",
+      "adres": "Kadırga Mahallesi  No:2  Behram Ayvacık / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.495119,
+      "boylam": 26.373829,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11078",
+      "ad": "Assos Altın Otel",
+      "operator": "tunçmatik",
+      "adres": "Kadırga Koyu Mahallesi  No:3821/2  Behram Kale Köyü Ayvacık / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.494679,
+      "boylam": 26.372874,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12878",
+      "ad": "İliada Otel",
+      "operator": "tunçmatik",
+      "adres": "Kalkım Mahallesi  No:17560  Yaykın Yenice / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.785165,
+      "boylam": 27.236846,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13822",
+      "ad": "Park 17 Sakura",
+      "operator": "tunçmatik",
+      "adres": "Karacaören Mahallesi Barış Caddesi  No:118 Merkez / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.17168,
+      "boylam": 26.427675,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22637",
+      "ad": "Ayşe Restaurant Cafe Beach, Ayvacık - AC",
+      "operator": "Otopriz",
+      "adres": "Sazlı Mahallesi  No:14  Sazlı Altı  Sazlı Ayvacık / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.518666,
+      "boylam": 26.446625,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10660",
+      "ad": "DOĞTAŞ FABRİKA-1",
+      "operator": "Trugo",
+      "adres": "Şirintepe Mahallesi Bandırma Caddesi  No:29 Biga / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.247092,
+      "boylam": 27.286251,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15405",
+      "ad": "B-CHARGE GOLDEN HORSE",
+      "operator": "B-CHARGE",
+      "adres": "Barbaros Mahallesi Aziziye Caddesi İğdelik Sokağı  No:24 Merkez / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.13491,
+      "boylam": 26.40492,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 11.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/522",
+      "ad": "Avec Hotel, Çanakkale",
+      "operator": "eşarj",
+      "adres": "Testicikırı Mahallesi  No:2/1  Karacaören Merkez / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.154357,
+      "boylam": 26.457617,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16533",
+      "ad": "Agios Hotel",
+      "operator": "varr TM",
+      "adres": "Kuzulimanı Mahallesi 9 Numaralı Sokağı  No:5 Gökçeada / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.219302,
+      "boylam": 25.94296,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/381",
+      "ad": "YIKAPARK17",
+      "operator": "ovolt",
+      "adres": "İsmetpaşa Mahallesi Bursa Caddesi  No:3 Merkez / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.149214,
+      "boylam": 26.432281,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4881",
+      "ad": "Ezine CarrefourSA",
+      "operator": "zes",
+      "adres": "Camikebir Mahallesi Atatürk Caddesi  No:36 Ezine / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.783591,
+      "boylam": 26.341207,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4897",
+      "ad": "ASSOS HESTİA HOTEL-",
+      "operator": "zes",
+      "adres": "Büyükhusun Mahallesi Ayvacık / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.497039,
+      "boylam": 26.378224,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4954",
+      "ad": "Adaya Karşı Hotel",
+      "operator": "zes",
+      "adres": "Hürriyet Mahallesi Anafartalar 1 Caddesi  No:10 Ezine / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.789956,
+      "boylam": 26.158794,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4965",
+      "ad": "Porta Troya Hotel",
+      "operator": "zes",
+      "adres": "Kuzu Limanı Mahallesi Kızılar Caddesi  No:41 Gökçeada / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.199969,
+      "boylam": 25.91764,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/579",
+      "ad": "Sunsan Otel",
+      "operator": "zes",
+      "adres": "Çınarlı Mahallesi Hasan Mevsuf Caddesi  No:31 /1  Dardanos Mevkii Merkez / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.08098,
+      "boylam": 26.367693,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1074",
+      "ad": "Kolin Hotel Çanakkale",
+      "operator": "zes",
+      "adres": "Boğazkent Mahallesi Atatürk Caddesi  No:2 Merkez / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.113534,
+      "boylam": 26.407041,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1103",
+      "ad": "Suvla Wines Çanakkale",
+      "operator": "zes",
+      "adres": "İsmetpaşa Mahallesi Çınarlıdere Caddesi  No:11 Eceabat / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.178338,
+      "boylam": 26.352381,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4175",
+      "ad": "Egelia İmroz Otel Çanakkale",
+      "operator": "zes",
+      "adres": "Eski Bademli Mahallesi Köyyolu Sokağı  No:202 Gökçeada / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.222927,
+      "boylam": 25.907703,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1100",
+      "ad": "Simurg Inn Otel",
+      "operator": "zes",
+      "adres": "Güre Köyü Mahallesi  Güre Köyü Yolu Ayvacık / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.544012,
+      "boylam": 26.493732,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4980",
+      "ad": "Assos Terrace",
+      "operator": "zes",
+      "adres": "Sazak Küme Evleri Mahallesi  No:73 Ayvacık / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.501785,
+      "boylam": 26.402055,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4888",
+      "ad": "Assos Eden Beach",
+      "operator": "zes",
+      "adres": "Kozlu Köyü Mahallesi Assos Sahilyolu Caddesi Ayvacık / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.492923,
+      "boylam": 26.370853,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1050",
+      "ad": "Assos Dove Otel",
+      "operator": "zes",
+      "adres": "Kadırga Kuyu Mahallesi  No:1  Behram Ayvacık / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.48256,
+      "boylam": 26.367049,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10829",
+      "ad": "Manici Kasrı",
+      "operator": "zes",
+      "adres": "Yeşilyurt Mahallesi Ayvacık / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.555925,
+      "boylam": 26.571809,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1059",
+      "ad": "Barbarossa Hotel Ayvacık",
+      "operator": "zes",
+      "adres": "Kadırga Kuyu Mahallesi  Barbarossa Ayvacık / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.492261,
+      "boylam": 26.368901,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1051",
+      "ad": "Assos Eden Gardens Otel",
+      "operator": "zes",
+      "adres": "Sahil Mahallesi  No:109  Kozlu Ayvacık / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.50707,
+      "boylam": 26.422231,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6777",
+      "ad": "Nadas Kazdağları",
+      "operator": "zes",
+      "adres": "Yeşilyurt Mahallesi Yeşilyurt Koyü Yolu Sokağı  No:247 Ayvacık / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.559081,
+      "boylam": 26.566817,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6773",
+      "ad": "Biga Ticaret ve Sanayi Odası",
+      "operator": "zes",
+      "adres": "İstiklal Mahallesi Kevser Özengil Caddesi  No:16 Biga / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.23036,
+      "boylam": 27.244283,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1067",
+      "ad": "Gulet Restaurant & Beach",
+      "operator": "zes",
+      "adres": "Sahil Asos Yolu 700m Mahallesi  Küçükkuyu Ayvacık / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.540567,
+      "boylam": 26.580142,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1070",
+      "ad": "Hotel Caeli Çanakkale",
+      "operator": "zes",
+      "adres": "Kumköy Mahallesi  No:423  Bahşi Eceabat / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.265433,
+      "boylam": 26.382735,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4951",
+      "ad": "Akol Otel",
+      "operator": "zes",
+      "adres": "Cevatpaşa Mahallesi Kayserili Ahmet Paşa Caddesi  No:32 Merkez / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.151868,
+      "boylam": 26.407683,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6776",
+      "ad": "İris Otel",
+      "operator": "zes",
+      "adres": "Mola Caddesi  No:48  Güzelyalı Mevkii Merkez / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.040281,
+      "boylam": 26.339455,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4885",
+      "ad": "Parion Otel",
+      "operator": "zes",
+      "adres": "İsmet Paşa Mahallesi Demircioğlu Caddesi  No:132 Merkez / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.145411,
+      "boylam": 26.413542,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4895",
+      "ad": "Otel Kefalos",
+      "operator": "zes",
+      "adres": "Eşelek Mahallesi Gökçeada / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.131231,
+      "boylam": 25.940275,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17979",
+      "ad": "Laz Koyu Konukevi",
+      "operator": "zes",
+      "adres": "Dereköyü Mahallesi  Savurdere Gökçeada / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.102463,
+      "boylam": 25.784783,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17976",
+      "ad": "Limnos Otel & Restoran",
+      "operator": "zes",
+      "adres": "Dereköy Mahallesi  No:1  Krımnoz Mevkii Gökçeada / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.125781,
+      "boylam": 25.689305,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22738",
+      "ad": "Palm Beach Otel Küçükkuyu",
+      "operator": "zes",
+      "adres": "Mıhlı Mahallesi Yatırım Caddesi  No:19 Ayvacık / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.546655,
+      "boylam": 26.611033,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6859",
+      "ad": "Adaya Karşı Restaurant",
+      "operator": "zes",
+      "adres": "Hürriyet Mahallesi Sahil Caddesi  No:168 Ezine / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.78998,
+      "boylam": 26.157846,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10335",
+      "ad": "Geyikli Paris Hotel",
+      "operator": "zes",
+      "adres": "Geyikli Hürriyet Mahallesi Bağımsızlar Caddesi  No:18 Ezine / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 39.784711,
+      "boylam": 26.161155,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4959",
+      "ad": "Assos Park Hotel",
+      "operator": "zes",
+      "adres": "Kadırga Koyu Mahallesi Ayvacık / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.494379,
+      "boylam": 26.371282,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4891",
+      "ad": "Kanara Otel",
+      "operator": "zes",
+      "adres": "Sazlı Altı Mahallesi  No:9/11 Ayvacık / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.513019,
+      "boylam": 26.434151,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22263",
+      "ad": "Lithos Assos",
+      "operator": "zes",
+      "adres": "Sandıktaşı Mahallesi Kümeevler Caddesi  No:6  Koyunevi, Sokakağzı Ayvacık / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.480937,
+      "boylam": 26.202431,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16333",
+      "ad": "REBA MİMARLIK 2",
+      "operator": "Qopuz Energy proton neutron",
+      "adres": "Çınarlı Mahallesi  No:72  Aydıncık Gökçeada / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.192792,
+      "boylam": 25.901805,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.76,
+        "dc": 11.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16332",
+      "ad": "REBA MİMARLIK",
+      "operator": "Qopuz Energy proton neutron",
+      "adres": "Çınarlı Mahallesi  No:72  Aydıncık Gökçeada / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.192783,
+      "boylam": 25.901514,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.76,
+        "dc": 11.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6492",
+      "ad": "CLUB KAVALA BEACH HOTEL ASSOS",
+      "operator": "VOLTRUN",
+      "adres": "Kadırga Mahallesi Clup Kavala Behramkale Köyü Otel Tesisleri Caddesi Ayvacık / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.490746,
+      "boylam": 26.369364,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24329",
+      "ad": "Ardes Elegance",
+      "operator": "wat mobilite",
+      "adres": "Karacaören Mahallesi Mahallesi Fevzi Çakmak Caddesi Caddesi 100. Sokak Sokağı  No:10/3  Dres Elegance C Blok D:ort Merkez / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.177837,
+      "boylam": 26.430422,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7869",
+      "ad": "Pinhan Otel",
+      "operator": "MAGIC LINE",
+      "adres": "Küplü Yaylaları Mahallesi Küplü Yaylaları Sokağı Ayvacık / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.569314,
+      "boylam": 26.429622,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 8.2,
+        "dc": 9.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8446",
+      "ad": "TR-17-001 Güven Metal",
+      "operator": "ŞARJPLUS",
+      "adres": "İsmetpaşa Caddesi Hasret Sokağı  No:6 Merkez / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.144356,
+      "boylam": 26.427308,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10716",
+      "ad": "Aral Tatil Çiftliği",
+      "operator": "solarşarj",
+      "adres": "Cumhuriyet Mahallesi  Aşıklar Çeşmesi Çayır Yolu Bozcaada / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.834265,
+      "boylam": 26.045326,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.89,
+        "dc": 13.89,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24008",
+      "ad": "Mypower - Assos Sardunya Motel",
+      "operator": "MYPOWER",
+      "adres": "Sazlı Köyü Altı Caddesi  No:46  Sazlı Köyü Ayvacık / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.533396,
+      "boylam": 26.437911,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 11.5,
+        "dc": 13.6,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21654",
+      "ad": "KAZDAĞI TERMAL RESORT ÇANAKKALE",
+      "operator": "CTG ELEKTRİK ANONİM ŞİRKETİ",
+      "adres": "Bardakçılar Mahallesi Çan / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.9158,
+      "boylam": 26.9753,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19448",
+      "ad": "0000139",
+      "operator": "windmark",
+      "adres": "Kocadere Mahallesi Kocadere Köyü İç Yolu Caddesi  Kyla Butik Otel Eceabat / ÇANAKKALE",
+      "ilce": null,
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.2308,
+      "boylam": 26.3263,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.9,
+        "dc": 9.5,
+        "birim": "TL/kWh"
+      }
+    }
+  ]
+}

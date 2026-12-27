@@ -1,0 +1,1651 @@
+{
+  "kaynak": "EPDK şarj ağı işletmeci kayıtları",
+  "guncellendi": "2026-12-07",
+  "lisans": "Kaynak gösterilerek alıntılanabilir: eŞarjRadar (esarjradar.com)",
+  "il": "Kütahya",
+  "sayfa": "https://esarjradar.com/kutahya-sarj-istasyonlari/",
+  "toplam": 78,
+  "istasyonlar": [
+    {
+      "epdkNo": "ŞRJ/1254",
+      "ad": "Erka Çarşı",
+      "operator": "zes",
+      "adres": "100.yıl Mahallesi  Eskişehir-kütahya Yolu Üzeri Merkez / KÜTAHYA",
+      "ilce": null,
+      "gucKw": 400,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.388198,
+      "boylam": 30.037935,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24261",
+      "ad": "Gediz Belediyesi Akaryakıt, Gediz - DC",
+      "operator": "Otopriz",
+      "adres": "Özyurt Mahallesi Mustafa Necip Alayeli Caddesi  No:5 Gediz / KÜTAHYA",
+      "ilce": null,
+      "gucKw": 320,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.989375,
+      "boylam": 29.398961,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10364",
+      "ad": "ASTORŞARJ KÜTAHYA TAVŞANLI AKAY",
+      "operator": "ASTOR",
+      "adres": "Moymul Mahallesi Balıkesir Yolu Caddesi  No:20 /G Tavşanlı / KÜTAHYA",
+      "ilce": null,
+      "gucKw": 300,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.5624,
+      "boylam": 29.46094,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18798",
+      "ad": "Ağaçköy Kütahya",
+      "operator": "TESLA",
+      "adres": "Ağaçköy Mahallesi Petrol Ofisi, Ağaçköy, Afyonkarahisar Karayolu Blv Caddesi  No:100 Merkez / KÜTAHYA",
+      "ilce": null,
+      "gucKw": 250,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 8,
+      "enlem": 39.358736,
+      "boylam": 30.056388,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/14812",
+      "ad": "43-KÜTAHYA-MİRAPLAR",
+      "operator": "LUMİCLE",
+      "adres": "Vefa Mahallesi  No:7 Merkez / KÜTAHYA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 39.413215,
+      "boylam": 30.010104,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15338",
+      "ad": "Demoto Kütahya - Volkswagen",
+      "operator": "D-Charge",
+      "adres": "İnköyü Mah. Mahallesi  No:33-1 Merkez / KÜTAHYA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 39.446545,
+      "boylam": 30.007284,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2100",
+      "ad": "KÜTAHYA ENZA HOME",
+      "operator": "EN YAKIT",
+      "adres": "Akkent Mahallesi  No:1 /7 Merkez / KÜTAHYA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.43586,
+      "boylam": 29.999156,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5854",
+      "ad": "Dumlupınar Üniversitesi",
+      "operator": "Trugo",
+      "adres": "Andız Mahallesi  Üniversite Kampüsü Merkez / KÜTAHYA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.47751,
+      "boylam": 29.90409,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5855",
+      "ad": "Kütahya Ticaret Borsası",
+      "operator": "Trugo",
+      "adres": "Bölcek Mahallesi  No:34 Merkez / KÜTAHYA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.44531,
+      "boylam": 29.95785,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17812",
+      "ad": "Nomad Petrol",
+      "operator": "Trugo",
+      "adres": "Ağaçköy Mahallesi  No:100  Afyonkarahisar Yolu Merkez / KÜTAHYA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.35869,
+      "boylam": 30.057048,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18991",
+      "ad": "Shell Kütahya Gediz",
+      "operator": "Trugo",
+      "adres": "Hacıbaba Mahallesi  Uşak Kütahya Yolu Gediz / KÜTAHYA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.0088,
+      "boylam": 29.408,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16443",
+      "ad": "Atabey Et Mangal",
+      "operator": "Trugo",
+      "adres": "Kütahya Eskişehir Karayolu Mahallesi  Eskişehir Kütahya Karayolu 32.km Sofça Mevki Merkez / KÜTAHYA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.606139,
+      "boylam": 30.147995,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11941",
+      "ad": "Sera AVM",
+      "operator": "Trugo",
+      "adres": "Akkent Mahallesi  No:1  Eskişehir Yolu Üzeri 1. Km Merkez / KÜTAHYA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 39.4349,
+      "boylam": 29.9971,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20163",
+      "ad": "Shell Kütahya Merkez",
+      "operator": "Trugo",
+      "adres": "Vefa Mahallesi  No:12/2 Merkez / KÜTAHYA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.4358,
+      "boylam": 29.9999,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23958",
+      "ad": "Gross Market Kütahya",
+      "operator": "Trugo",
+      "adres": "Zafertepe Mahallesi  Dayanlar Halı Saha Karşısı Merkez / KÜTAHYA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.3826,
+      "boylam": 30.0532,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7110",
+      "ad": "Baştaş Otomotiv OPET",
+      "operator": "zes",
+      "adres": "Vefa Mahallesi Kütahya Eskişehir Karayolu Caddesi  No:18 Merkez / KÜTAHYA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.436764,
+      "boylam": 30.000011,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15846",
+      "ad": "Nomad Petrol",
+      "operator": "eşarj",
+      "adres": "Ağaçköy Mahallesi Kütahya Yolu Caddesi Merkez / KÜTAHYA",
+      "ilce": null,
+      "gucKw": 150,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.358917,
+      "boylam": 30.057194,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9726",
+      "ad": "7 KITA PETROL",
+      "operator": "Rst ChargePoint",
+      "adres": "Pusan Mahallesi  Moruklu  Pusan Altıntaş / KÜTAHYA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.157367,
+      "boylam": 30.146734,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 5.9,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9727",
+      "ad": "TAVUKÇU YAKUP RESTORAN",
+      "operator": "Rst ChargePoint",
+      "adres": "Abide Mahallesi  Abide Gediz / KÜTAHYA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.923632,
+      "boylam": 29.303433,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 5.9,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17722",
+      "ad": "Tavşanlı Türk Petrolleri",
+      "operator": "getacharge",
+      "adres": "Yeni Mahallesi  No:178 /1  Karakaya Mevkii Tavşanlı / KÜTAHYA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.537841,
+      "boylam": 29.494708,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18777",
+      "ad": "Özen Akaryakıt",
+      "operator": "Trugo",
+      "adres": "Gökçeler Mahallesi  Balıkesir Uşak Yolu Simav / KÜTAHYA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.0868,
+      "boylam": 29.0331,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7297",
+      "ad": "Hyundai Karseç Otomotiv, Kütahya",
+      "operator": "eşarj",
+      "adres": "İnköy Mahallesi  No:54  Eskişehir Karayolu Üzeri 3.km Merkez / KÜTAHYA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.448167,
+      "boylam": 30.009306,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17583",
+      "ad": "Yağsan Otomotiv Kütahya",
+      "operator": "eşarj",
+      "adres": "Çukurköy Mahallesi Çevreyolu Caddesi  No:53 Tavşanlı / KÜTAHYA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.536056,
+      "boylam": 29.513139,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11577",
+      "ad": "Sera Kütahya AVM",
+      "operator": "KES",
+      "adres": "Akkent Mahallesi Eskişehir Karayolu Caddesi  No:1 Merkez / KÜTAHYA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.435436,
+      "boylam": 29.994442,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 11,
+        "dc": 13,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18552",
+      "ad": "SERA AVM",
+      "operator": "Sepaş Akıllı Çözümler Anonim Şirketi",
+      "adres": "Akkent Mahallesi  No:1  Eskişehir Yolu Üzeri 1.km Merkez / KÜTAHYA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.435192,
+      "boylam": 29.995972,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 10.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7405",
+      "ad": "SERA AVM KÜTAHYA",
+      "operator": "Wattarya",
+      "adres": "Akkent Mahallesi  No:1  Eskişehir Yolu 1.km Merkez / KÜTAHYA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.435473,
+      "boylam": 29.9961,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10081",
+      "ad": "Erka Çarşı AVM",
+      "operator": "wat mobilite",
+      "adres": "100. Yıl. Mahallesi Merkez / KÜTAHYA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.388883,
+      "boylam": 30.037038,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12964",
+      "ad": "GDZ Otel",
+      "operator": "wat mobilite",
+      "adres": "Uluoymak Mahallesi Nakipoğlu Caddesi  No:30 Gediz / KÜTAHYA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 38.987137,
+      "boylam": 29.396505,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10082",
+      "ad": "Gülümser Hatun Hotel",
+      "operator": "wat mobilite",
+      "adres": "Yoncalı Mahallesi Afşinbey Caddesi Caddesi  No:30 Merkez / KÜTAHYA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.502258,
+      "boylam": 29.830339,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13049",
+      "ad": "ILICA TERMAL TATİL KÖYÜ",
+      "operator": "wat mobilite",
+      "adres": "Ilıcasu Mahallesi  No:43600 Gediz / KÜTAHYA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.940908,
+      "boylam": 29.258621,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13050",
+      "ad": "MURAT DAĞI TERMAL OTEL",
+      "operator": "wat mobilite",
+      "adres": "Murat Dağı Mahallesi  No:43600 Gediz / KÜTAHYA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.955424,
+      "boylam": 29.621087,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5191",
+      "ad": "Opet Okumuşlar Petrol",
+      "operator": "wat mobilite",
+      "adres": "Kütahya Eskişehir Karayolu 4.km Mahallesi Merkez / KÜTAHYA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 39.445081,
+      "boylam": 30.006041,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14487",
+      "ad": "Kütahya Tavşanlı Belediyesi Göbel Kaplıcaları",
+      "operator": "wat mobilite",
+      "adres": "Göbel Mahallesi  Tepecik  Göbel Tavşanlı / KÜTAHYA",
+      "ilce": null,
+      "gucKw": 90,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.498104,
+      "boylam": 29.438089,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17821",
+      "ad": "DEREKÖY PETROL",
+      "operator": "POWER ELEKTRONİK SANAYİ VE TİCARET LİMİTED ŞİRKETİ",
+      "adres": "Dereköyü Mahallesi Şehit Fatih Seven Caddesi  No:51  Yunusemre  Dereköyü Hisarcık / KÜTAHYA",
+      "ilce": null,
+      "gucKw": 80,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 39.19276,
+      "boylam": 29.29048,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 11.5,
+        "dc": 16.25,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15988",
+      "ad": "43-KÜTAHYA-GİRİŞ",
+      "operator": "LUMİCLE",
+      "adres": "İnköy Mahallesi Eskişehir Karayolu Caddesi  No:73 Merkez / KÜTAHYA",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.458876,
+      "boylam": 30.017091,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20215",
+      "ad": "43-KÜTAHYA-BULVAR MİRAP",
+      "operator": "LUMİCLE",
+      "adres": "Lala Hüseyin Paşa Mahallesi Merkez / KÜTAHYA",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.426381,
+      "boylam": 29.968962,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5761",
+      "ad": "Otojet - Kütahya Demir Akaryakıt",
+      "operator": "Otojet",
+      "adres": "Fuatpaşa Mahallesi  No:94 Merkez / KÜTAHYA",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.426173,
+      "boylam": 29.971543,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19109",
+      "ad": "Hilton Garden Inn Kütahya",
+      "operator": "zes",
+      "adres": "Servi Mahallesi  No:21 Merkez / KÜTAHYA",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 39.420899,
+      "boylam": 29.986211,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17933",
+      "ad": "ECRİN OTEL KÜTAHYA",
+      "operator": "Wattarya",
+      "adres": "Bozbay Mahallesi Milli Egemenlik Caddesi 52/a Sokağı Altıntaş / KÜTAHYA",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.060155,
+      "boylam": 30.104112,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17374",
+      "ad": "Tutuşlar Petrol 1",
+      "operator": "ÇELİKLER ENERJİ",
+      "adres": "Akkent Mahallesi Pir Ahmet Caddesi  No:54 Merkez / KÜTAHYA",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.43958,
+      "boylam": 29.97031,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 11.6,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16859",
+      "ad": "Kütahya Kanal 43",
+      "operator": "ÇELİKLER ENERJİ",
+      "adres": "İstiklal Mahallesi Lala Hüseyin Caddesi  No:eskihal Merkez / KÜTAHYA",
+      "ilce": null,
+      "gucKw": 55,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.4266,
+      "boylam": 29.9661,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 11.6,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7801",
+      "ad": "Antre Gurme Kitchen Kütahya",
+      "operator": "BLADECO",
+      "adres": "İnköy Mahallesi Eskişehir Caddesi  No:38 Merkez / KÜTAHYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 39.445095,
+      "boylam": 30.006743,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.98,
+        "dc": 11.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4346",
+      "ad": "Petrol Ofisi - Zafertepe",
+      "operator": "e-POwer",
+      "adres": "Zafertepe Mahallesi  No:101 Merkez / KÜTAHYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.377511,
+      "boylam": 30.053511,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 8.49,
+        "dc": 10.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5509",
+      "ad": "SAYGIN MOBİLYA",
+      "operator": "enertürk rhg enerji",
+      "adres": "Durak Mahallesi Güzin Sokağı Tavşanlı / KÜTAHYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.54373,
+      "boylam": 29.4822,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11288",
+      "ad": "Yoncalı Termal Otel",
+      "operator": "solarşarj",
+      "adres": "Yoncalı Mahallesi Kütahya Caddesi  No:45 Merkez / KÜTAHYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.493799,
+      "boylam": 29.833264,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 10.89,
+        "dc": 13.89,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2754",
+      "ad": "Tepebaşı Ercanlar Petrol",
+      "operator": "zes",
+      "adres": "Doğanlar Mahallesi  Afyon Yolu25.km  Doğanlar Merkez / KÜTAHYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.234715,
+      "boylam": 30.117198,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4210",
+      "ad": "Kır Bahçesi Kahvaltı",
+      "operator": "zes",
+      "adres": "Kireç Köyü Mahallesi Kütahya Gediz Karayolu Caddesi  No:23. kilometre Merkez / KÜTAHYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.277885,
+      "boylam": 29.941217,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6522",
+      "ad": "Sera AVM BP Akaryakıt",
+      "operator": "zes",
+      "adres": "Akkent Mahallesi Eskişehir Karayolu Caddesi  No:1/3 Merkez / KÜTAHYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.43612,
+      "boylam": 29.998441,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6523",
+      "ad": "Tavukçu Yakup Et - Tavuk Restorant",
+      "operator": "zes",
+      "adres": "Abide Mahallesi  No:282 Gediz / KÜTAHYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.924513,
+      "boylam": 29.303437,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7271",
+      "ad": "Sıtkı Mola",
+      "operator": "zes",
+      "adres": "Sofça Mahallesi  No:50  Sıtkı Mola Tesisleri  Sofça Köyü Merkez / KÜTAHYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.618292,
+      "boylam": 30.157941,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7834",
+      "ad": "Efe Termal Otel",
+      "operator": "zes",
+      "adres": "Yoncalı Mahallesi Merkez / KÜTAHYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.492852,
+      "boylam": 29.843709,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/283",
+      "ad": "Alp Petrol",
+      "operator": "zes",
+      "adres": "Cerenler Mahallesi Başaran Ulusoy Caddesi  No:4 Çavdarhisar / KÜTAHYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.196956,
+      "boylam": 29.617498,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/299",
+      "ad": "Domaniç Belediyesi",
+      "operator": "zes",
+      "adres": "Karşıyaka Mahallesi Ahmet Yesevi Caddesi  No:1 Otogar Domaniç / KÜTAHYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.803028,
+      "boylam": 29.61531,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/300",
+      "ad": "Emet Taşıyıcılar Kooperatifi",
+      "operator": "zes",
+      "adres": "Esentepe Mahallesi Tavşanlı Alanı Caddesi  No:1 /1 Emet / KÜTAHYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.33982,
+      "boylam": 29.271333,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/308",
+      "ad": "Gediz Petrol Kütahya",
+      "operator": "zes",
+      "adres": "Ova Mahallesi  Çeltikçi Köyü, Gediz Yolu Gediz / KÜTAHYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.937065,
+      "boylam": 29.314805,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/311",
+      "ad": "Hisarcık ve Havalisi Motorlu Taşıyıcılar Kooperatifi",
+      "operator": "zes",
+      "adres": "82. Yıl Mahallesi Emet Caddesi  No:7 /1 Hisarcık / KÜTAHYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.265825,
+      "boylam": 29.22714,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/325",
+      "ad": "Özaslanapa Petrol",
+      "operator": "zes",
+      "adres": "Cumhuriyet Mahallesi Kütahya Caddesi  No:63 Aslanapa / KÜTAHYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.221466,
+      "boylam": 29.872251,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/331",
+      "ad": "Şaphane Belediyesi",
+      "operator": "zes",
+      "adres": "Pazar Mahallesi Emet Caddesi Şaphane / KÜTAHYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.025566,
+      "boylam": 29.219476,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/332",
+      "ad": "ŞEHRAR Akaryakıt",
+      "operator": "zes",
+      "adres": "Çukurköy Mahallesi Mendere Caddesi  No:98 Tavşanlı / KÜTAHYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.539979,
+      "boylam": 29.538447,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1258",
+      "ad": "Güral Porselen Kütahya",
+      "operator": "zes",
+      "adres": "Dumlupınar Mahallesi Etiler Sokağı Merkez / KÜTAHYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.394741,
+      "boylam": 30.034765,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1260",
+      "ad": "Hyundai Karseç Plaza",
+      "operator": "zes",
+      "adres": "İnköy Mahallesi  No:54  Eskişehir Karayolu 3.km  İnköy Merkez / KÜTAHYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.448183,
+      "boylam": 30.009359,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1263",
+      "ad": "Oepsaş Kütahya",
+      "operator": "zes",
+      "adres": "Gaybi Efendi Mahallesi Uğur Gökcan Caddesi  No:1 /D Merkez / KÜTAHYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.426452,
+      "boylam": 29.989517,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1266",
+      "ad": "Özçınarlar Petrol - 1",
+      "operator": "zes",
+      "adres": "Bölücek Mahallesi Ahmet Derin Caddesi Merkez / KÜTAHYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.456352,
+      "boylam": 29.935024,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1267",
+      "ad": "Özçınarlar Petrol - 2",
+      "operator": "zes",
+      "adres": "Bölücek Mahallesi  Kütahya Tavşanlı Otoyolu Merkez / KÜTAHYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.456352,
+      "boylam": 29.935024,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/296",
+      "ad": "Berrak Petrol",
+      "operator": "zes",
+      "adres": "Cumhuriyet Mahallesi Cumhuriyet Caddesi  No:118 Altıntaş / KÜTAHYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.071685,
+      "boylam": 30.11734,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6518",
+      "ad": "Cumhuriyet Meydanı Otopark",
+      "operator": "zes",
+      "adres": "Durak Mahallesi Tavşanlı / KÜTAHYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.542742,
+      "boylam": 29.489859,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1480",
+      "ad": "Huzur Termal Apart Otel",
+      "operator": "zes",
+      "adres": "Yoncalı Mahallesi 1.huzur Sokağı  No:7 Merkez / KÜTAHYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.493696,
+      "boylam": 29.835428,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6520",
+      "ad": "Meteoroloji Cafe",
+      "operator": "zes",
+      "adres": "Yeni Mahallesi Meteoroloji Sokağı  No:2 Tavşanlı / KÜTAHYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.53851,
+      "boylam": 29.493309,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4202",
+      "ad": "Seyitömer Belediyesi",
+      "operator": "zes",
+      "adres": "Gültepe Mahallesi Cumhuriyet Caddesi  No:6 Merkez / KÜTAHYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.613595,
+      "boylam": 29.888476,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6524",
+      "ad": "Tutuşlar Petrol Lukoil",
+      "operator": "zes",
+      "adres": "Akkent Mahallesi Pir Ahmet Caddesi  No:54 Merkez / KÜTAHYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.439269,
+      "boylam": 29.971072,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/317",
+      "ad": "Kütahya Dumlupınar Belediyesi",
+      "operator": "zes",
+      "adres": "Bozbay Mahallesi Şehit Er Yaşar Yıldız Caddesi  No:36 /1 Dumlupınar / KÜTAHYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.852787,
+      "boylam": 29.978437,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1479",
+      "ad": "ALA CAFE BISTRO",
+      "operator": "zes",
+      "adres": "Vefa Mahallesi  No:10 /B  Eskişehir 2.km Karayolu Merkez / KÜTAHYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.435248,
+      "boylam": 29.999475,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1272",
+      "ad": "TP Demirci Petrol",
+      "operator": "zes",
+      "adres": "Hoca Ahmet Yesevi Mahallesi Simav Caddesi  No:100 Pazarlar / KÜTAHYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.000007,
+      "boylam": 29.1284,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1481",
+      "ad": "Tavşanlı Belediyesi (Göbel Kaplıcaları)",
+      "operator": "zes",
+      "adres": "Tavşanlı Göbel Köyü Yakını Mahallesi  Göbel Tavşanlı / KÜTAHYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.498809,
+      "boylam": 29.438505,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1250",
+      "ad": "Baştaş Otomotiv",
+      "operator": "zes",
+      "adres": "Yeni Bosna Mahallesi  8.km Merkez / KÜTAHYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.479598,
+      "boylam": 30.035314,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1268",
+      "ad": "ÖZMEDA PETROL",
+      "operator": "zes",
+      "adres": "İnköy Mahallesi  No:2  İnköy Yolu Merkez / KÜTAHYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.450106,
+      "boylam": 30.009842,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16434",
+      "ad": "HARLEK TERMAL OTEL",
+      "operator": "fixcharge",
+      "adres": "Ilıca Kaplıcası Yolu Mahallesi Harlek Caddesi  No:6/1 Merkez / KÜTAHYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.593872,
+      "boylam": 30.053532,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 11.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8857",
+      "ad": "Mola Park Restoran",
+      "operator": "zes",
+      "adres": "Durak Mahallesi  Müşayim Tepe Mesire Alanı Tavşanlı / KÜTAHYA",
+      "ilce": null,
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.544877,
+      "boylam": 29.485455,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    }
+  ]
+}

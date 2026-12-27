@@ -1,0 +1,6648 @@
+{
+  "kaynak": "EPDK şarj ağı işletmeci kayıtları",
+  "guncellendi": "2026-12-07",
+  "lisans": "Kaynak gösterilerek alıntılanabilir: eŞarjRadar (esarjradar.com)",
+  "il": "Kocaeli",
+  "sayfa": "https://esarjradar.com/kocaeli-sarj-istasyonlari/",
+  "toplam": 316,
+  "istasyonlar": [
+    {
+      "epdkNo": "ŞRJ/16556",
+      "ad": "Otojet  - O3 Oksijen Dinlenme Tesisleri",
+      "operator": "Otojet",
+      "adres": "Diliskelesi Mahallesi 735 Sokağı  No:50 Dilovası / KOCAELİ",
+      "ilce": "Dilovası",
+      "gucKw": 480,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 8,
+      "enlem": 40.772364,
+      "boylam": 29.519417,
+      "yesilEnerji": false,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16534",
+      "ad": "O3 OKSİJEN DİLOVASI",
+      "operator": "AKSA ŞARJ",
+      "adres": "Diliskelesi Mahallesi 735 Sokağı  No:50 Dilovası / KOCAELİ",
+      "ilce": "Dilovası",
+      "gucKw": 400,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 8,
+      "enlem": 40.773,
+      "boylam": 29.51941,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19046",
+      "ad": "KÖRFEZ PARK ANKARA YÖNÜ",
+      "operator": "AKSA ŞARJ",
+      "adres": "Yavuz Sultan Selim Mahallesi Yaşar Doğru Caddesi  No:777 Körfez / KOCAELİ",
+      "ilce": "Körfez",
+      "gucKw": 400,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.769087,
+      "boylam": 29.797864,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20299",
+      "ad": "KÖRFEZ PARK İSTANBUL YÖNÜ",
+      "operator": "AKSA ŞARJ",
+      "adres": "Yavuz Sultan Selim Mahallesi İzmit İstanbul Otoban Caddesi  No:2 Körfez / KOCAELİ",
+      "ilce": "Körfez",
+      "gucKw": 400,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.770717,
+      "boylam": 29.799288,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18018",
+      "ad": "Mars İş ve Yaşam Merkezi",
+      "operator": "zes",
+      "adres": "Yahyakaptan Mahallesi Elzem Sokağı  No:54 İzmit / KOCAELİ",
+      "ilce": "İzmit",
+      "gucKw": 400,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 8,
+      "enlem": 40.782075,
+      "boylam": 29.974164,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19419",
+      "ad": "Körfez Park Ankara Yönü",
+      "operator": "zes",
+      "adres": "Yavuz Sultan Selim Mahallesi İzmir - İstanbul Otoban Sokağı  No:1/2 Körfez / KOCAELİ",
+      "ilce": "Körfez",
+      "gucKw": 400,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.769341,
+      "boylam": 29.797013,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20295",
+      "ad": "Körfez Park İstanbul Yönü",
+      "operator": "zes",
+      "adres": "Yavuz Sultan Selim Mahallesi İzmit - İstanbul Otoban Caddesi  No:2 Körfez / KOCAELİ",
+      "ilce": "Körfez",
+      "gucKw": 400,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.770684,
+      "boylam": 29.798979,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7231",
+      "ad": "Dedeman Kartepe",
+      "operator": "zes",
+      "adres": "Ataevler Mahallesi Özgürlük Caddesi  No:4B Kartepe / KOCAELİ",
+      "ilce": "Kartepe",
+      "gucKw": 400,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 40.749047,
+      "boylam": 30.041574,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12424",
+      "ad": "Keleşler Kocaeli",
+      "operator": "D-Charge",
+      "adres": "Sanayi Mahallesi D130 Kara Yolu Üzeri Caddesi  No:3 İzmit / KOCAELİ",
+      "ilce": "İzmit",
+      "gucKw": 360,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 9,
+      "enlem": 40.722685,
+      "boylam": 29.947373,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18087",
+      "ad": "O3 Oksijen Dilovası OHT",
+      "operator": "oncharge",
+      "adres": "Diliskelesi Mahallesi 735. Sokağı  No:50 Dilovası / KOCAELİ",
+      "ilce": "Dilovası",
+      "gucKw": 320,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 40.773659,
+      "boylam": 29.520401,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20284",
+      "ad": "Körfez Park İstanbul Yönü",
+      "operator": "EN YAKIT",
+      "adres": "Yavuz Sultan Selim Mahallesi İzmit-istanbul Otoban Caddesi  Tem76 Körfez / KOCAELİ",
+      "ilce": "Körfez",
+      "gucKw": 320,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.77059,
+      "boylam": 29.798471,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23221",
+      "ad": "O3 Oksijen Dilovası OHT",
+      "operator": "Trugo",
+      "adres": "Diliskelesi Mahallesi 735. Sokağı  No:30 Dilovası / KOCAELİ",
+      "ilce": "Dilovası",
+      "gucKw": 320,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.773546,
+      "boylam": 29.520324,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24572",
+      "ad": "Özdilek Kocaeli AVM",
+      "operator": "GIOEV",
+      "adres": "Emekevler Mahallesi D-100 Karayolu Caddesi  No:110 Kartepe / KOCAELİ",
+      "ilce": "Kartepe",
+      "gucKw": 300,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.746536,
+      "boylam": 30.063665,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10411",
+      "ad": "O3 Oksijen Dilovası",
+      "operator": "Trugo",
+      "adres": "Diliskelesi Mahallesi 735 Caddesi  No:50 Dilovası / KOCAELİ",
+      "ilce": "Dilovası",
+      "gucKw": 300,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 8,
+      "enlem": 40.7735,
+      "boylam": 29.5197,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20152",
+      "ad": "İzmit Kocaeli",
+      "operator": "TESLA",
+      "adres": "Sanayi Mahallesi İzmit / KOCAELİ",
+      "ilce": "İzmit",
+      "gucKw": 250,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 8,
+      "enlem": 40.754948,
+      "boylam": 29.947,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/22448",
+      "ad": "E-80 Hatipköy Kocaeli",
+      "operator": "TESLA",
+      "adres": "Hatipköy Mahallesi Kemal Çelebi Caddesi  No:35 İzmit / KOCAELİ",
+      "ilce": "İzmit",
+      "gucKw": 250,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 12,
+      "enlem": 40.773888,
+      "boylam": 29.87305,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/16490",
+      "ad": "41-KOCAELİ-O3-İSTANBULYÖNÜ",
+      "operator": "LUMİCLE",
+      "adres": "Diliskelesi Mahallesi 735 Sokağı  No:50 Dilovası / KOCAELİ",
+      "ilce": "Dilovası",
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.773,
+      "boylam": 29.52,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19302",
+      "ad": "The Green Park Kartepe Resort & Spa",
+      "operator": "Trugo",
+      "adres": "Çepni Mahallesi Kartepe Caddesi Kartepe / KOCAELİ",
+      "ilce": "Kartepe",
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.6428,
+      "boylam": 30.0998,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22086",
+      "ad": "Kartepe Köfteci Yusuf",
+      "operator": "Trugo",
+      "adres": "Emekevler Mahallesi D100 Karayolu Caddesi Kartepe / KOCAELİ",
+      "ilce": "Kartepe",
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 40.75021,
+      "boylam": 30.04504,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24417",
+      "ad": "TEPE RESİDENCE",
+      "operator": "Sepaş Akıllı Çözümler Anonim Şirketi",
+      "adres": "Kabaoğlu Mahallesi  No:1/1 İzmit / KOCAELİ",
+      "ilce": "İzmit",
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.822327,
+      "boylam": 29.933622,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 10.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18739",
+      "ad": "PO Kartepe-Eker",
+      "operator": "5 şarj",
+      "adres": "Uzuntarla Mahallesi D-100 Karayolu Caddesi Caddesi  No:516 Kartepe / KOCAELİ",
+      "ilce": "Kartepe",
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.728775,
+      "boylam": 30.147033,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13136",
+      "ad": "Ateş Akaryakıt",
+      "operator": "ovolt",
+      "adres": "Osmanyılmaz Mahallesi İstanbul Caddesi  No:777 Gebze / KOCAELİ",
+      "ilce": "Gebze",
+      "gucKw": 200,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.791401,
+      "boylam": 29.423841,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16158",
+      "ad": "NAİPOĞLU KUZEY MARMARA OTOBAN GİRİŞİ",
+      "operator": "Sepaş Akıllı Çözümler Anonim Şirketi",
+      "adres": "Yeşilova Mahallesi Kandıra Yolu Caddesi  No:66 İzmit / KOCAELİ",
+      "ilce": "İzmit",
+      "gucKw": 200,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 40.788283,
+      "boylam": 29.977063,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 10.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20344",
+      "ad": "BİLGİLİ KÜLTÜR OKULLARI",
+      "operator": "Sepaş Akıllı Çözümler Anonim Şirketi",
+      "adres": "Karşıyaka Mahallesi Maket Sokağı  No:14 Başiskele / KOCAELİ",
+      "ilce": "Başiskele",
+      "gucKw": 200,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.709811,
+      "boylam": 29.893519,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 10.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23736",
+      "ad": "SAPPHİRE İŞ MERKEZİ",
+      "operator": "Sepaş Akıllı Çözümler Anonim Şirketi",
+      "adres": "Sanayi Mahallesi Kumru Sokağı  No:7 İzmit / KOCAELİ",
+      "ilce": "İzmit",
+      "gucKw": 200,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 40.751544,
+      "boylam": 29.953458,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 10.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24378",
+      "ad": "EFE SOLİN İŞ MERKEZİ - KIZILKAYA ÖNÜ",
+      "operator": "Sepaş Akıllı Çözümler Anonim Şirketi",
+      "adres": "Karadenizliler Mahallesi Fakülte Caddesi  No:67/11 Başiskele / KOCAELİ",
+      "ilce": "Başiskele",
+      "gucKw": 200,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.745106,
+      "boylam": 29.961043,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 10.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8104",
+      "ad": "Shell Kandıra Kavşağı",
+      "operator": "SHELL",
+      "adres": "Körfez Mah. Mahallesi  Kandıra Sapağı, İzmit / KOCAELİ",
+      "ilce": "İzmit",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.762852,
+      "boylam": 29.957791,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/16528",
+      "ad": "Shell İzmit Sahil",
+      "operator": "SHELL",
+      "adres": "Sanayi Mahallesi Tufanoğlu Sokağı İzmit / KOCAELİ",
+      "ilce": "İzmit",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.725256,
+      "boylam": 29.940635,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/21222",
+      "ad": "Shell Şekerpınar",
+      "operator": "SHELL",
+      "adres": "Cumhuriyet Mahallesi Muhsin Yazıcıoğlu Caddesi  No:120 Çayırova / KOCAELİ",
+      "ilce": "Çayırova",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.8653,
+      "boylam": 29.3797,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/8271",
+      "ad": "Shell Sapanca OHT Kuzey",
+      "operator": "SHELL",
+      "adres": "Acısu Mahallesi Sapanca Yolu Caddesi  No:226  Tepetarla Kınalı Sakarya Otoyolu Kartepe / KOCAELİ",
+      "ilce": "Kartepe",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 10,
+      "enlem": 40.727931,
+      "boylam": 30.071461,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/8272",
+      "ad": "Shell Sapanca OHT Güney",
+      "operator": "SHELL",
+      "adres": "Acısu Mahallesi Sapanca Yolu Caddesi Koru Sokağı  No:38  Tepetarla Kınalı Sakarya Otoyolu Kartepe / KOCAELİ",
+      "ilce": "Kartepe",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 10,
+      "enlem": 40.727431,
+      "boylam": 30.069031,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/12673",
+      "ad": "GEBKİM Akaryakıt İstasyonu",
+      "operator": "solarşarj",
+      "adres": "Demirciler Osb Mahallesi Dilovası / KOCAELİ",
+      "ilce": "Dilovası",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.810115,
+      "boylam": 29.565751,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.89,
+        "dc": 13.89,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15510",
+      "ad": "Aykan Gebze - Volkswagen",
+      "operator": "D-Charge",
+      "adres": "Tatlıkuyu Mahallesi 1319/2 Sokağı  No:26/A - İç Kapı: 3 Gebze / KOCAELİ",
+      "ilce": "Gebze",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.794644,
+      "boylam": 29.442824,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13087",
+      "ad": "Polat Kocaeli - Volkswagen",
+      "operator": "D-Charge",
+      "adres": "Karadenizliler Mahallesi D-130 Yan Yol Caddesi  No:252 Başiskele / KOCAELİ",
+      "ilce": "Başiskele",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 40.7518,
+      "boylam": 29.960513,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8958",
+      "ad": "İzmit Kuzey OHT",
+      "operator": "oncharge",
+      "adres": "Eseler Mahallesi  No:52/A  Kuzey Marmara Otoyolu İzmit / KOCAELİ",
+      "ilce": "İzmit",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 40.795605,
+      "boylam": 30.079108,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5649",
+      "ad": "İzmit Güney OHT",
+      "operator": "oncharge",
+      "adres": "Eseler Mahallesi Kuzey Marmara Otoyolu Caddesi  No:53/a İzmit / KOCAELİ",
+      "ilce": "İzmit",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 40.795036,
+      "boylam": 30.075042,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18615",
+      "ad": "Sevindikli Kuzey OHT",
+      "operator": "oncharge",
+      "adres": "Kutluca Mahallesi  Kuzey Marmara Otoyolu Körfez / KOCAELİ",
+      "ilce": "Körfez",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 40.89013,
+      "boylam": 29.713085,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18727",
+      "ad": "Sevindikli Güney OHT",
+      "operator": "oncharge",
+      "adres": "Kutluca Mahallesi  Kuzey Marmara Otoyolu Körfez / KOCAELİ",
+      "ilce": "Körfez",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 40.889117,
+      "boylam": 29.710605,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12157",
+      "ad": "Gebze Center AVM",
+      "operator": "tunçmatik",
+      "adres": "Tatlıkuyu Mahallesi Gebze Center Caddesi Gebze / KOCAELİ",
+      "ilce": "Gebze",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.796456,
+      "boylam": 29.441842,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14367",
+      "ad": "GATE 41 AVM",
+      "operator": "EN YAKIT",
+      "adres": "Maşukiye Mahallesi Sapanca Yolu Caddesi Kartepe / KOCAELİ",
+      "ilce": "Kartepe",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.704,
+      "boylam": 30.140888,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14691",
+      "ad": "OPET ÇELİKKESER PETROL",
+      "operator": "EN YAKIT",
+      "adres": "Sapanca Yolu Caddesi Necati Cumalı Sokağı  No:4 Kartepe / KOCAELİ",
+      "ilce": "Kartepe",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.749355,
+      "boylam": 30.044481,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2005",
+      "ad": "TUNÇ PARK",
+      "operator": "EN YAKIT",
+      "adres": "Dinlenme Tesisleri Caddesi  Hatipköy İzmit / KOCAELİ",
+      "ilce": "İzmit",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.774343,
+      "boylam": 29.873554,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19479",
+      "ad": "Körfez Park Ankara Yönü",
+      "operator": "EN YAKIT",
+      "adres": "Yavuz Sultan Selim Mahallesi Yaşar Doğu Caddesi  No:777 Körfez / KOCAELİ",
+      "ilce": "Körfez",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.76915,
+      "boylam": 29.797147,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20305",
+      "ad": "Akgünler Otomotiv, İzmit - DC",
+      "operator": "Otopriz",
+      "adres": "Sanayi Mahallesi  No:83 İzmit / KOCAELİ",
+      "ilce": "İzmit",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.743147,
+      "boylam": 29.944556,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11448",
+      "ad": "KMO SEVİNDİKLİ OHT GÜNEY DC-1, DC-2",
+      "operator": "beefull",
+      "adres": "Sevindikli Mahallesi Kmo Kutluca 0-7 Caddesi  Kmo Kutluca 0-7 Sevindikli Körfez / KOCAELİ",
+      "ilce": "Körfez",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.889154,
+      "boylam": 29.709737,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11449",
+      "ad": "KMO SEVİNDİKLİ OHT KUZEY DC-1, DC-2",
+      "operator": "beefull",
+      "adres": "Sevindikli Mahallesi Kmo Kutluca 0-7 Caddesi  Kmo Kutluca 0-7 Sevindikli Körfez / KOCAELİ",
+      "ilce": "Körfez",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.890344,
+      "boylam": 29.709915,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11010",
+      "ad": "ASTORŞARJ OKSİJEN 03 DİLOVASI",
+      "operator": "ASTOR",
+      "adres": "Diliskelesi Mahallesi 735 Sokağı  No:50 Dilovası / KOCAELİ",
+      "ilce": "Dilovası",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.77343,
+      "boylam": 29.51945,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6066",
+      "ad": "Bekirpaşa Shell",
+      "operator": "Trugo",
+      "adres": "Yahyakaptan Mahallesi Karayolu Caddesi İzmit / KOCAELİ",
+      "ilce": "İzmit",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.780201,
+      "boylam": 29.9729,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11259",
+      "ad": "Shell Ilıcadere",
+      "operator": "Trugo",
+      "adres": "Yeniköy Mahallesi Başiskele / KOCAELİ",
+      "ilce": "Başiskele",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.7063,
+      "boylam": 29.8789,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13245",
+      "ad": "Sevindikli OHT İstanbul Yönü",
+      "operator": "Trugo",
+      "adres": "Kutluca Mahallesi  No:26  Kuzey Marmara Otoyolu Körfez / KOCAELİ",
+      "ilce": "Körfez",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.890078,
+      "boylam": 29.714025,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13246",
+      "ad": "Sevindikli OHT Ankara Yönü",
+      "operator": "Trugo",
+      "adres": "Kutluca Mahallesi  No:26  Kuzey Marmara Otoyolu Körfez / KOCAELİ",
+      "ilce": "Körfez",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.889187,
+      "boylam": 29.709263,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6728",
+      "ad": "Bilişim Vadisi Açık Otopark",
+      "operator": "Trugo",
+      "adres": "Muallimköy Mahallesi Deniz Caddesi  No:143 Gebze / KOCAELİ",
+      "ilce": "Gebze",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.791896,
+      "boylam": 29.511162,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4112",
+      "ad": "Total Energies İzmit Güney Tesisi",
+      "operator": "Trugo",
+      "adres": "Eseler Mahallesi  Total Energies Güneytesisi İzmit / KOCAELİ",
+      "ilce": "İzmit",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.794412,
+      "boylam": 30.075751,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4114",
+      "ad": "Total Energies İzmit Kuzey Tesisi",
+      "operator": "Trugo",
+      "adres": "Eseler Mahallesi  Total Energies Kuzey Tesisi İzmit / KOCAELİ",
+      "ilce": "İzmit",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.795853,
+      "boylam": 30.076517,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7825",
+      "ad": "TEM 76 Ankara Yönü",
+      "operator": "Trugo",
+      "adres": "Yavuz Sultan Selim Mahallesi  No:1 Körfez / KOCAELİ",
+      "ilce": "Körfez",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.776,
+      "boylam": 29.7987,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7844",
+      "ad": "TEM 76  İstanbul Yönü",
+      "operator": "Trugo",
+      "adres": "Yavuz Sultan Selim Mahallesi  No:1 Körfez / KOCAELİ",
+      "ilce": "Körfez",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.771063,
+      "boylam": 29.7978,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7258",
+      "ad": "Kocaeli Valiliği",
+      "operator": "Trugo",
+      "adres": "Körfez Mahallesi Ankara Karayolu Caddesi  No:129 İzmit / KOCAELİ",
+      "ilce": "İzmit",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.76443,
+      "boylam": 29.945551,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7840",
+      "ad": "İzmit NCity AVM",
+      "operator": "Trugo",
+      "adres": "Karabaş Mahallesi  Ncıty Avm İç Yolu İzmit / KOCAELİ",
+      "ilce": "İzmit",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.76107,
+      "boylam": 29.93403,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13667",
+      "ad": "İzmit Outlet Center",
+      "operator": "Trugo",
+      "adres": "Sanayi Mahallesi İzmit / KOCAELİ",
+      "ilce": "İzmit",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.755,
+      "boylam": 29.947,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14353",
+      "ad": "Shell Körfez Sanayi",
+      "operator": "Trugo",
+      "adres": "Yeni Yalı Mahallesi Hızır Reis Caddesi  No:88 Körfez / KOCAELİ",
+      "ilce": "Körfez",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.766,
+      "boylam": 29.7768,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10882",
+      "ad": "Köfteci Yusuf Başiskele",
+      "operator": "Trugo",
+      "adres": "Ovacık Mahallesi Başiskele / KOCAELİ",
+      "ilce": "Başiskele",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 40.75998,
+      "boylam": 29.97415,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15382",
+      "ad": "Simetrik Mühendislik-2",
+      "operator": "Trugo",
+      "adres": "Karadenizliler Mahallesi Ordulu Caddesi  No:30 Başiskele / KOCAELİ",
+      "ilce": "Başiskele",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.7444,
+      "boylam": 29.9637,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17663",
+      "ad": "Köfteci Yusuf Başiskele 2",
+      "operator": "Trugo",
+      "adres": "Ovacık Mahallesi  No:18 Başiskele / KOCAELİ",
+      "ilce": "Başiskele",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.76,
+      "boylam": 29.973884,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18074",
+      "ad": "Köfteci Yusuf Dilovası",
+      "operator": "Trugo",
+      "adres": "Tavşancıl Mahallesi Şakir Çeşme Caddesi  No:34/B Dilovası / KOCAELİ",
+      "ilce": "Dilovası",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.77389,
+      "boylam": 29.58531,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19012",
+      "ad": "Shell Bayramoğlu",
+      "operator": "Trugo",
+      "adres": "Osmangazi Mahallesi Fatih Sultan Mehmet Caddesi  No:111 Darıca / KOCAELİ",
+      "ilce": "Darıca",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.7913,
+      "boylam": 29.3674,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19891",
+      "ad": "Bilişim Vadisi 1-3B Açık Otopark",
+      "operator": "Trugo",
+      "adres": "Muallimköy Mahallesi Deniz Caddesi  No:143/5 Gebze / KOCAELİ",
+      "ilce": "Gebze",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.7919,
+      "boylam": 29.511,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20504",
+      "ad": "Shell Ilıcadere-2",
+      "operator": "Trugo",
+      "adres": "Atakent Mahallesi Atatürk Caddesi Başiskele / KOCAELİ",
+      "ilce": "Başiskele",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.706,
+      "boylam": 29.879,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22505",
+      "ad": "Şekerpınar Petrol Ofisi",
+      "operator": "Trugo",
+      "adres": "Şekerpınar Mahallesi Balcılar Sokağı  No:1/B Çayırova / KOCAELİ",
+      "ilce": "Çayırova",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.8633,
+      "boylam": 29.3908,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16492",
+      "ad": "GATE 41 AVM",
+      "operator": "AKSA ŞARJ",
+      "adres": "Maşukiye Mahallesi Akçeşme Sokağı Kartepe / KOCAELİ",
+      "ilce": "Kartepe",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.703477,
+      "boylam": 30.141658,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6570",
+      "ad": "Ekcan Park, Kocaeli",
+      "operator": "eşarj",
+      "adres": "Ovacık Mahallesi D-100 Karayolu Caddesi  No:20 İzmit / KOCAELİ",
+      "ilce": "İzmit",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.760111,
+      "boylam": 29.974667,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13146",
+      "ad": "Outlet Center İzmit, Kocaeli",
+      "operator": "eşarj",
+      "adres": "Sanayi Mahallesi  No:6 Gebze / KOCAELİ",
+      "ilce": "Gebze",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 40.755194,
+      "boylam": 29.946972,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/408",
+      "ad": "Gebze Center AVM, Kocaeli",
+      "operator": "eşarj",
+      "adres": "Tatlıkuyu Mahallesi  No:310 Gebze / KOCAELİ",
+      "ilce": "Gebze",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 11,
+      "enlem": 40.79526,
+      "boylam": 29.4425,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16319",
+      "ad": "Kocaeli Kobi Organize Bölgesi, Dilovası",
+      "operator": "eşarj",
+      "adres": "Osb Bölgesi Mahallesi 3. Caddesi  No:17 Dilovası / KOCAELİ",
+      "ilce": "Dilovası",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.872694,
+      "boylam": 29.565611,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20488",
+      "ad": "ASTORŞARJ GEBZE HAPPY INN HOTEL",
+      "operator": "ASTOR",
+      "adres": "Osman Yılmaz Mahallesi 633/2 Sokağı  No:55 Gebze / KOCAELİ",
+      "ilce": "Gebze",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.791082,
+      "boylam": 29.427705,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21425",
+      "ad": "ASTORŞARJ İZMİT ARASTAPARK AVM",
+      "operator": "ASTOR",
+      "adres": "Yahyakaptan Mahallesi Akasyalar Caddesi  No:24 İzmit / KOCAELİ",
+      "ilce": "İzmit",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 40.767013,
+      "boylam": 29.976087,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24087",
+      "ad": "ASTORŞARJ DİLOVASI RAFGRUP",
+      "operator": "ASTOR",
+      "adres": "Kobi Osb Mahallesi 26 Sokağı  No:10,41455 Dilovası / KOCAELİ",
+      "ilce": "Dilovası",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.873255,
+      "boylam": 29.563107,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9542",
+      "ad": "Pause Park",
+      "operator": "zes",
+      "adres": "Hatipköy Mahallesi Kemal Çelebi Caddesi  No:1 İzmit / KOCAELİ",
+      "ilce": "İzmit",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.774101,
+      "boylam": 29.873199,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2707",
+      "ad": "Yetkincan Gıda",
+      "operator": "zes",
+      "adres": "Uzunçiftlik Mahallesi Akmeşe Yolu Caddesi  No:30 Kartepe / KOCAELİ",
+      "ilce": "Kartepe",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.754758,
+      "boylam": 30.050524,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4259",
+      "ad": "O3 Dilovası yeni tesis",
+      "operator": "zes",
+      "adres": "Diliskelesi Mahallesi 735. Sokağı  No:50 Dilovası / KOCAELİ",
+      "ilce": "Dilovası",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 8,
+      "enlem": 40.772941,
+      "boylam": 29.520048,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14736",
+      "ad": "Meydan AVM Kocaeli",
+      "operator": "zes",
+      "adres": "Ovacık Mahallesi D-100 Karayolu Caddesi  No:28 Başiskele / KOCAELİ",
+      "ilce": "Başiskele",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.759471,
+      "boylam": 29.978122,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20532",
+      "ad": "Gebze Center AVM",
+      "operator": "zes",
+      "adres": "Tatlukuyu Mahallesi Güney Yan Yol Caddesi  No:310 Gebze / KOCAELİ",
+      "ilce": "Gebze",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 8,
+      "enlem": 40.796066,
+      "boylam": 29.442425,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13891",
+      "ad": "Outlet Center İzmit",
+      "operator": "zes",
+      "adres": "Sanayi Mahallesi İzmit / KOCAELİ",
+      "ilce": "İzmit",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 40.75524,
+      "boylam": 29.946776,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20766",
+      "ad": "Özdilek Kocaeli AVM",
+      "operator": "zes",
+      "adres": "Emekevler Mahallesi  No:110  D100 Kartepe / KOCAELİ",
+      "ilce": "Kartepe",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.746533,
+      "boylam": 30.063685,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14590",
+      "ad": "Mc Donald's Çayırova",
+      "operator": "zes",
+      "adres": "Cumhuriyet Mahallesi Muhsin Yazıcığlu Caddesi  No:113 Çayırova / KOCAELİ",
+      "ilce": "Çayırova",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.865098,
+      "boylam": 29.378867,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13706",
+      "ad": "SOCAR BENZİN İSTASYONU",
+      "operator": "efish",
+      "adres": "Şekerpınar Mahallesi Fevzi Çakmak Caddesi  No:44 Çayırova / KOCAELİ",
+      "ilce": "Çayırova",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.85382,
+      "boylam": 29.394551,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14991",
+      "ad": "GATE 41 SAPANCA",
+      "operator": "gotedygo",
+      "adres": "Çayiçi Mahallesi Kayacan Caddesi Kartepe / KOCAELİ",
+      "ilce": "Kartepe",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.703623,
+      "boylam": 30.140266,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17429",
+      "ad": "ZIRHLI GROSS BAŞİSKELE",
+      "operator": "gotedygo",
+      "adres": "Ovacık Mahallesi Alsancak Caddesi  No:248 Başiskele / KOCAELİ",
+      "ilce": "Başiskele",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 40.753995,
+      "boylam": 29.964423,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24303",
+      "ad": "GEBZE PLASTİKÇİLER OSB",
+      "operator": "gotedygo",
+      "adres": "İnonü Gebze Plastikçiler Osb Mahallesi  No:1 Gebze / KOCAELİ",
+      "ilce": "Gebze",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.841416,
+      "boylam": 29.436465,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15698",
+      "ad": "PO İzmit (Karlas)",
+      "operator": "5 şarj",
+      "adres": "Sanayi Mahallesi Mahallesi Bağdat Caddesi Caddesi  No:112 İzmit / KOCAELİ",
+      "ilce": "İzmit",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.74861,
+      "boylam": 29.95451,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10868",
+      "ad": "Öztorun Oto Kocaeli",
+      "operator": "5 şarj",
+      "adres": "Yenişehir Mahallesi Araç Sokağı  No:55 İzmit / KOCAELİ",
+      "ilce": "İzmit",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 40.772945,
+      "boylam": 29.968474,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18864",
+      "ad": "PO Gölcük-Toprak Petrol",
+      "operator": "5 şarj",
+      "adres": "Çiftlik Mahallesi Gölcük / KOCAELİ",
+      "ilce": "Gölcük",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.706912,
+      "boylam": 29.849025,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16485",
+      "ad": "O3 Dilovası",
+      "operator": "5 şarj",
+      "adres": "Diliskelesi Mahallesi 735.sokak Sokağı  No:50 Dilovası / KOCAELİ",
+      "ilce": "Dilovası",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.773,
+      "boylam": 29.52,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13555",
+      "ad": "Opet Çağlın Petrol",
+      "operator": "wat mobilite",
+      "adres": "Maşukiye Mahallesi Sapanca Caddesi  No:649/1 Kartepe / KOCAELİ",
+      "ilce": "Kartepe",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.716968,
+      "boylam": 30.130985,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21828",
+      "ad": "Opet Öz Nida",
+      "operator": "wat mobilite",
+      "adres": "Yeşilova Mahallesi Yeni Kandıra  Yolu Caddesi  No:160 İzmit / KOCAELİ",
+      "ilce": "İzmit",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.799295,
+      "boylam": 29.995086,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17445",
+      "ad": "Zeplin Bilişim Vadisi",
+      "operator": "ZEPLİN CAR rental",
+      "adres": "Muallimköy Mahallesi Deniz Caddesi  No:143/5 Gebze / KOCAELİ",
+      "ilce": "Gebze",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.780419,
+      "boylam": 29.503675,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.5,
+        "dc": 10.3,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9410",
+      "ad": "Mutlukent Fitness-G",
+      "operator": "POWERŞARJ",
+      "adres": "Yenikent Mahallesi 2477 Sokağı Gebze / KOCAELİ",
+      "ilce": "Gebze",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 40.82833,
+      "boylam": 29.4222,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4037",
+      "ad": "KMO İZMİT OHT GÜNEY 1 ve KMO İZMİT OHT GÜNEY 2",
+      "operator": "beefull",
+      "adres": "Eseler Mahallesi  No:53/A  Kuzey Marmara Otoyolu İzmit Oht İzmit / KOCAELİ",
+      "ilce": "İzmit",
+      "gucKw": 160,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 40.794924,
+      "boylam": 30.075526,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4038",
+      "ad": "KMO İZMİT OHT KUZEY 1 ve KMO İZMİT OHT KUZEY 2",
+      "operator": "beefull",
+      "adres": "Eseler Mahallesi  No:52/A  Kuzey Marmara Otoyolu İzmit Oht İzmit / KOCAELİ",
+      "ilce": "İzmit",
+      "gucKw": 160,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 40.795509,
+      "boylam": 30.080352,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5040",
+      "ad": "Özel Çağın Göz Hastanesi",
+      "operator": "zes",
+      "adres": "Yahyakaptan Mahallesi Demokrasi Caddesi  No:38 İzmit / KOCAELİ",
+      "ilce": "İzmit",
+      "gucKw": 160,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.764299,
+      "boylam": 29.96718,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19091",
+      "ad": "KOCAELİ ÜNİVERSİTESİ BÜYÜK -AÇIK OTOPARK",
+      "operator": "Sepaş Akıllı Çözümler Anonim Şirketi",
+      "adres": "Kabaoğlu Mahallesi  No:558 İzmit / KOCAELİ",
+      "ilce": "İzmit",
+      "gucKw": 160,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.826085,
+      "boylam": 29.920775,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 10.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20343",
+      "ad": "TURANAY TURİZM",
+      "operator": "Sepaş Akıllı Çözümler Anonim Şirketi",
+      "adres": "Ovacık Mahallesi Cevher Sokağı  No:11 Başiskele / KOCAELİ",
+      "ilce": "Başiskele",
+      "gucKw": 160,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.738286,
+      "boylam": 29.988725,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 10.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20707",
+      "ad": "DEVA ÖZAKÇA YOĞURT",
+      "operator": "Sepaş Akıllı Çözümler Anonim Şirketi",
+      "adres": "Fatih Sultan Mehmet Mahallesi Sapanca Yolu Caddesi Kartepe / KOCAELİ",
+      "ilce": "Kartepe",
+      "gucKw": 160,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.722617,
+      "boylam": 30.106246,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 10.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24383",
+      "ad": "MOBESKO",
+      "operator": "Sepaş Akıllı Çözümler Anonim Şirketi",
+      "adres": "Hacıhalim Mahallesi E-5 Karayolu Üstü Caddesi  No:267 Kartepe / KOCAELİ",
+      "ilce": "Kartepe",
+      "gucKw": 160,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.753502,
+      "boylam": 30.002425,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 10.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20177",
+      "ad": "Mitza Park",
+      "operator": "EN YAKIT",
+      "adres": "Körfez Mahallesi Liman Caddesi  No:38 Başiskele / KOCAELİ",
+      "ilce": "Başiskele",
+      "gucKw": 159,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.713555,
+      "boylam": 29.911528,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23168",
+      "ad": "Sarnıçhan İş Merkezi, Körfez - DC",
+      "operator": "Otopriz",
+      "adres": "Kuzey Mahallesi Cahit Zarifoğlu Caddesi  No:13 Körfez / KOCAELİ",
+      "ilce": "Körfez",
+      "gucKw": 159,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.761846,
+      "boylam": 29.78711,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15940",
+      "ad": "Kartepe Belediyesi",
+      "operator": "Trugo",
+      "adres": "Fatif Sultan Mehmet Mahallesi Akşemsettin Caddesi Kartepe / KOCAELİ",
+      "ilce": "Kartepe",
+      "gucKw": 150,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.7358,
+      "boylam": 30.0276,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15953",
+      "ad": "ASTORŞARJ İZMİT BATH FIT SPA",
+      "operator": "ASTOR",
+      "adres": "Yenişehir Mahallesi  No:ÖZDAĞ TİCARET 31 İzmit / KOCAELİ",
+      "ilce": "İzmit",
+      "gucKw": 150,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.76291,
+      "boylam": 29.962,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19120",
+      "ad": "KARTEPE BELEDİYESİ AÇIK OTOPARK",
+      "operator": "Sepaş Akıllı Çözümler Anonim Şirketi",
+      "adres": "Fatih Sultan Mehmet Mahallesi Hanımağa Caddesi  No:14 Kartepe / KOCAELİ",
+      "ilce": "Kartepe",
+      "gucKw": 150,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 40.736073,
+      "boylam": 30.027388,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 10.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16083",
+      "ad": "PO Kandıra",
+      "operator": "5 şarj",
+      "adres": "Çarşı Mahallesi İzmit Sokağı  No:49 Kandıra / KOCAELİ",
+      "ilce": "Kandıra",
+      "gucKw": 150,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.0643,
+      "boylam": 30.1506,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14821",
+      "ad": "PO Çayırova (Demirler)",
+      "operator": "5 şarj",
+      "adres": "Yeni Mahalle Mahallesi Ali Haydar Efendi Caddesi  No:52/A Çayırova / KOCAELİ",
+      "ilce": "Çayırova",
+      "gucKw": 150,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.817502,
+      "boylam": 29.367103,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8010",
+      "ad": "DARICA STATION OTEL",
+      "operator": "MULTI FORCE",
+      "adres": "İstasyon Mahallesi Güney Yan Yol Caddesi Gebze / KOCAELİ",
+      "ilce": "Gebze",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.79071,
+      "boylam": 29.40452,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 10.5,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13233",
+      "ad": "Kocaeli 1 – Pasha Palas",
+      "operator": "SOLARGIZE",
+      "adres": "Yenişehir Mahallesi Demokrasi Caddesi  No:23 İzmit / KOCAELİ",
+      "ilce": "İzmit",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.763001,
+      "boylam": 29.963858,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4007",
+      "ad": "ÖGEL KARDESLER OTOMOTİV",
+      "operator": "Elaris Elektrikli Araç Şarj Hizmetleri",
+      "adres": "Acısu Mahallesi Sapanca Yolu Cad. Caddesi  No:374 Kartepe / KOCAELİ",
+      "ilce": "Kartepe",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 40.7237,
+      "boylam": 30.1025,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 10,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10608",
+      "ad": "Arslanbey OSB",
+      "operator": "CheckPoint",
+      "adres": "Arslanbey Osb Mahallesi 1. Caddesi  No:2 Kartepe / KOCAELİ",
+      "ilce": "Kartepe",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.721818,
+      "boylam": 30.050081,
+      "yesilEnerji": false,
+      "mekanTuru": "sanayi",
+      "fiyat": {
+        "ac": 6.49,
+        "dc": 8.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9619",
+      "ad": "Ncity AVM Kocaeli",
+      "operator": "CheckPoint",
+      "adres": "Karabaş Mahallesi Oramiral Salim Dervişoğlu Caddesi İzmit / KOCAELİ",
+      "ilce": "İzmit",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.759493,
+      "boylam": 29.933891,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 6.49,
+        "dc": 8.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10866",
+      "ad": "Körfezkent Çarşı",
+      "operator": "CheckPoint",
+      "adres": "Yavuz Sultan Selim Mahallesi Körfez / KOCAELİ",
+      "ilce": "Körfez",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.775056,
+      "boylam": 29.799629,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 6.49,
+        "dc": 8.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13835",
+      "ad": "TAYSAD KOCAELİ",
+      "operator": "volti",
+      "adres": "Tosb Otomotiv Mahallesi 1.cad Caddesi  No:10 Çayırova / KOCAELİ",
+      "ilce": "Çayırova",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.86581,
+      "boylam": 29.40808,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3162",
+      "ad": "EGS ÇELİK SANAYİ LTD. ŞTİ.",
+      "operator": "G-Charge",
+      "adres": "Yaylacık Mahallesi Basra Sokağı  No:1A Başiskele / KOCAELİ",
+      "ilce": "Başiskele",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.728955,
+      "boylam": 29.981991,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19398",
+      "ad": "Darıca Alpet",
+      "operator": "MYZCO",
+      "adres": "Piri Reis Mahallesi Tuzla Sokağı  No:329 Darıca / KOCAELİ",
+      "ilce": "Darıca",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.787784,
+      "boylam": 29.365733,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 11.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19511",
+      "ad": "Alpet Çayırova",
+      "operator": "MYZCO",
+      "adres": "Şekerpınar Mahallesi Turgut Özal Caddesi  No:3/A Çayırova / KOCAELİ",
+      "ilce": "Çayırova",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.860457,
+      "boylam": 29.386382,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 11.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14052",
+      "ad": "Güzeller, Gebze DC",
+      "operator": "Otopriz",
+      "adres": "İnönü Mahallesi Farabi Caddesi  No:5 Gebze / KOCAELİ",
+      "ilce": "Gebze",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.839699,
+      "boylam": 29.432975,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23597",
+      "ad": "Türköz Park Sitesi, Körfez – DC",
+      "operator": "Otopriz",
+      "adres": "Mimar Sinan Mahallesi Dalbastı Sokağı Körfez / KOCAELİ",
+      "ilce": "Körfez",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.771319,
+      "boylam": 29.74284,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10388",
+      "ad": "41 BURDA AVM",
+      "operator": "VOLTRUN",
+      "adres": "Sanayi, Mahallesi  No:7 İzmit / KOCAELİ",
+      "ilce": "İzmit",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.756828,
+      "boylam": 29.946521,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7480",
+      "ad": "Gebze Teknopark",
+      "operator": "Trugo",
+      "adres": "Kemal Nehrozoğlu Caddesi 400. Sokağı Gebze / KOCAELİ",
+      "ilce": "Gebze",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 40.847567,
+      "boylam": 29.42662,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11696",
+      "ad": "Bageni Restaurant Ormanya",
+      "operator": "Trugo",
+      "adres": "Uzuntarla Mahallesi 309. Sokağı  No:63 Kartepe / KOCAELİ",
+      "ilce": "Kartepe",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 40.73275,
+      "boylam": 30.15891,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16439",
+      "ad": "Volvo Truck",
+      "operator": "Trugo",
+      "adres": "Karadenizliler Mahallesi İskefiye Caddesi  No:66 İzmit / KOCAELİ",
+      "ilce": "İzmit",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.7819,
+      "boylam": 29.9757,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19546",
+      "ad": "Darıca Petek Fırın",
+      "operator": "Trugo",
+      "adres": "Nenehatun Mahallesi Tuzla Caddesi  No:230 Darıca / KOCAELİ",
+      "ilce": "Darıca",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.7785,
+      "boylam": 29.3794,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19547",
+      "ad": "Gebze Emlak Konut 3.Etap Açık Otopark",
+      "operator": "Trugo",
+      "adres": "Kirazpınar Mahallesi 2744. Sokağı  Emlak Konut 3. Etap Gebze / KOCAELİ",
+      "ilce": "Gebze",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.8257,
+      "boylam": 29.4611,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20427",
+      "ad": "Başiskele Alpet Akaryakıt İstasyonu",
+      "operator": "Trugo",
+      "adres": "Körfez Mahallesi  No:88/A  D 130 Karayolu Başiskele / KOCAELİ",
+      "ilce": "Başiskele",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.7123,
+      "boylam": 29.9179,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23215",
+      "ad": "Gebze Teknopark",
+      "operator": "Trugo",
+      "adres": "Gebze Osb Mahallesi Kemal Nehrozoğlu Caddesi  No:47 Gebze / KOCAELİ",
+      "ilce": "Gebze",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.847567,
+      "boylam": 29.4266,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/410",
+      "ad": "Mengerler, Kocaeli",
+      "operator": "eşarj",
+      "adres": "Emek Mahallesi D100 Karayolu Caddesi  No:108 Kartepe / KOCAELİ",
+      "ilce": "Kartepe",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.747073,
+      "boylam": 30.062274,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2425",
+      "ad": "Nazer Otomotiv, Kocaeli",
+      "operator": "eşarj",
+      "adres": "Köşklüçeşme Mahallesi 573 Sokağı  No:5 Gebze / KOCAELİ",
+      "ilce": "Gebze",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.791367,
+      "boylam": 29.40618,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2426",
+      "ad": "Zirve Otomotiv, Kocaeli",
+      "operator": "eşarj",
+      "adres": "13 Caddesi  No:161/63  İzmit Sanayi İzmit / KOCAELİ",
+      "ilce": "İzmit",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.744511,
+      "boylam": 29.94971,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2867",
+      "ad": "The Green Park Hotel, Kartepe",
+      "operator": "eşarj",
+      "adres": "Çep Mahallesi Kartepe Caddesi  No:222 Kartepe / KOCAELİ",
+      "ilce": "Kartepe",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.653889,
+      "boylam": 30.096639,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3822",
+      "ad": "Nar Eğitim Kurumları, Kocaeli",
+      "operator": "eşarj",
+      "adres": "Kerpe Caddesi  No:13/A  Yayla  Kıncılı Kandıra / KOCAELİ",
+      "ilce": "Kandıra",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.124028,
+      "boylam": 30.201667,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6568",
+      "ad": "Mipasan Makine, Kocaeli",
+      "operator": "eşarj",
+      "adres": "Sırasöğütler Mahallesi Çelikoğlu Caddesi  No:117 Darıca / KOCAELİ",
+      "ilce": "Darıca",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.792667,
+      "boylam": 29.389222,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7603",
+      "ad": "Aytemiz, Gençerler, Kocaeli",
+      "operator": "eşarj",
+      "adres": "Sanayi Mahallesi D-130 Karayolu Üzeri Caddesi  Yazlik Gölcük / KOCAELİ",
+      "ilce": "Gölcük",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.705917,
+      "boylam": 29.872222,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10265",
+      "ad": "Kılıç Petrol, Kocaeli",
+      "operator": "eşarj",
+      "adres": "Dilovası Osb Mahallesi D-400 Sokağı  No:7/1A Gebze / KOCAELİ",
+      "ilce": "Gebze",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.801306,
+      "boylam": 29.526389,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10570",
+      "ad": "Brisa (Altınlas), Kocaeli",
+      "operator": "eşarj",
+      "adres": "Tavşanlı Mahallesi Komürcüoğlu Caddesi Gebze / KOCAELİ",
+      "ilce": "Gebze",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 40.805778,
+      "boylam": 29.484806,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12826",
+      "ad": "Özel Medar Hastanesi, Gölcük, Kocaeli",
+      "operator": "eşarj",
+      "adres": "Çiftlik Mahallesi 4179. Sokağı  No:1 Gölcük / KOCAELİ",
+      "ilce": "Gölcük",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.706,
+      "boylam": 29.848083,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14173",
+      "ad": "Haseller Çelik, Kocaeli",
+      "operator": "eşarj",
+      "adres": "Sanayi Mahallesi Kuzey Sokağı  No:10 İzmit / KOCAELİ",
+      "ilce": "İzmit",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 40.749861,
+      "boylam": 29.952556,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12453",
+      "ad": "Gör-Tan Otomotiv, Kocaeli",
+      "operator": "eşarj",
+      "adres": "Köşklü Çeşme Mahallesi İstanbul Caddesi  No:91 Gebze / KOCAELİ",
+      "ilce": "Gebze",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 40.791083,
+      "boylam": 29.406306,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19685",
+      "ad": "Hyundai Fertan Otomotiv",
+      "operator": "ROYAL",
+      "adres": "Sanayi Mahallesi Nazar Sokağı  No:18 İzmit / KOCAELİ",
+      "ilce": "İzmit",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.735679,
+      "boylam": 29.955089,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7736",
+      "ad": "ÇOBAN TİCARET",
+      "operator": "BÖLGEM mobilite",
+      "adres": "Karadenizliler Mahallesi Yaz Sokağı  No:5 Başiskele / KOCAELİ",
+      "ilce": "Başiskele",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.7546,
+      "boylam": 29.9633,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.59,
+        "dc": 12.39,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24219",
+      "ad": "BÖLGEM MÜHENDİSLİK",
+      "operator": "BÖLGEM mobilite",
+      "adres": "Ovacık Mahallesi Ali İslam Caddesi  No:13A Başiskele / KOCAELİ",
+      "ilce": "Başiskele",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 40.744649,
+      "boylam": 29.974216,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.59,
+        "dc": 12.39,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24251",
+      "ad": "TADU BLACK OFFİCE",
+      "operator": "BÖLGEM mobilite",
+      "adres": "Körfez Mahallesi Ankara Karayolu Caddesi  No:12 İzmit / KOCAELİ",
+      "ilce": "İzmit",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 40.762156,
+      "boylam": 29.957233,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.59,
+        "dc": 12.39,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24351",
+      "ad": "VADİ EVLERİ 2",
+      "operator": "gotedygo",
+      "adres": "Yenikent Mahallesi  No:157/1 Derince / KOCAELİ",
+      "ilce": "Derince",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.777146,
+      "boylam": 29.817615,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24379",
+      "ad": "EFE SOLİN İŞ MERKEZİ - CİĞERCİ ÖNÜ",
+      "operator": "Sepaş Akıllı Çözümler Anonim Şirketi",
+      "adres": "Karadenizliler Mahallesi Fakülte Caddesi  No:69/1 Başiskele / KOCAELİ",
+      "ilce": "Başiskele",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.745907,
+      "boylam": 29.959795,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 10.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24380",
+      "ad": "DİVAN DELUXE İŞ MERKEZİ",
+      "operator": "Sepaş Akıllı Çözümler Anonim Şirketi",
+      "adres": "Körfez Mahallesi Yemen Sokağı  No:6/A/1 Başiskele / KOCAELİ",
+      "ilce": "Başiskele",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.710912,
+      "boylam": 29.923098,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 10.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24415",
+      "ad": "KAVANİUM ÇARŞI AVM",
+      "operator": "Sepaş Akıllı Çözümler Anonim Şirketi",
+      "adres": "Alikahya Atatürk Mahallesi Pazar Sokağı  No:5 İzmit / KOCAELİ",
+      "ilce": "İzmit",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.767227,
+      "boylam": 30.004345,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 10.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17970",
+      "ad": "TAM ŞARJ - NEGMAR ESKİHİSAR DC",
+      "operator": "TAMŞARJ",
+      "adres": "Eskihisar Mah Mahallesi Eskihisar Feribot Yolu Cad No 3/1/1 Caddesi Gebze / KOCAELİ",
+      "ilce": "Gebze",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.76812,
+      "boylam": 29.424707,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21027",
+      "ad": "KOÇASLANLAR MOTORLU ARAÇLAR KOCAELİ",
+      "operator": "ŞARJSTART",
+      "adres": "İbrikdere Mahallesi  No:361 Kartepe / KOCAELİ",
+      "ilce": "Kartepe",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 40.736676,
+      "boylam": 30.110924,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.75,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16908",
+      "ad": "PO Aktürk Derince",
+      "operator": "5 şarj",
+      "adres": "Deniz Mahallesi Hürriyet Sokağı  No:97 Derince / KOCAELİ",
+      "ilce": "Derince",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.757,
+      "boylam": 29.8378,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12186",
+      "ad": "41 Burda AVM",
+      "operator": "wat mobilite",
+      "adres": "Ömer Türkçakal Bulvarı Mahallesi İzmit / KOCAELİ",
+      "ilce": "İzmit",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.75675,
+      "boylam": 29.94691,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12626",
+      "ad": "Ford Esoto Kocaeli",
+      "operator": "wat mobilite",
+      "adres": "Sanayi Mahallesi D-130 Yanyol Caddesi  No:79 Merkez / KOCAELİ",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.741455,
+      "boylam": 29.954529,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14143",
+      "ad": "Koçtaş Kocaeli",
+      "operator": "wat mobilite",
+      "adres": "Sanayi Mahallesi  No:71 İzmit / KOCAELİ",
+      "ilce": "İzmit",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.751135,
+      "boylam": 29.94978,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14396",
+      "ad": "Opet Karamanoğulları",
+      "operator": "wat mobilite",
+      "adres": "Karşıyaka Mahallesi Latife Hanım Caddesi  No:4 Başiskele / KOCAELİ",
+      "ilce": "Başiskele",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.708528,
+      "boylam": 29.89505,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19639",
+      "ad": "ÖZTÜRK GRUP GENEL MÜDÜRLÜK",
+      "operator": "MEHMETÇİK ENERJİ GRUBU",
+      "adres": "Yahyakaptan Mahallesi Şehit Ali İhsan Çakmak Caddesi  No:54 İzmit / KOCAELİ",
+      "ilce": "İzmit",
+      "gucKw": 100,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.77266,
+      "boylam": 29.96943,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 10.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10845",
+      "ad": "Acar Lastik",
+      "operator": "CheckPoint",
+      "adres": "Çarşı Mahallesi Sanayi Caddesi Kandıra / KOCAELİ",
+      "ilce": "Kandıra",
+      "gucKw": 90,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.067906,
+      "boylam": 30.147432,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 6.49,
+        "dc": 8.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2865",
+      "ad": "La Bella Clinic'a, Kocaeli",
+      "operator": "eşarj",
+      "adres": "Tatlıkuyu Mahallesi 1313 Sokağı  No:2 Gebze / KOCAELİ",
+      "ilce": "Gebze",
+      "gucKw": 90,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.794917,
+      "boylam": 29.435306,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13029",
+      "ad": "İMES ORGANİZE SANAYİ BÖLGESİ",
+      "operator": "POWER ELEKTRONİK SANAYİ VE TİCARET LİMİTED ŞİRKETİ",
+      "adres": "Çerkeşli Osb Mahallesi  No:2 Dilovası / KOCAELİ",
+      "ilce": "Dilovası",
+      "gucKw": 90,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 40.829338,
+      "boylam": 29.570577,
+      "yesilEnerji": false,
+      "mekanTuru": "sanayi",
+      "fiyat": {
+        "ac": 11.5,
+        "dc": 16.25,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20709",
+      "ad": "TUANA 3. ETAP",
+      "operator": "BÖLGEM mobilite",
+      "adres": "Topçular Mahallesi  No:172 D Önü İzmit / KOCAELİ",
+      "ilce": "İzmit",
+      "gucKw": 88,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.7783,
+      "boylam": 29.9371,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.59,
+        "dc": 12.39,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23639",
+      "ad": "Çamlık Konakları, Kandıra - DC",
+      "operator": "Otopriz",
+      "adres": "Çarşı Mahallesi İzmit Caddesi  No:51/53 Kandıra / KOCAELİ",
+      "ilce": "Kandıra",
+      "gucKw": 80,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.064313,
+      "boylam": 30.149391,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13502",
+      "ad": "KARTEPE 41 PETROL",
+      "operator": "MEHMETÇİK ENERJİ GRUBU",
+      "adres": "Emekevler Mahallesi D-100 Karayolu Caddesi  No:100 Kartepe / KOCAELİ",
+      "ilce": "Kartepe",
+      "gucKw": 80,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 40.7472,
+      "boylam": 30.0597,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 10.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15417",
+      "ad": "TÜRKÖZ PETROL",
+      "operator": "ovolt",
+      "adres": "Yavuz Sultan Selim Mahallesi Mevlana Caddesi  No:242 Körfez / KOCAELİ",
+      "ilce": "Körfez",
+      "gucKw": 80,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.774624,
+      "boylam": 29.803204,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15623",
+      "ad": "EFE AKARYAKIT SANAYİ",
+      "operator": "ovolt",
+      "adres": "Sanayi Mahallesi İzmit / KOCAELİ",
+      "ilce": "İzmit",
+      "gucKw": 80,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.751569,
+      "boylam": 29.949315,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15624",
+      "ad": "EFE AKARYAKIT YEŞİLOVA",
+      "operator": "ovolt",
+      "adres": "Yeşilova Mahallesi İzmit / KOCAELİ",
+      "ilce": "İzmit",
+      "gucKw": 80,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.791414,
+      "boylam": 29.980448,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16246",
+      "ad": "Değirmendere Migros",
+      "operator": "QC QUIKŞARJ",
+      "adres": "Değirmendere Merkez Mahallesi Devlet Karayolu Sokağı  No:50 Gölcük / KOCAELİ",
+      "ilce": "Gölcük",
+      "gucKw": 80,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.717531,
+      "boylam": 29.773376,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18558",
+      "ad": "ÖZKARAARSLAN PETROL OFİSİ-İZMİT",
+      "operator": "Sepaş Akıllı Çözümler Anonim Şirketi",
+      "adres": "Körfez Mahallesi Ankara Karayolu Caddesi  No:135 İzmit / KOCAELİ",
+      "ilce": "İzmit",
+      "gucKw": 80,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.763006,
+      "boylam": 29.947324,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 10.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24377",
+      "ad": "ASLANBEY PETROL OFİSİ",
+      "operator": "Sepaş Akıllı Çözümler Anonim Şirketi",
+      "adres": "Sarımeşe Mahallesi Suadiye Caddesi  No:25/A Kartepe / KOCAELİ",
+      "ilce": "Kartepe",
+      "gucKw": 80,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.725011,
+      "boylam": 30.05759,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 10.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6320",
+      "ad": "Petrol Ofisi - Kocaeli Üniversitesi",
+      "operator": "e-POwer",
+      "adres": "Sanayi Mahallesi  No:34 İzmit / KOCAELİ",
+      "ilce": "İzmit",
+      "gucKw": 75,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.743821,
+      "boylam": 29.943954,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 8.49,
+        "dc": 10.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16159",
+      "ad": "SEPAŞ MÜŞTERİ HİZMETLERİ OTOPARKI",
+      "operator": "Sepaş Akıllı Çözümler Anonim Şirketi",
+      "adres": "Yahyakaptan Mahallesi Şevval Sokağı  No:4/1 İzmit / KOCAELİ",
+      "ilce": "İzmit",
+      "gucKw": 72,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 40.772845,
+      "boylam": 29.969447,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 10.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4939",
+      "ad": "BİLİŞİM VADİSİ TEKNOPARK / GEBZE",
+      "operator": "INTERDATA",
+      "adres": "Muallim Mahallesi Deniz Caddesi  No:143 Gebze / KOCAELİ",
+      "ilce": "Gebze",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 40.788662,
+      "boylam": 29.510084,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 6.1,
+        "dc": 7.7,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7170",
+      "ad": "VP-ŞEKERPINAR HİLTON GARDEN",
+      "operator": "ar armaksis ar verdepunto",
+      "adres": "Cumhuriyet Mahallesi Muhsin Yazıcıoğlu Caddesi  No:117 Çayırova / KOCAELİ",
+      "ilce": "Çayırova",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.866373,
+      "boylam": 29.378004,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.25,
+        "dc": 9.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3137",
+      "ad": "Otojet Görpet",
+      "operator": "Otojet",
+      "adres": "Ovacık Mahallesi D-100 Karoyolu Caddesi  No:14 Başiskele / KOCAELİ",
+      "ilce": "Başiskele",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.760358,
+      "boylam": 29.972974,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/411",
+      "ad": "Otopratik (Symbol AVM), Kocaeli",
+      "operator": "eşarj",
+      "adres": "Ovacık Mahallesi D-100 Karayolu Caddesi  No:28/B Başiskele / KOCAELİ",
+      "ilce": "Başiskele",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "CHAdeMO",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 40.758399,
+      "boylam": 29.978406,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6645",
+      "ad": "ZÜMRA PETROL",
+      "operator": "BÖLGEM mobilite",
+      "adres": "Şekerpınar Mahallesi Muhsin Yazıcıoğlu Caddesi  No:106 Çayırova / KOCAELİ",
+      "ilce": "Çayırova",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.8621,
+      "boylam": 29.3879,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.59,
+        "dc": 12.39,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8416",
+      "ad": "ENSAR ALÜMİNYUM",
+      "operator": "BÖLGEM mobilite",
+      "adres": "Karadenizliler Mahallesi Ördekli Sokağı  No:21 Başiskele / KOCAELİ",
+      "ilce": "Başiskele",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.7477,
+      "boylam": 29.9626,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.59,
+        "dc": 12.39,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13391",
+      "ad": "41 MEHMETÇİK KÖRFEZ",
+      "operator": "MEHMETÇİK ENERJİ GRUBU",
+      "adres": "Barbaros Mahallesi Eşref Bitlis Caddesi Caddesi  No:227 Körfez / KOCAELİ",
+      "ilce": "Körfez",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.7664,
+      "boylam": 29.7732,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 10.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13430",
+      "ad": "AKME PETROL",
+      "operator": "MEHMETÇİK ENERJİ GRUBU",
+      "adres": "Çakırcaali Mh. Mahallesi  No:24  Mantarcılar Mevkii Kandıra / KOCAELİ",
+      "ilce": "Kandıra",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 41.0437,
+      "boylam": 30.1245,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 10.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15311",
+      "ad": "GEBZE OSB 2",
+      "operator": "ŞARJEN",
+      "adres": "Şahabettin Bilgisu Caddesi 1600 Sokağı Gebze / KOCAELİ",
+      "ilce": "Gebze",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 40.8488,
+      "boylam": 29.423,
+      "yesilEnerji": false,
+      "mekanTuru": "sanayi",
+      "fiyat": {
+        "ac": 8.95,
+        "dc": 10.95,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17627",
+      "ad": "ALTERNATİF PETROL",
+      "operator": "ovolt",
+      "adres": "Körfez Mahallesi Ankara Karayolu Caddesi  No:10 İzmit / KOCAELİ",
+      "ilce": "İzmit",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.762145,
+      "boylam": 29.956384,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1110",
+      "ad": "41 Burda AVM",
+      "operator": "zes",
+      "adres": "Sanayi Mahallesi  No:7 İzmit / KOCAELİ",
+      "ilce": "İzmit",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.757001,
+      "boylam": 29.947612,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1132",
+      "ad": "Symbol AVM Kocaeli",
+      "operator": "zes",
+      "adres": "Ovacık Mahallesi  No:34  D-100 Karayolu Başiskele / KOCAELİ",
+      "ilce": "Başiskele",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.758005,
+      "boylam": 29.979932,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11502",
+      "ad": "Güzeller OSB Big Shop",
+      "operator": "zes",
+      "adres": "İnönü Mahallesi  No:2  Gebze Güzeller Osb Gebze / KOCAELİ",
+      "ilce": "Gebze",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.835508,
+      "boylam": 29.436738,
+      "yesilEnerji": true,
+      "mekanTuru": "sanayi",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1601",
+      "ad": "Dolphin Center",
+      "operator": "zes",
+      "adres": "Körfez Mahallesi Sanayi Caddesi Berk Sokağı  No:1 İzmit / KOCAELİ",
+      "ilce": "İzmit",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 40.764089,
+      "boylam": 29.939215,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9259",
+      "ad": "Karamürsel Belediyesi",
+      "operator": "zes",
+      "adres": "4 Temmuz Mahallesi Cumhuriyet Caddesi  No:2 Karamürsel / KOCAELİ",
+      "ilce": "Karamürsel",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.692116,
+      "boylam": 29.61652,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13714",
+      "ad": "Atakent Cihan Hastanesi",
+      "operator": "zes",
+      "adres": "Yenişehir Mahallesi Başak Caddesi  No:33 İzmit / KOCAELİ",
+      "ilce": "İzmit",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.770234,
+      "boylam": 29.96103,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14598",
+      "ad": "Strada Meydan Başiskele",
+      "operator": "zes",
+      "adres": "Mahmutpaşa Mahallesi Karamürsel Caddesi  No:339 Başiskele / KOCAELİ",
+      "ilce": "Başiskele",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 40.727252,
+      "boylam": 29.960102,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1134",
+      "ad": "Wellborn Luxury Hotel",
+      "operator": "zes",
+      "adres": "Sahil Mahallesi Cevher Dudayev Caddesi  No:53 Başiskele / KOCAELİ",
+      "ilce": "Başiskele",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.715385,
+      "boylam": 29.923252,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11507",
+      "ad": "Ramada Plaza by Wyndham İzmit",
+      "operator": "zes",
+      "adres": "Yahya Kaptan Mahallesi Şehit Ergün Köncü Sokağı  No:10 İzmit / KOCAELİ",
+      "ilce": "İzmit",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.769871,
+      "boylam": 29.970548,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17768",
+      "ad": "Gate 41 Maşukiye",
+      "operator": "zes",
+      "adres": "Maşukiye Mahallesi Sapanca Yolu Caddesi  No:700G Kartepe / KOCAELİ",
+      "ilce": "Kartepe",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.70357,
+      "boylam": 30.140299,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7241",
+      "ad": "Toyota Plaza Kaya",
+      "operator": "zes",
+      "adres": "Körfez Mahallesi Karayolu Sokağı  No:24 İzmit / KOCAELİ",
+      "ilce": "İzmit",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.761782,
+      "boylam": 29.961256,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2172",
+      "ad": "Metro Market İzmit",
+      "operator": "zes",
+      "adres": "Hacı Halim Mahallesi Ankara Caddesi  Köşeköy Kartepe / KOCAELİ",
+      "ilce": "Kartepe",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 40.757297,
+      "boylam": 29.99455,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8768",
+      "ad": "ZIRHLI MARKET GEBZE",
+      "operator": "gotedygo",
+      "adres": "Beylikbağı Belediye Mah. Mahallesi Yeni Bağdat Cad. Caddesi Bina No:229 Sokağı Gebze / KOCAELİ",
+      "ilce": "Gebze",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 40.79842,
+      "boylam": 29.389865,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11520",
+      "ad": "DOLPHİN CENTER",
+      "operator": "Wattarya",
+      "adres": "Körfez Mahallesi  No:1 İzmit / KOCAELİ",
+      "ilce": "İzmit",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.764088,
+      "boylam": 29.939701,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14060",
+      "ad": "Opet Sarıhanlar",
+      "operator": "wat mobilite",
+      "adres": "Eşme Mahallesi D-100 Karayolu Caddesi  No:737/A Kartepe / KOCAELİ",
+      "ilce": "Kartepe",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.732372,
+      "boylam": 30.186876,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24299",
+      "ad": "Zeplin İlayda Bilişim",
+      "operator": "ZEPLİN CAR rental",
+      "adres": "Yenişehir Mahallesi  No:52 A İzmit / KOCAELİ",
+      "ilce": "İzmit",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.763132,
+      "boylam": 29.964338,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.5,
+        "dc": 10.3,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4000",
+      "ad": "Doris Petrol",
+      "operator": "Elaris Elektrikli Araç Şarj Hizmetleri",
+      "adres": "Karadenizliler Mahallesi Kd-130 Karayolu Caddesi  No:282 Başiskele / KOCAELİ",
+      "ilce": "Başiskele",
+      "gucKw": 50,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.7537,
+      "boylam": 29.9614,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 10,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3466",
+      "ad": "TRYP BY WYNDHAM",
+      "operator": "Elaris Elektrikli Araç Şarj Hizmetleri",
+      "adres": "Körfez Mahallesi Liman Caddesi  No:88 Başiskele / KOCAELİ",
+      "ilce": "Başiskele",
+      "gucKw": 50,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 40.714732,
+      "boylam": 29.919121,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 10,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14223",
+      "ad": "Demirtaş Akaryakıt",
+      "operator": "ovolt",
+      "adres": "İstasyon Mahallesi Güney Yanyol Caddesi  No:172 Gebze / KOCAELİ",
+      "ilce": "Gebze",
+      "gucKw": 50,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.786576,
+      "boylam": 29.42353,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22051",
+      "ad": "PO Çayırova-Karaca",
+      "operator": "5 şarj",
+      "adres": "Akse Mahallesi 544. Sokağı  No:4 Çayırova / KOCAELİ",
+      "ilce": "Çayırova",
+      "gucKw": 50,
+      "soketler": [
+        "CCS2",
+        "CHAdeMO"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.838455,
+      "boylam": 29.407981,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8281",
+      "ad": "Shell Kirazpınarı",
+      "operator": "SHELL",
+      "adres": "Sultan Orhan Mahallesi Terminal Caddesi  No:25 Gebze / KOCAELİ",
+      "ilce": "Gebze",
+      "gucKw": 45,
+      "soketler": [
+        "CCS2",
+        "CHAdeMO",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 40.80937,
+      "boylam": 29.46035,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/10020",
+      "ad": "İLHAN ÇINAR MEYDAN OTOPARK",
+      "operator": "fixcharge",
+      "adres": "Kayacık Mah. Mahallesi İnönü Sk Sokağı  No:44 Karamürsel / KOCAELİ",
+      "ilce": "Karamürsel",
+      "gucKw": 30,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 40.693424,
+      "boylam": 29.613777,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 11.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9872",
+      "ad": "Batu Elektroteknik",
+      "operator": "Electrise",
+      "adres": "İstasyon Mahallesi Ankara Caddesi  No:99 Kartepe / KOCAELİ",
+      "ilce": "Kartepe",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.752536,
+      "boylam": 30.026447,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.5,
+        "dc": 10,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22651",
+      "ad": "ENG Grup Petrol",
+      "operator": "Elaris Elektrikli Araç Şarj Hizmetleri",
+      "adres": "Halıdere Yeni Mahallesi  No:6 Gölcük / KOCAELİ",
+      "ilce": "Gölcük",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 40.71789,
+      "boylam": 29.76671,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 10,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16891",
+      "ad": "DEMİR GRUP",
+      "operator": "MITHRA POD",
+      "adres": "Kuzey Mahallesi Burcu Sokağı  No:28 Körfez / KOCAELİ",
+      "ilce": "Körfez",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.75916,
+      "boylam": 29.7985,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 15.59,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9360",
+      "ad": "ARAMAN PETROL",
+      "operator": "Monokon elektrik",
+      "adres": "Kaymaz Köyü Omurcalı Mevkii Mahallesi  No:17 Kandıra / KOCAELİ",
+      "ilce": "Kandıra",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.938277,
+      "boylam": 30.25974,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 8.5,
+        "dc": 10.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4331",
+      "ad": "Petrol Ofisi - Dilovası O.S.B",
+      "operator": "e-POwer",
+      "adres": "Sakarya Caddesi Mahallesi  No:10  Dilovası Organize Sanayi Bölgesi: - , Parsel:1 ) Gebze / KOCAELİ",
+      "ilce": "Gebze",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.80553,
+      "boylam": 29.495994,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 8.49,
+        "dc": 10.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3885",
+      "ad": "KİPA AVM DERİNCE",
+      "operator": "MİGGO",
+      "adres": "Deniz Mahallesi Ergenekon Caddesi  No:2 Derince / KOCAELİ",
+      "ilce": "Derince",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.758698,
+      "boylam": 29.849533,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19523",
+      "ad": "Türk Telekom Kocaeli Yahyakaptan Binası",
+      "operator": "E4 ŞARJ",
+      "adres": "Yahyakaptan Mahallesi Salkım Söğüt Caddesi  No:11 İzmit / KOCAELİ",
+      "ilce": "İzmit",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.7698,
+      "boylam": 29.972918,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13784",
+      "ad": "Zeplin Başiskele Şahintürk",
+      "operator": "ZEPLİN CAR rental",
+      "adres": "Ovacık Mahallesi Çuhane Caddesi  No:239 /1 Başiskele / KOCAELİ",
+      "ilce": "Başiskele",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.727466,
+      "boylam": 30.000631,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.5,
+        "dc": 10.3,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7783",
+      "ad": "POWER ELEKTRONİK FRİGOSO AC ŞARJ İSTASYONU",
+      "operator": "POWER ELEKTRONİK SANAYİ VE TİCARET LİMİTED ŞİRKETİ",
+      "adres": "Sultanorhan Mahallesi Gebze / KOCAELİ",
+      "ilce": "Gebze",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.794575,
+      "boylam": 29.439593,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 11.5,
+        "dc": 16.25,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6393",
+      "ad": "POWER ELEKTRONİK TEKNODOR 1 AC ŞARJ İSTASYONU",
+      "operator": "POWER ELEKTRONİK SANAYİ VE TİCARET LİMİTED ŞİRKETİ",
+      "adres": "Sultanorhan Mahallesi Koşuyolu Caddesi  No:31 Gebze / KOCAELİ",
+      "ilce": "Gebze",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.794624,
+      "boylam": 29.439889,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 11.5,
+        "dc": 16.25,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6394",
+      "ad": "POWER ELEKTRONİK TEKNODOR 2 AC ŞARJ İSTASYONU",
+      "operator": "POWER ELEKTRONİK SANAYİ VE TİCARET LİMİTED ŞİRKETİ",
+      "adres": "Sultanorhan Mahallesi Koşuyolu Caddesi  No:31 Gebze / KOCAELİ",
+      "ilce": "Gebze",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.794574,
+      "boylam": 29.439846,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 11.5,
+        "dc": 16.25,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5616",
+      "ad": "TÜVTÜRK Araç Muayene İstasyonu-Köseköy/KOCAELİ",
+      "operator": "TÜVTURK",
+      "adres": "Köseköy Mahallesi Ezgi Caddesi  No:5 Kartepe / KOCAELİ",
+      "ilce": "Kartepe",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.73824,
+      "boylam": 29.99495,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3369",
+      "ad": "DOĞUŞ DİJİTAL ENERJİ-ELİTE HOTEL DARICA",
+      "operator": "dgdoğuşgıda",
+      "adres": "Cami Mahallesi Öğretmen Zatiye Çelemen Sokağı  No:16 Darıca / KOCAELİ",
+      "ilce": "Darıca",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 40.75696,
+      "boylam": 29.3806,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7670",
+      "ad": "YELKENKAYA OTEL - BAYRAMOĞLU",
+      "operator": "dgdoğuşgıda",
+      "adres": "Piri Reis Mahallesi Yelkenkaya Caddesi  No:69 /A BLOK Darıca / KOCAELİ",
+      "ilce": "Darıca",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.77754,
+      "boylam": 29.35285,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13639",
+      "ad": "PARADİSE HOTEL BAYRAMOĞLU",
+      "operator": "dgdoğuşgıda",
+      "adres": "Bayramoğlu Mahallesi F.s.mehmet Caddesi Darıca / KOCAELİ",
+      "ilce": "Darıca",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.78871,
+      "boylam": 29.34292,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11483",
+      "ad": "GEBKİM  Cami Otoparkı",
+      "operator": "solarşarj",
+      "adres": "Çerkeşli Mahallesi Şafak Türkay Caddesi Dilovası / KOCAELİ",
+      "ilce": "Dilovası",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.813504,
+      "boylam": 29.556945,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.89,
+        "dc": 13.89,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21658",
+      "ad": "Gebkim Otel",
+      "operator": "solarşarj",
+      "adres": "Demirciler Osb Mahallesi Burak Sancı Caddesi  No:5 Dilovası / KOCAELİ",
+      "ilce": "Dilovası",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 10,
+      "enlem": 40.811049,
+      "boylam": 29.565234,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 10.89,
+        "dc": 13.89,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4163",
+      "ad": "GSM CHARGE TOPRAK ENDÜSTRİ",
+      "operator": "GSM CHARGE",
+      "adres": "Yaylacık Mahallesi Halilağa Caddesi  No:No:1 Başiskele / KOCAELİ",
+      "ilce": "Başiskele",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.731128,
+      "boylam": 29.981547,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5965",
+      "ad": "VZX / KARAASLAN KAMPING",
+      "operator": "VİZYONEKS",
+      "adres": "Servetiye Mahallesi  No:7  Servetiye Camii Dere Mevkii Başiskele / KOCAELİ",
+      "ilce": "Başiskele",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.63967,
+      "boylam": 29.9382,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4438",
+      "ad": "DÜNYAGÖZ İZMİT DC30",
+      "operator": "Q Charge",
+      "adres": "Kadıköy Mahallesi  No:2 İzmit / KOCAELİ",
+      "ilce": "İzmit",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.76558,
+      "boylam": 29.94314,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24106",
+      "ad": "Gebze Center AVM",
+      "operator": "D-Charge",
+      "adres": "Tatlıkuyu Mahallesi Güney Yanyolu Caddesi  No:310 Gebze / KOCAELİ",
+      "ilce": "Gebze",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 14,
+      "enlem": 40.79654,
+      "boylam": 29.442759,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2041",
+      "ad": "KMO Bilişim Vadisi Batı",
+      "operator": "oncharge",
+      "adres": "Demirciler Mahallesi Köprü Sokağı  No:49 Dilovası / KOCAELİ",
+      "ilce": "Dilovası",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.852619,
+      "boylam": 29.537577,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2042",
+      "ad": "KMO Bilişim Vadisi Doğu",
+      "operator": "oncharge",
+      "adres": "Demirciler Mahallesi Köprü Sokağı  No:51 Dilovası / KOCAELİ",
+      "ilce": "Dilovası",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.853347,
+      "boylam": 29.538874,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13829",
+      "ad": "Güzeller, Gebze - AC 1, AC 2",
+      "operator": "Otopriz",
+      "adres": "İnönü Gebze Güzeller Osb Mahallesi Aşık Veysel Sokağı  No:1/1 Gebze / KOCAELİ",
+      "ilce": "Gebze",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.8352,
+      "boylam": 29.4367,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22756",
+      "ad": "Avlu 112 Sitesi, İzmit - AC 1, AC 2",
+      "operator": "Otopriz",
+      "adres": "Abaoğlu Mahallesi Umuttepe Kampüsü Yolu Caddesi  No:442 İzmit / KOCAELİ",
+      "ilce": "İzmit",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.822274,
+      "boylam": 29.935919,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4915",
+      "ad": "TOGER - GEBZE TEKNOPARK",
+      "operator": "TOGER",
+      "adres": "Barış Mahallesi Koşuyolu Caddesi  Marmara Teknokent Gebze / KOCAELİ",
+      "ilce": "Gebze",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 8,
+      "enlem": 40.790442,
+      "boylam": 29.462809,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.39,
+        "dc": 11.39,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22896",
+      "ad": "Gebze Toki Dilovası 1",
+      "operator": "otoWATT",
+      "adres": "Köseler Mahallesi Gebze / KOCAELİ",
+      "ilce": "Gebze",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 40.86321,
+      "boylam": 29.587647,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22898",
+      "ad": "Gebze Toki Dilovası 2",
+      "operator": "otoWATT",
+      "adres": "Köseler Mahallesi Gebze / KOCAELİ",
+      "ilce": "Gebze",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 40.863273,
+      "boylam": 29.586071,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22899",
+      "ad": "Gebze Toki Dilovası 3",
+      "operator": "otoWATT",
+      "adres": "Köseler Mahallesi Gebze / KOCAELİ",
+      "ilce": "Gebze",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.862588,
+      "boylam": 29.58625,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6201",
+      "ad": "ŞARJON CANSU TATİL KÖYÜ",
+      "operator": "ŞARJON",
+      "adres": "Soğuksu Mah. Mahallesi Çiftlik Caddesi Caddesi Asma Sk. Sokağı  No:No:2  Cansu Alabalık Tesisleri Kartepe / KOCAELİ",
+      "ilce": "Kartepe",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.705586,
+      "boylam": 30.155376,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4434",
+      "ad": "Bir Mekanik",
+      "operator": "ŞARJON",
+      "adres": "Sanayi Mahallesi Kozalı Sokağı  No:F BLOK NO: 10F İÇ KAPI NO: 7 İzmit / KOCAELİ",
+      "ilce": "İzmit",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.753856,
+      "boylam": 29.955534,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6675",
+      "ad": "ŞARJON MAŞUKİYE YAZICI KÖY EVİ RESTAURANT ŞARJ İSTASYONU",
+      "operator": "ŞARJON",
+      "adres": "Maşukiye Mahallesi Ardıçlı Sokağı  No:6 Kartepe / KOCAELİ",
+      "ilce": "Kartepe",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.694745,
+      "boylam": 30.128804,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10693",
+      "ad": "ŞARJON YAZICILAR RESTORAN ŞARJ İSTASYONU",
+      "operator": "ŞARJON",
+      "adres": "Maşukiye Mahallesi Alabalık Sokağı  No:19 Kartepe / KOCAELİ",
+      "ilce": "Kartepe",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.693417,
+      "boylam": 30.127067,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13645",
+      "ad": "Simetrik Mühendislik",
+      "operator": "Trugo",
+      "adres": "Karadenizliler Mahallesi Ordulu Caddesi  No:30 Başiskele / KOCAELİ",
+      "ilce": "Başiskele",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.7444,
+      "boylam": 29.9637,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19247",
+      "ad": "Gebze Emlak Konut 3.Etap Kapalı Otopark",
+      "operator": "Trugo",
+      "adres": "Kirazpınar Mahallesi 2744. Sokağı  No:15 Gebze / KOCAELİ",
+      "ilce": "Gebze",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 29,
+      "enlem": 40.824,
+      "boylam": 29.4615,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17216",
+      "ad": "Bilişim Vadisi-2",
+      "operator": "Trugo",
+      "adres": "Muallimköy Mahallesi Deniz Caddesi  No:B3 Blok 143/5 Gebze / KOCAELİ",
+      "ilce": "Gebze",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 7,
+      "enlem": 40.7919,
+      "boylam": 29.511,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13547",
+      "ad": "KOCAELİ DİLOVASI OSB",
+      "operator": "AKSA ŞARJ",
+      "adres": "1. Kısım Mahallesi Tuna Caddesi  No:4 Dilovası / KOCAELİ",
+      "ilce": "Dilovası",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.778,
+      "boylam": 29.5399,
+      "yesilEnerji": true,
+      "mekanTuru": "sanayi",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16363",
+      "ad": "Çakmak Market, Kocaeli",
+      "operator": "eşarj",
+      "adres": "Yeşilyurt Mahallesi Çuhadar Caddesi  No:11 Başiskele / KOCAELİ",
+      "ilce": "Başiskele",
+      "gucKw": 22,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.720861,
+      "boylam": 29.948333,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5324",
+      "ad": "SKYMED",
+      "operator": "BÖLGEM mobilite",
+      "adres": "İstasyon Mahallesi Akan Sokağı  No:22 Kartepe / KOCAELİ",
+      "ilce": "Kartepe",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.747167,
+      "boylam": 30.033166,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.59,
+        "dc": 12.39,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5325",
+      "ad": "EL GARDEN OTEL",
+      "operator": "BÖLGEM mobilite",
+      "adres": "Maşukiye Mahallesi Leyla Atakan Caddesi  No:43 Kartepe / KOCAELİ",
+      "ilce": "Kartepe",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.7001,
+      "boylam": 30.1351,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.59,
+        "dc": 12.39,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6014",
+      "ad": "TAHTALI GÖLETİ - TAŞEVLER",
+      "operator": "BÖLGEM mobilite",
+      "adres": "Tahtalı Mahallesi  Davulcular Derince / KOCAELİ",
+      "ilce": "Derince",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.908401,
+      "boylam": 29.90647,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.59,
+        "dc": 12.39,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6015",
+      "ad": "TAHTALI GÖLETİ - SOSYAL TESİS",
+      "operator": "BÖLGEM mobilite",
+      "adres": "Tahtalı Mahallesi  Davulcular Derince / KOCAELİ",
+      "ilce": "Derince",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.9105,
+      "boylam": 29.9031,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.59,
+        "dc": 12.39,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8216",
+      "ad": "ESTO HEALTH CLUB",
+      "operator": "BÖLGEM mobilite",
+      "adres": "Yenidoğan Mahallesi Altun Sokağı  No:130 A/2 İzmit / KOCAELİ",
+      "ilce": "İzmit",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.7767,
+      "boylam": 29.9058,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.59,
+        "dc": 12.39,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15874",
+      "ad": "1071 OTOPARK",
+      "operator": "BÖLGEM mobilite",
+      "adres": "Sırrıpaşa Mahallesi Bahar Caddesi  No:12 Derince / KOCAELİ",
+      "ilce": "Derince",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 40.7577,
+      "boylam": 29.8258,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.59,
+        "dc": 12.39,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3906",
+      "ad": "ABİKAS MÜHENDİSLİK",
+      "operator": "BÖLGEM mobilite",
+      "adres": "Yenişehir Mahallesi Güneyli Sokağı  No:21 İzmit / KOCAELİ",
+      "ilce": "İzmit",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.778068,
+      "boylam": 29.969004,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.59,
+        "dc": 12.39,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16079",
+      "ad": "YENİKENT PAZAR",
+      "operator": "BÖLGEM mobilite",
+      "adres": "Yenikent Mahallesi İsmet Paşa Caddesi  No:17 Derince / KOCAELİ",
+      "ilce": "Derince",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.7714,
+      "boylam": 29.8156,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.59,
+        "dc": 12.39,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17268",
+      "ad": "YUVACIK KAZLIBAHÇE-1",
+      "operator": "BÖLGEM mobilite",
+      "adres": "Yuvacık Mahallesi Hamdi Taşdemir Caddesi  No:59/3  Yakacık Başiskele / KOCAELİ",
+      "ilce": "Başiskele",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.6792,
+      "boylam": 29.9647,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.59,
+        "dc": 12.39,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24218",
+      "ad": "YUVAM AKARCA",
+      "operator": "BÖLGEM mobilite",
+      "adres": "Alikahya Cumhuriyet Mahallesi Kaçkar Sokağı  No:24 YANI İzmit / KOCAELİ",
+      "ilce": "İzmit",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.7751,
+      "boylam": 29.9841,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.59,
+        "dc": 12.39,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13421",
+      "ad": "41 MEHMETÇİK ÇAYIROVA",
+      "operator": "MEHMETÇİK ENERJİ GRUBU",
+      "adres": "Akse Mahallesi Mahallesi Fevzi Çakmak Caddesi Caddesi  No:No:120 Çayırova / KOCAELİ",
+      "ilce": "Çayırova",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 40.8416,
+      "boylam": 29.4055,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 10.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13422",
+      "ad": "ÇİLEK AKARYAKIT İZMİT SANAYİ",
+      "operator": "MEHMETÇİK ENERJİ GRUBU",
+      "adres": "Sanayi Mahallesi Mahallesi  No:157/A İzmit / KOCAELİ",
+      "ilce": "İzmit",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.744156,
+      "boylam": 29.948034,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 10.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13424",
+      "ad": "ÇİLEK AKARYAKIT GEBZE",
+      "operator": "MEHMETÇİK ENERJİ GRUBU",
+      "adres": "Mimar Sinan Mh. Mahallesi Yeni Bağdat Cd Caddesi  No:121/A Gebze / KOCAELİ",
+      "ilce": "Gebze",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.8083,
+      "boylam": 29.37813,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 10.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13426",
+      "ad": "MAŞUKİYE PETROL TOTAL",
+      "operator": "MEHMETÇİK ENERJİ GRUBU",
+      "adres": "Acısu Mah. Mahallesi Sapanca Yolu Cad. Caddesi  No:492/2 Kartepe / KOCAELİ",
+      "ilce": "Kartepe",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.7167,
+      "boylam": 30.1209,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 10.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13428",
+      "ad": "ÇİLEK AKARYAKIT DERİNCE",
+      "operator": "MEHMETÇİK ENERJİ GRUBU",
+      "adres": "Fatih Sultan Mehmet Mh. Mahallesi  No:123 Derince / KOCAELİ",
+      "ilce": "Derince",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.7766,
+      "boylam": 29.82203,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 10.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13503",
+      "ad": "ÖZEL GEBZE DOĞA HASTANESİ",
+      "operator": "MEHMETÇİK ENERJİ GRUBU",
+      "adres": "Yenikent Mahallesi 2405 Sokağı  No:25/1 Gebze / KOCAELİ",
+      "ilce": "Gebze",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 40.821218,
+      "boylam": 29.417595,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 10.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13504",
+      "ad": "İZMİT PİŞMANİYE ANONİM ŞİRKETİ",
+      "operator": "MEHMETÇİK ENERJİ GRUBU",
+      "adres": "Ertuğrulgazi Mahallesi Şehitler Caddesi  No:7/1 Kartepe / KOCAELİ",
+      "ilce": "Kartepe",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 40.75152,
+      "boylam": 30.0412,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 10.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13505",
+      "ad": "ARITSAN ŞARJ İSTASYONU",
+      "operator": "MEHMETÇİK ENERJİ GRUBU",
+      "adres": "Yeşilyurt Mahallesi Hürler Caddesi  No:323 Başiskele / KOCAELİ",
+      "ilce": "Başiskele",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 40.7219,
+      "boylam": 29.9666,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 10.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13506",
+      "ad": "MARMARA BİLGE OKULLARI VE YAPI A.Ş.",
+      "operator": "MEHMETÇİK ENERJİ GRUBU",
+      "adres": "Piri Reis Mahallesi Barbaros Caddesi  No:22/1 Darıca / KOCAELİ",
+      "ilce": "Darıca",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 40.78429,
+      "boylam": 29.36633,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 10.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17207",
+      "ad": "OTEL ASYA",
+      "operator": "MEHMETÇİK ENERJİ GRUBU",
+      "adres": "Kemalpaşa Mahallesi Şahabettin Bilgisu Caddesi  No:135 İzmit / KOCAELİ",
+      "ilce": "İzmit",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.76183,
+      "boylam": 29.9234,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 10.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13427",
+      "ad": "MAŞUKİYE PETROL (SHELL)",
+      "operator": "MEHMETÇİK ENERJİ GRUBU",
+      "adres": "Fatih Sultan Mehmet Mahallesi Mahallesi Keser Caddesi Caddesi  No:86 Kartepe / KOCAELİ",
+      "ilce": "Kartepe",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.7364,
+      "boylam": 30.0323,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 10.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13501",
+      "ad": "ÇİLEK AKARYAKIT (DİLOVASI)",
+      "operator": "MEHMETÇİK ENERJİ GRUBU",
+      "adres": "Dilovası Osb Bölgesi Mahallesi Dicle Caddesi  No:10 Dilovası / KOCAELİ",
+      "ilce": "Dilovası",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.78677,
+      "boylam": 29.53326,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 10.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13429",
+      "ad": "SARDUNYA PETROL",
+      "operator": "MEHMETÇİK ENERJİ GRUBU",
+      "adres": "Kadıköy Mh. Mahallesi Bağdat Cd Caddesi  No:165/A İzmit / KOCAELİ",
+      "ilce": "İzmit",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.76743,
+      "boylam": 29.94952,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 10.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13431",
+      "ad": "ARF AKARYAKIT GEBZE",
+      "operator": "MEHMETÇİK ENERJİ GRUBU",
+      "adres": "Sultan Orhan Merkez Mh. Mahallesi 1179.sok Sokağı  No:1 Gebze / KOCAELİ",
+      "ilce": "Gebze",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.804105,
+      "boylam": 29.464136,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 10.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15310",
+      "ad": "GEBZE OSB",
+      "operator": "ŞARJEN",
+      "adres": "Şahabettin Bilgisu Caddesi  No:605 Gebze / KOCAELİ",
+      "ilce": "Gebze",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.8505,
+      "boylam": 29.4238,
+      "yesilEnerji": false,
+      "mekanTuru": "sanayi",
+      "fiyat": {
+        "ac": 8.95,
+        "dc": 10.95,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18206",
+      "ad": "YOLPET PETROL",
+      "operator": "ovolt",
+      "adres": "Demirciler Osb Mahallesi  No:3 Dilovası / KOCAELİ",
+      "ilce": "Dilovası",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.810066,
+      "boylam": 29.565533,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13548",
+      "ad": "42 EVLER AYTEMİZ",
+      "operator": "CTG ELEKTRİK ANONİM ŞİRKETİ",
+      "adres": "Körfez Mahallesi Salim Dervişoğlu Caddesi  No:174 İzmit / KOCAELİ",
+      "ilce": "İzmit",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.7607,
+      "boylam": 29.9575,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14332",
+      "ad": "İMES OSB MÜKEMMELLİYET MERKEZİ",
+      "operator": "POWER ELEKTRONİK SANAYİ VE TİCARET LİMİTED ŞİRKETİ",
+      "adres": "Çerkeşli Osb Mahallesi İmes 6. A Caddesi  No:1 /1 Dilovası / KOCAELİ",
+      "ilce": "Dilovası",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.831926,
+      "boylam": 29.571921,
+      "yesilEnerji": false,
+      "mekanTuru": "sanayi",
+      "fiyat": {
+        "ac": 11.5,
+        "dc": 16.25,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6749",
+      "ad": "Kocaeli Ticaret Odası",
+      "operator": "zes",
+      "adres": "Karabaş Mahallesi Ömer Türkçakal Caddesi  No:2 İzmit / KOCAELİ",
+      "ilce": "İzmit",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.757443,
+      "boylam": 29.943244,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7233",
+      "ad": "KIA Kayalar Plaza",
+      "operator": "zes",
+      "adres": "Mahmutpaşa Mahallesi Karamürsel Caddesi  No:366 Başiskele / KOCAELİ",
+      "ilce": "Başiskele",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.724933,
+      "boylam": 29.954329,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7234",
+      "ad": "Marangoz Bahçe Cafe",
+      "operator": "zes",
+      "adres": "Yuvacık Mahallesi Bostan Sokağı  No:17 Başiskele / KOCAELİ",
+      "ilce": "Başiskele",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.675624,
+      "boylam": 29.96322,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1119",
+      "ad": "Derince Kipa Kocaeli",
+      "operator": "zes",
+      "adres": "Deniz Mahallesi  No:2 Derince / KOCAELİ",
+      "ilce": "Derince",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.757598,
+      "boylam": 29.850741,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1125",
+      "ad": "Kartepe Belediyesi",
+      "operator": "zes",
+      "adres": "Fatih Sultan Mehmet Mahallesi  No:2  Kent Meydanı Kartepe / KOCAELİ",
+      "ilce": "Kartepe",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.734951,
+      "boylam": 30.029434,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9830",
+      "ad": "Usta Araç Otomotiv",
+      "operator": "zes",
+      "adres": "İstasyon Mahallesi 1458 Sokağı  No:1 Gebze / KOCAELİ",
+      "ilce": "Gebze",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.787789,
+      "boylam": 29.412582,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7229",
+      "ad": "Bilişim Vadisi",
+      "operator": "zes",
+      "adres": "Muallim Mahallesi Deniz Caddesi  No:143 Gebze / KOCAELİ",
+      "ilce": "Gebze",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.791831,
+      "boylam": 29.510776,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5037",
+      "ad": "Emex Otel",
+      "operator": "zes",
+      "adres": "Sanayi Mahallesi  No:26 İzmit / KOCAELİ",
+      "ilce": "İzmit",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.746939,
+      "boylam": 29.944723,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10019",
+      "ad": "ESKİ HÜKÜMET KONAĞI",
+      "operator": "fixcharge",
+      "adres": "4. Temmuz Mahallesi Gazanfer Bilge Sokağı  No:29/1 Karamürsel / KOCAELİ",
+      "ilce": "Karamürsel",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 40.694691,
+      "boylam": 29.616951,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 11.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10021",
+      "ad": "SOSYAL TESİSLER",
+      "operator": "fixcharge",
+      "adres": "Kayacık Mahallesi 221 Sokağı  No:11 Karamürsel / KOCAELİ",
+      "ilce": "Karamürsel",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.687971,
+      "boylam": 29.59204,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 11.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1844",
+      "ad": "RENAULT ERNAZ KOCAELİ",
+      "operator": "VOLTRUN",
+      "adres": "Sanayi Mahallesi  No:35 İzmit / KOCAELİ",
+      "ilce": "İzmit",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.755217,
+      "boylam": 29.948495,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8767",
+      "ad": "ZIRHLI MARKET İZMİT",
+      "operator": "gotedygo",
+      "adres": "Sanayi Mah. Mahallesi Fevzi Çakmak Cad. Caddesi No:17 Sokağı İzmit / KOCAELİ",
+      "ilce": "İzmit",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.755359,
+      "boylam": 29.961044,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23898",
+      "ad": "DUO LİFE 1",
+      "operator": "gotedygo",
+      "adres": "Ovacık Mahallesi Kavakçılık Sokağı  No:31/1 B BLOK Derince / KOCAELİ",
+      "ilce": "Derince",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.755913,
+      "boylam": 29.977395,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24254",
+      "ad": "VADİ EVLERİ 1",
+      "operator": "gotedygo",
+      "adres": "Yenikent Mahallesi  No:157/1 Derince / KOCAELİ",
+      "ilce": "Derince",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.776985,
+      "boylam": 29.817058,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20336",
+      "ad": "107 KARPAY",
+      "operator": "Sepaş Akıllı Çözümler Anonim Şirketi",
+      "adres": "Yeşilova Mahallesi Saltanat Sokağı  No:30 İzmit / KOCAELİ",
+      "ilce": "İzmit",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.790524,
+      "boylam": 29.97859,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 10.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16592",
+      "ad": "MONTEL MOBİLYA",
+      "operator": "Sepaş Akıllı Çözümler Anonim Şirketi",
+      "adres": "İbrikdere Mahallesi D100 Karayolu Caddesi  No:352 Kartepe / KOCAELİ",
+      "ilce": "Kartepe",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.73402,
+      "boylam": 30.119495,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 10.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23276",
+      "ad": "KARCİTY EVLERİ",
+      "operator": "Sepaş Akıllı Çözümler Anonim Şirketi",
+      "adres": "Fatih Sultan Mehmet Mahallesi Demokrasi Caddesi  No:12 Kartepe / KOCAELİ",
+      "ilce": "Kartepe",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 40.740675,
+      "boylam": 30.018916,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 10.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23277",
+      "ad": "İZTOP KAVANİUM 830. ADA",
+      "operator": "Sepaş Akıllı Çözümler Anonim Şirketi",
+      "adres": "Alikahya Atatürk Mahallesi Güneysu Caddesi  No:12B3A İzmit / KOCAELİ",
+      "ilce": "İzmit",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 8,
+      "enlem": 40.765483,
+      "boylam": 30.013095,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 10.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10104",
+      "ad": "THE SİGN HOTEL KOCAELİ",
+      "operator": "Wattarya",
+      "adres": "Yeniköy Merkez Mahallesi Atakent Caddesi Mine Çiçeği Sokağı  No:6 Başiskele / KOCAELİ",
+      "ilce": "Başiskele",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 40.702593,
+      "boylam": 29.882662,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17867",
+      "ad": "Zeplin Kartepe Hip-H",
+      "operator": "ZEPLİN CAR rental",
+      "adres": "- Mahallesi Fatih Sultan Mehmet Caddesi  No:88 Kartepe / KOCAELİ",
+      "ilce": "Kartepe",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.742116,
+      "boylam": 30.027887,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.5,
+        "dc": 10.3,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5310",
+      "ad": "AYYÜZ AKARYAKIT",
+      "operator": "ENH ŞARJ",
+      "adres": "İbni Sina Mahallesi İstiklal Caddesi  No:320 Derince / KOCAELİ",
+      "ilce": "Derince",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.77121,
+      "boylam": 29.80669,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/5312",
+      "ad": "HALİLOĞLU PETROL",
+      "operator": "ENH ŞARJ",
+      "adres": "Mehmetağa Mahallesi Ilgün Sokağı  No:27/1 Başiskele / KOCAELİ",
+      "ilce": "Başiskele",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.72485,
+      "boylam": 29.98769,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/13423",
+      "ad": "HMS PETROL",
+      "operator": "MEHMETÇİK ENERJİ GRUBU",
+      "adres": "28 Haziran Mh Mahallesi Turan Güneş Cd. Caddesi  No:261 İzmit / KOCAELİ",
+      "ilce": "İzmit",
+      "gucKw": 18,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.7717,
+      "boylam": 29.9495,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 10.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12854",
+      "ad": "Elta Elektronik Şarj İstasyonu",
+      "operator": "TÜRKŞARJ",
+      "adres": "Mehmet Ali Paşa Mahallesi Belinay Sokağı  No:9/A İzmit / KOCAELİ",
+      "ilce": "İzmit",
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.7646,
+      "boylam": 29.957,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.4,
+        "dc": 10.4,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21200",
+      "ad": "Üçay Mühendislik Kocaeli Şubesi",
+      "operator": "Elaris Elektrikli Araç Şarj Hizmetleri",
+      "adres": "Sanayi Mahallesi Kumru Sokağı  No:24  Çarşı Yapı Sit. B Blok İzmit / KOCAELİ",
+      "ilce": "İzmit",
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.753247,
+      "boylam": 29.952748,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 10,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23242",
+      "ad": "Töle İnşaat",
+      "operator": "Elaris Elektrikli Araç Şarj Hizmetleri",
+      "adres": "Gündoğdu Mahallesi Yeşilbahçe Caddesi  No:21 İzmit / KOCAELİ",
+      "ilce": "İzmit",
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.799181,
+      "boylam": 29.968277,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 10,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9530",
+      "ad": "GSM CHARGE EPAŞ ŞARJ İSTASYONU",
+      "operator": "GSM CHARGE",
+      "adres": "Tatlıkuyu Mahallesi Güney Yan Yol Caddesi  No:280 Gebze / KOCAELİ",
+      "ilce": "Gebze",
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.795109,
+      "boylam": 29.435923,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18423",
+      "ad": "Hyatt House Gebze",
+      "operator": "D-Charge",
+      "adres": "Tatlıkuyu Mahallesi Güney Yanyol Caddesi 1319/2. Sokağı  No:26/A Gebze / KOCAELİ",
+      "ilce": "Gebze",
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.79415,
+      "boylam": 29.441282,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5788",
+      "ad": "GÖKDUŞ DUŞAKABİN",
+      "operator": "tunçmatik",
+      "adres": "Gündoğdu Mahallesi Düzlem Sokağı  No:1-A İzmit / KOCAELİ",
+      "ilce": "İzmit",
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.795091,
+      "boylam": 29.968171,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20184",
+      "ad": "Workinn Otel",
+      "operator": "GEL DOL",
+      "adres": "Şekerpınar Mahallesi 3. Caddesi  No:1 Çayırova / KOCAELİ",
+      "ilce": "Çayırova",
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.849292,
+      "boylam": 29.414101,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12822",
+      "ad": "Gökçe Vizyon Şarj İstasyonu",
+      "operator": "ŞARJON",
+      "adres": "Gaziler Mahallesi Issıkgöl Caddesi  No:138 Gebze / KOCAELİ",
+      "ilce": "Gebze",
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.814762,
+      "boylam": 29.41725,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17271",
+      "ad": "YUVACIK KAZLIBAHÇE-2",
+      "operator": "BÖLGEM mobilite",
+      "adres": "Yuvacık Mahallesi Hamdi Taşdemir Caddesi  No:59/4  Yakacık Başiskele / KOCAELİ",
+      "ilce": "Başiskele",
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.6792,
+      "boylam": 29.9647,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.59,
+        "dc": 12.39,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15304",
+      "ad": "Morgül akaryakıt",
+      "operator": "CTG ELEKTRİK ANONİM ŞİRKETİ",
+      "adres": "İstasyon Mahallesi İstasyon Caddesi  No:557 Darıca / KOCAELİ",
+      "ilce": "Darıca",
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.7837,
+      "boylam": 29.4133,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16506",
+      "ad": "Yüzyıl Grup",
+      "operator": "zes",
+      "adres": "Arapçeşme Mahallesi Kavak Caddesi  No:32/3 Gebze / KOCAELİ",
+      "ilce": "Gebze",
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.806257,
+      "boylam": 29.441141,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16168",
+      "ad": "ANTİK KÖFTE RESTORAN",
+      "operator": "Sepaş Akıllı Çözümler Anonim Şirketi",
+      "adres": "Dumlupınar Mahallesi Şehit Turgut Çiçek Caddesi  No:15 Kartepe / KOCAELİ",
+      "ilce": "Kartepe",
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.757534,
+      "boylam": 30.022826,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 10.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21600",
+      "ad": "DOĞA ORMAN PARK",
+      "operator": "Sepaş Akıllı Çözümler Anonim Şirketi",
+      "adres": "Karaabdülbaki Köyü Mahallesi İzmit / KOCAELİ",
+      "ilce": "İzmit",
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.79473,
+      "boylam": 30.166438,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 10.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24480",
+      "ad": "GREEN HİLL SİTESİ",
+      "operator": "Sepaş Akıllı Çözümler Anonim Şirketi",
+      "adres": "Karadenizliler Mahallesi Altıncıoğlu Caddesi İzmit / KOCAELİ",
+      "ilce": "İzmit",
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.783868,
+      "boylam": 29.977374,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 10.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18551",
+      "ad": "NAZEN CAFE",
+      "operator": "Sepaş Akıllı Çözümler Anonim Şirketi",
+      "adres": "Dumlupınar Mahallesi Şakirdede Sokağı  No:6/2 Kartepe / KOCAELİ",
+      "ilce": "Kartepe",
+      "gucKw": 8,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.759369,
+      "boylam": 30.01758,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 10.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20468",
+      "ad": "NAZEN CAFE 2",
+      "operator": "Sepaş Akıllı Çözümler Anonim Şirketi",
+      "adres": "Dumlupınar Mahallesi Şakirdede Sokağı  No:6/1 Kartepe / KOCAELİ",
+      "ilce": "Kartepe",
+      "gucKw": 8,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.75936,
+      "boylam": 30.01759,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 10.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16955",
+      "ad": "KARTEPE KONAKLARI 2. ETAP",
+      "operator": "Sepaş Akıllı Çözümler Anonim Şirketi",
+      "adres": "Fatih Sultan Mehmet Mahallesi Gazi Caddesi  No:61 Kartepe / KOCAELİ",
+      "ilce": "Kartepe",
+      "gucKw": 8,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.735,
+      "boylam": 30.034,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 10.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21603",
+      "ad": "CONSEPT YAHYAKAPTAN",
+      "operator": "Sepaş Akıllı Çözümler Anonim Şirketi",
+      "adres": "Karadenizliler Mahallesi Fuat Paşa Sokağı  No:1 İzmit / KOCAELİ",
+      "ilce": "İzmit",
+      "gucKw": 7.65,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.783325,
+      "boylam": 29.976766,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 10.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9484",
+      "ad": "GSM CHARGE AYTEMİZ ŞANAL PETROL ŞARJ İSTASYONU",
+      "operator": "GSM CHARGE",
+      "adres": "Güney Mahallesi Org. Eşref Bitlis Caddesi  No:131 Körfez / KOCAELİ",
+      "ilce": "Körfez",
+      "gucKw": 7.4,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.761399,
+      "boylam": 29.78545,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13854",
+      "ad": "YILDIZLAR AİLE PANSİYONU",
+      "operator": "VOLTRUN",
+      "adres": "Babalı Mahallesi Atatürk Caddesi  No:216 Kandıra / KOCAELİ",
+      "ilce": "Kandıra",
+      "gucKw": 7.4,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 41.187047,
+      "boylam": 30.350278,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4799",
+      "ad": "Zeplin Kocaeli",
+      "operator": "ZEPLİN CAR rental",
+      "adres": "Osman Yılmaz Mahallesi İstanbul Caddesi 607/1 Sokağı  No:34/A /1 Gebze / KOCAELİ",
+      "ilce": "Gebze",
+      "gucKw": 7,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.791311,
+      "boylam": 29.422229,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.5,
+        "dc": 10.3,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15468",
+      "ad": "TOSFED Körfez Yarış Pisti",
+      "operator": "5 şarj",
+      "adres": "Tatlıkuyu Mahallesi 1319/2 Sokağı  No:26A /3 Gebze / KOCAELİ",
+      "ilce": "Gebze",
+      "gucKw": 6,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 40.744705,
+      "boylam": 29.785662,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16388",
+      "ad": "KARTEPE BELEDİYESİ KAHVALTI EVİ",
+      "operator": "Sepaş Akıllı Çözümler Anonim Şirketi",
+      "adres": "Derbent Mahallesi Meleksuyu Caddesi  No:13/1 Kartepe / KOCAELİ",
+      "ilce": "Kartepe",
+      "gucKw": 5,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.6991,
+      "boylam": 30.11848,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 10.99,
+        "birim": "TL/kWh"
+      }
+    }
+  ]
+}

@@ -1,0 +1,4543 @@
+{
+  "kaynak": "EPDK şarj ağı işletmeci kayıtları",
+  "guncellendi": "2026-12-07",
+  "lisans": "Kaynak gösterilerek alıntılanabilir: eŞarjRadar (esarjradar.com)",
+  "il": "Mersin",
+  "sayfa": "https://esarjradar.com/mersin-sarj-istasyonlari/",
+  "toplam": 217,
+  "istasyonlar": [
+    {
+      "epdkNo": "ŞRJ/18277",
+      "ad": "ASTORŞARJ ANAMUR TEZCANLAR PETROL",
+      "operator": "ASTOR",
+      "adres": "Bahçelievler Mahallesi Antalya Yolu Sokağı Anamur / MERSİN",
+      "ilce": "Anamur",
+      "gucKw": 400,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.083439,
+      "boylam": 32.854222,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16050",
+      "ad": "Novacity AVM",
+      "operator": "zes",
+      "adres": "Merkez Mahallesi Alparslan Türkeş Sokağı  No:78 Erdemli / MERSİN",
+      "ilce": "Erdemli",
+      "gucKw": 400,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.605053,
+      "boylam": 34.308544,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17487",
+      "ad": "Tezcanlar Anamur",
+      "operator": "zes",
+      "adres": "Bahçe Mahallesi Mersin Yolu Altı Sokağı  No:1 Anamur / MERSİN",
+      "ilce": "Anamur",
+      "gucKw": 400,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.083446,
+      "boylam": 32.854501,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17702",
+      "ad": "Öztürkler Petrol Mersin Yönü",
+      "operator": "zes",
+      "adres": "Sayköy Mahallesi Sayköy Sokağı  No:202 Tarsus / MERSİN",
+      "ilce": "Tarsus",
+      "gucKw": 400,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.945904,
+      "boylam": 34.794194,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18091",
+      "ad": "Öztürkler Petrol Adana Yönü",
+      "operator": "zes",
+      "adres": "Sayköy Mahallesi Sayköy Sokağı  No:202 Tarsus / MERSİN",
+      "ilce": "Tarsus",
+      "gucKw": 400,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 36.946221,
+      "boylam": 34.794187,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22247",
+      "ad": "Mega Petrol",
+      "operator": "zes",
+      "adres": "Öğretmenler Mahallesi Sait Polat Sokağı  No:55 Tarsus / MERSİN",
+      "ilce": "Tarsus",
+      "gucKw": 400,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 36.902874,
+      "boylam": 34.869165,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5390",
+      "ad": "Borusan Oto Tarsus",
+      "operator": "5 şarj",
+      "adres": "Yenice Mahallesi Cemal Gürsel Sokağı  No:160/A Tarsus / MERSİN",
+      "ilce": "Tarsus",
+      "gucKw": 400,
+      "soketler": [
+        "CCS2",
+        "CHAdeMO",
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 36.977589,
+      "boylam": 35.080322,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16677",
+      "ad": "Kayıkçıoğlu Total Erdemli 2",
+      "operator": "EN YAKIT",
+      "adres": "Arpaçbahşiş Mahallesi 215 Sokağı  No:5/A Erdemli / MERSİN",
+      "ilce": "Erdemli",
+      "gucKw": 320,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.642947,
+      "boylam": 34.35469,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16904",
+      "ad": "Park Dedeman Mersin Marina Otel 2",
+      "operator": "EN YAKIT",
+      "adres": "Eğriçam Mahallesi 2206 Sokağı  No:503 Yenişehir / MERSİN",
+      "ilce": "Yenişehir",
+      "gucKw": 320,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.7742,
+      "boylam": 34.568649,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3233",
+      "ad": "GIOev - Mersin - ERC Petrol",
+      "operator": "GIOEV",
+      "adres": "Yenice Mahallesi Stadyum Caddesi  No:57  Köyiçi Tarsus / MERSİN",
+      "ilce": "Tarsus",
+      "gucKw": 300,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.970901,
+      "boylam": 35.052949,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3237",
+      "ad": "GIOev - Mersin - Silifke - Taşucu Park",
+      "operator": "GIOEV",
+      "adres": "Taşucu Mahallesi Atatürk Bulv. Caddesi  No:19 Silifke / MERSİN",
+      "ilce": "Silifke",
+      "gucKw": 300,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.326571,
+      "boylam": 33.889826,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14357",
+      "ad": "ASTORŞARJ RADISSON HOTEL MERSİN",
+      "operator": "ASTOR",
+      "adres": "Eğriçam Mahallesi Hüseyin Okan Merzeci Sokağı  No:685 Yenişehir / MERSİN",
+      "ilce": "Yenişehir",
+      "gucKw": 300,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 36.77716,
+      "boylam": 34.56398,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21169",
+      "ad": "ASTORŞARJ ERDEMLİ NOVACİTY AVM",
+      "operator": "ASTOR",
+      "adres": "Merkez Mahallesi Alparslan  Türkeş Sokağı  No:78 Erdemli / MERSİN",
+      "ilce": "Erdemli",
+      "gucKw": 300,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.605417,
+      "boylam": 34.308521,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8983",
+      "ad": "ASTORŞARJ SİLİFKE BREAK MOLA YOL TESİSLERİ",
+      "operator": "ASTOR",
+      "adres": "Hırmanlı Mahallesi Kemer Sokağı  No:12 Silifke / MERSİN",
+      "ilce": "Silifke",
+      "gucKw": 300,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 36.215689,
+      "boylam": 33.6222,
+      "yesilEnerji": false,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18892",
+      "ad": "Marina Prestige Otel",
+      "operator": "Trugo",
+      "adres": "Taşucu Mahallesi Palmiye Sokağı Silifke / MERSİN",
+      "ilce": "Silifke",
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.317349,
+      "boylam": 33.885124,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19300",
+      "ad": "Forum Yaşam Hastanesi",
+      "operator": "Trugo",
+      "adres": "Güvenevler Mahallesi 20. Caddesi  No:48 A Yenişehir / MERSİN",
+      "ilce": "Yenişehir",
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.789589,
+      "boylam": 34.587704,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23537",
+      "ad": "La Pigna Otel",
+      "operator": "Trugo",
+      "adres": "Kocahasanlı Mahallesi Öğretmenler Sokağı Erdemli / MERSİN",
+      "ilce": "Erdemli",
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.585722,
+      "boylam": 34.27573,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22419",
+      "ad": "Durmuş Ali Sindel Şarj İstasyonu",
+      "operator": "ORBİT ENERJİ HAB. TEK. SAN. VE TİC. A.Ş.",
+      "adres": "Mara Mahallesi Tıkılıtaş Sokağı  No:268/A Silifke / MERSİN",
+      "ilce": "Silifke",
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.713246,
+      "boylam": 33.876317,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.6,
+        "dc": 13.69,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23632",
+      "ad": "Anıl Akü Şarj İstasyonu",
+      "operator": "ORBİT ENERJİ HAB. TEK. SAN. VE TİC. A.Ş.",
+      "adres": "Hal Mahallesi Akdeniz Sokağı  No:20/A  Merkez Akdeniz / MERSİN",
+      "ilce": "Akdeniz",
+      "gucKw": 240,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 36.8212,
+      "boylam": 34.6525,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.6,
+        "dc": 13.69,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13489",
+      "ad": "Forum Yaşam Hastanesi",
+      "operator": "POWERŞARJ",
+      "adres": "Güvenevler Mahallesi 20. Caddesi  No:48 Yenişehir / MERSİN",
+      "ilce": "Yenişehir",
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.78966,
+      "boylam": 34.58768,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23256",
+      "ad": "Mut Olea Zeytinyağı Fabrikası",
+      "operator": "POWERŞARJ",
+      "adres": "Yapıntı Mahallesi Zeytinlik Sokağı  No:33/1 Mut / MERSİN",
+      "ilce": "Mut",
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.696145,
+      "boylam": 33.399859,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17781",
+      "ad": "ÖZTÜRKLER PETROL ZİYARETTEPE (G)",
+      "operator": "ovolt",
+      "adres": "Sayköy Mahallesi Sayköy Caddesi  No:202 / 1/C Tarsus / MERSİN",
+      "ilce": "Tarsus",
+      "gucKw": 200,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.940863,
+      "boylam": 34.787558,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18340",
+      "ad": "ÖZTÜRKLER PETROL ZİYARETTEPE (K)",
+      "operator": "ovolt",
+      "adres": "Sayköy Mahallesi Sayköy Sokağı  No:202/C Tarsus / MERSİN",
+      "ilce": "Tarsus",
+      "gucKw": 200,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.947954,
+      "boylam": 34.792928,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24268",
+      "ad": "Shell Bozyazı Deniz",
+      "operator": "SHELL",
+      "adres": "Tekeli Mahallesi Sılıfke-antalya Caddesi  No:191/A Bozyazı / MERSİN",
+      "ilce": "Bozyazı",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.138725,
+      "boylam": 33.1629,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/24269",
+      "ad": "Shell Fevzi Çakmak",
+      "operator": "SHELL",
+      "adres": "Beydeğirmeni Mahallesi Adana Caddesi  No:83A Tarsus / MERSİN",
+      "ilce": "Tarsus",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.923295,
+      "boylam": 34.925919,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/11244",
+      "ad": "Anamed Hastanesi",
+      "operator": "3a",
+      "adres": "Bahçelievler Mahallesi Ahmet Yesevi Sokağı  No:29/A Anamur / MERSİN",
+      "ilce": "Anamur",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.0786,
+      "boylam": 32.8495,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 7.95,
+        "dc": 10.95,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14989",
+      "ad": "Opat Tarsus - Volkswagen",
+      "operator": "D-Charge",
+      "adres": "Fevzi Çakmak Mahallesi Sait Emin Polat Caddesi  No:317 Tarsus / MERSİN",
+      "ilce": "Tarsus",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 36.919493,
+      "boylam": 34.925762,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13572",
+      "ad": "Opat Mersin - Volkswagen",
+      "operator": "D-Charge",
+      "adres": "Akdeniz Mahallesi  No:990A Mezitli / MERSİN",
+      "ilce": "Mezitli",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 36.725797,
+      "boylam": 34.500414,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6731",
+      "ad": "RAMADA BY WYNDHAM MERSİN",
+      "operator": "EN YAKIT",
+      "adres": "Turgut Türkalp Mahallesi 79001 Sokağı  No:27  Merkez Toroslar / MERSİN",
+      "ilce": "Toroslar",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.804631,
+      "boylam": 34.614815,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10587",
+      "ad": "MERSİN MARİNA OTEL",
+      "operator": "EN YAKIT",
+      "adres": "Eğriçam Mahallesi 2204 Sokağı  No:9 Yenişehir / MERSİN",
+      "ilce": "Yenişehir",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.773732,
+      "boylam": 34.569596,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11089",
+      "ad": "PARK POİNT CAFE BOZYAZI",
+      "operator": "EN YAKIT",
+      "adres": "Beyreli Mahallesi 321 Caddesi  No:3 Bozyazı / MERSİN",
+      "ilce": "Bozyazı",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.104728,
+      "boylam": 32.940393,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13110",
+      "ad": "FORUM YAŞAM HASTANESİ",
+      "operator": "EN YAKIT",
+      "adres": "Güvenevler Mahallesi 20 Caddesi  No:48 Yenişehir / MERSİN",
+      "ilce": "Yenişehir",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.789532,
+      "boylam": 34.587899,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17958",
+      "ad": "Akcanlar Shell Karacailyas",
+      "operator": "EN YAKIT",
+      "adres": "Karacailyas Emek Mahallesi  No:1/2A Akdeniz / MERSİN",
+      "ilce": "Akdeniz",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.840014,
+      "boylam": 34.704174,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16068",
+      "ad": "Medicana Modern Bilimler Akademisi",
+      "operator": "EN YAKIT",
+      "adres": "Hürriyet Mahallesi 1731 Sokağı  No:10/A Yenişehir / MERSİN",
+      "ilce": "Yenişehir",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.797729,
+      "boylam": 34.601185,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11334",
+      "ad": "KAYIKÇIOĞLU TOTAL",
+      "operator": "EN YAKIT",
+      "adres": "Arpaçbahşiş Mahallesi 215/1 Sokağı  No:5/A Erdemli / MERSİN",
+      "ilce": "Erdemli",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.642975,
+      "boylam": 34.354713,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19813",
+      "ad": "Olbamed Hastanesi",
+      "operator": "EN YAKIT",
+      "adres": "Sarıcalar Mahallesi Desen Sokağı  No:13 Silifke / MERSİN",
+      "ilce": "Silifke",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.383458,
+      "boylam": 33.944995,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14689",
+      "ad": "KAYIKÇIOĞLU MAVİDA TERRACE",
+      "operator": "EN YAKIT",
+      "adres": "Arpaçbahşiş Mahallesi 203 Sokağı  No:15 Erdemli / MERSİN",
+      "ilce": "Erdemli",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.640259,
+      "boylam": 34.360752,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20587",
+      "ad": "BN Hotel Thermal & Wellness",
+      "operator": "EN YAKIT",
+      "adres": "Iğdır Mahallesi Iğdır Sokağı  No:585 / A Akdeniz / MERSİN",
+      "ilce": "Akdeniz",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.917358,
+      "boylam": 34.624565,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22830",
+      "ad": "Forum Yaşam Hastanesi 2",
+      "operator": "EN YAKIT",
+      "adres": "Güvenevler Mahallesi 20 Sokağı  No:48-a Yenişehir / MERSİN",
+      "ilce": "Yenişehir",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.789179,
+      "boylam": 34.587961,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23663",
+      "ad": "Mersin Ünv Tıp Fakültesi Hast Poliklinik Otopark",
+      "operator": "EN YAKIT",
+      "adres": "Çiftlikköy Mahallesi K Evleri Caddesi 18/1 Sokağı  Mersin Üni. Kampüs Alanı Yenişehir / MERSİN",
+      "ilce": "Yenişehir",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 36.786122,
+      "boylam": 34.53755,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17091",
+      "ad": "Sahil Restaurant, Mezitli DC",
+      "operator": "Otopriz",
+      "adres": "Viranşehir Mahallesi 34301 Sokağı  No:1 Mezitli / MERSİN",
+      "ilce": "Mezitli",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.7431,
+      "boylam": 34.5435,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17107",
+      "ad": "Noax Hotel, Akdeniz DC",
+      "operator": "Otopriz",
+      "adres": "Turgutreis Mahallesi Mustafa Kemal Sokağı  No:275 Akdeniz / MERSİN",
+      "ilce": "Akdeniz",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.791743,
+      "boylam": 34.612942,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17488",
+      "ad": "Çiğdem Market, Erdemli - DC",
+      "operator": "Otopriz",
+      "adres": "Kızkalesi Mahallesi  No:8C Erdemli / MERSİN",
+      "ilce": "Erdemli",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.4619,
+      "boylam": 34.14,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22798",
+      "ad": "DC UMAT PLAZA 1-2 /AC UMAT PLAZA 1-2-3",
+      "operator": "MYCHARGE",
+      "adres": "Yeni Mahallesi  No:54 Akdeniz / MERSİN",
+      "ilce": "Akdeniz",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 36.8057,
+      "boylam": 34.6401,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.65,
+        "dc": 15,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6972",
+      "ad": "Shell Anamur",
+      "operator": "Trugo",
+      "adres": "Bahçelievler Mahallesi  No:547/14 Anamur / MERSİN",
+      "ilce": "Anamur",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 36.08351,
+      "boylam": 32.85448,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8041",
+      "ad": "Tarsus Ticaret Borsası",
+      "operator": "Trugo",
+      "adres": "Şahin Mahallesi 3294 Sokağı  No:1 Tarsus / MERSİN",
+      "ilce": "Tarsus",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.9196,
+      "boylam": 34.92809,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11165",
+      "ad": "Mersin Palm City AVM",
+      "operator": "Trugo",
+      "adres": "Limonluk Mahallesi 36. Caddesi  No:2 Yenişehir / MERSİN",
+      "ilce": "Yenişehir",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.801553,
+      "boylam": 34.595603,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13750",
+      "ad": "Aslangil Dinlenme Tesisleri",
+      "operator": "Trugo",
+      "adres": "Denizciler Mahallesi 217 Sokağı Bozyazı / MERSİN",
+      "ilce": "Bozyazı",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.1049,
+      "boylam": 32.950476,
+      "yesilEnerji": true,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14082",
+      "ad": "Shell Eski Otogar",
+      "operator": "Trugo",
+      "adres": "Mithatpaşa Mahallesi 5511 Sokağı  No:9/1 Akdeniz / MERSİN",
+      "ilce": "Akdeniz",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.812257,
+      "boylam": 34.63445,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11209",
+      "ad": "Mersin Akkent",
+      "operator": "Trugo",
+      "adres": "Akkent Mahallesi Hüseyin Okan Merzeci Caddesi  No:262 Yenişehir / MERSİN",
+      "ilce": "Yenişehir",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.772786,
+      "boylam": 34.558289,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5868",
+      "ad": "Sayapark AVM",
+      "operator": "Trugo",
+      "adres": "Akkent Mahallesi Hüseyin Okan Merzeci Sokağı Yenişehir / MERSİN",
+      "ilce": "Yenişehir",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.768657,
+      "boylam": 34.554234,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15364",
+      "ad": "Shell Damlama Kuzey OHT",
+      "operator": "Trugo",
+      "adres": "Damlama Mahallesi Damlama Sokağı  No:138 Tarsus / MERSİN",
+      "ilce": "Tarsus",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.136968,
+      "boylam": 34.855722,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16750",
+      "ad": "Shell Bulvar Mezitli",
+      "operator": "Trugo",
+      "adres": "Merkez Mahallesi  No:828/1 Mezitli / MERSİN",
+      "ilce": "Mezitli",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.744362,
+      "boylam": 34.522916,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19048",
+      "ad": "Suphi Öner Öğretmenevi",
+      "operator": "Trugo",
+      "adres": "Dumlupınar Mahallesi 1524 Sokağı  No:1 Yenişehir / MERSİN",
+      "ilce": "Yenişehir",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.77733,
+      "boylam": 34.58133,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16004",
+      "ad": "Pelit Taşpınar Çamalan Dinlenme Tesisleri Adana Yönü",
+      "operator": "Trugo",
+      "adres": "Yeniköy Mahallesi Yeniköy Merkez Sokağı  No:65/1A  E-90 Tck Üzeri Tarsus / MERSİN",
+      "ilce": "Tarsus",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.195684,
+      "boylam": 34.839826,
+      "yesilEnerji": true,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13915",
+      "ad": "CHARGELAB - ÖZTOPRAKLAR KİA",
+      "operator": "B-CHARGE",
+      "adres": "Seymenli Mahallesi  No:1009/A Mezitli / MERSİN",
+      "ilce": "Mezitli",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.7058,
+      "boylam": 34.4626,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 11.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14183",
+      "ad": "Carrefoursa, Mezitli Süper, Mersin",
+      "operator": "eşarj",
+      "adres": "Viranşehir Mahallesi Cengiz Topel Sokağı  No:68  Şahin Rezidans Mezitli / MERSİN",
+      "ilce": "Mezitli",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.750083,
+      "boylam": 34.541611,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15236",
+      "ad": "Tarsu AVM, Mersin",
+      "operator": "eşarj",
+      "adres": "82 Evler Mahallesi Adana Sokağı  No:57 Tarsus / MERSİN",
+      "ilce": "Tarsus",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 36.920612,
+      "boylam": 34.905125,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13592",
+      "ad": "MERSİN TARSUS OSB 1. BÖLGE",
+      "operator": "ovolt",
+      "adres": "Nacarlı Osb Mahallesi 3. Caddesi  No:2A Akdeniz / MERSİN",
+      "ilce": "Akdeniz",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.89979,
+      "boylam": 34.795999,
+      "yesilEnerji": true,
+      "mekanTuru": "sanayi",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13593",
+      "ad": "MERSİN TARSUS OSB 2. BÖLGE",
+      "operator": "ovolt",
+      "adres": "Burhan Osb Mahallesi  No:10 Akdeniz / MERSİN",
+      "ilce": "Akdeniz",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.89639,
+      "boylam": 34.74297,
+      "yesilEnerji": true,
+      "mekanTuru": "sanayi",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17381",
+      "ad": "SARILAR OPET",
+      "operator": "ovolt",
+      "adres": "Çeşmeli Mahallesi Mersin (merkez) Sokağı  No:164 Erdemli / MERSİN",
+      "ilce": "Erdemli",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 36.745157,
+      "boylam": 34.518219,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20008",
+      "ad": "GÖK YAKA MALL & OFFICE İŞ MERKEZİ",
+      "operator": "ovolt",
+      "adres": "50. Yıl Mahallesi 2756 Sokağı  No:2/B Yenişehir / MERSİN",
+      "ilce": "Yenişehir",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 36.800396,
+      "boylam": 34.581557,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17998",
+      "ad": "ASTORŞARJ MUT ÖZŞAHİNLER",
+      "operator": "ASTOR",
+      "adres": "Ortaköy Mahallesi 123 Sokağı Mut / MERSİN",
+      "ilce": "Mut",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.673091,
+      "boylam": 33.421932,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23540",
+      "ad": "ASTORŞARJ MERSİN HAYAT MEYDAN",
+      "operator": "ASTOR",
+      "adres": "Fuatmorel Mahallesi 2811 Sokağı  No:19A Yenişehir / MERSİN",
+      "ilce": "Yenişehir",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 36.80453,
+      "boylam": 34.581297,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4642",
+      "ad": "ASTORŞARJ SAYAPARK AVM",
+      "operator": "ASTOR",
+      "adres": "Akkent Mahallesi Hüseyin Okan Merzeci Sokağı  No:759 Yenişehir / MERSİN",
+      "ilce": "Yenişehir",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.768657,
+      "boylam": 34.554234,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4643",
+      "ad": "ASTORŞARJ PALMCİTY AVM",
+      "operator": "ASTOR",
+      "adres": "Limonluk Mahallesi Palm City Avm Sokağı Yenişehir / MERSİN",
+      "ilce": "Yenişehir",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.801541,
+      "boylam": 34.595638,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24253",
+      "ad": "ASTORŞARJ ANAMUR SARIOĞLU AKARYAKIT",
+      "operator": "ASTOR",
+      "adres": "Bozdoğan Mahallesi  No:375 Anamur / MERSİN",
+      "ilce": "Anamur",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.087149,
+      "boylam": 32.88049,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6891",
+      "ad": "Yıldızgörer Oto",
+      "operator": "zes",
+      "adres": "Kuyuluk Mahallesi  No:130 Mezitli / MERSİN",
+      "ilce": "Mezitli",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 36.753848,
+      "boylam": 34.5196,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1211",
+      "ad": "Tarsu AVM Mersin",
+      "operator": "zes",
+      "adres": "Fevziçakmak Mahallesi Tarsus / MERSİN",
+      "ilce": "Tarsus",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.920414,
+      "boylam": 34.903767,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7021",
+      "ad": "Metro Market Mersin",
+      "operator": "zes",
+      "adres": "50. Yıl Mahallesi 13 Caddesi  No:38 Yenişehir / MERSİN",
+      "ilce": "Yenişehir",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 36.795987,
+      "boylam": 34.575759,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24540",
+      "ad": "Forum Mersin AVM",
+      "operator": "zes",
+      "adres": "Güvenevler Mahallesi 1 Sokağı  No:120 Yenişehir / MERSİN",
+      "ilce": "Yenişehir",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 36.785298,
+      "boylam": 34.588565,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19848",
+      "ad": "Navona Otel",
+      "operator": "AUTOVOLT",
+      "adres": "Dumlupınar Mahallesi Gazi Mustafa Kemal Caddesi  No:437 Yenişehir / MERSİN",
+      "ilce": "Yenişehir",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.7795,
+      "boylam": 34.5835,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9,
+        "dc": 10.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14827",
+      "ad": "PO Akdeniz (Duman)",
+      "operator": "5 şarj",
+      "adres": "Gazi Mahallesi İnönü Sokağı  No:189 Akdeniz / MERSİN",
+      "ilce": "Akdeniz",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.893405,
+      "boylam": 34.846259,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16871",
+      "ad": "Opet Sarılar 2",
+      "operator": "wat mobilite",
+      "adres": "Ayaş Mahallesi Atatürk (yemişkumu) Sokağı  No:520 Erdemli / MERSİN",
+      "ilce": "Erdemli",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 36.496017,
+      "boylam": 34.182944,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17313",
+      "ad": "Opet Mut Petrol",
+      "operator": "wat mobilite",
+      "adres": "Palantepe Mahallesi Mahallesi Palantepe Sokağı  No:10/A Mut / MERSİN",
+      "ilce": "Mut",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.621952,
+      "boylam": 33.442732,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17322",
+      "ad": "Opet Sarılar",
+      "operator": "wat mobilite",
+      "adres": "Barbaros Mahallesi Mersin Cad. Caddesi Çeşmeli Köyü Sokağı Erdemli / MERSİN",
+      "ilce": "Erdemli",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 36.689609,
+      "boylam": 34.431065,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18804",
+      "ad": "Opet Öztürkler Mersin Yönü",
+      "operator": "wat mobilite",
+      "adres": "Sayköy Mahallesi Sayköy Sokağı  No:21 Tarsus / MERSİN",
+      "ilce": "Tarsus",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 36.947939,
+      "boylam": 34.79291,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18805",
+      "ad": "Opet Öztürkler Adana Yönü",
+      "operator": "wat mobilite",
+      "adres": "Sayköy Mahallesi Sayköy Sokağı Tarsus / MERSİN",
+      "ilce": "Tarsus",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 36.945927,
+      "boylam": 34.794128,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16293",
+      "ad": "Sunpet Ufuk Petrol",
+      "operator": "wat mobilite",
+      "adres": "Ortaköy Mahallesi Mersin Karaman Yolu Sokağı  No:0 Merkez / MERSİN",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.67424,
+      "boylam": 33.422335,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19854",
+      "ad": "Opet Thisun",
+      "operator": "wat mobilite",
+      "adres": "Yeşilovacık Mahallesi Yeşilovacık Caddesi  No:53 Silifke / MERSİN",
+      "ilce": "Silifke",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 8,
+      "enlem": 36.206031,
+      "boylam": 33.647872,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15142",
+      "ad": "Novacity AVM",
+      "operator": "wat mobilite",
+      "adres": "Merkez Mahallesi Alparslan Türkeş Sokağı  No:78 Erdemli / MERSİN",
+      "ilce": "Erdemli",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.604989,
+      "boylam": 34.308443,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8048",
+      "ad": "Erdemli Dedeman Otel",
+      "operator": "POWERŞARJ",
+      "adres": "Alata Mah Mahallesi  No:316 Erdemli / MERSİN",
+      "ilce": "Erdemli",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.60486,
+      "boylam": 34.3086,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4312",
+      "ad": "MUTUNA ZEYTİNYAĞI",
+      "operator": "POWERŞARJ",
+      "adres": "Yapıntı Mahallesi Yapıntı Sokağı  No:1 Mut / MERSİN",
+      "ilce": "Mut",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.688185,
+      "boylam": 33.401,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10720",
+      "ad": "Zirve Turistik Dinlenme Tesisleri",
+      "operator": "POWERŞARJ",
+      "adres": "Tırtar Mahallesi Silifke Yolu Caddesi  No:358 Erdemli / MERSİN",
+      "ilce": "Erdemli",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.529455,
+      "boylam": 34.218781,
+      "yesilEnerji": false,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22307",
+      "ad": "Elite World Resort, Silifke - DC",
+      "operator": "Otopriz",
+      "adres": "Yeşilovacık Mahallesi Akdeniz Sokağı Silifke / MERSİN",
+      "ilce": "Silifke",
+      "gucKw": 160,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.194314,
+      "boylam": 33.650198,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20841",
+      "ad": "MERSİN AYDIN PETROL DC-1",
+      "operator": "beefull",
+      "adres": "Yapıntı Mahallesi Mersin Karaman Yolu Üzeri Sokağı  No:11 Mut / MERSİN",
+      "ilce": "Mut",
+      "gucKw": 160,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.686084,
+      "boylam": 33.408757,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23603",
+      "ad": "Mersin iMC Hastanesi",
+      "operator": "Trugo",
+      "adres": "Turgutreis Mahallesi İstiklal Sokağı  No:196A Akdeniz / MERSİN",
+      "ilce": "Akdeniz",
+      "gucKw": 160,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.7943,
+      "boylam": 34.6158,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12241",
+      "ad": "22 HARFLİ ŞARJ İSTASYONU",
+      "operator": "ORBİT ENERJİ HAB. TEK. SAN. VE TİC. A.Ş.",
+      "adres": "Tosmurlu Mahallesi Köy Sokağı  No:650 Silifke / MERSİN",
+      "ilce": "Silifke",
+      "gucKw": 160,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 36.3777,
+      "boylam": 33.898,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.6,
+        "dc": 13.69,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24538",
+      "ad": "Ekinci Solaris",
+      "operator": "zes",
+      "adres": "50. Yıl Mahallesi 15 Caddesi  No:40  A Blok Yenişehir / MERSİN",
+      "ilce": "Yenişehir",
+      "gucKw": 160,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.802195,
+      "boylam": 34.567973,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13143",
+      "ad": "MİS EKMEK ŞARJ İSTASYONU",
+      "operator": "ORBİT ENERJİ HAB. TEK. SAN. VE TİC. A.Ş.",
+      "adres": "Atayurt Mahallesi 127-2 Sokağı  No:2/3  Merkez Silifke / MERSİN",
+      "ilce": "Silifke",
+      "gucKw": 160,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 36.38334,
+      "boylam": 34.03763,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.6,
+        "dc": 13.69,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20491",
+      "ad": "Mersin- Yenişehir- Akdeniz İhracatçı Birlikleri Genel Sekreterliği Otoparkı",
+      "operator": "VOLTGO",
+      "adres": "Limonluk Mahallesi 39 Sokağı  No:12  Merkez Bucak Yenişehir / MERSİN",
+      "ilce": "Yenişehir",
+      "gucKw": 160,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.803254,
+      "boylam": 34.593929,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.4,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18821",
+      "ad": "Forya Cadde 34",
+      "operator": "POWERŞARJ",
+      "adres": "Kuzeykent Mahallesi 31168 Sokağı  No:7 Yenişehir / MERSİN",
+      "ilce": "Yenişehir",
+      "gucKw": 160,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.79344,
+      "boylam": 34.555607,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7806",
+      "ad": "Otojet - Kürklü Petrol",
+      "operator": "Otojet",
+      "adres": "82 Evler Mahallesi Adana Sokağı  No:108 A Tarsus / MERSİN",
+      "ilce": "Tarsus",
+      "gucKw": 150,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.917941,
+      "boylam": 34.911165,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11076",
+      "ad": "Otojet - Kayıkçıoğlu Petrol",
+      "operator": "Otojet",
+      "adres": "Arpaçbahşiş Mahallesi 201 Sokağı  No:102 B1/1 Erdemli / MERSİN",
+      "ilce": "Erdemli",
+      "gucKw": 150,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.642814,
+      "boylam": 34.356117,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20834",
+      "ad": "Shell Akdeniz",
+      "operator": "Trugo",
+      "adres": "Nusratiye Mahallesi Kuvayi Milliye Caddesi  No:130A Akdeniz / MERSİN",
+      "ilce": "Akdeniz",
+      "gucKw": 150,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.807882,
+      "boylam": 34.621837,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23158",
+      "ad": "PO Akdeniz-Yusuf Kalkavanoğlu",
+      "operator": "5 şarj",
+      "adres": "Üçocak Mahallesi  No:2/A  Liman C Kapısı Karşısı Akdeniz / MERSİN",
+      "ilce": "Akdeniz",
+      "gucKw": 150,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.8124,
+      "boylam": 34.6532,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12602",
+      "ad": "Shell 34. Cadde Mersin",
+      "operator": "SHELL",
+      "adres": "Çiftlikköy Mahallesi 34 Caddesi  No:51 Yenişehir / MERSİN",
+      "ilce": "Yenişehir",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.77981,
+      "boylam": 34.54601,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/10089",
+      "ad": "Fuar Alanı",
+      "operator": "Electrise",
+      "adres": "Akkent Mahallesi 34. Sokağı  No:4  Merkez Yenişehir / MERSİN",
+      "ilce": "Yenişehir",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 36.767251,
+      "boylam": 34.553778,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.5,
+        "dc": 10,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10370",
+      "ad": "Aldo Mersin - Audi",
+      "operator": "D-Charge",
+      "adres": "75.yıl Mahallesi  No:899b Mezitli / MERSİN",
+      "ilce": "Mezitli",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 36.731392,
+      "boylam": 34.51183,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17112",
+      "ad": "Şahin Otomotiv, Tarsus DC",
+      "operator": "Otopriz",
+      "adres": "Beydeğirmen Mahallesi  No:311/B Tarsus / MERSİN",
+      "ilce": "Tarsus",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.9185,
+      "boylam": 34.9241,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17134",
+      "ad": "Soulmate Coffee Altaylılar, Tarsus-DC",
+      "operator": "Otopriz",
+      "adres": "Altaylılar Mahallesi 0299 Sokağı  No:6B Tarsus / MERSİN",
+      "ilce": "Tarsus",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.9222,
+      "boylam": 34.8592,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17517",
+      "ad": "Naia Restoran, Toroslar - DC",
+      "operator": "Otopriz",
+      "adres": "Çopurlu Mahallesi 119 Sokağı  Merkez Toroslar / MERSİN",
+      "ilce": "Toroslar",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.865014,
+      "boylam": 34.570014,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18306",
+      "ad": "FN Tarım, Seyhan - DC",
+      "operator": "Otopriz",
+      "adres": "Akdere Mahallesi (cumhuriyet)/11 Sokağı  No:6/1  Merkez Silifke / MERSİN",
+      "ilce": "Silifke",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.23257,
+      "boylam": 33.745897,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20006",
+      "ad": "Acem Mobilya, Mezitli - DC",
+      "operator": "Otopriz",
+      "adres": "Yeni Mahallesi  No:716 Mezitli / MERSİN",
+      "ilce": "Mezitli",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.75431,
+      "boylam": 34.537376,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17136",
+      "ad": "Algül Petrol, Mezitli - DC",
+      "operator": "Otopriz",
+      "adres": "75. Yıl Mahallesi  No:1060 Mezitli / MERSİN",
+      "ilce": "Mezitli",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.720243,
+      "boylam": 34.488234,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13476",
+      "ad": "Akdemirler Petrol, Tarsus - DC",
+      "operator": "Otopriz",
+      "adres": "Yarbay Şemsettin Mahallesi Aksaray Yolu Sokağı Tarsus / MERSİN",
+      "ilce": "Tarsus",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.964062,
+      "boylam": 34.944978,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17656",
+      "ad": "DC ULU RESORT OTEL",
+      "operator": "MYCHARGE",
+      "adres": "Merkez Mahallesi  Yanışlı Gülnar / MERSİN",
+      "ilce": "Gülnar",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.151831,
+      "boylam": 33.497309,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 10.65,
+        "dc": 15,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22145",
+      "ad": "DC DENİZHAN 2 1/2 AC DENİZHAN 2 1/2/3",
+      "operator": "MYCHARGE",
+      "adres": "Menderes Mahallesi Barbaros Hayrettin Paşa Caddesi  No:13 Mezitli / MERSİN",
+      "ilce": "Mezitli",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 36.7373,
+      "boylam": 34.5278,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.65,
+        "dc": 15,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20682",
+      "ad": "Mersin Arkeoloji Müzesi",
+      "operator": "Trugo",
+      "adres": "Gazi Mahallesi Adnan Menderes Sokağı Yenişehir / MERSİN",
+      "ilce": "Yenişehir",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.781478,
+      "boylam": 34.601333,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12558",
+      "ad": "BUSE MOBİLYA - MONDİ",
+      "operator": "Trugo",
+      "adres": "Alata Mahallesi  No:320A Erdemli / MERSİN",
+      "ilce": "Erdemli",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.613003,
+      "boylam": 34.320653,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12559",
+      "ad": "SÜHA MOBİLYA - İSTİKBAL",
+      "operator": "Trugo",
+      "adres": "Alata Mahallesi  No:356A Erdemli / MERSİN",
+      "ilce": "Erdemli",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.612831,
+      "boylam": 34.321044,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12560",
+      "ad": "ÖZSAVRANLAR MOBİLYA - BELLONA",
+      "operator": "Trugo",
+      "adres": "Yeni Mahallesi  No:667A Mezitli / MERSİN",
+      "ilce": "Mezitli",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.753206,
+      "boylam": 34.53655,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24165",
+      "ad": "Mersin Erdemli BİM",
+      "operator": "Trugo",
+      "adres": "Arpaçbahşiş Mahallesi 203. Caddesi  No:208 Erdemli / MERSİN",
+      "ilce": "Erdemli",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.6397,
+      "boylam": 34.3599,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/435",
+      "ad": "Mersin Marina",
+      "operator": "eşarj",
+      "adres": "Eğriçam Mahallesi  No:33A6 Yenişehir / MERSİN",
+      "ilce": "Yenişehir",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 36.771904,
+      "boylam": 34.570961,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/496",
+      "ad": "Hilton, Mersin",
+      "operator": "eşarj",
+      "adres": "Palmiye Mahallesi 1225 Sokağı  No:1 Yenişehir / MERSİN",
+      "ilce": "Yenişehir",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 36.783241,
+      "boylam": 34.613873,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2514",
+      "ad": "Koluman Tarsus, Mersin",
+      "operator": "eşarj",
+      "adres": "Akdeniz Mahallesi Mersin Tarsus Karayolu Üzeri Caddesi  No:2  Bağcılar Akdeniz / MERSİN",
+      "ilce": "Akdeniz",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.875322,
+      "boylam": 34.804464,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2529",
+      "ad": "Uçan Turizm, Mersin",
+      "operator": "eşarj",
+      "adres": "Merkez Mahallesi Hüseyin Okan Merzeci Sokağı  No:85 Yenişehir / MERSİN",
+      "ilce": "Yenişehir",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.785019,
+      "boylam": 34.573367,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2530",
+      "ad": "Kemak Makine, Mersin",
+      "operator": "eşarj",
+      "adres": "Adnan Menderes Mahallesi İnönü Sokağı  No:1 Akdeniz / MERSİN",
+      "ilce": "Akdeniz",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.879464,
+      "boylam": 34.815241,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3201",
+      "ad": "Koluman Yenice, Mersin",
+      "operator": "eşarj",
+      "adres": "Şahin Mahallesi  No:386A Blok Tarsus / MERSİN",
+      "ilce": "Tarsus",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.9521,
+      "boylam": 34.996781,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8628",
+      "ad": "Yağan Yem San., Mersin",
+      "operator": "eşarj",
+      "adres": "Yarbay Şemsettin Mahallesi  No:194/A Tarsus / MERSİN",
+      "ilce": "Tarsus",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 36.970329,
+      "boylam": 34.948705,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10819",
+      "ad": "İsa-Ufuk Otomotiv, Mersin",
+      "operator": "eşarj",
+      "adres": "Bahçelievler Mahallesi  No:15/A Anamur / MERSİN",
+      "ilce": "Anamur",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.085389,
+      "boylam": 32.857694,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12451",
+      "ad": "Carrefoursa, Göçmen, Mersin",
+      "operator": "eşarj",
+      "adres": "Eğriçam Mahallesi  No:512 Yenişehir / MERSİN",
+      "ilce": "Yenişehir",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 36.775945,
+      "boylam": 34.571065,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12922",
+      "ad": "Petak Akaryakıt, Mersin",
+      "operator": "eşarj",
+      "adres": "Karsavran Mahallesi Karsavran Sokağı  No:Akaryakıt Tarsus / MERSİN",
+      "ilce": "Tarsus",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 36.9083,
+      "boylam": 35.0697,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14176",
+      "ad": "Hyundai Derya Drc Otomotiv, Mersin",
+      "operator": "eşarj",
+      "adres": "Fatih Mahallesi  No:A1 Blok No:1  Oktay Öner Sitesi Mezitli / MERSİN",
+      "ilce": "Mezitli",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.758152,
+      "boylam": 34.544933,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19483",
+      "ad": "Otopratik (Doğangü), Mersin",
+      "operator": "eşarj",
+      "adres": "Çilek Mahallesi 6397 Sokağı  No:3 Akdeniz / MERSİN",
+      "ilce": "Akdeniz",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 36.832544,
+      "boylam": 34.664258,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17589",
+      "ad": "Erçağ Dinlenme Tesisi, Mersin",
+      "operator": "eşarj",
+      "adres": "Tekmen Mahallesi  Mersin Antalya Yolu Bozyazı / MERSİN",
+      "ilce": "Bozyazı",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.122833,
+      "boylam": 33.105083,
+      "yesilEnerji": true,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10589",
+      "ad": "Özel Tarsus MMT Amerikan Hastanesi",
+      "operator": "eşarj",
+      "adres": "Öğretmenler Mahallesi Dumlupınar Caddesi  No:3 Tarsus / MERSİN",
+      "ilce": "Tarsus",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 36.908461,
+      "boylam": 34.88345,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20004",
+      "ad": "MAY LAYF PLAZA",
+      "operator": "BÖLGEM mobilite",
+      "adres": "Ergenekon Mahallesi  No:5 / 2 Tarsus / MERSİN",
+      "ilce": "Tarsus",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 36.93253,
+      "boylam": 34.862061,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.59,
+        "dc": 12.39,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3033",
+      "ad": "Mersu Hastanesi Elektrikli Araç Şarj Hastanesi DC 120 KW+AC 22 KW",
+      "operator": "CHARGING VEHICLES CV",
+      "adres": "İhsaniye Mahallesi Havuzlar Caddesi  No:63 Akdeniz / MERSİN",
+      "ilce": "Akdeniz",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 36.807872,
+      "boylam": 34.618234,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20669",
+      "ad": "Sunpet Erdemli Şarj İstasyonu",
+      "operator": "AUTOVOLT",
+      "adres": "Arpaçbahşiş Mahallesi  No:95-A Erdemli / MERSİN",
+      "ilce": "Erdemli",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.639873,
+      "boylam": 34.351044,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9,
+        "dc": 10.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21063",
+      "ad": "Mira Blue OTel",
+      "operator": "AUTOVOLT",
+      "adres": "Yeni Mahallesi Gazi Mustafa Kemal Bulvarı Caddesi  No:663 Mezitli / MERSİN",
+      "ilce": "Mezitli",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.75346,
+      "boylam": 34.53713,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9,
+        "dc": 10.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24144",
+      "ad": "Ludre Restoran",
+      "operator": "AUTOVOLT",
+      "adres": "Limonluk Mahallesi Vali Hüseyin Aksoy Caddesi  No:12 Yenişehir / MERSİN",
+      "ilce": "Yenişehir",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.807163,
+      "boylam": 34.590547,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9,
+        "dc": 10.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23915",
+      "ad": "MERSİN FORUM AVM",
+      "operator": "Sepaş Akıllı Çözümler Anonim Şirketi",
+      "adres": "Güvenevler Mahallesi 1. Sokağı  No:120 Yenişehir / MERSİN",
+      "ilce": "Yenişehir",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 36.787212,
+      "boylam": 34.58882,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 10.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23932",
+      "ad": "CNS ZİYA ERDEN TATİL KÖYÜ",
+      "operator": "CNS Solar ŞARJ",
+      "adres": "Tömük Mahallesi Erdemli / MERSİN",
+      "ilce": "Erdemli",
+      "gucKw": 100,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 36.644048,
+      "boylam": 34.37128,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8939",
+      "ad": "Sultaşa Otel",
+      "operator": "POWERŞARJ",
+      "adres": "Eğriçam Mahallesi 22107 Sokağı  No:17 Yenişehir / MERSİN",
+      "ilce": "Yenişehir",
+      "gucKw": 100,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 36.76979,
+      "boylam": 34.5617,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12155",
+      "ad": "DC QUEENEBA 1/2 - AC QUEENEBA 1/2/3/4/5",
+      "operator": "MYCHARGE",
+      "adres": "Kargıpınar Mahallesi Atsız Sokağı Erdemli / MERSİN",
+      "ilce": "Erdemli",
+      "gucKw": 90,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 7,
+      "enlem": 36.666,
+      "boylam": 34.4237,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.65,
+        "dc": 15,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2960",
+      "ad": "Çayan Otomotiv, Mersin",
+      "operator": "eşarj",
+      "adres": "Yunusemre Mahallesi 74 Sokağı Tarsus / MERSİN",
+      "ilce": "Tarsus",
+      "gucKw": 90,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.903758,
+      "boylam": 34.873581,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12443",
+      "ad": "Çetinkaya AVM, Mersin",
+      "operator": "eşarj",
+      "adres": "Turgutreis Mahallesi Akdeniz / MERSİN",
+      "ilce": "Akdeniz",
+      "gucKw": 90,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 36.794623,
+      "boylam": 34.613622,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13816",
+      "ad": "SsangYong Şahsuvaroğlu Tesisleri Mersin",
+      "operator": "POWERŞARJ",
+      "adres": "Menderes Mahallesi  No:789/A Mezitli / MERSİN",
+      "ilce": "Mezitli",
+      "gucKw": 85,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 36.737162,
+      "boylam": 34.517047,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10088",
+      "ad": "Atatürk Kültür Merkezi",
+      "operator": "Electrise",
+      "adres": "Limonluk Mahallesi Ali Kaya Mutlu Sokağı  No:11  Merkez Yenişehir / MERSİN",
+      "ilce": "Yenişehir",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 8,
+      "enlem": 36.804385,
+      "boylam": 34.594364,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.5,
+        "dc": 10,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5182",
+      "ad": "SEA TOWER #BLUE ENERJİ#",
+      "operator": "ŞarjMatik",
+      "adres": "Yeni Mahallesi Atatürk-6 Caddesi 5344 Sokağı  No:4 Akdeniz / MERSİN",
+      "ilce": "Akdeniz",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 36.796542,
+      "boylam": 34.628279,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/13182",
+      "ad": "Carrefoursa, Limonlu, Mersin",
+      "operator": "eşarj",
+      "adres": "Limonlu Mahallesi Milli Egemenlik 3 Caddesi  No:74 Erdemli / MERSİN",
+      "ilce": "Erdemli",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.553472,
+      "boylam": 34.2415,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14171",
+      "ad": "Carrefoursa, Fuat Moral, Mersin",
+      "operator": "eşarj",
+      "adres": "Fuatmorel Mahallesi  No:344/A Yenişehir / MERSİN",
+      "ilce": "Yenişehir",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 36.805444,
+      "boylam": 34.579083,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2188",
+      "ad": "Mersin Migros",
+      "operator": "zes",
+      "adres": "Hürriyet Mahallesi İsmet İnönü Caddesi  No:300 Yenişehir / MERSİN",
+      "ilce": "Yenişehir",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.794288,
+      "boylam": 34.598488,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8295",
+      "ad": "Anemon Otel Mersin",
+      "operator": "zes",
+      "adres": "Çiflikköy Mahallesi İstemihan Talay Sokağı  No:205 Yenişehir / MERSİN",
+      "ilce": "Yenişehir",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.77668,
+      "boylam": 34.546997,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14741",
+      "ad": "Swiss Inn Hotel Mersin",
+      "operator": "zes",
+      "adres": "Bahçe Mahallesi İstiklal Sokağı  No:138 Akdeniz / MERSİN",
+      "ilce": "Akdeniz",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.795667,
+      "boylam": 34.622323,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17476",
+      "ad": "Örs Plaza",
+      "operator": "zes",
+      "adres": "Eğriçam Mahallesi 2224 Sokağı  No:1 Yenişehir / MERSİN",
+      "ilce": "Yenişehir",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.775703,
+      "boylam": 34.570133,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9895",
+      "ad": "Divan Hotel Mersin",
+      "operator": "zes",
+      "adres": "Akkent Mahallesi Gazi Mustafa Kemal Sokağı  No:612 Yenişehir / MERSİN",
+      "ilce": "Yenişehir",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.766129,
+      "boylam": 34.555275,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18154",
+      "ad": "Aydoğdu Opet Mezitli",
+      "operator": "zes",
+      "adres": "Yeni Mahallesi  No:730/A Mezitli / MERSİN",
+      "ilce": "Mezitli",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.752818,
+      "boylam": 34.535058,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17833",
+      "ad": "İstikbal Öztopraklar",
+      "operator": "AUTOVOLT",
+      "adres": "Yeni Mahallesi 33180 Sokağı  No:39 Mezitli / MERSİN",
+      "ilce": "Mezitli",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.759639,
+      "boylam": 34.533135,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9,
+        "dc": 10.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12629",
+      "ad": "Mersin-Mezitli-Huköy Doğa Oteli",
+      "operator": "VOLTGO",
+      "adres": "Akarca Mahallesi Akarca Sokağı  No:130/4 Mezitli / MERSİN",
+      "ilce": "Mezitli",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 36.87879,
+      "boylam": 34.411067,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.4,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21936",
+      "ad": "Mersin - Çamlıyayla - Çamlıyayla Belediyesi Otoparkı",
+      "operator": "VOLTGO",
+      "adres": "Cumayakası Mahallesi Pazar Sokağı  No:15 Çamlıyayla / MERSİN",
+      "ilce": "Çamlıyayla",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.1658,
+      "boylam": 34.5942,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.4,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/497",
+      "ad": "Otopratik, Mersin",
+      "operator": "eşarj",
+      "adres": "Merkez Mahallesi 52087 Sokağı  No:24 Mezitli / MERSİN",
+      "ilce": "Mezitli",
+      "gucKw": 50,
+      "soketler": [
+        "CCS2",
+        "CHAdeMO",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 36.749395,
+      "boylam": 34.516533,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18421",
+      "ad": "Ata Tenis Kompleksi",
+      "operator": "Electrise",
+      "adres": "Limonluk Mahallesi İstemihan Talay Sokağı  No:11/a Yenişehir / MERSİN",
+      "ilce": "Yenişehir",
+      "gucKw": 30,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 36.79793,
+      "boylam": 34.591102,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.5,
+        "dc": 10,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14203",
+      "ad": "Semt Yeniköy Ofis, Mersin",
+      "operator": "eşarj",
+      "adres": "Limonluk Mahallesi 2410 Sokağı  No:6 Yenişehir / MERSİN",
+      "ilce": "Yenişehir",
+      "gucKw": 30,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 36.797466,
+      "boylam": 34.600005,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12122",
+      "ad": "NÜVE CAR TURİZM OTELCİLİK ARAÇ KİRALAMA TARIM SANAYİ VE TİCARET ANONİM ŞİRKETİ",
+      "operator": "ŞarjMatik",
+      "adres": "Atatürk Mahallesi 31089 Sokağı  No:1 Mezitli / MERSİN",
+      "ilce": "Mezitli",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.759071,
+      "boylam": 34.542574,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/3455",
+      "ad": "MIGROS YENİŞEHİR MERSİN MM",
+      "operator": "MİGGO",
+      "adres": "Hürriyet Mah Mahallesi  No:300 Yenişehir / MERSİN",
+      "ilce": "Yenişehir",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 36.794805,
+      "boylam": 34.598849,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20132",
+      "ad": "MİGROS MERKEZ MAH MEZİTLİ MERSİN MM",
+      "operator": "MİGGO",
+      "adres": "Merkez Mahallesi  No:792A Mezitli / MERSİN",
+      "ilce": "Mezitli",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 36.748196,
+      "boylam": 34.527773,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5620",
+      "ad": "TÜVTÜRK Araç Muayene İstasyonu-Silifke/MERSİN",
+      "operator": "TÜVTURK",
+      "adres": "Yeni Mahallesi Malazgirt Sokağı  No:180  Merkez Silifke / MERSİN",
+      "ilce": "Silifke",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 36.36014,
+      "boylam": 33.94346,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7439",
+      "ad": "Mersin Tenis Kulubü",
+      "operator": "volti",
+      "adres": "Pirireis Mahallesi 1139 Sokağı  No:1  Bucak Merkez Köyü Yenişehir / MERSİN",
+      "ilce": "Yenişehir",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.783505,
+      "boylam": 34.615095,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14848",
+      "ad": "TAÇ KOLEJİ İLKOKULU",
+      "operator": "volti",
+      "adres": "Gökçebelen Mahallesi Kolej Sokağı  No:80 Yenişehir / MERSİN",
+      "ilce": "Yenişehir",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.806615,
+      "boylam": 34.54455,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16862",
+      "ad": "IMC HASTANESİ",
+      "operator": "volti",
+      "adres": "Turgutreis Mahallesi İstiklal Sokağı  No:198 Akdeniz / MERSİN",
+      "ilce": "Akdeniz",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.794522,
+      "boylam": 34.617878,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19744",
+      "ad": "GIOev - Mersin - ERC Petrol AC",
+      "operator": "GIOEV",
+      "adres": "Yenice Mahallesi Cemal Gürsel Sokağı  No:57/A Tarsus / MERSİN",
+      "ilce": "Tarsus",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.970171,
+      "boylam": 35.051955,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3666",
+      "ad": "Ebrişim Market",
+      "operator": "tunçmatik",
+      "adres": "Tekmen Mahallesi İstiklal Caddesi  No:114 Bozyazı / MERSİN",
+      "ilce": "Bozyazı",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 36.096873,
+      "boylam": 33.042319,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23708",
+      "ad": "Çimsa Konutları, Erdemli - AC 1, AC 2, AC 3, AC 4",
+      "operator": "Otopriz",
+      "adres": "Tömük Mahallesi 210_1 Sokağı Erdemli / MERSİN",
+      "ilce": "Erdemli",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 36.6523,
+      "boylam": 34.3921,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9458",
+      "ad": "BARBAROSSA AC-1, AC-2",
+      "operator": "beefull",
+      "adres": "Akdeniz Mahallesi Çetin Özyaran Sokağı  No:16 Erdemli / MERSİN",
+      "ilce": "Erdemli",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.460223,
+      "boylam": 34.142416,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4311",
+      "ad": "Arcona / Othello Otel Mersin",
+      "operator": "AARCONA",
+      "adres": "Cami Şerif Mahallesi 5248 Sokağı  No:3/A Akdeniz / MERSİN",
+      "ilce": "Akdeniz",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 36.800934,
+      "boylam": 34.629421,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.95,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13407",
+      "ad": "AC LİPARİS 5- 1/2/3",
+      "operator": "MYCHARGE",
+      "adres": "Çeşmeli Mah. Mahallesi Sahil Caddesi Caddesi  No:6 Erdemli / MERSİN",
+      "ilce": "Erdemli",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 36.684792,
+      "boylam": 34.420832,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.65,
+        "dc": 15,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12156",
+      "ad": "AC QUEENEBA 6/7/8/9/10/11",
+      "operator": "MYCHARGE",
+      "adres": "Kargıpınar Mahallesi Atsız Sokağı Erdemli / MERSİN",
+      "ilce": "Erdemli",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 36.666,
+      "boylam": 34.4237,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.65,
+        "dc": 15,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12810",
+      "ad": "HUKÖY DOĞA OTELİ",
+      "operator": "VOLTRUN",
+      "adres": "Akarca Mahallesi Akarca Sokağı  No:130/4 Mezitli / MERSİN",
+      "ilce": "Mezitli",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.878796,
+      "boylam": 34.41111,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16349",
+      "ad": "Aslangil A.Ş.",
+      "operator": "Trugo",
+      "adres": "Saray Mahallesi 203 Sokağı  No:4 Anamur / MERSİN",
+      "ilce": "Anamur",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 36.077714,
+      "boylam": 32.83145,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2533",
+      "ad": "Gürsoy Otomotiv, Mersin",
+      "operator": "eşarj",
+      "adres": "Merkez Mahallesi  No:872 Mezitli / MERSİN",
+      "ilce": "Mezitli",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.739414,
+      "boylam": 34.517583,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10289",
+      "ad": "Civil- Akdeniz, Mersin",
+      "operator": "eşarj",
+      "adres": "İhsaniye Mahallesi Zeytinlibahçe Caddesi Akdeniz / MERSİN",
+      "ilce": "Akdeniz",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.804297,
+      "boylam": 34.621978,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18199",
+      "ad": "Sarnıç Gıda, Mersin",
+      "operator": "eşarj",
+      "adres": "Darısekisi Mahallesi 113 Sokağı  No:145 Toroslar / MERSİN",
+      "ilce": "Toroslar",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.013421,
+      "boylam": 34.563473,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14108",
+      "ad": "3E Petrol",
+      "operator": "ovolt",
+      "adres": "Alsancak Mahallesi Gazi Mustafa Kemal Sokağı  No:222 Toroslar / MERSİN",
+      "ilce": "Toroslar",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.798161,
+      "boylam": 34.609585,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14109",
+      "ad": "OZT Petrol Mersin",
+      "operator": "ovolt",
+      "adres": "Çiftlikköy Mahallesi Hüseyin Okan Merkezci Sokağı  No:698 Yenişehir / MERSİN",
+      "ilce": "Yenişehir",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 36.767539,
+      "boylam": 34.549024,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21374",
+      "ad": "MERSİN NOBEL OTEL",
+      "operator": "KES",
+      "adres": "Çankaya Mahallesi İstiklal Caddesi İstiklal Sokağı  No:73 Akdeniz / MERSİN",
+      "ilce": "Akdeniz",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.797882,
+      "boylam": 34.626315,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 11,
+        "dc": 13,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21607",
+      "ad": "MERSİN KAR OTEL",
+      "operator": "KES",
+      "adres": "Üç Ocak Mahallesi 5425 Sokağı  No:4 Akdeniz / MERSİN",
+      "ilce": "Akdeniz",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.81094,
+      "boylam": 34.639274,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 11,
+        "dc": 13,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7015",
+      "ad": "Kar Otel - Sultan Otel",
+      "operator": "zes",
+      "adres": "Üçocak Mahallesi 5425 Sokağı  No:4 Akdeniz / MERSİN",
+      "ilce": "Akdeniz",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.810915,
+      "boylam": 34.638924,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1196",
+      "ad": "BN Hotel Thermal & SPA",
+      "operator": "zes",
+      "adres": "Iğıdır Mahallesi Iğıdır Sokağı  No:585 /A Akdeniz / MERSİN",
+      "ilce": "Akdeniz",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.915903,
+      "boylam": 34.624831,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1201",
+      "ad": "Merih 2 Bosch Araç Servisi Mersin",
+      "operator": "zes",
+      "adres": "Atatürk Mahallesi  No:20 Mezitli / MERSİN",
+      "ilce": "Mezitli",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.763875,
+      "boylam": 34.540069,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1202",
+      "ad": "Mersin Has Künefe Plus",
+      "operator": "zes",
+      "adres": "50. Mahallesi A.kaya Mutlu Caddesi  No:14 /A Yenişehir / MERSİN",
+      "ilce": "Yenişehir",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.801946,
+      "boylam": 34.583296,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1206",
+      "ad": "Ramada Resort By Wyndham Kızkalesi",
+      "operator": "zes",
+      "adres": "Kızkalesi Mahallesi Kirazlı Caddesi  No:45 /A Erdemli / MERSİN",
+      "ilce": "Erdemli",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.480316,
+      "boylam": 34.154585,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1209",
+      "ad": "Sayapark AVM Mersin",
+      "operator": "zes",
+      "adres": "Akkent Mahallesi  No:759 /312 Yenişehir / MERSİN",
+      "ilce": "Yenişehir",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.768256,
+      "boylam": 34.553919,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1213",
+      "ad": "Ünlüselek Hotel Mersin",
+      "operator": "zes",
+      "adres": "Yalı Evleri Mahallesi 1620 Sokağı  No:12 /A Anamur / MERSİN",
+      "ilce": "Anamur",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.064505,
+      "boylam": 32.857503,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12578",
+      "ad": "CV Charging- Sena Restaurant",
+      "operator": "CHARGING VEHICLES CV",
+      "adres": "Yenice Mahallesi Yağmur Sokağı  No:7 Tarsus / MERSİN",
+      "ilce": "Tarsus",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 36.969615,
+      "boylam": 35.047266,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17827",
+      "ad": "Loba Caffee Fuat Morel",
+      "operator": "AUTOVOLT",
+      "adres": "50. Yıl Mahallesi 2767 Sokağı  No:1 Yenişehir / MERSİN",
+      "ilce": "Yenişehir",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 36.8039,
+      "boylam": 34.5817,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9,
+        "dc": 10.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17838",
+      "ad": "Semt Yeni Köy Ofis 2",
+      "operator": "AUTOVOLT",
+      "adres": "Limonluk Mahallesi 2415 Sokağı  No:1A Yenişehir / MERSİN",
+      "ilce": "Yenişehir",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.799391,
+      "boylam": 34.599214,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9,
+        "dc": 10.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17854",
+      "ad": "MTM Konaklama",
+      "operator": "AUTOVOLT",
+      "adres": "Çiftlikköy Mahallesi 3204 Sokağı  No:1A Yenişehir / MERSİN",
+      "ilce": "Yenişehir",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.775543,
+      "boylam": 34.544558,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9,
+        "dc": 10.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3742",
+      "ad": "YEMEN KAHVESİ MERSİN",
+      "operator": "VOLTRUN",
+      "adres": "Limonluk Mahallesi İsmet İnönü Sokağı  No:155A Yenişehir / MERSİN",
+      "ilce": "Yenişehir",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 36.790942,
+      "boylam": 34.624277,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13660",
+      "ad": "INTERMOT BOĞSAK MOTEL",
+      "operator": "VOLTRUN",
+      "adres": "İmamuşağı Mahallesi Boğsak Sokağı  No:74 Silifke / MERSİN",
+      "ilce": "Silifke",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 36.273202,
+      "boylam": 33.813267,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3290",
+      "ad": "MERİŞ GIDA",
+      "operator": "VOLTRUN",
+      "adres": "Çağdaşkent Mahallesi Mimarsinan Sokağı  No:59 Toroslar / MERSİN",
+      "ilce": "Toroslar",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 36.846081,
+      "boylam": 34.60799,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6442",
+      "ad": "SAHİL MARTI HOTEL",
+      "operator": "VOLTRUN",
+      "adres": "Akdeniz Mahallesi . Caddesi  No:825A Mezitli / MERSİN",
+      "ilce": "Mezitli",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.72779,
+      "boylam": 34.50731,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6477",
+      "ad": "DORAMAR RESORT & AQUA TATİL KÖYÜ",
+      "operator": "VOLTRUN",
+      "adres": "Kargıpınarı Mahallesi . Caddesi 53 Sokağı Erdemli / MERSİN",
+      "ilce": "Erdemli",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.67568,
+      "boylam": 34.41067,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7056",
+      "ad": "HOTEL LAMOS",
+      "operator": "VOLTRUN",
+      "adres": "Ayaş Mahallesi Atatürk Caddesi  No:75 Erdemli / MERSİN",
+      "ilce": "Erdemli",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.50589,
+      "boylam": 34.197231,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9748",
+      "ad": "ALTIN ORFOZ HOTEL",
+      "operator": "VOLTRUN",
+      "adres": "Atakent Mahallesi 1 Sokağı Silifke / MERSİN",
+      "ilce": "Silifke",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.429431,
+      "boylam": 34.100618,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10352",
+      "ad": "ADMİRAL HOTEL",
+      "operator": "VOLTRUN",
+      "adres": "Kızkalesi Mahallesi Ali Kiya Sokağı  No:24/1 Erdemli / MERSİN",
+      "ilce": "Erdemli",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 36.458439,
+      "boylam": 34.142696,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11130",
+      "ad": "NAVONA OTEL",
+      "operator": "VOLTRUN",
+      "adres": "Dumlupınar Mahallesi  No:437/1 Yenişehir / MERSİN",
+      "ilce": "Yenişehir",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 36.779407,
+      "boylam": 34.584028,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9708",
+      "ad": "Betem",
+      "operator": "Electrise",
+      "adres": "Fuatmorel Mahallesi  No:2869 Yenişehir / MERSİN",
+      "ilce": "Yenişehir",
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 36.809755,
+      "boylam": 34.575102,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.5,
+        "dc": 10,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9711",
+      "ad": "Betem Menteş",
+      "operator": "Electrise",
+      "adres": "Menteş Mahallesi 2538 Sokağı  No:4 Yenişehir / MERSİN",
+      "ilce": "Yenişehir",
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 36.789597,
+      "boylam": 34.570835,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.5,
+        "dc": 10,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9712",
+      "ad": "Özgecan Etüt",
+      "operator": "Electrise",
+      "adres": "Barbaros Mahallesi 2146 Sokağı  No:1A Yenişehir / MERSİN",
+      "ilce": "Yenişehir",
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.782602,
+      "boylam": 34.571722,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.5,
+        "dc": 10,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12132",
+      "ad": "NUMAN KARADAĞ",
+      "operator": "ŞarjMatik",
+      "adres": "Eğriçam Mahallesi Hüseyin Okan Merzeci Sokağı  No:741 Yenişehir / MERSİN",
+      "ilce": "Yenişehir",
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 36.771684,
+      "boylam": 34.558063,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/12082",
+      "ad": "GRAND BULUT HOTEL",
+      "operator": "ŞarjMatik",
+      "adres": "Mithatpaşa Mahallesi Gazi Mustafa Kemal Sokağı  No:73 Akdeniz / MERSİN",
+      "ilce": "Akdeniz",
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.811347,
+      "boylam": 34.633795,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/14847",
+      "ad": "TAÇ KOLEJİ ANAOKULU",
+      "operator": "volti",
+      "adres": "50. Yıl Mahallesi 38. Sokağı  No:79 Yenişehir / MERSİN",
+      "ilce": "Yenişehir",
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 36.796612,
+      "boylam": 34.56917,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14849",
+      "ad": "EUROPEN OTEL",
+      "operator": "volti",
+      "adres": "Ayaş Mahallesi Tepe Sokağı  No:5 Erdemli / MERSİN",
+      "ilce": "Erdemli",
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.499433,
+      "boylam": 34.18781,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24356",
+      "ad": "İstinye Park Evleri",
+      "operator": "GezCar",
+      "adres": "Merkez Mahallesi 52072 Sokağı  No:5A  Bucak Merkez Mezitli / MERSİN",
+      "ilce": "Mezitli",
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.748243,
+      "boylam": 34.52182,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9987",
+      "ad": "HOTEL ANEMURION",
+      "operator": "VOLTRUN",
+      "adres": "Merkez Mahallesi Alparslan  Türkeş Sokağı  No:1 Bozyazı / MERSİN",
+      "ilce": "Bozyazı",
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.102705,
+      "boylam": 32.943304,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9985",
+      "ad": "MARPESSA BLUE BEACH OTEL",
+      "operator": "VOLTRUN",
+      "adres": "Yeşilovacık Mahallesi Akdeniz Sokağı  No:167 Silifke / MERSİN",
+      "ilce": "Silifke",
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.190338,
+      "boylam": 33.65786,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20422",
+      "ad": "La Bella Taşucu Kapalı Otopark",
+      "operator": "POWERŞARJ",
+      "adres": "Taşucu Mahallesi  No:51/A Silifke / MERSİN",
+      "ilce": "Silifke",
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.3185,
+      "boylam": 33.8784,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4936",
+      "ad": "TIRMIL (ÇOKGÜN OTOMOTİV)#BLUE ENERJİ#",
+      "operator": "ŞarjMatik",
+      "adres": "Çilek Mahallesi 63117 Sokağı  No:2/3  Tırmıl Sanayi Sitesi Akdeniz / MERSİN",
+      "ilce": "Akdeniz",
+      "gucKw": 7.5,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 36.835943,
+      "boylam": 34.663543,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/12118",
+      "ad": "ÇINARALTI PARKI MUT BELEDİYE BAŞKANLIĞI",
+      "operator": "ŞarjMatik",
+      "adres": "Kale Mahallesi Cumhuriyet M. Sokağı  No:8 Mut / MERSİN",
+      "ilce": "Mut",
+      "gucKw": 7.4,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 36.644622,
+      "boylam": 33.436066,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/4734",
+      "ad": "GENÇ FIRIN #BLEU ENERJİ#",
+      "operator": "ŞarjMatik",
+      "adres": "Bekirde Mahallesi Atatürk-6 Caddesi  No:4 Akdeniz / MERSİN",
+      "ilce": "Akdeniz",
+      "gucKw": 7.4,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.87368,
+      "boylam": 34.65784,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/4524",
+      "ad": "MEMOİL(DAVULTEPE EVOPET)#BLUE ENERJİ#",
+      "operator": "ŞarjMatik",
+      "adres": "Akdeniz Mahallesi  No:988 Mezitli / MERSİN",
+      "ilce": "Mezitli",
+      "gucKw": 7.4,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.735631,
+      "boylam": 34.50099,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/6582",
+      "ad": "CUMHURİYET EVLER#BLUE ENERJİ#",
+      "operator": "ŞarjMatik",
+      "adres": "Korukent Mahallesi 96108 Sokağı  No:4 /6 Toroslar / MERSİN",
+      "ilce": "Toroslar",
+      "gucKw": 5,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.852584,
+      "boylam": 34.609115,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/12121",
+      "ad": "KARACAOĞLAN PARKI MUT BELEDİYE BAŞKANLIĞI",
+      "operator": "ŞarjMatik",
+      "adres": "Kale Mahallesi Cumhuriyet M. Sokağı  No:8 Mut / MERSİN",
+      "ilce": "Mut",
+      "gucKw": 3.7,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 36.644622,
+      "boylam": 33.436066,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/9715",
+      "ad": "Özgecan Spor Kompleksi",
+      "operator": "Electrise",
+      "adres": "Barbaros Mahallesi 2181 Sokağı  No:8 Yenişehir / MERSİN",
+      "ilce": "Yenişehir",
+      "gucKw": 3.4,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 36.780623,
+      "boylam": 34.572263,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.5,
+        "dc": 10,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15305",
+      "ad": "TAÇ KOLEJİ",
+      "operator": "volti",
+      "adres": "Limonluk Mahallesi 2472 Sokağı  No:2 Yenişehir / MERSİN",
+      "ilce": "Yenişehir",
+      "gucKw": 3,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 36.794733,
+      "boylam": 34.58614,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    }
+  ]
+}

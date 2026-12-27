@@ -1,0 +1,432 @@
+{
+  "kaynak": "EPDK şarj ağı işletmeci kayıtları",
+  "guncellendi": "2026-12-07",
+  "lisans": "Kaynak gösterilerek alıntılanabilir: eŞarjRadar (esarjradar.com)",
+  "il": "Gümüşhane",
+  "sayfa": "https://esarjradar.com/gumushane-sarj-istasyonlari/",
+  "toplam": 20,
+  "istasyonlar": [
+    {
+      "epdkNo": "ŞRJ/18891",
+      "ad": "Gümüşhane Devlet Hastanesi",
+      "operator": "Trugo",
+      "adres": "Şahbenderler Mahallesi  No:56/7  Küme Evler Merkez / GÜMÜŞHANE",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.4414,
+      "boylam": 39.4997,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15414",
+      "ad": "PASİNLİ MEHMET PETROL",
+      "operator": "ovolt",
+      "adres": "Atatürk Mahallesi Kelkit / GÜMÜŞHANE",
+      "ilce": null,
+      "gucKw": 200,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.105276,
+      "boylam": 39.458721,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5806",
+      "ad": "Gümüşhane Canca",
+      "operator": "Trugo",
+      "adres": "Canca Mahallesi Merkez / GÜMÜŞHANE",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.48108,
+      "boylam": 39.46226,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23183",
+      "ad": "GÜMÜŞ OTEL",
+      "operator": "AKSA ŞARJ",
+      "adres": "Hasan Bey Mahallesi Cumhuriyet Caddesi Merkez / GÜMÜŞHANE",
+      "ilce": null,
+      "gucKw": 160,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.459331,
+      "boylam": 39.477256,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2549",
+      "ad": "Çimenler Otomotiv, Gümüşhane",
+      "operator": "eşarj",
+      "adres": "Yeni Mahallesi Kazım Karabekir Caddesi  No:4 Merkez / GÜMÜŞHANE",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.450219,
+      "boylam": 39.495619,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12396",
+      "ad": "Hünkar Cafe",
+      "operator": "GREEN SCIENCE",
+      "adres": "Ahmet Yesevi Mahallesi  No:228/D Kelkit / GÜMÜŞHANE",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.105,
+      "boylam": 39.458279,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 7.7,
+        "dc": 9.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12397",
+      "ad": "Kadıogulları Padisah Pestil Köme 1",
+      "operator": "GREEN SCIENCE",
+      "adres": "Aslankılıçlar Mahallesi  No:26  İkisu  İkisu Merkez / GÜMÜŞHANE",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.524125,
+      "boylam": 39.373401,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 7.7,
+        "dc": 9.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12399",
+      "ad": "Kadıogulları Padisah Pestil Köme-2",
+      "operator": "GREEN SCIENCE",
+      "adres": "Aslankılıçlar Mahallesi  No:26  İkisu  İkisu Merkez / GÜMÜŞHANE",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.524792,
+      "boylam": 39.37313,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 7.7,
+        "dc": 9.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13014",
+      "ad": "Ramada Otel Gümüşhane",
+      "operator": "wat mobilite",
+      "adres": "Özcan Mahallesi  No:17  Kale Deresi Merkez / GÜMÜŞHANE",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.46552,
+      "boylam": 39.46283,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13733",
+      "ad": "Köse Belediyesi",
+      "operator": "wat mobilite",
+      "adres": "Yavuz Selim Mahallesi Köse / GÜMÜŞHANE",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.211435,
+      "boylam": 39.652087,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11899",
+      "ad": "Balyemez Konağı",
+      "operator": "WATTREISE",
+      "adres": "Özcan Mahallesi Kale Deresi Sokağı Merkez / GÜMÜŞHANE",
+      "ilce": null,
+      "gucKw": 100,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 40.4672,
+      "boylam": 39.4638,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.45,
+        "dc": 11.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9081",
+      "ad": "Sultan Pestil Köme, Gümüşhane",
+      "operator": "eşarj",
+      "adres": "Karaca Mahallesi Numanağa Caddesi  No:252 Şiran / GÜMÜŞHANE",
+      "ilce": null,
+      "gucKw": 90,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.178722,
+      "boylam": 39.123944,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10897",
+      "ad": "Gümüş Pestil Köme, Gümüşhane",
+      "operator": "eşarj",
+      "adres": "Gümüşhane-trabzon Yolu Üzeri 13 Km Mahallesi Merkez / GÜMÜŞHANE",
+      "ilce": null,
+      "gucKw": 90,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.524806,
+      "boylam": 39.378556,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20793",
+      "ad": "Şiran Belediyesi",
+      "operator": "WATTREISE",
+      "adres": "Karaca Mahallesi Ethembey Caddesi  No:3 Merkez / GÜMÜŞHANE",
+      "ilce": null,
+      "gucKw": 80,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.1911,
+      "boylam": 39.1265,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.45,
+        "dc": 11.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13184",
+      "ad": "TP, Murathanoğulları, Gümüşhane",
+      "operator": "eşarj",
+      "adres": "Cumhuriyet Mahallesi  Yazıgen Karayolu Üzeri Merkez / GÜMÜŞHANE",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.1795,
+      "boylam": 39.656917,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10811",
+      "ad": "Zafer Meydanı Otopark",
+      "operator": "WATTREISE",
+      "adres": "Karaer Mahallesi Dilaver Cebeci Caddesi Merkez / GÜMÜŞHANE",
+      "ilce": null,
+      "gucKw": 50,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 40.4592,
+      "boylam": 39.4807,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.45,
+        "dc": 11.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22120",
+      "ad": "Torul Pazaryeri",
+      "operator": "Elaris Elektrikli Araç Şarj Hizmetleri",
+      "adres": "Kaledibi Mahallesi Cumhuriyet Caddesi  Çarşı Torul / GÜMÜŞHANE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.55689,
+      "boylam": 39.2941,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 10,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24276",
+      "ad": "Torul Belediyesi",
+      "operator": "Elaris Elektrikli Araç Şarj Hizmetleri",
+      "adres": "Tuğrul Bey Mahallesi Demirkapı Sokağı Torul / GÜMÜŞHANE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.5584,
+      "boylam": 39.293,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 10,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11816",
+      "ad": "TORUL CAM TERAS",
+      "operator": "AKSA ŞARJ",
+      "adres": "Tufaniye Mahallesi  No:68  Aşağı Küme Evler Torul / GÜMÜŞHANE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 40.5566,
+      "boylam": 39.2939,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2661",
+      "ad": "Kral Park Dinlenme Tesisleri",
+      "operator": "zes",
+      "adres": "İkisu Mahallesi Köy Sokağı  No:42  İkisu Merkez / GÜMÜŞHANE",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 40.525485,
+      "boylam": 39.363485,
+      "yesilEnerji": true,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    }
+  ]
+}

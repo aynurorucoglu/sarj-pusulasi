@@ -1,0 +1,2975 @@
+{
+  "kaynak": "EPDK şarj ağı işletmeci kayıtları",
+  "guncellendi": "2026-12-07",
+  "lisans": "Kaynak gösterilerek alıntılanabilir: eŞarjRadar (esarjradar.com)",
+  "il": "Malatya",
+  "sayfa": "https://esarjradar.com/malatya-sarj-istasyonlari/",
+  "toplam": 141,
+  "istasyonlar": [
+    {
+      "epdkNo": "ŞRJ/21064",
+      "ad": "ASTORŞARJ YEŞİLYURT ŞAMPİYON OTOMOTİV",
+      "operator": "ASTOR",
+      "adres": "1. Osb Mahallesi Yeşilyurt / MALATYA",
+      "ilce": null,
+      "gucKw": 400,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.360124,
+      "boylam": 38.185971,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18633",
+      "ad": "Miram Malatya - Skoda",
+      "operator": "D-Charge",
+      "adres": "1. Osb Mahallesi Havaalanı Yolu. 1. Osb 1. Caddesi  No:8 Yeşilyurt / MALATYA",
+      "ilce": null,
+      "gucKw": 360,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.352228,
+      "boylam": 38.194236,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15825",
+      "ad": "DC GÜNGÖR OPET",
+      "operator": "MYCHARGE",
+      "adres": "Görgü Mahallesi  Tavşantepe Yeşilyurt / MALATYA",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.3005,
+      "boylam": 38.1047,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.65,
+        "dc": 15,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21218",
+      "ad": "AYDOĞAN PETROL",
+      "operator": "MKS-ŞARJ",
+      "adres": "Kendirli Mahallesi  No:88/1 Yeşilyurt / MALATYA",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.4043,
+      "boylam": 38.2239,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23908",
+      "ad": "GEZSAN PETROL YAZIHAN",
+      "operator": "MKS-ŞARJ",
+      "adres": "Sivas Caddesi  No:8 Yazıhan / MALATYA",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.560415,
+      "boylam": 38.239386,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20487",
+      "ad": "ASTROŞARJ YEŞİLYURT TRİO AKARYAKIT",
+      "operator": "ASTOR",
+      "adres": "İkizce Mahallesi  No:13 Yeşilyurt / MALATYA",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.329608,
+      "boylam": 38.190471,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23891",
+      "ad": "BAYKARA PETROL",
+      "operator": "MKS-ŞARJ",
+      "adres": "Kayakesen Mahallesi Arapgir / MALATYA",
+      "ilce": null,
+      "gucKw": 200,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 39.000237,
+      "boylam": 38.496386,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17489",
+      "ad": "LC Waikiki Outlet",
+      "operator": "Electrise",
+      "adres": "Yakınca Mahallesi Ankara Yolu Caddesi  No:1/3 Yeşilyurt / MALATYA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.337484,
+      "boylam": 38.2011,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 8.5,
+        "dc": 10,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19188",
+      "ad": "MALATYA CİTY OUTLET 180 kW DC",
+      "operator": "AOSTECHNOLOGY",
+      "adres": "Çamurlu Mahallesi  No:1 Merkez / MALATYA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.348216,
+      "boylam": 38.364402,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.8,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18634",
+      "ad": "Miram Malatya - Cupra",
+      "operator": "D-Charge",
+      "adres": "1. Osb Mahallesi Havaalanı Yolu, 1. Osb, 1. Caddesi  No:8 Yeşilyurt / MALATYA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 38.352461,
+      "boylam": 38.194406,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4531",
+      "ad": "PIRLANTA OTEL",
+      "operator": "EN YAKIT",
+      "adres": "Çavuşoğlu Mahallesi Buhara Caddesi  No:208 Yeşilyurt / MALATYA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.351274,
+      "boylam": 38.303844,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19412",
+      "ad": "Mg Hill Residance Otel",
+      "operator": "EN YAKIT",
+      "adres": "Cevatpaşa Mahallesi  No:38 Yeşilyurt / MALATYA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.341875,
+      "boylam": 38.259684,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21616",
+      "ad": "TP PETROL ONUR GÜL BETON DC-1",
+      "operator": "beefull",
+      "adres": "Yeni Mahallesi  No:18  Malatya-sivas Yolu 30. Km Yazıhan / MALATYA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.5784,
+      "boylam": 38.2098,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5784",
+      "ad": "Malatya Büyükşehir Belediyesi",
+      "operator": "Trugo",
+      "adres": "İnönü Mahallesi İnönü Caddesi  No:182 Merkez / MALATYA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.294188,
+      "boylam": 38.348634,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5850",
+      "ad": "Şampiyonlar Otomotiv",
+      "operator": "Trugo",
+      "adres": "1.osb Mahallesi 2. Cad. Caddesi  No:12 Yeşilyurt / MALATYA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.1854,
+      "boylam": 38.3605,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18917",
+      "ad": "Mövenpick Malatya Hotel",
+      "operator": "Trugo",
+      "adres": "İnönü Mahallesi İnönü Caddesi  No:174 Yeşilyurt / MALATYA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.3485,
+      "boylam": 38.2994,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18944",
+      "ad": "Malatya Park AVM",
+      "operator": "Trugo",
+      "adres": "İnönü Mahallesi  No:59 Yeşilyurt / MALATYA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.3501,
+      "boylam": 38.2962,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20873",
+      "ad": "ASTORŞARJ YEŞİLYURT NERGİZ OTO KIA",
+      "operator": "ASTOR",
+      "adres": "Bostanbaşı Mahallesi  No:18/1 Yeşilyurt / MALATYA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.337208,
+      "boylam": 38.239202,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24503",
+      "ad": "ASTORŞARJ AKÇADAĞ KINAY KARDEŞLER AKARYAKIT",
+      "operator": "ASTOR",
+      "adres": "Aydınlar Mahallesi Akçadağ / MALATYA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.35258,
+      "boylam": 38.04509,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22214",
+      "ad": "Opet Madenler",
+      "operator": "wat mobilite",
+      "adres": "Çığlık Mahallesi D330 55. Km Caddesi Doğanşehir / MALATYA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.103234,
+      "boylam": 37.911314,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10485",
+      "ad": "Akçahan Dinlenme Tesisi",
+      "operator": "POWERŞARJ",
+      "adres": "Muratlı Mahallesi Muratlı Sokağı Akçadağ / MALATYA",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.3871,
+      "boylam": 37.9731,
+      "yesilEnerji": false,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18916",
+      "ad": "Darende Otogar",
+      "operator": "Trugo",
+      "adres": "Sungur Mahallesi  Darende Otogar Darende / MALATYA",
+      "ilce": null,
+      "gucKw": 160,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.553925,
+      "boylam": 37.492903,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22891",
+      "ad": "AKSA DOĞALGAZ MALATYA",
+      "operator": "AKSA ŞARJ",
+      "adres": "Cevatpaşa Mahallesi Haneci Sokağı  No:3/5 Yeşilyurt / MALATYA",
+      "ilce": null,
+      "gucKw": 160,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.366597,
+      "boylam": 38.226396,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21068",
+      "ad": "ASTORŞARJ İNÖNÜ ÜNİVERSİTESİ SPOR BİLİMLERİ FAKÜLTESİ",
+      "operator": "ASTOR",
+      "adres": "Spor Bilimleri Fakültesi Mahallesi Battalgazi / MALATYA",
+      "ilce": null,
+      "gucKw": 160,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.332455,
+      "boylam": 38.446888,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19887",
+      "ad": "Hacı Baba Et Lokantası 1942",
+      "operator": "Trugo",
+      "adres": "Yakınca Mahallesi Ş. Müresel Karataş Caddesi  No:5 Yeşilyurt / MALATYA",
+      "ilce": null,
+      "gucKw": 150,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.3338,
+      "boylam": 38.2277,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9773",
+      "ad": "HACI BABA LOKANTA",
+      "operator": "Rst ChargePoint",
+      "adres": "Yakınca Mahallesi Şehit Mursel Karataş Caddesi  No:5 Yeşilyurt / MALATYA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.3338,
+      "boylam": 38.2281,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 5.9,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9774",
+      "ad": "OPET KUZU RESTORANT",
+      "operator": "Rst ChargePoint",
+      "adres": "Çilesiz Mahallesi Çağala Sokağı  No:3 Yeşilyurt / MALATYA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.3376,
+      "boylam": 38.2698,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 5.9,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9775",
+      "ad": "CAN OTOPARK",
+      "operator": "Rst ChargePoint",
+      "adres": "İzzetiye Mahallesi Mücelli Caddesi  No:23 Battalgazi / MALATYA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.3468,
+      "boylam": 38.3169,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 5.9,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23895",
+      "ad": "ALİ DAYI TURİZM",
+      "operator": "MAGIC LINE",
+      "adres": "Sürgü Mahallesi Malatya Caddesi  No:114/B Doğanşehir / MALATYA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.006697,
+      "boylam": 37.984649,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.2,
+        "dc": 9.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17384",
+      "ad": "Miram Malatya - Audi",
+      "operator": "D-Charge",
+      "adres": "1.osb Mah. Mahallesi 1. Cd. Caddesi  No:No: 8 Yeşilyurt / MALATYA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.352366,
+      "boylam": 38.194251,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22353",
+      "ad": "Asya Petrol Akaryakıt İstasyonu",
+      "operator": "Trugo",
+      "adres": "Cafana Mahallesi Ankara Yolu Caddesi Yeşilyurt / MALATYA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.3071,
+      "boylam": 38.1198,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15798",
+      "ad": "Zer Mobilya",
+      "operator": "Trugo",
+      "adres": "Turgut Özal Mahallesi  No:69A Yeşilyurt / MALATYA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.342497,
+      "boylam": 38.266481,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18086",
+      "ad": "Aksoylar Mobilya",
+      "operator": "Trugo",
+      "adres": "Tecde Mahallesi İsmetpaşa Caddesi  No:249 Yeşilyurt / MALATYA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.311721,
+      "boylam": 38.269662,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8487",
+      "ad": "MERCEDES-BENZ YİĞİTLER",
+      "operator": "AKSA ŞARJ",
+      "adres": "Yakınca Mahallesi  No:35 Yeşilyurt / MALATYA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.3556,
+      "boylam": 38.1906,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17021",
+      "ad": "ÇAMLICA RESTAURANT",
+      "operator": "AKSA ŞARJ",
+      "adres": "Sürgü Mahallesi Armağan Sokağı  No:0 Doğanşehir / MALATYA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.9967,
+      "boylam": 38.0015,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8614",
+      "ad": "Şampiyon Otomotiv, Malatya",
+      "operator": "eşarj",
+      "adres": "1. Osb Mahallesi Havaalanı Yolu 2. Caddesi  No:12/2/1 Yeşilyurt / MALATYA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.36029,
+      "boylam": 38.185722,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15844",
+      "ad": "Ford Çetinkayalar, Malatya",
+      "operator": "eşarj",
+      "adres": "Karapınar Mahallesi  Karapınar Köyü Yolu Merkez / MALATYA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.279806,
+      "boylam": 38.075111,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8498",
+      "ad": "HORATA AKARYAKIT",
+      "operator": "MKS-ŞARJ",
+      "adres": "Bostanbaşı Mahallesi  No:19 Yeşilyurt / MALATYA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.336231,
+      "boylam": 38.238922,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12837",
+      "ad": "MALATYA ANPAGROSS 44 AVM",
+      "operator": "KES",
+      "adres": "Bostanbaşı Mahallesi Varlık Sokağı  No:6 Yeşilyurt / MALATYA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.339524,
+      "boylam": 38.240226,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 11,
+        "dc": 13,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19348",
+      "ad": "RAMADA PLAZA MALATYA ALTIN KAYISI",
+      "operator": "VOLTRUN",
+      "adres": "Özalper Mahallesi İstasyon Caddesi  No:24 Yeşilyurt / MALATYA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.34789,
+      "boylam": 38.28532,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10208",
+      "ad": "Otokoç Malatya",
+      "operator": "wat mobilite",
+      "adres": "1. Osb Mahallesi 2. Havaalanı Yolu Caddesi  No:12/2 Yeşilyurt / MALATYA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.36105,
+      "boylam": 38.184877,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12755",
+      "ad": "Ford Trucks Çetinkayalar",
+      "operator": "wat mobilite",
+      "adres": "Karapınar Mahallesi Akçadağ / MALATYA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.28003,
+      "boylam": 38.074545,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14516",
+      "ad": "Marcomen Park Malatya",
+      "operator": "wat mobilite",
+      "adres": "2. Osb Mahallesi 2. Cad Caddesi  No:19 Yeşilyurt / MALATYA",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.361029,
+      "boylam": 38.184581,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19185",
+      "ad": "Toyota Plaza Yiğitvar, Malatya",
+      "operator": "eşarj",
+      "adres": "2.havalimanı Yolu Caddesi  No:8  1. Osb Yeşilyurt / MALATYA",
+      "ilce": null,
+      "gucKw": 90,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.358269,
+      "boylam": 38.187872,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22777",
+      "ad": "GÜVENLİ HİPERMARKETLER BOSTANBAŞI",
+      "operator": "AKSA ŞARJ",
+      "adres": "Bostanbaşı Mahallesi  No:169 Yeşilyurt / MALATYA",
+      "ilce": null,
+      "gucKw": 80,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.337263,
+      "boylam": 38.243544,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 12.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20624",
+      "ad": "MİGROS TURGUT ÖZAL BULVARI MALATYA M",
+      "operator": "MİGGO",
+      "adres": "Özalper Mahallesi  No:3/A Yeşilyurt / MALATYA",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.347168,
+      "boylam": 38.285045,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18328",
+      "ad": "DC ALPET PETROL",
+      "operator": "MYCHARGE",
+      "adres": "Başharık Mahallesi Cengiz Topel Caddesi Battalgazi / MALATYA",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.34201,
+      "boylam": 38.313623,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.65,
+        "dc": 15,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10226",
+      "ad": "Anemon Otel Malatya",
+      "operator": "zes",
+      "adres": "Yakınca Mahallesi 2 Caddesi 3 Sokağı  No:237 Yeşilyurt / MALATYA",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.334598,
+      "boylam": 38.21779,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17162",
+      "ad": "MALATYA LAMORE",
+      "operator": "MAGIC LINE",
+      "adres": "Cevatpaşa Mahallesi  No:22/A Yeşilyurt / MALATYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.341961,
+      "boylam": 38.261728,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.2,
+        "dc": 9.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18121",
+      "ad": "Turiteks Turizm",
+      "operator": "MAGIC LINE",
+      "adres": "Cevatpaşa Mahallesi  No:38 Yeşilyurt / MALATYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.341703,
+      "boylam": 38.259658,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.2,
+        "dc": 9.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13139",
+      "ad": "DARENDE SOMUNCU BABA",
+      "operator": "ŞS ŞARJSTOP Güvenli Şarj Noktası",
+      "adres": "Heyiketeği Mahallesi  No:62 Darende / MALATYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.575802,
+      "boylam": 37.491258,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 14.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5619",
+      "ad": "TÜVTÜRK Araç Muayene İstasyonu-Merkez/MALATYA",
+      "operator": "TÜVTURK",
+      "adres": "Çamurlu Mahallesi Fide Sokağı  No:5 Battalgazi / MALATYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.347012,
+      "boylam": 38.375716,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21640",
+      "ad": "Miram Malatya - Volkswagen",
+      "operator": "D-Charge",
+      "adres": "1.osb Mahallesi 1 Caddesi  No:8 Yeşilyurt / MALATYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.352792,
+      "boylam": 38.194175,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5655",
+      "ad": "MELİD OTEL",
+      "operator": "MYCHARGE",
+      "adres": "Cevatpaşa Mahallesi  No:18 Yeşilyurt / MALATYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.34255,
+      "boylam": 38.26225,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 10.65,
+        "dc": 15,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23514",
+      "ad": "Mövenpick Malatya Hotel",
+      "operator": "Trugo",
+      "adres": "İnönü Mahallesi İnönü Caddesi  No:174 Yeşilyurt / MALATYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.34914,
+      "boylam": 38.2997,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18198",
+      "ad": "Otopratik (Ilıcaklar), Malatya",
+      "operator": "eşarj",
+      "adres": "Karakavak Mahallesi Yeşilyurt / MALATYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.247985,
+      "boylam": 38.338341,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21547",
+      "ad": "5. ETAP GB2-5",
+      "operator": "MKS-ŞARJ",
+      "adres": "Bahçebaşı Mahallesi  No:GB2-5 Battalgazi / MALATYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.357543,
+      "boylam": 38.39309,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21548",
+      "ad": "6. ETAP E1-2",
+      "operator": "MKS-ŞARJ",
+      "adres": "Bahçebaşı Mahallesi  No:E1-2 Battalgazi / MALATYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.363247,
+      "boylam": 38.384133,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21549",
+      "ad": "5. ETAP E2/10",
+      "operator": "MKS-ŞARJ",
+      "adres": "Bahçebaşı Mahallesi  No:E2/10 Battalgazi / MALATYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.357538,
+      "boylam": 38.39243,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21550",
+      "ad": "5. ETAP E4/7",
+      "operator": "MKS-ŞARJ",
+      "adres": "Bahçebaşı Mahallesi  No:E4/7 Battalgazi / MALATYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.356029,
+      "boylam": 38.392803,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21552",
+      "ad": "6. ETAP E2-7",
+      "operator": "MKS-ŞARJ",
+      "adres": "Bahçebaşı Mahallesi  No:E2/7 Battalgazi / MALATYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.364201,
+      "boylam": 38.39522,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21553",
+      "ad": "5. ETAP E2-8",
+      "operator": "MKS-ŞARJ",
+      "adres": "Bahçebaşı Mahallesi  No:E2-8 Battalgazi / MALATYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.357394,
+      "boylam": 38.392472,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21554",
+      "ad": "5. ETAP E2-1",
+      "operator": "MKS-ŞARJ",
+      "adres": "Bahçebaşı Mahallesi  No:E2-1 Battalgazi / MALATYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.350175,
+      "boylam": 38.392956,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21555",
+      "ad": "5. ETAP E3-1",
+      "operator": "MKS-ŞARJ",
+      "adres": "Bahçebaşı Mahallesi  No:E3-1 Battalgazi / MALATYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.35044,
+      "boylam": 38.39249,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21557",
+      "ad": "5. ETAP E2-5",
+      "operator": "MKS-ŞARJ",
+      "adres": "Bahçebaşı Mahallesi  No:E2-5 Battalgazi / MALATYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.356669,
+      "boylam": 38.393293,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21558",
+      "ad": "6. ETAP GB1-6",
+      "operator": "MKS-ŞARJ",
+      "adres": "Bahçebaşı Mahallesi Battalgazi / MALATYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.361117,
+      "boylam": 38.377225,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21559",
+      "ad": "6. ETAP E3-7",
+      "operator": "MKS-ŞARJ",
+      "adres": "Bahçebaşı Mahallesi  No:E3-7 Battalgazi / MALATYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.36518,
+      "boylam": 38.39614,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21560",
+      "ad": "6. ETAP E2-2",
+      "operator": "MKS-ŞARJ",
+      "adres": "Bahçebaşı Mahallesi  No:E2-2 Battalgazi / MALATYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.36219,
+      "boylam": 38.38418,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21561",
+      "ad": "6. ETAP E2-6",
+      "operator": "MKS-ŞARJ",
+      "adres": "Bahçebaşı Mahallesi  No:E2-6 Battalgazi / MALATYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.365422,
+      "boylam": 38.39589,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21562",
+      "ad": "6. ETAP TÍCARET 1A-3",
+      "operator": "MKS-ŞARJ",
+      "adres": "Bahçebaşı Mahallesi  No:1A-3 Battalgazi / MALATYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.365013,
+      "boylam": 38.3941,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21563",
+      "ad": "5. ETAP E2-3",
+      "operator": "MKS-ŞARJ",
+      "adres": "Bahçebaşı Mahallesi  No:E2-3 Battalgazi / MALATYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.35646,
+      "boylam": 38.3941,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21564",
+      "ad": "6. ETAP E3-10",
+      "operator": "MKS-ŞARJ",
+      "adres": "Bahçebaşı Mahallesi  No:E3-10 Battalgazi / MALATYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.363324,
+      "boylam": 38.393802,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21565",
+      "ad": "5. ETAP E2-15",
+      "operator": "MKS-ŞARJ",
+      "adres": "Bahçebaşı Mahallesi  No:E2-15 Battalgazi / MALATYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.358919,
+      "boylam": 38.390577,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21566",
+      "ad": "6. ETAP GB2-4",
+      "operator": "MKS-ŞARJ",
+      "adres": "Bahçebaşı Mahallesi  No:GB2-4 Battalgazi / MALATYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.364646,
+      "boylam": 38.39479,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21567",
+      "ad": "6. ETAP E2-5",
+      "operator": "MKS-ŞARJ",
+      "adres": "Bahçebaşı Mahallesi  No:E2-5 Battalgazi / MALATYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.365709,
+      "boylam": 38.395647,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21568",
+      "ad": "6. ETAP GB1-1",
+      "operator": "MKS-ŞARJ",
+      "adres": "Bahçebaşı Mahallesi  No:GB1-1 Battalgazi / MALATYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.36252,
+      "boylam": 38.385317,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21569",
+      "ad": "5. ETAP E3-3",
+      "operator": "MKS-ŞARJ",
+      "adres": "Bahçebaşı Mahallesi  No:E3-3 Battalgazi / MALATYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.349849,
+      "boylam": 38.394116,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21570",
+      "ad": "5. ETAP E2-2",
+      "operator": "MKS-ŞARJ",
+      "adres": "Bahçebaşı Mahallesi  No:E2-2 Battalgazi / MALATYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.35022,
+      "boylam": 38.393784,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21571",
+      "ad": "5. ETAP E2-14",
+      "operator": "MKS-ŞARJ",
+      "adres": "Bahçebaşı Mahallesi  No:E2-12 Battalgazi / MALATYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.358629,
+      "boylam": 38.390778,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21572",
+      "ad": "6. ETAP E2-8",
+      "operator": "MKS-ŞARJ",
+      "adres": "Bahçebaşı Mahallesi  No:E2-8 Battalgazi / MALATYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.363518,
+      "boylam": 38.39423,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21573",
+      "ad": "6. ETAP GB1-8",
+      "operator": "MKS-ŞARJ",
+      "adres": "Bahçebaşı Mahallesi  No:GB1-8 Battalgazi / MALATYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.364848,
+      "boylam": 38.395815,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21574",
+      "ad": "5. ETAP GB2-9",
+      "operator": "MKS-ŞARJ",
+      "adres": "Bahçebaşı Mahallesi  No:GB2-9 Battalgazi / MALATYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.358667,
+      "boylam": 38.392533,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21575",
+      "ad": "6. ETAP E6-1",
+      "operator": "MKS-ŞARJ",
+      "adres": "Bahçebaşı Mahallesi  No:E6-1 Battalgazi / MALATYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.364233,
+      "boylam": 38.39464,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21576",
+      "ad": "6. ETAP E3-3",
+      "operator": "MKS-ŞARJ",
+      "adres": "Bahçebaşı Mahallesi  No:E3-3 Battalgazi / MALATYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.360973,
+      "boylam": 38.38588,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21577",
+      "ad": "5. ETAP GB2/7",
+      "operator": "MKS-ŞARJ",
+      "adres": "Bahçebaşı Mahallesi  No:GB2/7 Battalgazi / MALATYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.35805,
+      "boylam": 38.391094,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21578",
+      "ad": "6. ETAP E3-2",
+      "operator": "MKS-ŞARJ",
+      "adres": "Bahçebaşı Mahallesi  No:E3-2 Battalgazi / MALATYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.362626,
+      "boylam": 38.384078,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21581",
+      "ad": "6. ETAP E2-9",
+      "operator": "MKS-ŞARJ",
+      "adres": "Bahçebaşı Mahallesi  No:E2/9 Battalgazi / MALATYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.362946,
+      "boylam": 38.394241,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21582",
+      "ad": "6. ETAP E5-2",
+      "operator": "MKS-ŞARJ",
+      "adres": "Bahçebaşı Mahallesi  No:E5/2 Battalgazi / MALATYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.362216,
+      "boylam": 38.384363,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21585",
+      "ad": "6. ETAP E4-1",
+      "operator": "MKS-ŞARJ",
+      "adres": "Bahçebaşı Mahallesi  No:E4-1 Battalgazi / MALATYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.36066,
+      "boylam": 38.38404,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21586",
+      "ad": "5. ETAP E4-2",
+      "operator": "MKS-ŞARJ",
+      "adres": "Bahçebaşı Mahallesi  No:E4-2 Battalgazi / MALATYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.35126,
+      "boylam": 38.39265,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21588",
+      "ad": "5. ETAP E4-3",
+      "operator": "MKS-ŞARJ",
+      "adres": "Bahçebaşı Mahallesi  No:E4-3 Battalgazi / MALATYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.351703,
+      "boylam": 38.39245,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21589",
+      "ad": "5. ETAP E4-4",
+      "operator": "MKS-ŞARJ",
+      "adres": "Bahçebaşı Mahallesi  No:E4-4 Battalgazi / MALATYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.352021,
+      "boylam": 38.39253,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21590",
+      "ad": "5. ETAP E4-5",
+      "operator": "MKS-ŞARJ",
+      "adres": "Bahçebaşı Mahallesi  No:E4-5 Battalgazi / MALATYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.35243,
+      "boylam": 38.39284,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22066",
+      "ad": "5. ETAP E1-1",
+      "operator": "MKS-ŞARJ",
+      "adres": "Bahçebaşı Mahallesi  No:E1-1 Battalgazi / MALATYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.3502,
+      "boylam": 38.393,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22067",
+      "ad": "5. ETAP E2-6",
+      "operator": "MKS-ŞARJ",
+      "adres": "Bahçebaşı Mahallesi Battalgazi / MALATYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.3568,
+      "boylam": 38.3929,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22068",
+      "ad": "5. ETAP E2-13",
+      "operator": "MKS-ŞARJ",
+      "adres": "Bahçebaşı Mahallesi  No:E2-13 Battalgazi / MALATYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.358488,
+      "boylam": 38.391152,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22069",
+      "ad": "5. ETAP E4-9",
+      "operator": "MKS-ŞARJ",
+      "adres": "Bahçebaşı Mahallesi  No:E4-9 Battalgazi / MALATYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.3557,
+      "boylam": 38.393718,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22070",
+      "ad": "5. ETAP GB1",
+      "operator": "MKS-ŞARJ",
+      "adres": "Bahçebaşı Mahallesi  No:GB1 Battalgazi / MALATYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.352021,
+      "boylam": 38.39253,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22072",
+      "ad": "6. ETAP E1-2",
+      "operator": "MKS-ŞARJ",
+      "adres": "Bahçebaşı Mahallesi  No:E1-2 Battalgazi / MALATYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.3632,
+      "boylam": 38.4133,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22073",
+      "ad": "6. ETAP E1-5",
+      "operator": "MKS-ŞARJ",
+      "adres": "Bahçebaşı Mahallesi  No:E1-5 Battalgazi / MALATYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.364177,
+      "boylam": 38.38497,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22074",
+      "ad": "6. ETAP E2-1",
+      "operator": "MKS-ŞARJ",
+      "adres": "Bahçebaşı Mahallesi  No:E2-1 Battalgazi / MALATYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.36101,
+      "boylam": 38.384816,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22075",
+      "ad": "6. ETAP E4-2",
+      "operator": "MKS-ŞARJ",
+      "adres": "Bahçebaşı Mahallesi  No:E4-2 Battalgazi / MALATYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.36124,
+      "boylam": 38.383881,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22076",
+      "ad": "6. ETAP E5-1",
+      "operator": "MKS-ŞARJ",
+      "adres": "Bahçebaşı Mahallesi  No:E5-1 Battalgazi / MALATYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.362537,
+      "boylam": 38.385253,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22077",
+      "ad": "6. ETAP E5-3",
+      "operator": "MKS-ŞARJ",
+      "adres": "Bahçebaşı Mahallesi  No:E5-3 Battalgazi / MALATYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.361745,
+      "boylam": 38.384599,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22078",
+      "ad": "6. ETAP E5-4",
+      "operator": "MKS-ŞARJ",
+      "adres": "Bahçebaşı Mahallesi  No:E5-4 Battalgazi / MALATYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.36136,
+      "boylam": 38.384883,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22079",
+      "ad": "6. ETAP GB1-3",
+      "operator": "MKS-ŞARJ",
+      "adres": "Bahçebaşı Mahallesi  No:GB1-3 Battalgazi / MALATYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.361706,
+      "boylam": 38.3859,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22080",
+      "ad": "6. ETAP GB1-5",
+      "operator": "MKS-ŞARJ",
+      "adres": "Bahçebaşı Mahallesi  No:GB1-5 Battalgazi / MALATYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.361293,
+      "boylam": 38.386771,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22081",
+      "ad": "6. ETAP GB2-3",
+      "operator": "MKS-ŞARJ",
+      "adres": "Bahçebaşı Mahallesi  No:GB2-3 Battalgazi / MALATYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.365137,
+      "boylam": 38.395459,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22462",
+      "ad": "5. ETAP E2-9",
+      "operator": "MKS-ŞARJ",
+      "adres": "Bahçebaşı Mahallesi  No:E2-9 Battalgazi / MALATYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.357883,
+      "boylam": 38.392819,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22465",
+      "ad": "5. ETAP E2-11",
+      "operator": "MKS-ŞARJ",
+      "adres": "Bahçebaşı Mahallesi  No:E2-11 Battalgazi / MALATYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.358382,
+      "boylam": 38.39353,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22466",
+      "ad": "5. ETAP E2-12",
+      "operator": "MKS-ŞARJ",
+      "adres": "Bahçebaşı Mahallesi  No:5. ETAP E2-12 Battalgazi / MALATYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.358417,
+      "boylam": 38.393024,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22467",
+      "ad": "5. ETAP E3-4",
+      "operator": "MKS-ŞARJ",
+      "adres": "Bahçebaşı Mahallesi  No:E3-4 Battalgazi / MALATYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.350685,
+      "boylam": 38.393359,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22468",
+      "ad": "5. ETAP E4-1",
+      "operator": "MKS-ŞARJ",
+      "adres": "Bahçebaşı Mahallesi  No:E4-1 Battalgazi / MALATYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.350921,
+      "boylam": 38.392897,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22469",
+      "ad": "5.ETAP E4-10",
+      "operator": "MKS-ŞARJ",
+      "adres": "Bahçebaşı Mahallesi  No:E4-10 Battalgazi / MALATYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.357412,
+      "boylam": 38.393509,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22470",
+      "ad": "5.ETAP E4-11",
+      "operator": "MKS-ŞARJ",
+      "adres": "Bahçebaşı Mahallesi  No:E4-11 Battalgazi / MALATYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.357782,
+      "boylam": 38.393117,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22472",
+      "ad": "5.ETAP GB2-1",
+      "operator": "MKS-ŞARJ",
+      "adres": "Bahçebaşı Mahallesi  No:GB2-1 Battalgazi / MALATYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.351001,
+      "boylam": 38.393084,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22473",
+      "ad": "5.ETAP GB2-6",
+      "operator": "MKS-ŞARJ",
+      "adres": "Bahçebaşı Mahallesi  No:GB2-6 Battalgazi / MALATYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.358162,
+      "boylam": 38.3915,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22474",
+      "ad": "5.ETAP GB2-11",
+      "operator": "MKS-ŞARJ",
+      "adres": "Bahçebaşı Mahallesi  No:GB2-11 Battalgazi / MALATYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.359023,
+      "boylam": 38.391036,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22475",
+      "ad": "5.ETAP TİCARET",
+      "operator": "MKS-ŞARJ",
+      "adres": "Bahçebaşı Mahallesi  No:1C Battalgazi / MALATYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.355079,
+      "boylam": 38.39277,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22476",
+      "ad": "6.ETAP E1-3",
+      "operator": "MKS-ŞARJ",
+      "adres": "Bahçebaşı Mahallesi  No:E1-3 Battalgazi / MALATYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.363601,
+      "boylam": 38.3843,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22477",
+      "ad": "6.ETAP E1-4",
+      "operator": "MKS-ŞARJ",
+      "adres": "Bahçebaşı Mahallesi  No:E1-4 Battalgazi / MALATYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.36391,
+      "boylam": 38.38463,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22478",
+      "ad": "6.ETAP E2-3",
+      "operator": "MKS-ŞARJ",
+      "adres": "Bahçebaşı Mahallesi  No:E2-3 Battalgazi / MALATYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.366141,
+      "boylam": 38.395888,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22479",
+      "ad": "6.ETAP E3-1",
+      "operator": "MKS-ŞARJ",
+      "adres": "Bahçebaşı Mahallesi  No:E3-1 Battalgazi / MALATYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.361543,
+      "boylam": 38.38445,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22480",
+      "ad": "6.ETAP E3-4",
+      "operator": "MKS-ŞARJ",
+      "adres": "Bahçebaşı Mahallesi  No:E3-4 Battalgazi / MALATYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.361084,
+      "boylam": 38.386395,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22481",
+      "ad": "6.ETAP E3-9",
+      "operator": "MKS-ŞARJ",
+      "adres": "Bahçebaşı Mahallesi  No:E3-9 Battalgazi / MALATYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.363188,
+      "boylam": 38.394557,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22482",
+      "ad": "6.ETAP E5-5",
+      "operator": "MKS-ŞARJ",
+      "adres": "Bahçebaşı Mahallesi  No:E5-5 Battalgazi / MALATYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.361032,
+      "boylam": 38.385057,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22483",
+      "ad": "6.ETAP GB1-2",
+      "operator": "MKS-ŞARJ",
+      "adres": "Bahçebaşı Mahallesi  No:GB1-2 Battalgazi / MALATYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.362088,
+      "boylam": 38.385483,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22484",
+      "ad": "6.ETAP GB1-4",
+      "operator": "MKS-ŞARJ",
+      "adres": "Bahçebaşı Mahallesi  No:GB1-4 Battalgazi / MALATYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.36152,
+      "boylam": 38.38633,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22486",
+      "ad": "6.ETAP GB1-7",
+      "operator": "MKS-ŞARJ",
+      "adres": "Bahçebaşı Mahallesi  No:GB1-7 Battalgazi / MALATYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.364663,
+      "boylam": 38.395386,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22487",
+      "ad": "6.ETAP GB2-1",
+      "operator": "MKS-ŞARJ",
+      "adres": "Bahçebaşı Mahallesi  No:GB2-1 Battalgazi / MALATYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.365582,
+      "boylam": 38.394769,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22488",
+      "ad": "6.ETAP GB2-2",
+      "operator": "MKS-ŞARJ",
+      "adres": "Bahçebaşı Mahallesi  No:GB2-2 Battalgazi / MALATYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.365396,
+      "boylam": 38.395187,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23298",
+      "ad": "YAKINCA MAHALLESİ EMLAK KONUT SİTESİ",
+      "operator": "MKS-ŞARJ",
+      "adres": "Yakınca Mahallesi Yeşilyurt / MALATYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 9,
+      "enlem": 38.33054,
+      "boylam": 38.22957,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21065",
+      "ad": "ASTORŞARJ İNÖNÜ ÜNİVERSİTESİ KONUK EVİ",
+      "operator": "ASTOR",
+      "adres": "İnönü Üniversitesi Hastahane Oteli Mahallesi Battalgazi / MALATYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.33827,
+      "boylam": 38.425163,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21066",
+      "ad": "ASTORŞARJ İNÖNÜ ÜNİVERSİTESİ MÜHENDİSLİK FAKÜLTESİ",
+      "operator": "ASTOR",
+      "adres": "İnönü Üniversitesi Mühendislik Fakültesi Mahallesi Battalgazi / MALATYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.330084,
+      "boylam": 38.446578,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21067",
+      "ad": "ASTORŞARJ İNÖNÜ ÜNİVERSİTESİ SAĞLIK BİLİMLERİ FAKÜLTESİ",
+      "operator": "ASTOR",
+      "adres": "Sağlık Bilimleri Fakültesi Mahallesi Battalgazi / MALATYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.335091,
+      "boylam": 38.428085,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21069",
+      "ad": "ASTORŞARJ İNÖNÜ ÜNİVERSİTESİ TIP FAKÜLTESİ",
+      "operator": "ASTOR",
+      "adres": "Tıp Fakültesi Mahallesi Battalgazi / MALATYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.336597,
+      "boylam": 38.43179,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21070",
+      "ad": "ASTORŞARJ İNÖNÜ ÜNİVERSİTESİ YAŞAM MERKEZİ",
+      "operator": "ASTOR",
+      "adres": "Yaşam Merkezi Mahallesi Battalgazi / MALATYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.331906,
+      "boylam": 38.435599,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6738",
+      "ad": "Urma Otomotiv Renault",
+      "operator": "zes",
+      "adres": "1. Osb Mahallesi Havaalanıyolu 2. Cadde Caddesi  No:20/21 Yeşilyurt / MALATYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.363087,
+      "boylam": 38.18272,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/864",
+      "ad": "Anemon Hotel Malatya",
+      "operator": "zes",
+      "adres": "Yakınca Mahallesi Mehmet Akif Ersoy Caddesi  No:27 Yeşilyurt / MALATYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.3352,
+      "boylam": 38.2161,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/865",
+      "ad": "Doğa Cadde AVM Malatya",
+      "operator": "zes",
+      "adres": "Şifa Mahallesi İnönü Caddesi  No:144 Battalgazi / MALATYA",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.348269,
+      "boylam": 38.305541,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23265",
+      "ad": "ARAPGİR BELEDİYESİ",
+      "operator": "MKS-ŞARJ",
+      "adres": "Yeni Mahallesi Sanayi 2. Sokağı  No:2 Arapgir / MALATYA",
+      "ilce": null,
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 39.043773,
+      "boylam": 38.486623,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    }
+  ]
+}

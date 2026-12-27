@@ -1,0 +1,1264 @@
+{
+  "kaynak": "EPDK şarj ağı işletmeci kayıtları",
+  "guncellendi": "2026-12-07",
+  "lisans": "Kaynak gösterilerek alıntılanabilir: eŞarjRadar (esarjradar.com)",
+  "il": "Aksaray",
+  "sayfa": "https://esarjradar.com/aksaray-sarj-istasyonlari/",
+  "toplam": 60,
+  "istasyonlar": [
+    {
+      "epdkNo": "ŞRJ/1144",
+      "ad": "Aksaray Has Döner",
+      "operator": "zes",
+      "adres": "Cumhuriyet Mahallesi  No:132 Merkez / AKSARAY",
+      "ilce": null,
+      "gucKw": 400,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.406533,
+      "boylam": 33.977807,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11154",
+      "ad": "ASTORŞARJ KAMPÜS DİNLENME TESİSLERİ",
+      "operator": "ASTOR",
+      "adres": "Bahçesaray Mahallesi Merkez / AKSARAY",
+      "ilce": null,
+      "gucKw": 300,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.3355,
+      "boylam": 33.97476,
+      "yesilEnerji": false,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21830",
+      "ad": "Bozkır 2",
+      "operator": "otoWATT",
+      "adres": "Zafer Mahallesi  No:20  Bozkır Ortaköy / AKSARAY",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.79739,
+      "boylam": 34.093522,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20539",
+      "ad": "Nora City AVM-2",
+      "operator": "Trugo",
+      "adres": "Kılıçaslan Mahallesi Atatürk Caddesi  No:11 Merkez / AKSARAY",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 38.368517,
+      "boylam": 34.031253,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24478",
+      "ad": "MAVİ ÇARŞI OPET",
+      "operator": "ovolt",
+      "adres": "Aratol Bahçeli Mahallesi  No:118 Merkez / AKSARAY",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.348455,
+      "boylam": 33.95797,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20484",
+      "ad": "ASTORŞARJ AKSARAY HAS DÖNER",
+      "operator": "ASTOR",
+      "adres": "Yenimahalle Mahallesi Recep Tayyip Erdoğan Caddesi  No:115 Merkez / AKSARAY",
+      "ilce": null,
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.40663,
+      "boylam": 33.977465,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18237",
+      "ad": "Gülpınar OHT (Ankara İstikameti)",
+      "operator": "oncharge",
+      "adres": "Pınarbaşı Mahallesi  No:Ankara Niğde Otoyolu 230. Km Gülağaç / AKSARAY",
+      "ilce": null,
+      "gucKw": 200,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.445151,
+      "boylam": 34.432238,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18238",
+      "ad": "Gülpınar OHT (Niğde İstikameti)",
+      "operator": "oncharge",
+      "adres": "Pınarbaşı Mahallesi  No:Ankara Niğde Otoyolu 230. Km Gülağaç / AKSARAY",
+      "ilce": null,
+      "gucKw": 200,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.443531,
+      "boylam": 34.432074,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3081",
+      "ad": "OKURLAR DİNLENME TESİSİ",
+      "operator": "EN YAKIT",
+      "adres": "Aratol Bahçeli Mahallesi  No:1 /24 Merkez / AKSARAY",
+      "ilce": null,
+      "gucKw": 200,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.343914,
+      "boylam": 33.97229,
+      "yesilEnerji": false,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15068",
+      "ad": "ADESE PARK AVM",
+      "operator": "ŞS ŞARJSTOP Güvenli Şarj Noktası",
+      "adres": "Taşpazar Mahallesi Ebulfeyz Elçibey Caddesi  No:29/1 Merkez / AKSARAY",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.367466,
+      "boylam": 34.013234,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 14.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13863",
+      "ad": "Öztürk Aksaray - Volkswagen",
+      "operator": "D-Charge",
+      "adres": "Yenimahalle Mahallesi  No:97 Merkez / AKSARAY",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 38.404955,
+      "boylam": 33.978656,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2991",
+      "ad": "KÖFTECİ YUSUF AKSARAY",
+      "operator": "EN YAKIT",
+      "adres": "Çiftlik Mahallesi  No:8 Merkez / AKSARAY",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.38818,
+      "boylam": 33.99282,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13566",
+      "ad": "GÜLPINAR TESİSLERİ NİĞDE YÖNÜ",
+      "operator": "EN YAKIT",
+      "adres": "Ankara Niğde Otoyolu 230.km Mahallesi Gülağaç / AKSARAY",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.443821,
+      "boylam": 34.432358,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13567",
+      "ad": "GÜLPINAR TESİSLERİ ANKARA YÖNÜ",
+      "operator": "EN YAKIT",
+      "adres": "Ankara Niğde Otoyolu 230.km Mahallesi Gülağaç / AKSARAY",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.444928,
+      "boylam": 34.432418,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16622",
+      "ad": "Eraltınlar Petrol TP, Aksaray - DC",
+      "operator": "Otopriz",
+      "adres": "Gülhane Mah Mahallesi 1. Cad. Caddesi Merkez / AKSARAY",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.4614,
+      "boylam": 33.9167,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14014",
+      "ad": "ERG GÜLPINAR OHT NİĞDE YÖNÜ DC-1",
+      "operator": "beefull",
+      "adres": "Pınarbaşı Mahallesi 1 Nolu Caddesi  Erg Ankara-niğde Otoyolu Gülpınarı Oht Niğde Yönü Gülağaç / AKSARAY",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.443053,
+      "boylam": 34.434165,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14015",
+      "ad": "ERG GÜLPINAR OHT ANKARA YÖNÜ DC-1",
+      "operator": "beefull",
+      "adres": "Pınarbaşı Mahallesi 1 Nolu Caddesi  Erg Ankara-niğde Otoyolu Gülpınarı Oht Ankara Yönü Gülağaç / AKSARAY",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.445554,
+      "boylam": 34.430274,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10648",
+      "ad": "Talaşlıoğlu Petrol",
+      "operator": "Trugo",
+      "adres": "Yıldırım Mahallesi Eğri Kuyu Caddesi  No:34 Eskil / AKSARAY",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.180185,
+      "boylam": 33.308751,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13387",
+      "ad": "Ankara-Niğde Otoyolu (230.Km) | Ankara Yönü",
+      "operator": "Trugo",
+      "adres": "Pınarbaşı Mahallesi Aksaray Caddesi  Ankaraniğde Otoyolu 230.km Ankara Yönü Gülağaç / AKSARAY",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.444888,
+      "boylam": 34.432696,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13388",
+      "ad": "Ankara-Niğde Otoyolu (230.Km) | Niğde Yönü",
+      "operator": "Trugo",
+      "adres": "Pınarbaşı Mahallesi Aksaray Caddesi  Ankara Niğde Otoyolu 230.km Gülağaç / AKSARAY",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.443628,
+      "boylam": 34.432719,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10541",
+      "ad": "Aksaray 2M Migros",
+      "operator": "Trugo",
+      "adres": "Ereğlikapı Mahallesi Atatürk Caddesi  No:100 Merkez / AKSARAY",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.36762,
+      "boylam": 34.0263,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8244",
+      "ad": "Aksaray Nora City AVM",
+      "operator": "Trugo",
+      "adres": "Kılıçaslan Mahallesi Atatürk Caddesi  No:11 Merkez / AKSARAY",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.3688,
+      "boylam": 34.03067,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19886",
+      "ad": "Aksaray Has Döner",
+      "operator": "Trugo",
+      "adres": "Yenimahalle Mahallesi Recep Tayyip Erdoğan Caddesi  No:115 Merkez / AKSARAY",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.406749,
+      "boylam": 33.977488,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12609",
+      "ad": "Shell Ağaçlı",
+      "operator": "Trugo",
+      "adres": "Çiftlik Mahallesi  Aksaray Ağaçlı Dinlenme Tesisleri Merkez / AKSARAY",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 12,
+      "enlem": 38.38677,
+      "boylam": 33.99354,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13152",
+      "ad": "Ankara-Niğde Otoyolu 230. km (Ankara Yönü)",
+      "operator": "eşarj",
+      "adres": "Ankara-niğde Otoyolu 230.km Mahallesi Gülağaç / AKSARAY",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.44523,
+      "boylam": 34.432337,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13154",
+      "ad": "Ankara-Niğde Otoyolu 230. km (Niğde Yönü)",
+      "operator": "eşarj",
+      "adres": "Pınarbaşı Mahallesi Gülağaç / AKSARAY",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.443861,
+      "boylam": 34.432391,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10895",
+      "ad": "Aksaray Organize Sanayi Bölge Müdürlüğü",
+      "operator": "eşarj",
+      "adres": "Taşpınar Mahallesi Merkez / AKSARAY",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.266161,
+      "boylam": 33.998319,
+      "yesilEnerji": true,
+      "mekanTuru": "sanayi",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13820",
+      "ad": "ASTORŞARJ GÜLPINAR ATLI DİNLENME TESİSLERİ ANKARA YÖNÜ",
+      "operator": "ASTOR",
+      "adres": "Pınarbaşı Mahallesi Gülağaç / AKSARAY",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.4452,
+      "boylam": 34.4318,
+      "yesilEnerji": false,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13821",
+      "ad": "ASTORŞARJ GÜLPINAR ATLI DİNLENME TESİSLERİ NİĞDE YÖNÜ",
+      "operator": "ASTOR",
+      "adres": "Pınarbaşı Mahallesi Gülağaç / AKSARAY",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.44431,
+      "boylam": 34.43126,
+      "yesilEnerji": false,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22219",
+      "ad": "Aytemiz Şanlı Petrol",
+      "operator": "zes",
+      "adres": "Cumhuriyet Mahallesi Recep Tayyip Erdoğan Caddesi  No:110 Sultanhanı / AKSARAY",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.248924,
+      "boylam": 33.533545,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23352",
+      "ad": "Bozkır 1",
+      "operator": "otoWATT",
+      "adres": "Zafer Mahallesi Esenyurt Caddesi 1 Sokağı  No:30 Ortaköy / AKSARAY",
+      "ilce": null,
+      "gucKw": 160,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.794895,
+      "boylam": 34.094104,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18069",
+      "ad": "Mercedes Benz Türkiye",
+      "operator": "Trugo",
+      "adres": "Cumhuriyet Mahallesi 120. Caddesi  No:36 Merkez / AKSARAY",
+      "ilce": null,
+      "gucKw": 160,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.412487,
+      "boylam": 33.987309,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22585",
+      "ad": "Aksaray Üniversitesi İktisadi ve İdari Bilimler Fakültesi",
+      "operator": "Monokon elektrik",
+      "adres": "Bahçesaray Mahallesi Necmettin Erbakan Caddesi  No:135  Üniversitesi Kampüs Merkez / AKSARAY",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 38.328303,
+      "boylam": 33.980237,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 8.5,
+        "dc": 10.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16762",
+      "ad": "Yaşar Petrol, Ortaköy- DC",
+      "operator": "Otopriz",
+      "adres": "Yeni Mahallesi İhsan Özmen Caddesi  No:93 Ortaköy / AKSARAY",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.7551,
+      "boylam": 34.0716,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10542",
+      "ad": "Aksaray Ahsaray Otel",
+      "operator": "Trugo",
+      "adres": "Taşpazar Mahallesi Ebulfeyz Elçibey Caddesi  No:1 Merkez / AKSARAY",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.365044,
+      "boylam": 33.98963,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2767",
+      "ad": "Bayraktarlar Otomotiv, Aksaray",
+      "operator": "eşarj",
+      "adres": "Aratol İstiklal Mahallesi  No:65 Merkez / AKSARAY",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.338708,
+      "boylam": 33.974017,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2768",
+      "ad": "Grand Altuntaş Otel, Aksaray",
+      "operator": "eşarj",
+      "adres": "Zafer Mahallesi  No:150 Merkez / AKSARAY",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.401789,
+      "boylam": 34.029419,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20517",
+      "ad": "ASTORŞARJ AKSARAY HYUNDAİ ÇAĞ",
+      "operator": "ASTOR",
+      "adres": "Tacin Mahallesi 5/konya Caddesi  No:36 Merkez / AKSARAY",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.36391,
+      "boylam": 34.003554,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19126",
+      "ad": "PO Aksaray-Abaylar",
+      "operator": "5 şarj",
+      "adres": "Aratol Bahçeli Mahallesi 135 / Necmettin Erbakan Caddesi  No:6 Merkez / AKSARAY",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.320285,
+      "boylam": 33.978488,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16876",
+      "ad": "Opet ERG Otoyolu 230. Km Niğde Yönü",
+      "operator": "wat mobilite",
+      "adres": "Erg Otoyolu Mahallesi  No:230 KM Gülağaç / AKSARAY",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.443451,
+      "boylam": 34.433441,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2825",
+      "ad": "AKSARAY GÜRSES OTO",
+      "operator": "POWERŞARJ",
+      "adres": "Aratol Bahçeli Mahallesi Konya Caddesi Merkez / AKSARAY",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.34439,
+      "boylam": 33.952104,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9840",
+      "ad": "KELİKLER PERTOL",
+      "operator": "Monokon elektrik",
+      "adres": "Zafer Mahallesi Karayağmur Caddesi  No:54 Eskil / AKSARAY",
+      "ilce": null,
+      "gucKw": 90,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.1967,
+      "boylam": 33.3441,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.5,
+        "dc": 10.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6380",
+      "ad": "Ahsaray Otel, Aksaray",
+      "operator": "eşarj",
+      "adres": "Taşpazar Mahallesi E-90 Karayolu Caddesi  No:1 Merkez / AKSARAY",
+      "ilce": null,
+      "gucKw": 90,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.364991,
+      "boylam": 34.008086,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24097",
+      "ad": "3.Bulvar Yolu Üzeri, Aksaray Merkez - DC",
+      "operator": "Otopriz",
+      "adres": "Küçük Bölcek Mahallesi 2692 Caddesi  No:17/17 Merkez / AKSARAY",
+      "ilce": null,
+      "gucKw": 80,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.3856,
+      "boylam": 33.9967,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23509",
+      "ad": "Aksaray Üniversitesi Rektörlük Binası",
+      "operator": "Monokon elektrik",
+      "adres": "Bahçesaray Mahallesi Necmettin Erbakan Caddesi  No:135 Merkez / AKSARAY",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 38.329432,
+      "boylam": 33.984442,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.5,
+        "dc": 10.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20111",
+      "ad": "Türk Telekom Hürriyet Ofisi (Aksaray)",
+      "operator": "E4 ŞARJ",
+      "adres": "İstiklal Mahallesi  No:118 Merkez / AKSARAY",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 38.34591,
+      "boylam": 34.04437,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8441",
+      "ad": "Otojet - Özbilen Petrol",
+      "operator": "Otojet",
+      "adres": "Kırımlı Osb Mahallesi Şehit Dursun Çetin Sokağı  No:50 Merkez / AKSARAY",
+      "ilce": null,
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.291568,
+      "boylam": 34.014119,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15067",
+      "ad": "KILIÇOĞLU PETROL",
+      "operator": "ŞS ŞARJSTOP Güvenli Şarj Noktası",
+      "adres": "Köyün Kendisi Mahallesi Agızkarahan Caddesi  No:1 Merkez / AKSARAY",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.458812,
+      "boylam": 34.170928,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 14.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8950",
+      "ad": "AKSARAY ZAFER ÖZEL EĞİTİM İNŞAAT _ŞARJMATİK",
+      "operator": "ŞarjMatik",
+      "adres": "Nevşehir Caddesi  No:134 /1 Merkez / AKSARAY",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 8,
+      "enlem": 38.399489,
+      "boylam": 34.023346,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/12124",
+      "ad": "SAİT TEKE",
+      "operator": "ŞarjMatik",
+      "adres": "Bahçesaray Mahallesi 201 Caddesi  No:6 Merkez / AKSARAY",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.290816,
+      "boylam": 33.98507,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/14708",
+      "ad": "AK İRFAN KOLEJİ",
+      "operator": "Monokon elektrik",
+      "adres": "Nakkaş Mahallesi 2802 / Ak İrfan Caddesi  No:16 Merkez / AKSARAY",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.3792,
+      "boylam": 34.0159,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.5,
+        "dc": 10.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22678",
+      "ad": "Aksaray Üniversitesi Yemekhane Binası",
+      "operator": "Monokon elektrik",
+      "adres": "Bahçesaray Mahallesi Necmettin Erbakan Caddesi  No:135  Üniversite Yemekhane Merkez / AKSARAY",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 38.330734,
+      "boylam": 33.988315,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 8.5,
+        "dc": 10.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6826",
+      "ad": "NALBANTOĞLU MOBİLYA",
+      "operator": "enertürk rhg enerji",
+      "adres": "Somuncubaba Mahallesi E-90 Caddesi  No:49 Merkez / AKSARAY",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.397032,
+      "boylam": 33.986095,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8155",
+      "ad": "AKINSARAY MOBİLYA",
+      "operator": "enertürk rhg enerji",
+      "adres": "Hacılar Harmanı Mahallesi Alpaslan Türkeş Caddesi  No:2/1 Merkez / AKSARAY",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.36357,
+      "boylam": 34.007586,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5564",
+      "ad": "TÜVTÜRK Araç Muayene İstasyonu-Merkez/AKSARAY",
+      "operator": "TÜVTURK",
+      "adres": "Bahçesaray Mahallesi  No:174 Merkez / AKSARAY",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.31482,
+      "boylam": 33.97866,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1944",
+      "ad": "Altınsoy Dinlenme Tesisleri",
+      "operator": "zes",
+      "adres": "Yavuz Selim Mahallesi  No:118  Sümrü Küme Evleri Merkez / AKSARAY",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.264528,
+      "boylam": 33.991405,
+      "yesilEnerji": true,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7016",
+      "ad": "Mehmet Önemli Petrol Alpet",
+      "operator": "zes",
+      "adres": "Yunusemre Mahallesi  No:67 Merkez / AKSARAY",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.409399,
+      "boylam": 34.010764,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12109",
+      "ad": "BLUE AKARYAKIT ENERJİ SANAYİ VE TİCARET ANONİM ŞİRKETİ",
+      "operator": "ŞarjMatik",
+      "adres": "Yavuz Selim Mahallesi Sümrü Küme Evler Caddesi  No:129 Merkez / AKSARAY",
+      "ilce": null,
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.439183,
+      "boylam": 33.885774,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/8860",
+      "ad": "DR Akalın Petrol",
+      "operator": "zes",
+      "adres": "Ağızkarahan Caddesi  No:8 Merkez / AKSARAY",
+      "ilce": null,
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.427018,
+      "boylam": 34.099374,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3743",
+      "ad": "NENESSA HOTEL",
+      "operator": "VOLTRUN",
+      "adres": "Taşpazar Mahallesi Ebulfeyz Elçibey Caddesi  No:42/A Merkez / AKSARAY",
+      "ilce": null,
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.369415,
+      "boylam": 34.020058,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    }
+  ]
+}

@@ -1,0 +1,279 @@
+{
+  "kaynak": "EPDK şarj ağı işletmeci kayıtları",
+  "guncellendi": "2026-12-07",
+  "lisans": "Kaynak gösterilerek alıntılanabilir: eŞarjRadar (esarjradar.com)",
+  "il": "Hakkari",
+  "sayfa": "https://esarjradar.com/hakkari-sarj-istasyonlari/",
+  "toplam": 13,
+  "istasyonlar": [
+    {
+      "epdkNo": "ŞRJ/5857",
+      "ad": "Hakkari Valilik",
+      "operator": "Trugo",
+      "adres": "Sümbül Mahallesi Merkez / HAKKARİ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.5642,
+      "boylam": 43.74788,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5967",
+      "ad": "Shell Hakkari Yüksekova",
+      "operator": "Teknus",
+      "adres": "Köprücek Mahallesi  Hakkari Yükseova Yolu Yüksekova / HAKKARİ",
+      "ilce": null,
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.576823,
+      "boylam": 44.193329,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/5528",
+      "ad": "Zap, Hakkari Merkez - DC",
+      "operator": "Otopriz",
+      "adres": "Ağaçdibi Küme Evler Mahallesi Ömer Açar Lokanta Sokağı  No:91/2  Köyünkendisi  Agaçdibi Merkez / HAKKARİ",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.518216,
+      "boylam": 43.730759,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6400",
+      "ad": "Çavlı, Yüksekova - DC",
+      "operator": "Otopriz",
+      "adres": "Güngör Mahallesi Mahallesi Cengiz Topel Caddesi  No:68  Çavlı İş Yeri Yüksekova / HAKKARİ",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.569842,
+      "boylam": 44.275872,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9629",
+      "ad": "Depin, Hakkari Merkez - DC",
+      "operator": "Otopriz",
+      "adres": "Keklikpınar Mahallesi Merkez / HAKKARİ",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.570365,
+      "boylam": 43.767344,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8457",
+      "ad": "Necipoğulları- Sunpet Petrol",
+      "operator": "GREEN SCIENCE",
+      "adres": "Moda Mahallesi Ronahi Caddesi  No:1 Şemdinli / HAKKARİ",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.298716,
+      "boylam": 44.57996,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 7.7,
+        "dc": 9.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8465",
+      "ad": "Çem Lokantası",
+      "operator": "GREEN SCIENCE",
+      "adres": ". Mahallesi . Caddesi  No:77  Ağaçdibi Köyü Merkez / HAKKARİ",
+      "ilce": null,
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.515953,
+      "boylam": 43.728586,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 7.7,
+        "dc": 9.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11198",
+      "ad": "Hakkari Hilton Yüksekova",
+      "operator": "Trugo",
+      "adres": "Esenyurt Mahallesi İpekyolu Caddesi  No:292/1 Yüksekova / HAKKARİ",
+      "ilce": null,
+      "gucKw": 90,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 37.5658,
+      "boylam": 44.261,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5607",
+      "ad": "TÜVTÜRK Araç Muayene İstasyonu-Merkez/HAKKARİ",
+      "operator": "TÜVTURK",
+      "adres": "Sümbül Mahallesi  No:420 Merkez / HAKKARİ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.56258,
+      "boylam": 43.76608,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5608",
+      "ad": "TÜVTÜRK Araç Muayene İstasyonu-Yüksekova/HAKKARİ",
+      "operator": "TÜVTURK",
+      "adres": "Akçalı Mahallesi  No:109  Akçalı Yüksekova / HAKKARİ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.57701,
+      "boylam": 44.19578,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9020",
+      "ad": "Kadoil, Alkanlar Petrol, Hakkari",
+      "operator": "eşarj",
+      "adres": "Emirşaban Mahallesi  Çukurca Yolu  Narlı Çukurca / HAKKARİ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.257994,
+      "boylam": 43.584764,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2192",
+      "ad": "Kadoil Özek Petrol",
+      "operator": "zes",
+      "adres": "Halife Derviş Mahallesi Vanyolu Caddesi  No:56 /50 Merkez / HAKKARİ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.570266,
+      "boylam": 43.743366,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15173",
+      "ad": "AKM Charge - Hakkari Yüksekova - 22 kW - 1AC",
+      "operator": "akmcharge",
+      "adres": "İnanlı Mahallesi Mahallesi Küme Evleri Sokağı  No:553  Akmercan Doğalgaz Rms-a İstasyonu  İnanlı Yüksekova / HAKKARİ",
+      "ilce": null,
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 37.575072,
+      "boylam": 44.207071,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.49,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    }
+  ]
+}

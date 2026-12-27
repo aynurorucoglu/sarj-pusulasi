@@ -1,0 +1,7366 @@
+{
+  "kaynak": "EPDK şarj ağı işletmeci kayıtları",
+  "guncellendi": "2026-12-07",
+  "lisans": "Kaynak gösterilerek alıntılanabilir: eŞarjRadar (esarjradar.com)",
+  "il": "Kayseri",
+  "sayfa": "https://esarjradar.com/kayseri-sarj-istasyonlari/",
+  "toplam": 344,
+  "istasyonlar": [
+    {
+      "epdkNo": "ŞRJ/20909",
+      "ad": "TALAS BULVARI CADDE 38 ÖNÜ",
+      "operator": "K-ŞARJ",
+      "adres": "Köşk Mahallesi Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 400,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 38.7073,
+      "boylam": 35.51,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21135",
+      "ad": "YEŞİLHİSAR ADANA-KAYSERİ KARAYOLU ÜZERİ",
+      "operator": "K-ŞARJ",
+      "adres": "Camiikebir Mahallesi Kıbrıs Caddesi Yeşilhisar / KAYSERİ",
+      "ilce": "Yeşilhisar",
+      "gucKw": 400,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 38.3519,
+      "boylam": 35.0919,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13419",
+      "ad": "İncar Kayseri - Skoda",
+      "operator": "D-Charge",
+      "adres": "Anbar Mahallesi  No:608 Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 360,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 38.75271,
+      "boylam": 35.329356,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23244",
+      "ad": "ASTORŞARJ PINARBAŞI ATAŞOĞULLARI",
+      "operator": "ASTOR",
+      "adres": "Kızıldere Mahallesi Pınarbaşı / KAYSERİ",
+      "ilce": "Pınarbaşı",
+      "gucKw": 320,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.671298,
+      "boylam": 36.256434,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21244",
+      "ad": "ASTORŞARJ KOCASİNAN ŞİFA GURME RESTAURANT",
+      "operator": "ASTOR",
+      "adres": "Cırgalan Mahallesi  No:575 Kocasinan / KAYSERİ",
+      "ilce": "Kocasinan",
+      "gucKw": 300,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.79287,
+      "boylam": 35.587638,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13252",
+      "ad": "ZÜMRÜT PARKI (HAVAALANI YOLU ÜZERİ)",
+      "operator": "K-ŞARJ",
+      "adres": "Yakut Mahallesi Çınarlı Sokağı Kocasinan / KAYSERİ",
+      "ilce": "Kocasinan",
+      "gucKw": 240,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 7,
+      "enlem": 38.744951,
+      "boylam": 35.490034,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14610",
+      "ad": "MİLLET BAHÇESİ KÜTÜPHANE",
+      "operator": "K-ŞARJ",
+      "adres": "Erenköy Mahallesi Askeri Hastane Caddesi Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 240,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 7,
+      "enlem": 38.7042,
+      "boylam": 35.5052,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14612",
+      "ad": "GÜLTEPE KÖŞK",
+      "operator": "K-ŞARJ",
+      "adres": "Köşk Mahallesi Kışla Caddesi Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 240,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 38.7183,
+      "boylam": 35.5108,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14762",
+      "ad": "BARIŞ MANÇO PARKI",
+      "operator": "K-ŞARJ",
+      "adres": "Sahabiye Mahallesi Ahmet Paşa Caddesi Kocasinan / KAYSERİ",
+      "ilce": "Kocasinan",
+      "gucKw": 240,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 38.7285,
+      "boylam": 35.4921,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15444",
+      "ad": "GÜLTEPE BAĞÖZÜ SOKAK",
+      "operator": "K-ŞARJ",
+      "adres": "Gültepe Mahallesi Bağözü Sokağı Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 240,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 38.7201,
+      "boylam": 35.5021,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15923",
+      "ad": "PINARBAŞI KAHRAMANMARAŞ YOLU KAVŞAĞI",
+      "operator": "K-ŞARJ",
+      "adres": "Kerimoğlu Mahallesi Pınarbaşı / KAYSERİ",
+      "ilce": "Pınarbaşı",
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.727579,
+      "boylam": 36.402329,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16897",
+      "ad": "MEVLANA MAH. ADLİYE ARKASI",
+      "operator": "K-ŞARJ",
+      "adres": "Mevlana Mahallesi Şehit Savcı Mehmet Selim Kiraz Sokağı Kocasinan / KAYSERİ",
+      "ilce": "Kocasinan",
+      "gucKw": 240,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 38.7337,
+      "boylam": 35.4823,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17606",
+      "ad": "İLDEM 3 GESİ HANEDAN",
+      "operator": "K-ŞARJ",
+      "adres": "Gesi Fatih Mahallesi Hanedan Sokağı Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 240,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 38.7847,
+      "boylam": 35.6105,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9502",
+      "ad": "TUNA PARK",
+      "operator": "K-ŞARJ",
+      "adres": "Mimarsinan Mahallesi Bağışlı Sokağı Kocasinan / KAYSERİ",
+      "ilce": "Kocasinan",
+      "gucKw": 240,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 8,
+      "enlem": 38.731514,
+      "boylam": 35.515919,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17766",
+      "ad": "AKMESCİT GÜMÜŞ MOBİLYA KAYSERİ-MALATYA KARAYOLU",
+      "operator": "K-ŞARJ",
+      "adres": "Akmescit Mahallesi Kümeevler Sokağı  Malatya D300 Karayolu 40. Km Bünyan / KAYSERİ",
+      "ilce": "Bünyan",
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.6364,
+      "boylam": 35.852,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12597",
+      "ad": "İNCESU MİNİ TERMİNAL(KAYSERİ-ADANA KARAYOLU ÜZERİ)",
+      "operator": "K-ŞARJ",
+      "adres": "Bahçelievler Mahallesi Adana Yolu Kümeevler Caddesi  No:8 İncesu / KAYSERİ",
+      "ilce": "İncesu",
+      "gucKw": 240,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 38.628993,
+      "boylam": 35.19242,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17993",
+      "ad": "ALPARSLAN BAHAR CADDESİ",
+      "operator": "K-ŞARJ",
+      "adres": "Alparslan Mahallesi Bahar Caddesi Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 240,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 38.727654,
+      "boylam": 35.514833,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18694",
+      "ad": "KAYABAŞI MH. (GALERİCİLER SİT. KARŞISI)",
+      "operator": "K-ŞARJ",
+      "adres": "Kayabaşı Mahallesi 6385 Sokağı Kocasinan / KAYSERİ",
+      "ilce": "Kocasinan",
+      "gucKw": 240,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 38.7476,
+      "boylam": 35.537,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18502",
+      "ad": "SARIZ KISKAÇLI MAHALLESİ",
+      "operator": "K-ŞARJ",
+      "adres": "Kıskaçlı Mahallesi Sarız / KAYSERİ",
+      "ilce": "Sarız",
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.555723,
+      "boylam": 36.459944,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18811",
+      "ad": "ERCİYESEVLER MH. İPEKSARAY KARŞISI",
+      "operator": "K-ŞARJ",
+      "adres": "Erciyesevler Mahallesi Şht. Yzb. Levent Çetinkaya Sokağı Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 240,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 38.7334,
+      "boylam": 35.5254,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19176",
+      "ad": "Y. BEYAZIT UZAY CD.",
+      "operator": "K-ŞARJ",
+      "adres": "Yıldırım Beyazıt Mahallesi Yeşilada Sokağı Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 240,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 38.7241,
+      "boylam": 35.5294,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20364",
+      "ad": "ANBAR MH. OSMAN KAVUNCU BLV. (ADDIS ABABA COFFEE ÖNÜ)",
+      "operator": "K-ŞARJ",
+      "adres": "Anbar Mahallesi Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.755973,
+      "boylam": 35.366359,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20790",
+      "ad": "SİVAS YOLU ÜZERİ ŞİFA GURME YANI",
+      "operator": "K-ŞARJ",
+      "adres": "Cırgalan Mahallesi Kocasinan / KAYSERİ",
+      "ilce": "Kocasinan",
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.7932,
+      "boylam": 35.5879,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20908",
+      "ad": "GESİ KAVŞAĞI OPET BENZİNLİK YANI",
+      "operator": "K-ŞARJ",
+      "adres": "Ahi Evran Mahallesi 4075 Sokağı Kocasinan / KAYSERİ",
+      "ilce": "Kocasinan",
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 38.7745,
+      "boylam": 35.5738,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21026",
+      "ad": "ALPASLAN EMRAH CD.",
+      "operator": "K-ŞARJ",
+      "adres": "Alpaslan Mahallesi Emrah Caddesi Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 240,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 38.72229,
+      "boylam": 35.5126,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21130",
+      "ad": "TALAS ABDÜLHAMİT HAN CAMİİ YANI",
+      "operator": "K-ŞARJ",
+      "adres": "Mevlana Mahallesi 6104 Sokağı Talas / KAYSERİ",
+      "ilce": "Talas",
+      "gucKw": 240,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 38.70571,
+      "boylam": 35.571498,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21131",
+      "ad": "KUMSMALL AVM GÜNEY OTOPARK",
+      "operator": "K-ŞARJ",
+      "adres": "Camiikebir Mahallesi 5062 Caddesi  No:44 Kocasinan / KAYSERİ",
+      "ilce": "Kocasinan",
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.7764,
+      "boylam": 35.4284,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21025",
+      "ad": "TALAS KAFKAS MUTFAK ÖNÜ HAN MH.",
+      "operator": "K-ŞARJ",
+      "adres": "Han Mahallesi Ahmet Yılmaz Tekin Sokağı Talas / KAYSERİ",
+      "ilce": "Talas",
+      "gucKw": 240,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.6872,
+      "boylam": 35.5607,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21251",
+      "ad": "UĞUREVLER MALİ MÜŞAVİRLER ODASI KARŞISI",
+      "operator": "K-ŞARJ",
+      "adres": "Uğurevler Mahallesi 19 Caddesi Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 240,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 38.7377,
+      "boylam": 35.5272,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21300",
+      "ad": "ESKİŞEHİR BAĞLARI OSMANLI MH.",
+      "operator": "K-ŞARJ",
+      "adres": "Osmanlı Mahallesi Eski Saray Sokağı Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 240,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 38.6901,
+      "boylam": 35.4751,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14340",
+      "ad": "TALAS MEVLANA CAMİİ",
+      "operator": "K-ŞARJ",
+      "adres": "Mevlana Mahallesi Metehan Sokağı Talas / KAYSERİ",
+      "ilce": "Talas",
+      "gucKw": 240,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 8,
+      "enlem": 38.6979,
+      "boylam": 35.5549,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14800",
+      "ad": "ALTINOLUK SAKAR CADDESİ",
+      "operator": "K-ŞARJ",
+      "adres": "Altınoluk Mahallesi Sakar Caddesi Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 240,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 38.7,
+      "boylam": 35.4427,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22625",
+      "ad": "PINARBAŞI SES ET RESTAURANT",
+      "operator": "K-ŞARJ",
+      "adres": "Solaklar Mahallesi 1896 Sokağı Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.692235,
+      "boylam": 36.357054,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23824",
+      "ad": "GERMİR MH. ÇAYKENT SK.",
+      "operator": "K-ŞARJ",
+      "adres": "Germir Mahallesi Çaykent Sokağı Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 240,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 38.7308,
+      "boylam": 35.551,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24203",
+      "ad": "ALSANCAK HUBUBATÇILAR CADDESİ",
+      "operator": "K-ŞARJ",
+      "adres": "Alsancak Mahallesi Hububatçılar Caddesi Kocasinan / KAYSERİ",
+      "ilce": "Kocasinan",
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.7435,
+      "boylam": 35.5054,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24305",
+      "ad": "OSMAN KAVUNCU MH. TEİAŞ GİRİŞİ",
+      "operator": "K-ŞARJ",
+      "adres": "Osman Kavuncu Mahallesi Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.7383,
+      "boylam": 35.4271,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24204",
+      "ad": "OSB 12. CADDE ESKİ BÖLGE MÜDÜRLÜK BİNASI YANI",
+      "operator": "K-ŞARJ",
+      "adres": "Anbar Mahallesi 12 Caddesi Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 240,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 38.735582,
+      "boylam": 35.36512,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24403",
+      "ad": "ERCİYES DAĞI MAGNA APEX",
+      "operator": "K-ŞARJ",
+      "adres": "Hisarcık Mahallesi Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.5297,
+      "boylam": 35.5259,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24553",
+      "ad": "BEYAZŞEHİR 820. SK",
+      "operator": "K-ŞARJ",
+      "adres": "Beyazşehir Mahallesi 820. Sokağı Kocasinan / KAYSERİ",
+      "ilce": "Kocasinan",
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.7791,
+      "boylam": 35.577,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20445",
+      "ad": "Şifa Gurme Restoran",
+      "operator": "Trugo",
+      "adres": "Cırgalan Mahallesi  No:575 Kocasinan / KAYSERİ",
+      "ilce": "Kocasinan",
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.7934,
+      "boylam": 35.588,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20506",
+      "ad": "Kumsmall AVM",
+      "operator": "Trugo",
+      "adres": "Camiikebir Mahallesi 5062 Caddesi  No:44 Kocasinan / KAYSERİ",
+      "ilce": "Kocasinan",
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 38.780302,
+      "boylam": 35.425341,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20683",
+      "ad": "Safir Center",
+      "operator": "Trugo",
+      "adres": "Kayseri Osb Mahallesi 9. Caddesi  No:5 Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 240,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 38.7391,
+      "boylam": 35.3699,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20950",
+      "ad": "Togg Deneyim Merkezi Kayseri",
+      "operator": "Trugo",
+      "adres": "Barbaros Mahallesi  No:97 Kocasinan / KAYSERİ",
+      "ilce": "Kocasinan",
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.730354,
+      "boylam": 35.480137,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22018",
+      "ad": "Gülpar Renault Kayseri",
+      "operator": "Trugo",
+      "adres": "Anbar Mahallesi  No:538 Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.754312,
+      "boylam": 35.345421,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24549",
+      "ad": "Shell Kayseri OSB",
+      "operator": "Trugo",
+      "adres": "Anbar Mahallesi Osman Kavuncu Caddesi Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 240,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.730331,
+      "boylam": 35.480751,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22547",
+      "ad": "CNS YAKUT-2",
+      "operator": "CNS Solar ŞARJ",
+      "adres": "Yakut Mahallesi Kocasinan / KAYSERİ",
+      "ilce": "Kocasinan",
+      "gucKw": 240,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.7365,
+      "boylam": 35.4945,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22650",
+      "ad": "CNS YAKUT-4",
+      "operator": "CNS Solar ŞARJ",
+      "adres": "Yakut Mahallesi Kocasinan / KAYSERİ",
+      "ilce": "Kocasinan",
+      "gucKw": 240,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 38.742,
+      "boylam": 35.5036,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22704",
+      "ad": "CNS ERCİYESEVLER-3",
+      "operator": "CNS Solar ŞARJ",
+      "adres": "Erciyesevler Mahallesi Kocasinan / KAYSERİ",
+      "ilce": "Kocasinan",
+      "gucKw": 240,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.734,
+      "boylam": 35.5234,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13790",
+      "ad": "ERKİLET BULVARI",
+      "operator": "K-ŞARJ",
+      "adres": "Ertuğrul Gazi Mahallesi 4340 Sokağı Kocasinan / KAYSERİ",
+      "ilce": "Kocasinan",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 38.7888,
+      "boylam": 35.4533,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13814",
+      "ad": "ALPASLAN BELDE SOKAK",
+      "operator": "K-ŞARJ",
+      "adres": "Alpaslan Mahallesi Belde Sokağı Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 38.7248,
+      "boylam": 35.5171,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14422",
+      "ad": "GÖKKENT NALÇİK BULVARI",
+      "operator": "K-ŞARJ",
+      "adres": "Gökkent Mahallesi 420 Sokağı Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 38.7454,
+      "boylam": 35.5575,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14456",
+      "ad": "TOKİ 1 KADİR HAS BULV.",
+      "operator": "K-ŞARJ",
+      "adres": "Bahçelievler Mahallesi 2182. Caddesi Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.7644,
+      "boylam": 35.5966,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14500",
+      "ad": "İLDEM 1 YEŞİLYURT",
+      "operator": "K-ŞARJ",
+      "adres": "Yeşilyurt Mahallesi 3233 Sokağı Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 38.7915,
+      "boylam": 35.6175,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14539",
+      "ad": "AYDINLIKEVLER KARAMETE YANI",
+      "operator": "K-ŞARJ",
+      "adres": "Aydınlıkevler Mahallesi İyiler Camii Sokağı Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.7144,
+      "boylam": 35.472,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14615",
+      "ad": "YILDIRIM BEYAZIT SÜRATLİ SOKAK",
+      "operator": "K-ŞARJ",
+      "adres": "Yıldırım Beyazıt Mahallesi Süratli Sokağı Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 38.7355,
+      "boylam": 35.5364,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15102",
+      "ad": "BARBAROS TURGUT REİS",
+      "operator": "K-ŞARJ",
+      "adres": "Barbaros Mahallesi Turgut Reis Caddesi Kocasinan / KAYSERİ",
+      "ilce": "Kocasinan",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.7431,
+      "boylam": 35.4733,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15306",
+      "ad": "K. HAS KONGRE MRK. B. YILDIZ BLV.",
+      "operator": "K-ŞARJ",
+      "adres": "Hoca Ahmet Yesevi Mahallesi Kocasinan / KAYSERİ",
+      "ilce": "Kocasinan",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 8,
+      "enlem": 38.7513,
+      "boylam": 35.48904,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15329",
+      "ad": "TALAS ANAYURT CADDESİ",
+      "operator": "K-ŞARJ",
+      "adres": "Mevlana Mahallesi Anayurt Caddesi Talas / KAYSERİ",
+      "ilce": "Talas",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 38.7061,
+      "boylam": 35.561,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14421",
+      "ad": "KÖŞK AKIL KÜPÜ YANI",
+      "operator": "K-ŞARJ",
+      "adres": "Köşk Mahallesi Kışla Caddesi Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 7,
+      "enlem": 38.7225,
+      "boylam": 35.5174,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16297",
+      "ad": "ESENYURT ÖZGE SOKAK",
+      "operator": "K-ŞARJ",
+      "adres": "Esenyurt Mahallesi Özge Sokağı Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 38.6941,
+      "boylam": 35.4942,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16420",
+      "ad": "ŞEKER MH. (ŞEHİR HASTANESİ ARKASI)",
+      "operator": "K-ŞARJ",
+      "adres": "Şeker Mahallesi 3169 Sokağı Kocasinan / KAYSERİ",
+      "ilce": "Kocasinan",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 38.7686,
+      "boylam": 35.4057,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17939",
+      "ad": "HACILAR PAZAR YERİ YANI",
+      "operator": "K-ŞARJ",
+      "adres": "Aşağı Mahallesi Fuzuli Caddesi Hacılar / KAYSERİ",
+      "ilce": "Hacılar",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 38.6452,
+      "boylam": 35.4511,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17967",
+      "ad": "TALAS YENİDOĞAN PAZAR CADDESİ (TALAS BLD. ARKASI)",
+      "operator": "K-ŞARJ",
+      "adres": "Yenidoğan Mahallesi Pazar Caddesi Talas / KAYSERİ",
+      "ilce": "Talas",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 38.694,
+      "boylam": 35.5491,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18017",
+      "ad": "KOCASİNAN LİFOS TOWER YANI",
+      "operator": "K-ŞARJ",
+      "adres": "Gevhernesibe Mahallesi Çimen Sokağı Kocasinan / KAYSERİ",
+      "ilce": "Kocasinan",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 38.7243,
+      "boylam": 35.4797,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18412",
+      "ad": "Y. BEYAZIT ÖĞÜT SOKAK",
+      "operator": "K-ŞARJ",
+      "adres": "Yıldırım Beyazıt Mahallesi Öğüt Sokağı Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 38.7262,
+      "boylam": 35.5367,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18573",
+      "ad": "MEVLANA MH. AKŞEMSETTİN CD.",
+      "operator": "K-ŞARJ",
+      "adres": "Mevlana Mahallesi Akşemsettin Caddesi Kocasinan / KAYSERİ",
+      "ilce": "Kocasinan",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 38.7342,
+      "boylam": 35.4864,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17965",
+      "ad": "MİLLET BAHÇESİ OTOPARK 8",
+      "operator": "K-ŞARJ",
+      "adres": "Erenköy Mahallesi Askeri Hastane Caddesi Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 38.7002,
+      "boylam": 35.51769,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18610",
+      "ad": "KÖŞK DENİZLİ SK.",
+      "operator": "K-ŞARJ",
+      "adres": "Köşk Mahallesi Denizli Sokağı Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 38.7123,
+      "boylam": 35.5295,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18961",
+      "ad": "ERCİYES DAĞI 1 (DEVELİ İSTİKAMETİ)",
+      "operator": "K-ŞARJ",
+      "adres": "Hisarcik Mahallesi Tekir  Yaylası Kümeevler Caddesi Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.5449,
+      "boylam": 35.5255,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19430",
+      "ad": "ERCİYES DAĞI 2 (KAYSERİ İSTİKAMETİ)",
+      "operator": "K-ŞARJ",
+      "adres": "Hisarcık Mahallesi Mehmet Özhaseki Caddesi Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.5408,
+      "boylam": 35.5282,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16463",
+      "ad": "SİVAS BULVARI (FORD METİNLER ARKASI)",
+      "operator": "K-ŞARJ",
+      "adres": "Germir Mahallesi 425/1 Sokağı Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 38.7447,
+      "boylam": 35.5462,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16256",
+      "ad": "Y. BEYAZIT HULUSİ AKAR BLV.",
+      "operator": "K-ŞARJ",
+      "adres": "Yıldırım Beyazıt Mahallesi 1656. Sokağı Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 7,
+      "enlem": 38.7193,
+      "boylam": 35.5399,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11157",
+      "ad": "Shell 30 Ağustos Bulvarı",
+      "operator": "SHELL",
+      "adres": "Alpaslan Mahallesi  No:26 Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.722871,
+      "boylam": 35.526901,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/20525",
+      "ad": "Shell Pınarbaşı Kayseri",
+      "operator": "SHELL",
+      "adres": "Hürriyet Mahallesi  No:6 Pınarbaşı / KAYSERİ",
+      "ilce": "Pınarbaşı",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.721964,
+      "boylam": 36.387416,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/20492",
+      "ad": "Shell Ankara Yolu Kayseri",
+      "operator": "SHELL",
+      "adres": "Ankara Yolu, 35. Km Mahallesi  No:149  Kalkancık Kocasinan / KAYSERİ",
+      "ilce": "Kocasinan",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.883383,
+      "boylam": 35.144684,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/10495",
+      "ad": "SERACE HOTEL",
+      "operator": "ŞS ŞARJSTOP Güvenli Şarj Noktası",
+      "adres": "Osman Kavuncu Mahallesi Gazibey Caddesi  No:6 Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.726244,
+      "boylam": 35.45341,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 14.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11065",
+      "ad": "Gross38 Argıncık",
+      "operator": "3a",
+      "adres": "Argıncık Mahallesi 6204 Caddesi Kocasinan / KAYSERİ",
+      "ilce": "Kocasinan",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 7,
+      "enlem": 38.7435,
+      "boylam": 35.5077,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 7.95,
+        "dc": 10.95,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10961",
+      "ad": "Megaha Ak.Tur.Gıda.Tar.Hay.İnş.San.Tic.Ltd.Şti.",
+      "operator": "3a",
+      "adres": "Pazarören Mahallesi  No:240 Pınarbaşı / KAYSERİ",
+      "ilce": "Pınarbaşı",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 32,
+      "enlem": 38.6639,
+      "boylam": 36.1436,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 7.95,
+        "dc": 10.95,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10380",
+      "ad": "Aykan Kayseri - Cupra",
+      "operator": "D-Charge",
+      "adres": "Sanayi Mahallesi  No:206 Kocasinan / KAYSERİ",
+      "ilce": "Kocasinan",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 38.7285,
+      "boylam": 35.4513,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5211",
+      "ad": "İNCİROĞLU OTOKOÇ",
+      "operator": "EN YAKIT",
+      "adres": "Anbar Mahallesi  No:550 Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.47537,
+      "boylam": 35.3424,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5284",
+      "ad": "BK TESİSLERİ PINARBAŞI",
+      "operator": "EN YAKIT",
+      "adres": "Kerimoğlu Mahallesi Cengiz Topel Caddesi  No:100 /1 Pınarbaşı / KAYSERİ",
+      "ilce": "Pınarbaşı",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.727137,
+      "boylam": 36.402634,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5307",
+      "ad": "TUNA LIFE CENTER",
+      "operator": "EN YAKIT",
+      "adres": "Mimarsinan Mahallesi Zap Sokağı Kocasinan / KAYSERİ",
+      "ilce": "Kocasinan",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.7319,
+      "boylam": 35.5169,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10358",
+      "ad": "DC ÖZ ERCİYES 1-2",
+      "operator": "MYCHARGE",
+      "adres": "Yavuz Selim Mahallesi 167. Sokağı  No:8 Yeşilhisar / KAYSERİ",
+      "ilce": "Yeşilhisar",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.31029,
+      "boylam": 35.09235,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.65,
+        "dc": 15,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5732",
+      "ad": "Shell Çiftliktarla",
+      "operator": "Trugo",
+      "adres": "Himmetdede Mahallesi  Kayseri Kırşehir Yolu Kocasinan / KAYSERİ",
+      "ilce": "Kocasinan",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.9259,
+      "boylam": 35.074,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7952",
+      "ad": "Süha Turizm Genel Müdürlük Binası",
+      "operator": "Trugo",
+      "adres": "Osman Kavuncu Mahallesi  No:220  Süleyman Hamurcu İş Merkezi Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.7317,
+      "boylam": 35.4451,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10805",
+      "ad": "Shell Niğde Yolu",
+      "operator": "Trugo",
+      "adres": "Kılcan Mahallesi  Kayseri Niğde Yolu Yeşilhisar / KAYSERİ",
+      "ilce": "Yeşilhisar",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.2841,
+      "boylam": 35.1054,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10804",
+      "ad": "Shell Gömeç",
+      "operator": "Trugo",
+      "adres": "Gömeç Mahallesi  Kayseri Sivas Yolu Kocasinan / KAYSERİ",
+      "ilce": "Kocasinan",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.8451,
+      "boylam": 35.6596,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5768",
+      "ad": "Kayseri Ticaret Odası",
+      "operator": "Trugo",
+      "adres": "Alsancak Mahallesi  No:167 Kocasinan / KAYSERİ",
+      "ilce": "Kocasinan",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.7352,
+      "boylam": 35.4961,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5665",
+      "ad": "Shell Talas",
+      "operator": "Trugo",
+      "adres": "Yenidoğan Mahallesi Timuçin Caddesi  No:3 Talas / KAYSERİ",
+      "ilce": "Talas",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.6944,
+      "boylam": 35.5454,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5667",
+      "ad": "Shell Erciyes Yolu",
+      "operator": "Trugo",
+      "adres": "Esenyurt Mahallesi  No:176 Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.694,
+      "boylam": 35.4949,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7848",
+      "ad": "Kayseri Ommer Otel",
+      "operator": "Trugo",
+      "adres": "Selimiye Mahallesi  No:425 Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.7475,
+      "boylam": 35.401,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8019",
+      "ad": "Kayseri Şeker Çitlekçi",
+      "operator": "Trugo",
+      "adres": "Battalgazi Mahallesi  No:53 Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.7103,
+      "boylam": 35.4875,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14907",
+      "ad": "Dedeman Otel Kayseri",
+      "operator": "Trugo",
+      "adres": "Esentepe Mahallesi Sultanhisar Sokağı  No:46 Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.7328,
+      "boylam": 35.4305,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5744",
+      "ad": "Shell Kavakyazısı",
+      "operator": "Trugo",
+      "adres": "Mimarsinan Mahallesi Tuna Caddesi  No:3 Kocasinan / KAYSERİ",
+      "ilce": "Kocasinan",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.731,
+      "boylam": 35.5171,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5666",
+      "ad": "Shell Kayseri Çevreyolu",
+      "operator": "Trugo",
+      "adres": "İstasyon Mahallesi  No:4 Kocasinan / KAYSERİ",
+      "ilce": "Kocasinan",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.7305,
+      "boylam": 35.4808,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14969",
+      "ad": "HB İnoto",
+      "operator": "Trugo",
+      "adres": "Anbar Mahallesi  No:566 Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.75375,
+      "boylam": 35.338419,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2421",
+      "ad": "İnciroğlu Otomotiv, Kayseri",
+      "operator": "eşarj",
+      "adres": "Anbar Mahallesi  No:593 Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.755611,
+      "boylam": 35.375561,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12923",
+      "ad": "Tanrıverdi Tarım, Kayseri",
+      "operator": "eşarj",
+      "adres": "Boğazköprü Mahallesi Ormanköyü Sokağı  No:282 Kocasinan / KAYSERİ",
+      "ilce": "Kocasinan",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.766694,
+      "boylam": 35.295889,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22386",
+      "ad": "ASTORŞARJ YEŞİLHİSAR RMM AKARYAKIT",
+      "operator": "ASTOR",
+      "adres": "Gülbayır Mahallesi  No:4/A Yeşilhisar / KAYSERİ",
+      "ilce": "Yeşilhisar",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.471671,
+      "boylam": 35.159742,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24539",
+      "ad": "Forum Kayseri AVM",
+      "operator": "zes",
+      "adres": "Hunat Mahallesi  No:24 Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.722611,
+      "boylam": 35.497211,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2002",
+      "ad": "CV Charging- Mazakaland Harikalar Diyarı",
+      "operator": "CHARGING VEHICLES CV",
+      "adres": "Cırgalan Mahallesi  No:439 Kocasinan / KAYSERİ",
+      "ilce": "Kocasinan",
+      "gucKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 38.76657,
+      "boylam": 35.56363,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19811",
+      "ad": "Pınarbaşı BK Tesisleri 2",
+      "operator": "EN YAKIT",
+      "adres": "Kerimoğlu Mahallesi Cengiz Topel Caddesi  No:100  Bk Dinlenme Tesisleri Pınarbaşı / KAYSERİ",
+      "ilce": "Pınarbaşı",
+      "gucKw": 177,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.727178,
+      "boylam": 36.402446,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": null,
+        "dc": 14.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15769",
+      "ad": "ERKEKOĞLU DİNLENME TESİSLERİ",
+      "operator": "ŞS ŞARJSTOP Güvenli Şarj Noktası",
+      "adres": "Çörekdere Mahallesi Yeni Okul Sokağı Sarız / KAYSERİ",
+      "ilce": "Sarız",
+      "gucKw": 160,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.469149,
+      "boylam": 36.47378,
+      "yesilEnerji": false,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 14.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20777",
+      "ad": "GÜNDOĞMUŞ AKARYAKIT OPET",
+      "operator": "ovolt",
+      "adres": "Bağpınar Mahallesi Sivas Bul Sokağı  No:733 Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 160,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.832361,
+      "boylam": 35.646021,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14852",
+      "ad": "ASTORŞARJ MEYSU AVM",
+      "operator": "ASTOR",
+      "adres": "Şeker Mahallesi  No:364 Kocasinan / KAYSERİ",
+      "ilce": "Kocasinan",
+      "gucKw": 160,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.7513,
+      "boylam": 35.3983,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6929",
+      "ad": "ASTORŞARJ THN ELEKTRİK",
+      "operator": "ASTOR",
+      "adres": "Yavuz Selim Mahallesi Kocasinan / KAYSERİ",
+      "ilce": "Kocasinan",
+      "gucKw": 160,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.759,
+      "boylam": 35.5541,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.89,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24414",
+      "ad": "Forum Kayseri Alışveriş Merkezi Şarj İstasyonu",
+      "operator": "Sepaş Akıllı Çözümler Anonim Şirketi",
+      "adres": "Hunat Mahallesi  No:24 /1 Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 160,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 38.721731,
+      "boylam": 35.497269,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": 10.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9631",
+      "ad": "MELİKGAZİ BELEDİYESİ AÇIK OTOPARK",
+      "operator": "K-ŞARJ",
+      "adres": "Hunat Mahallesi Nuh Naci Yazgan Caddesi  No:32 Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 150,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 38.7209,
+      "boylam": 35.4983,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3142",
+      "ad": "Otojet Silver Sun",
+      "operator": "Otojet",
+      "adres": "Cırgalan Mahallesi  No:429 Kocasinan / KAYSERİ",
+      "ilce": "Kocasinan",
+      "gucKw": 150,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.76212,
+      "boylam": 35.56362,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22333",
+      "ad": "Otojet - TotalEnergies Ünlüler Petrol",
+      "operator": "Otojet",
+      "adres": "Başakpınar Mahallesi Talas / KAYSERİ",
+      "ilce": "Talas",
+      "gucKw": 150,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.670441,
+      "boylam": 35.660371,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23550",
+      "ad": "CNS NARTAŞ MADENCİLİK",
+      "operator": "CNS Solar ŞARJ",
+      "adres": "Yenice Mahallesi Yahyalı / KAYSERİ",
+      "ilce": "Yahyalı",
+      "gucKw": 150,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.0839,
+      "boylam": 35.361,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7521",
+      "ad": "KUMSMALL AVM",
+      "operator": "MULTI FORCE",
+      "adres": "Oymaağaç Mahallesi 5062 Caddesi Kocasinan / KAYSERİ",
+      "ilce": "Kocasinan",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 15,
+      "enlem": 38.7789,
+      "boylam": 35.4268,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 10.5,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9504",
+      "ad": "KOSK SOSYAL YASAM MERKEZI",
+      "operator": "K-ŞARJ",
+      "adres": "Köşk Mahallesi Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 38.7204,
+      "boylam": 35.522,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9503",
+      "ad": "MUHSIN YAZICIOGLU PARKI",
+      "operator": "K-ŞARJ",
+      "adres": "Bahçelievler Mahallesi Soylular 1 Sokağı Talas / KAYSERİ",
+      "ilce": "Talas",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 9,
+      "enlem": 38.6868,
+      "boylam": 35.5423,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14259",
+      "ad": "MİLLET BAHÇESİ GASTRONOMİ MERKEZİ",
+      "operator": "K-ŞARJ",
+      "adres": "Erenköy Mahallesi Askeri Hastane Caddesi Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 38.700849,
+      "boylam": 35.509606,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14345",
+      "ad": "DELİKLİTAŞ CADDESİ",
+      "operator": "K-ŞARJ",
+      "adres": "Tacettinveli Mahallesi Deliklitaş Caddesi Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.7126,
+      "boylam": 35.4894,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9550",
+      "ad": "DEVELİ KCETAS İŞLETME",
+      "operator": "K-ŞARJ",
+      "adres": "Şehit Üsteğmen Hasan Şahan Mahallesi Develi / KAYSERİ",
+      "ilce": "Develi",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 38.3755,
+      "boylam": 35.4797,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14804",
+      "ad": "BÜNYAN MİNİ TERMİNAL ÖNÜ",
+      "operator": "K-ŞARJ",
+      "adres": "Bayramlı Mahallesi Şehit Enes Bediz Caddesi Bünyan / KAYSERİ",
+      "ilce": "Bünyan",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.848892,
+      "boylam": 35.857983,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22624",
+      "ad": "YILDIRIM BEYAZIT FELEK SOKAK",
+      "operator": "K-ŞARJ",
+      "adres": "Yıldırım Beyazıt Mahallesi Felek Sokağı Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.7261,
+      "boylam": 35.5416,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12805",
+      "ad": "Shell Ambarköy",
+      "operator": "SHELL",
+      "adres": "Anbar Mahallesi Osman Kavuncu Caddesi  No:400 Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.753,
+      "boylam": 35.3869,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/4319",
+      "ad": "Gesi",
+      "operator": "SWAPP",
+      "adres": "Gesi Bağpınar Mahallesi Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 8,
+      "enlem": 38.8202,
+      "boylam": 35.6342,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8,
+        "dc": 10,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4363",
+      "ad": "Vatan",
+      "operator": "getacharge",
+      "adres": "Şeker Mahallesi 6161. Sokağı  No:1 Kocasinan / KAYSERİ",
+      "ilce": "Kocasinan",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.750845,
+      "boylam": 35.394415,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10439",
+      "ad": "Aykan Kayseri - Audi",
+      "operator": "D-Charge",
+      "adres": "Sanayi Mahallesi  No:206 Kocasinan / KAYSERİ",
+      "ilce": "Kocasinan",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.7286,
+      "boylam": 35.451,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4575",
+      "ad": "Arcona / Tamlas",
+      "operator": "AARCONA",
+      "adres": "Saraycık Mahallesi  Küme Evlar İncesu / KAYSERİ",
+      "ilce": "İncesu",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.737991,
+      "boylam": 35.287792,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.95,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4308",
+      "ad": "Arcona / KAYSERİ SERBEST BÖLGE",
+      "operator": "AARCONA",
+      "adres": "Ambar Serbest Bölge Mahallesi 17. Caddesi  No:1/2 Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 38.74443,
+      "boylam": 35.327211,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.95,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3877",
+      "ad": "Arcona / Tanzim Market Yıldırım Beyazıt",
+      "operator": "AARCONA",
+      "adres": "Yıldırım Beyazıt Mahallesi  No:184 Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.731932,
+      "boylam": 35.527072,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.95,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11063",
+      "ad": "Arcona /  Opet Şeker Akaryakıt",
+      "operator": "AARCONA",
+      "adres": "Örenşehir Mahallesi  No:26  Küme Evler Opet İncesu / KAYSERİ",
+      "ilce": "İncesu",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.691414,
+      "boylam": 35.242222,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.95,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18728",
+      "ad": "DC ERCİYES ÜNİVERSİTESİ GENKÖK",
+      "operator": "MYCHARGE",
+      "adres": "Yenidoğan Mahallesi Fakülte İçi Küme Evler Caddesi Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.7033,
+      "boylam": 35.5401,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 10.65,
+        "dc": 15,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13217",
+      "ad": "DC ERCİYES ÜNİVERSİTESİ 1/2 AC ERCİYES ÜNİVERSİTESİ 3",
+      "operator": "MYCHARGE",
+      "adres": "Köşk Mahallesi Fakülte İçi Küme Evler Caddesi  No:11 Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 38.70999,
+      "boylam": 35.53459,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 10.65,
+        "dc": 15,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18274",
+      "ad": "Ev Konsept Mağaza-2",
+      "operator": "Trugo",
+      "adres": "Osman Kavuncu Mahallesi Mensucat Caddesi Anı Sokağı  No:20  Demirciyazısı Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.72168,
+      "boylam": 35.451572,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18599",
+      "ad": "THN İnşaat Elektrik",
+      "operator": "Trugo",
+      "adres": "Yavuz Selim Mahallesi  No:290 Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.754299,
+      "boylam": 35.555647,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18600",
+      "ad": "Sütçü Nine Süt ve Süt Ürünleri",
+      "operator": "Trugo",
+      "adres": "Süksün Zafer Mahallesi Aksu Caddesi İncesu / KAYSERİ",
+      "ilce": "İncesu",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.792707,
+      "boylam": 35.23833,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20429",
+      "ad": "Şifa Gurme Restoran",
+      "operator": "Trugo",
+      "adres": "Cırgalan Mahallesi  No:575 Kocasinan / KAYSERİ",
+      "ilce": "Kocasinan",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.793362,
+      "boylam": 35.587753,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1832",
+      "ad": "RHG ENERTÜRK STADYUM",
+      "operator": "Trugo",
+      "adres": "Keykubat Mahallesi  Rhg Enertürk Enerji  Stadyumu Atatürk Spor Kompleksi Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 10,
+      "enlem": 38.73514,
+      "boylam": 35.42381,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4555",
+      "ad": "KAYSERİ BÜYÜKŞEHİR BELEDİYESİ",
+      "operator": "Trugo",
+      "adres": "Sahabiye Mahallesi Kocasinan / KAYSERİ",
+      "ilce": "Kocasinan",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 38.7258,
+      "boylam": 35.4969,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1831",
+      "ad": "OPTIMALL KAYSERİ",
+      "operator": "Trugo",
+      "adres": "Yıldırım Beyazıt Mahallesi  No:230  Konaklar Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 38.7398,
+      "boylam": 35.540113,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2775",
+      "ad": "Merkay Otomotiv, Kayseri",
+      "operator": "eşarj",
+      "adres": "Şeker Mahallesi  No:274 Kocasinan / KAYSERİ",
+      "ilce": "Kocasinan",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.738939,
+      "boylam": 35.427447,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3293",
+      "ad": "Bilenler Un Fabrikası, Kayseri",
+      "operator": "eşarj",
+      "adres": "Anbar Mahallesi  No:412 Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.754139,
+      "boylam": 35.383872,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3297",
+      "ad": "Incar Otomotiv, Kayseri",
+      "operator": "eşarj",
+      "adres": "Anbar Mahallesi  No:608 Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.752675,
+      "boylam": 35.328703,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3299",
+      "ad": "Timuçin Otomotiv (Volvo), Kayseri",
+      "operator": "eşarj",
+      "adres": "Anbar Mahallesi  No:626 Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.752375,
+      "boylam": 35.324061,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10970",
+      "ad": "Aytemiz, Özkan Tarım, Kayseri",
+      "operator": "eşarj",
+      "adres": "Aşağı Mahallesi Kayseri Caddesi  No:9 Hacılar / KAYSERİ",
+      "ilce": "Hacılar",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.648083,
+      "boylam": 35.451472,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10973",
+      "ad": "GGG OTOMOTİV TAŞIMACILIK SANAYİ VE TİCARET ANONİM ŞİRKETİ, Kayseri",
+      "operator": "eşarj",
+      "adres": "Şeker Mahallesi  No:362 Kocasinan / KAYSERİ",
+      "ilce": "Kocasinan",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 38.749722,
+      "boylam": 35.399,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13175",
+      "ad": "Kumtel, Kayseri",
+      "operator": "eşarj",
+      "adres": "Anbar Mahallesi Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.755917,
+      "boylam": 35.365917,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14185",
+      "ad": "Ayan Enerji, Kayseri",
+      "operator": "eşarj",
+      "adres": "Pazarören Mahallesi 305. Sokağı Pınarbaşı / KAYSERİ",
+      "ilce": "Pınarbaşı",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.663389,
+      "boylam": 36.14925,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24567",
+      "ad": "KAYSERİ TOMARZA",
+      "operator": "KES",
+      "adres": "Cumhuriyet Mahallesi Cumhuriyet Caddesi 476 Sokağı Tomarza / KAYSERİ",
+      "ilce": "Tomarza",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.450957,
+      "boylam": 35.803281,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 11,
+        "dc": 13,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4149",
+      "ad": "RADİSSON BLU KAYSERİ",
+      "operator": "efish",
+      "adres": "Hunat Mahallesi Sivas Caddesi No:24 Sokağı Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.723416,
+      "boylam": 35.49474,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4565",
+      "ad": "KAYSERİPARK AVM",
+      "operator": "efish",
+      "adres": "Alpaslan Mahallesi No:10 Sokağı Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 7,
+      "enlem": 38.7271,
+      "boylam": 35.5182,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24438",
+      "ad": "RADİSSON BLU KAYSERİ 2",
+      "operator": "efish",
+      "adres": "Hunat Mahallesi Sivas Caddesi  No:24/A Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.723416,
+      "boylam": 35.49474,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1857",
+      "ad": "CV Charging- Sinan Chef",
+      "operator": "CHARGING VEHICLES CV",
+      "adres": "Yukarı Mahallesi Şehit Komandolar Caddesi  No:176 Talas / KAYSERİ",
+      "ilce": "Talas",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.67594,
+      "boylam": 35.56143,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16235",
+      "ad": "CV Charging- Erciyes Hastanesi",
+      "operator": "CHARGING VEHICLES CV",
+      "adres": "Tacettin Veli Mahallesi Lalezade Caddesi  No:46 Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 38.71357,
+      "boylam": 35.49389,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20038",
+      "ad": "Opet Ünpet Kayseri",
+      "operator": "wat mobilite",
+      "adres": "Köşk Mahallesi  No:43 Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.704567,
+      "boylam": 35.514838,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22338",
+      "ad": "CNS MEYSU AVM",
+      "operator": "CNS Solar ŞARJ",
+      "adres": "Şeker Mahallesi Kocasinan / KAYSERİ",
+      "ilce": "Kocasinan",
+      "gucKw": 120,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 12,
+      "enlem": 38.7499,
+      "boylam": 35.3982,
+      "yesilEnerji": false,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22513",
+      "ad": "CNS YENİDOĞAN-1",
+      "operator": "CNS Solar ŞARJ",
+      "adres": "Yenidoğan Mahallesi Kocasinan / KAYSERİ",
+      "ilce": "Kocasinan",
+      "gucKw": 110,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.7497,
+      "boylam": 35.4447,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22652",
+      "ad": "CNS SÜMER-1",
+      "operator": "CNS Solar ŞARJ",
+      "adres": "Sümer Mahallesi Kocasinan / KAYSERİ",
+      "ilce": "Kocasinan",
+      "gucKw": 100,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.7378,
+      "boylam": 35.4686,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22725",
+      "ad": "CNS SAHABİYE-1",
+      "operator": "CNS Solar ŞARJ",
+      "adres": "Sahabiye Mahallesi Kocasinan / KAYSERİ",
+      "ilce": "Kocasinan",
+      "gucKw": 100,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.7281,
+      "boylam": 35.4948,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24470",
+      "ad": "CNS YAKUT-1",
+      "operator": "CNS Solar ŞARJ",
+      "adres": "Yakut Mahallesi Kocasinan / KAYSERİ",
+      "ilce": "Kocasinan",
+      "gucKw": 100,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 38.7442,
+      "boylam": 35.4979,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4305",
+      "ad": "KARTAL HALI SAHA SOSYAL TESİSLERİ",
+      "operator": "MYCHARGE",
+      "adres": "Gültepe Mahallesi Yapı Sanat Okulu Sokağı  No:10/A Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 90,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.71238,
+      "boylam": 35.50249,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.65,
+        "dc": 15,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17510",
+      "ad": "Erkay Un A101 Market Önü Develi",
+      "operator": "POWERŞARJ",
+      "adres": "İbrahimağa Mahallesi İnönü Caddesi  No:19A Develi / KAYSERİ",
+      "ilce": "Develi",
+      "gucKw": 90,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.3874,
+      "boylam": 35.4899,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 11.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13486",
+      "ad": "ALPASLAN HİSAR GEÇİDİ",
+      "operator": "K-ŞARJ",
+      "adres": "Alpaslan Mahallesi Hisar Geçidi Sokağı Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 80,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 38.7266,
+      "boylam": 35.5249,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13500",
+      "ad": "KIZILIRMAK CADDESİ",
+      "operator": "K-ŞARJ",
+      "adres": "Alpaslan Mahallesi Kızılırmak Caddesi Narlı Sokağı Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 80,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 38.7254,
+      "boylam": 35.5125,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9554",
+      "ad": "GEVHERNESİBE PARKI",
+      "operator": "K-ŞARJ",
+      "adres": "Gevhernesibe Mahallesi Gök Sokağı Kocasinan / KAYSERİ",
+      "ilce": "Kocasinan",
+      "gucKw": 80,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 38.7271,
+      "boylam": 35.4823,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13815",
+      "ad": "GÜLTEPE ÇİFTÇİLER CADDESİ",
+      "operator": "K-ŞARJ",
+      "adres": "Gültepe Mahallesi Çiftçiler Caddesi Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 80,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 38.7204,
+      "boylam": 35.5069,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13993",
+      "ad": "BEYAZŞEHİR",
+      "operator": "K-ŞARJ",
+      "adres": "Beyazşehir Mahallesi 823 Sokağı Kocasinan / KAYSERİ",
+      "ilce": "Kocasinan",
+      "gucKw": 80,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 38.7805,
+      "boylam": 35.5837,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14083",
+      "ad": "MİLLET BAHÇESİ OTOPARK 2",
+      "operator": "K-ŞARJ",
+      "adres": "Erenköy Mahallesi Askeri Hastane Caddesi Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 80,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 38.7056,
+      "boylam": 35.5027,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14511",
+      "ad": "İLDEM 2 GESİ FATİH",
+      "operator": "K-ŞARJ",
+      "adres": "Gesi Fatih Mahallesi Gülnihal Sokağı Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 80,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.7844,
+      "boylam": 35.6017,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14614",
+      "ad": "ERCİYESEVLER FUNDALIK SOKAK",
+      "operator": "K-ŞARJ",
+      "adres": "Erciyesevler Mahallesi Fundalık Sokağı Kocasinan / KAYSERİ",
+      "ilce": "Kocasinan",
+      "gucKw": 80,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.739,
+      "boylam": 35.5172,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14712",
+      "ad": "MEVLANA SOSYAL YAŞAM MERKEZİ",
+      "operator": "K-ŞARJ",
+      "adres": "Mevlana Mahallesi Orgeneral Hulusi Akar Caddesi Talas / KAYSERİ",
+      "ilce": "Talas",
+      "gucKw": 80,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 38.7127,
+      "boylam": 35.5693,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14803",
+      "ad": "İNÖNÜ PARKI",
+      "operator": "K-ŞARJ",
+      "adres": "Mimarsinan Mahallesi Bozantı Caddesi Kocasinan / KAYSERİ",
+      "ilce": "Kocasinan",
+      "gucKw": 80,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.7378,
+      "boylam": 35.5094,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15221",
+      "ad": "KEYKUBAT LAL CADDESİ",
+      "operator": "K-ŞARJ",
+      "adres": "Keykubat Mahallesi Lal Caddesi Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 80,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 38.7373,
+      "boylam": 35.4171,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15353",
+      "ad": "KAZIM KARABEKİR",
+      "operator": "K-ŞARJ",
+      "adres": "Kazım Karabekir Mahallesi Sürmene Sokağı Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 80,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.7252,
+      "boylam": 35.445,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15397",
+      "ad": "ESENYURT",
+      "operator": "K-ŞARJ",
+      "adres": "Battalgazi Mahallesi Şehit Murat Özçelebi Sokağı Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 80,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 38.7075,
+      "boylam": 35.4908,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15799",
+      "ad": "ÖZVATAN BELEDİYESİ ÖNÜ",
+      "operator": "K-ŞARJ",
+      "adres": "Cumhuriyet Meydanı Mehmet Yazar Caddesi Özvatan / KAYSERİ",
+      "ilce": "Özvatan",
+      "gucKw": 80,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 39.1062,
+      "boylam": 35.699,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15950",
+      "ad": "TALAS ERGUVAN KAFE YANI",
+      "operator": "K-ŞARJ",
+      "adres": "Tablakaya Mahallesi Demirkalaç Sokağı Talas / KAYSERİ",
+      "ilce": "Talas",
+      "gucKw": 80,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 38.6861,
+      "boylam": 35.5655,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16298",
+      "ad": "GÜLÜK MAHALLESİ",
+      "operator": "K-ŞARJ",
+      "adres": "Gülük Mahallesi Haseki Caddesi Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 80,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 38.7157,
+      "boylam": 35.4779,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16376",
+      "ad": "ERKİLET (KAYSERİ TEKSTİL KARŞISI)",
+      "operator": "K-ŞARJ",
+      "adres": "Sancaktepe Mahallesi Kocasinan / KAYSERİ",
+      "ilce": "Kocasinan",
+      "gucKw": 80,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.776,
+      "boylam": 35.4596,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16438",
+      "ad": "TALAS YENİDOĞAN FATİH CD.",
+      "operator": "K-ŞARJ",
+      "adres": "Yenidoğan Mahallesi Fatih Caddesi Talas / KAYSERİ",
+      "ilce": "Talas",
+      "gucKw": 80,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 38.6985,
+      "boylam": 35.5411,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16636",
+      "ad": "YEŞİLHİSAR İSMET İNÖNÜ CAD.",
+      "operator": "K-ŞARJ",
+      "adres": "Beyler Yukarı Mahallesi İsmet İnönü Caddesi Yeşilhisar / KAYSERİ",
+      "ilce": "Yeşilhisar",
+      "gucKw": 80,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.3499,
+      "boylam": 35.0899,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16725",
+      "ad": "YAHYALI MEHMET TÜRKMENOĞLU CAD.",
+      "operator": "K-ŞARJ",
+      "adres": "Gazibeyli Mahallesi Mehmet Türkmenoğlu Caddesi Yahyalı / KAYSERİ",
+      "ilce": "Yahyalı",
+      "gucKw": 80,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.0938,
+      "boylam": 35.3607,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14608",
+      "ad": "HÜRRİYET FIRAT CADDESİ",
+      "operator": "K-ŞARJ",
+      "adres": "Hürriyet Mahallesi Fırat Caddesi Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 80,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.7181,
+      "boylam": 35.4645,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16787",
+      "ad": "SERKENT İLHAM SOKAK",
+      "operator": "K-ŞARJ",
+      "adres": "Serkent Mahallesi İlham Sokağı Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 80,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 38.7716,
+      "boylam": 35.579,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16810",
+      "ad": "KIZILIRMAK CADDESİ 2",
+      "operator": "K-ŞARJ",
+      "adres": "Alpaslan Mahallesi Kızılırmak Caddesi Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 80,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.72878,
+      "boylam": 35.52336,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16856",
+      "ad": "ERKİLET CAMİİKEBİR MAH.",
+      "operator": "K-ŞARJ",
+      "adres": "Camiikebir Mahallesi Gevher Nesibe Caddesi Kocasinan / KAYSERİ",
+      "ilce": "Kocasinan",
+      "gucKw": 80,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 38.7826,
+      "boylam": 35.4511,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16857",
+      "ad": "KIZILIRMAK CADDESİ 3 (MELİKGAZİ ÇARŞI ARKASI)",
+      "operator": "K-ŞARJ",
+      "adres": "Alpaslan Mahallesi Kızılırmak Caddesi Akçıra Sokağı Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 80,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 38.7296,
+      "boylam": 35.527,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17856",
+      "ad": "ZİNCİDERE MESİRE ALANI",
+      "operator": "K-ŞARJ",
+      "adres": "Zincidere Mahallesi 6356 Sokağı Talas / KAYSERİ",
+      "ilce": "Talas",
+      "gucKw": 80,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 38.6283,
+      "boylam": 35.5939,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17857",
+      "ad": "MEHMET TİMUÇİN CADDESİ (ATM MARKET YANI)",
+      "operator": "K-ŞARJ",
+      "adres": "Mevlana Mahallesi Mehmet Timuçin Caddesi Talas / KAYSERİ",
+      "ilce": "Talas",
+      "gucKw": 80,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.7077,
+      "boylam": 35.5634,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17992",
+      "ad": "GÜLTEPE ÖZÜM SOKAK",
+      "operator": "K-ŞARJ",
+      "adres": "Gültepe Mahallesi Özüm Sokağı Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 80,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.7149,
+      "boylam": 35.504,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18140",
+      "ad": "TOMARZA PAZAR YERİ YANI",
+      "operator": "K-ŞARJ",
+      "adres": "Yavuz Selim Mahallesi Şehit Zeynel Kapucu Sokağı Tomarza / KAYSERİ",
+      "ilce": "Tomarza",
+      "gucKw": 80,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.4443,
+      "boylam": 35.7991,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18157",
+      "ad": "SARIZ BELEDİYE HİZMET BİNASI YANI",
+      "operator": "K-ŞARJ",
+      "adres": "Bahçelievler Mahallesi Atatürk Caddesi Sarız / KAYSERİ",
+      "ilce": "Sarız",
+      "gucKw": 80,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 38.4724,
+      "boylam": 36.4978,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18173",
+      "ad": "FELAHİYE CUMHURİYET MEYDANI",
+      "operator": "K-ŞARJ",
+      "adres": "Cumhuriyet Meydanı Kale Mahallesi Felahiye / KAYSERİ",
+      "ilce": "Felahiye",
+      "gucKw": 80,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 39.092,
+      "boylam": 35.5664,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18574",
+      "ad": "SARIOĞLAN ÇİFTLİK",
+      "operator": "K-ŞARJ",
+      "adres": "Hürriyet Mahallesi  Cumhuriyet Meydanı Sarıoğlan / KAYSERİ",
+      "ilce": "Sarıoğlan",
+      "gucKw": 80,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 39.03583,
+      "boylam": 36.03981,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18575",
+      "ad": "SARIOĞLAN MERKEZ",
+      "operator": "K-ŞARJ",
+      "adres": "Şenyurt Mahallesi Sarıoğlan / KAYSERİ",
+      "ilce": "Sarıoğlan",
+      "gucKw": 80,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 39.0773,
+      "boylam": 35.964,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14531",
+      "ad": "UĞUREVLER NİYAZİ BAHÇECİOĞLU CADDESİ",
+      "operator": "K-ŞARJ",
+      "adres": "Uğurevler Mahallesi Niyazi Bahçecioğlu Caddesi Kocasinan / KAYSERİ",
+      "ilce": "Kocasinan",
+      "gucKw": 80,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.735641,
+      "boylam": 35.525829,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15294",
+      "ad": "GAZANFER BİLGE CADDESİ F. DOĞAN YURDU ARKASI",
+      "operator": "K-ŞARJ",
+      "adres": "Köşk Mahallesi Gazanfer Bilge Caddesi Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 80,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.720225,
+      "boylam": 35.527399,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/16855",
+      "ad": "TALAS GÜRSU SOKAK",
+      "operator": "K-ŞARJ",
+      "adres": "Bahçelievler Mahallesi Gürsu Sokağı Talas / KAYSERİ",
+      "ilce": "Talas",
+      "gucKw": 80,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.6889,
+      "boylam": 35.5447,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18766",
+      "ad": "YAKUT AKMESCİT CD.(HOT DÖNER ÖNÜ)",
+      "operator": "K-ŞARJ",
+      "adres": "Yakut Mahallesi Akmescit Caddesi Kocasinan / KAYSERİ",
+      "ilce": "Kocasinan",
+      "gucKw": 80,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.7458,
+      "boylam": 35.4976,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18788",
+      "ad": "TURGUT REİS MH. LALE CD.",
+      "operator": "K-ŞARJ",
+      "adres": "Turgut Reis Mahallesi Lale Caddesi Kocasinan / KAYSERİ",
+      "ilce": "Kocasinan",
+      "gucKw": 80,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.7422,
+      "boylam": 35.4609,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18799",
+      "ad": "ESENTEPE MH. DÜZOVA SK.",
+      "operator": "K-ŞARJ",
+      "adres": "Esentepe Mahallesi Düzova Sokağı Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 80,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 38.7313,
+      "boylam": 35.4243,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19174",
+      "ad": "SEYRANİ MH. BAŞAKLI SK.",
+      "operator": "K-ŞARJ",
+      "adres": "Seyrani Mahallesi Başaklı Sokağı Kocasinan / KAYSERİ",
+      "ilce": "Kocasinan",
+      "gucKw": 80,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.7544,
+      "boylam": 35.4823,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18056",
+      "ad": "Y. BEYAZIT BARIŞ SOKAK",
+      "operator": "K-ŞARJ",
+      "adres": "Yıldırım Beyazıt Mahallesi Barış Sokağı Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 80,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 38.7221,
+      "boylam": 35.5363,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19657",
+      "ad": "ALSANCAK FENTEK KOLEJİ ÖNÜ",
+      "operator": "K-ŞARJ",
+      "adres": "Alsancak Mahallesi 3827. Caddesi Kocasinan / KAYSERİ",
+      "ilce": "Kocasinan",
+      "gucKw": 80,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 38.7375,
+      "boylam": 35.4992,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15115",
+      "ad": "YILDIRIM BEYAZIT FEDA SOKAK",
+      "operator": "K-ŞARJ",
+      "adres": "Yıldırım Beyazıt Mahallesi Feda Sokağı Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 80,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 38.7314,
+      "boylam": 35.5342,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21156",
+      "ad": "HÜRRİYET MH. DİŞ HASTANESİ MEVKİİ",
+      "operator": "K-ŞARJ",
+      "adres": "Hürriyet Mahallesi Kılıçkaya Caddesi Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 80,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 38.7186,
+      "boylam": 35.4585,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21247",
+      "ad": "30 AĞUSTOS ANAMUR CD.",
+      "operator": "K-ŞARJ",
+      "adres": "30 Ağustos Mahallesi Anamur Caddesi Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 80,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 38.7497,
+      "boylam": 35.393,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21248",
+      "ad": "BATTALGAZİ BOZGEDİK CAMİİ KARŞISI",
+      "operator": "K-ŞARJ",
+      "adres": "Battalgazi Mahallesi Kale Sokağı Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 80,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.7124,
+      "boylam": 35.4751,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21249",
+      "ad": "BEYAZŞEHİR 2148. SK UZDENT KARŞISI",
+      "operator": "K-ŞARJ",
+      "adres": "Bahçelievler Mahallesi 2148 Sokağı Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 80,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.779,
+      "boylam": 35.5857,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21250",
+      "ad": "HÜRRİYET MH. ASRİ MEZARLIK KARŞISI",
+      "operator": "K-ŞARJ",
+      "adres": "Hürriyet Mahallesi Kılıçkaya Caddesi Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 80,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.7186,
+      "boylam": 35.4585,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21295",
+      "ad": "MİMSİN ŞİRİNTEPE",
+      "operator": "K-ŞARJ",
+      "adres": "Şirintepe Mahallesi Lalecik Sokağı Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 80,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 38.7404,
+      "boylam": 35.5799,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21297",
+      "ad": "TAVLUSUN SUDE PARKI",
+      "operator": "K-ŞARJ",
+      "adres": "Tavlusun Mahallesi Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 80,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.731701,
+      "boylam": 35.579139,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14538",
+      "ad": "YILDIRIM BEYAZIT YEŞİL KÖŞK SOKAK",
+      "operator": "K-ŞARJ",
+      "adres": "Yıldırım Beyazıt Mahallesi Yeşil Köşk Sokağı Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 80,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 38.7288,
+      "boylam": 35.5327,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14820",
+      "ad": "GERMİR AVANOS CADDESİ",
+      "operator": "K-ŞARJ",
+      "adres": "Germir Mahallesi Avanos Caddesi Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 80,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 38.7235,
+      "boylam": 35.5595,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18055",
+      "ad": "YAKUT MAHALLESİ 3844. SOKAK",
+      "operator": "K-ŞARJ",
+      "adres": "Yakut Mahallesi 3844 Sokağı Kocasinan / KAYSERİ",
+      "ilce": "Kocasinan",
+      "gucKw": 80,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.74,
+      "boylam": 35.4978,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23311",
+      "ad": "YILDIRIM BEYAZIT MİGALL GROSS",
+      "operator": "K-ŞARJ",
+      "adres": "Germir Mahallesi  No:228 Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 80,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 38.7393,
+      "boylam": 35.5391,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9571",
+      "ad": "KÖPRÜBAŞI MAHALLESİ",
+      "operator": "K-ŞARJ",
+      "adres": "Köprübaşı Mahallesi Bünyan / KAYSERİ",
+      "ilce": "Bünyan",
+      "gucKw": 80,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 38.676123,
+      "boylam": 36.01127,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19658",
+      "ad": "YAVUZ SELİM MH. 416. SK.",
+      "operator": "K-ŞARJ",
+      "adres": "Yavuz Selim Mahallesi 416 Sokağı Kocasinan / KAYSERİ",
+      "ilce": "Kocasinan",
+      "gucKw": 80,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.7584,
+      "boylam": 35.563,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4402",
+      "ad": "TAŞMEKAN ASARCIK ET LOKANTASI",
+      "operator": "MYCHARGE",
+      "adres": "Hisarcık Mahallesi  No:700/1 Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 80,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.62275,
+      "boylam": 35.51291,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.65,
+        "dc": 15,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10824",
+      "ad": "DC PARK 1/2",
+      "operator": "MYCHARGE",
+      "adres": "Boğazköprü Mahallesi Boğazköprü Orman Köyü Sokağı  No:653 Kocasinan / KAYSERİ",
+      "ilce": "Kocasinan",
+      "gucKw": 80,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.7515,
+      "boylam": 35.30995,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.65,
+        "dc": 15,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15204",
+      "ad": "ELMACIOĞLU RESTAURANT",
+      "operator": "EPSIS",
+      "adres": "Gültepe Mahallesi Mustafa Kemal Paşa Caddesi  No:56 Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 80,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 38.720539,
+      "boylam": 35.501154,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 10.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24310",
+      "ad": "KESOB EA",
+      "operator": "EPSIS",
+      "adres": "Şeker Mahallesi Kocasinan / KAYSERİ",
+      "ilce": "Kocasinan",
+      "gucKw": 80,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.761611,
+      "boylam": 35.381511,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 10.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4150",
+      "ad": "RADİSSON MOUNT ERCİYES",
+      "operator": "efish",
+      "adres": "Hisarcık Mahallesi  No:NO:163  Tekir Yaylası Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 80,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.7544,
+      "boylam": 35.6072,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22464",
+      "ad": "CNS YILDIZEVLER-1",
+      "operator": "CNS Solar ŞARJ",
+      "adres": "Yıldızevler Mahallesi Kocasinan / KAYSERİ",
+      "ilce": "Kocasinan",
+      "gucKw": 80,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 38.7425,
+      "boylam": 35.5382,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22649",
+      "ad": "CNS BEYAZŞEHİR-1",
+      "operator": "CNS Solar ŞARJ",
+      "adres": "Beyazşehir Mahallesi Kocasinan / KAYSERİ",
+      "ilce": "Kocasinan",
+      "gucKw": 80,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.7815,
+      "boylam": 35.594139,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23845",
+      "ad": "CNS SAHABİYE-2",
+      "operator": "CNS Solar ŞARJ",
+      "adres": "Sahabiye Mahallesi Kocasinan / KAYSERİ",
+      "ilce": "Kocasinan",
+      "gucKw": 80,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 38.7277,
+      "boylam": 35.493,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/23931",
+      "ad": "CNS ZÜMRÜT-1",
+      "operator": "CNS Solar ŞARJ",
+      "adres": "Zümrüt Mahallesi Kocasinan / KAYSERİ",
+      "ilce": "Kocasinan",
+      "gucKw": 80,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 38.758,
+      "boylam": 35.4961,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/18611",
+      "ad": "Acıbadem Hastanesi-Kayseri",
+      "operator": "SHELL",
+      "adres": "Hunat Mahallesi  No:1 Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.715713,
+      "boylam": 35.499772,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": null
+    },
+    {
+      "epdkNo": "ŞRJ/18530",
+      "ad": "MİGROS ERCİYES BUVARI KAYSERİ MM",
+      "operator": "MİGGO",
+      "adres": "Esenyurt Mahallesi  No:10 Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.7102,
+      "boylam": 35.4956,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 12.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11042",
+      "ad": "RP AKARYAKIT GIDA NAK.İNŞ.TUR.MAD.SAN.TİC.LTD.ŞTİ KOCASİNAN",
+      "operator": "3a",
+      "adres": "Kötügöller Mahallesi Kocasinan / KAYSERİ",
+      "ilce": "Kocasinan",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.7589,
+      "boylam": 35.4819,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 7.95,
+        "dc": 10.95,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/12952",
+      "ad": "BK DİNLENME TESİSİ",
+      "operator": "Q Charge",
+      "adres": "Gümüşgün Mahallesi  No:22 Pınarbaşı / KAYSERİ",
+      "ilce": "Pınarbaşı",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.727471,
+      "boylam": 36.402395,
+      "yesilEnerji": false,
+      "mekanTuru": "dinlenme_tesisi",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13198",
+      "ad": "BK ET LOKANTASI",
+      "operator": "Q Charge",
+      "adres": "Aşağıkaragöz Mahallesi  No:98 Pınarbaşı / KAYSERİ",
+      "ilce": "Pınarbaşı",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.749816,
+      "boylam": 36.450704,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10428",
+      "ad": "Arcona / Şehzade Market Yenidoğan",
+      "operator": "AARCONA",
+      "adres": "Mevlana Mahallesi Zafer Bayburtluoğlu Caddesi  No:28/1 Talas / KAYSERİ",
+      "ilce": "Talas",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.7025,
+      "boylam": 35.5526,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.95,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/6409",
+      "ad": "Aytemiz, Tekpet, Kayseri",
+      "operator": "eşarj",
+      "adres": "Himmetdede Mahallesi  No:182 Kocasinan / KAYSERİ",
+      "ilce": "Kocasinan",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.931614,
+      "boylam": 35.068094,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20340",
+      "ad": "Aytemiz Mapet Şarj İstasyonu",
+      "operator": "eşarj",
+      "adres": "Anbar Mahallesi  No:470 Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.756917,
+      "boylam": 35.375361,
+      "yesilEnerji": true,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4107",
+      "ad": "Erciyes Kültür Merkezi",
+      "operator": "zes",
+      "adres": "Köşk Mahallesi  No:65 Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.699217,
+      "boylam": 35.52889,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10827",
+      "ad": "Fier Life Center",
+      "operator": "zes",
+      "adres": "Mimar Sinan Mahallesi Bozantı Caddesi  No:184 Kocasinan / KAYSERİ",
+      "ilce": "Kocasinan",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.7386,
+      "boylam": 35.5133,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/930",
+      "ad": "Novotel Kayseri",
+      "operator": "zes",
+      "adres": "Yeni Pervane Mahallesi  No:2 Kocasinan / KAYSERİ",
+      "ilce": "Kocasinan",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.7359,
+      "boylam": 35.4953,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2695",
+      "ad": "Mix Kayseri Yaşam Merkezi Açık Otopark",
+      "operator": "zes",
+      "adres": "Melikgazi Mahallesi  No:22 Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.723344,
+      "boylam": 35.526788,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14978",
+      "ad": "Tuna Life Center AVM",
+      "operator": "zes",
+      "adres": "Mimar Sinan Mahallesi Bağışlı Sokağı  No:5 Kocasinan / KAYSERİ",
+      "ilce": "Kocasinan",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 8,
+      "enlem": 38.732396,
+      "boylam": 35.515129,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4105",
+      "ad": "Metro Market Kayseri",
+      "operator": "zes",
+      "adres": "Anbar Köyü Mahallesi  No:Osb. 1. Cadde Karşısı, D:476  Boğaz Köprü Mevkii Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 38.756583,
+      "boylam": 35.37098,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/927",
+      "ad": "Holiday lnn Hotel Kayseri",
+      "operator": "zes",
+      "adres": "Hacı Saki Mahallesi Osman Kavuncu Caddesi Kenarcık Sokağı  No:2 Kocasinan / KAYSERİ",
+      "ilce": "Kocasinan",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 38.721493,
+      "boylam": 35.479723,
+      "yesilEnerji": true,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19515",
+      "ad": "İpeksaray AVM",
+      "operator": "zes",
+      "adres": "Alpaslan Mahallesi  No:182/1 Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.731481,
+      "boylam": 35.525353,
+      "yesilEnerji": true,
+      "mekanTuru": "avm",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7278",
+      "ad": "Wyndham Grand Kayseri",
+      "operator": "zes",
+      "adres": "Gevher Nesibe Mahallesi Tekin Sokağı  No:2 Kocasinan / KAYSERİ",
+      "ilce": "Kocasinan",
+      "gucKw": 60,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.723332,
+      "boylam": 35.485382,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14960",
+      "ad": "Ömür Pastanesi",
+      "operator": "getacharge",
+      "adres": "Eğribucak Mahallesi Hayat Sokağı  No:6 Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 50,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.6941,
+      "boylam": 35.3917,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21284",
+      "ad": "EYMEN PRESTİJ",
+      "operator": "CNS Solar ŞARJ",
+      "adres": "Yıldırım Beyazıt Mahallesi Gökdere Sokağı Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 50,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 38.7257,
+      "boylam": 35.527,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21486",
+      "ad": "CNS SEYİR KONAĞI",
+      "operator": "CNS Solar ŞARJ",
+      "adres": "Konaklar Mahallesi Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 50,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 38.7327,
+      "boylam": 35.5566,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21487",
+      "ad": "CNS OSKAM İNŞAAT",
+      "operator": "CNS Solar ŞARJ",
+      "adres": "Çiğilli Mahallesi Yahyalı / KAYSERİ",
+      "ilce": "Yahyalı",
+      "gucKw": 50,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 38.1174,
+      "boylam": 35.3623,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22653",
+      "ad": "CNS YAKUT-3",
+      "operator": "CNS Solar ŞARJ",
+      "adres": "Yakut Mahallesi Kocasinan / KAYSERİ",
+      "ilce": "Kocasinan",
+      "gucKw": 50,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 38.7475,
+      "boylam": 35.5005,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22654",
+      "ad": "CNS ERCİYESEVLER-2",
+      "operator": "CNS Solar ŞARJ",
+      "adres": "Erciyesevler Mahallesi Kocasinan / KAYSERİ",
+      "ilce": "Kocasinan",
+      "gucKw": 50,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.7376,
+      "boylam": 35.5191,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13664",
+      "ad": "ÜNAL SOKAK NERGİZ PARKI",
+      "operator": "K-ŞARJ",
+      "adres": "Alparslan Mahallesi Ünal Sokağı Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 40,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 38.7305,
+      "boylam": 35.5235,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21133",
+      "ad": "YAKUT MAHALLESİ 3842. SK",
+      "operator": "K-ŞARJ",
+      "adres": "Yakut Mahallesi 3842 Sokağı Kocasinan / KAYSERİ",
+      "ilce": "Kocasinan",
+      "gucKw": 40,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.7431,
+      "boylam": 35.5024,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14611",
+      "ad": "Kayzer Otel",
+      "operator": "getacharge",
+      "adres": "Örnekevler Mahallesi Tuğcu Sokağı  No:17 Kocasinan / KAYSERİ",
+      "ilce": "Kocasinan",
+      "gucKw": 40,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.729657,
+      "boylam": 35.482634,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/14613",
+      "ad": "Şahmar Fırın",
+      "operator": "getacharge",
+      "adres": "Tavlusun Mahallesi Gaffar Okan Caddesi  No:32 Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 40,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.728965,
+      "boylam": 35.583394,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/21868",
+      "ad": "KÖŞK ATAYOLU CADDESİ",
+      "operator": "K-ŞARJ",
+      "adres": "Köşk Mahallesi Atayolu Sokağı Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 30,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 38.7218,
+      "boylam": 35.5138,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24555",
+      "ad": "YILDIRIM BEYAZIT CIRLAVUK SOKAK",
+      "operator": "K-ŞARJ",
+      "adres": "Yıldırım Beyazıt Mahallesi Cırlavuk Sokağı Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 30,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.7298,
+      "boylam": 35.5362,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24556",
+      "ad": "ESENYURT EMEK SOKAK",
+      "operator": "K-ŞARJ",
+      "adres": "Esenyurt Mahallesi Emek Sokağı Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 30,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.7076,
+      "boylam": 35.4949,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11041",
+      "ad": "RP AKARYAKIT GIDA NAK.İNŞ.TUR.MAD.SAN.TİC.LTD.ŞTİ TALAS",
+      "operator": "3a",
+      "adres": "Harman Mahallesi Talas / KAYSERİ",
+      "ilce": "Talas",
+      "gucKw": 30,
+      "soketler": [
+        "CCS2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.6857,
+      "boylam": 35.542,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 7.95,
+        "dc": 10.95,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17448",
+      "ad": "KURŞUNLU OTOPARKI",
+      "operator": "K-ŞARJ",
+      "adres": "Gevhernesibe Mahallesi Mimarsinan Caddesi Kocasinan / KAYSERİ",
+      "ilce": "Kocasinan",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.7225,
+      "boylam": 35.4839,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19901",
+      "ad": "KEPSAŞ YANI AÇIK OTOPARK",
+      "operator": "K-ŞARJ",
+      "adres": "Hunat Mahallesi Seyyid Burhaneddin Bağlantı Yolu Sokağı Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 7,
+      "enlem": 38.71968,
+      "boylam": 35.499119,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9572",
+      "ad": "ALAYBEYLİ MAHALLESİ",
+      "operator": "K-ŞARJ",
+      "adres": "Alaybeyli Mahallesi Talas / KAYSERİ",
+      "ilce": "Talas",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.607759,
+      "boylam": 35.841,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9547",
+      "ad": "BÜNYAN HİDRO ELEKTRİK SANTRALİ ÖNÜ",
+      "operator": "K-ŞARJ",
+      "adres": "Bayramlı Mahallesi Şehit Dursun Ergen Caddesi Bünyan / KAYSERİ",
+      "ilce": "Bünyan",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 38.8476,
+      "boylam": 35.8556,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3972",
+      "ad": "Dumanoğlu",
+      "operator": "SWAPP",
+      "adres": "Gesi Bağpınar Mahallesi Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 38.8205,
+      "boylam": 35.6339,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8,
+        "dc": 10,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9779",
+      "ad": "REAL HOUSE OTEL",
+      "operator": "ŞS ŞARJSTOP Güvenli Şarj Noktası",
+      "adres": "Argıncık Mahallesi  No:120/1 Kocasinan / KAYSERİ",
+      "ilce": "Kocasinan",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.743534,
+      "boylam": 35.523642,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 14.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4348",
+      "ad": "Petrol Ofisi - Bekiryıldız Bulvarı",
+      "operator": "e-POwer",
+      "adres": "Oruçreis Mahallesi  No:430 Kocasinan / KAYSERİ",
+      "ilce": "Kocasinan",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.76286,
+      "boylam": 35.432158,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 8.49,
+        "dc": 10.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5614",
+      "ad": "TÜVTÜRK Araç Muayene İstasyonu-Güneşli/KAYSERİ",
+      "operator": "TÜVTURK",
+      "adres": "Gömeç Mahallesi Şehitveren Caddesi  No:71 Kocasinan / KAYSERİ",
+      "ilce": "Kocasinan",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.85782,
+      "boylam": 35.67659,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11509",
+      "ad": "CESUR ARENA",
+      "operator": "volti",
+      "adres": "Sancaktepe Mahallesi İsmet Cesur Caddesi  No:454 Kocasinan / KAYSERİ",
+      "ilce": "Kocasinan",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.4313,
+      "boylam": 35.2827,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/10959",
+      "ad": "Gürpak Tarım Gıda Hayv. Ürt.Paz.A.Ş.",
+      "operator": "3a",
+      "adres": "Düver Mahallesi Kocasinan / KAYSERİ",
+      "ilce": "Kocasinan",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 10,
+      "enlem": 38.9962,
+      "boylam": 35.0964,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 7.95,
+        "dc": 10.95,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3009",
+      "ad": "VZX / KAYSERİ GÜVEN KATLI OTOPARK",
+      "operator": "VİZYONEKS",
+      "adres": "Cumhuriyet Mahallesi Tennuri Caddesi  No:1 Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.719017,
+      "boylam": 35.490821,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3919",
+      "ad": "EVSolt - Everest Biyokütle",
+      "operator": "EVSolt",
+      "adres": "Gesi Bağpınar Mahallesi Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.8206,
+      "boylam": 35.6338,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.99,
+        "dc": null,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4352",
+      "ad": "Gross38 Bahçelievler",
+      "operator": "getacharge",
+      "adres": "Bahçelievler Mahallesi Mevlana Caddesi  No:No:24 Talas / KAYSERİ",
+      "ilce": "Talas",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.689147,
+      "boylam": 35.544148,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4357",
+      "ad": "Ofisim Kayseri",
+      "operator": "getacharge",
+      "adres": "Gevhernesibe Mahallesi Gür Sokağı  No:10 Kocasinan / KAYSERİ",
+      "ilce": "Kocasinan",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 38.723706,
+      "boylam": 35.482294,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4362",
+      "ad": "Tuna Gross38",
+      "operator": "getacharge",
+      "adres": "Mimarsinan Mahallesi  No:144/A Kocasinan / KAYSERİ",
+      "ilce": "Kocasinan",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.739454,
+      "boylam": 35.513739,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4517",
+      "ad": "Gross38 Hürriyet",
+      "operator": "getacharge",
+      "adres": "Hürriyet Mahallesi Cengiz Topel Caddesi  No:108/A Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.714451,
+      "boylam": 35.460467,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4518",
+      "ad": "Gross38 Toki",
+      "operator": "getacharge",
+      "adres": "Demokrasi Mahallesi Şehitler 1. Cad. Caddesi  No:8/A Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.762758,
+      "boylam": 35.599462,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4519",
+      "ad": "Gross38 Yenidoğan",
+      "operator": "getacharge",
+      "adres": "Yenidoğan Mahallesi Bilge Kağan Caddesi  No:12 Talas / KAYSERİ",
+      "ilce": "Talas",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.701433,
+      "boylam": 35.550534,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4847",
+      "ad": "Argıncık Gross38",
+      "operator": "getacharge",
+      "adres": "Yeni Pervane Mahallesi 6204 Caddesi  No:59/A Kocasinan / KAYSERİ",
+      "ilce": "Kocasinan",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 38.743713,
+      "boylam": 35.507565,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4848",
+      "ad": "Beyazşehir Gross38",
+      "operator": "getacharge",
+      "adres": "Bahçelievler Mahallesi Gesi Caddesi  No:28/1 Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 5,
+      "enlem": 38.778864,
+      "boylam": 35.584032,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4851",
+      "ad": "Erciyes Teknopark",
+      "operator": "getacharge",
+      "adres": "Yıldırım Beyazıt Mahallesi  No:E.Ü.TGB İdare ve Kuluçka Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 4,
+      "enlem": 38.714843,
+      "boylam": 35.531238,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15055",
+      "ad": "Aykan Kayseri - Volkswagen",
+      "operator": "D-Charge",
+      "adres": "Sanayi Mahallesi Osman Kavuncu Caddesi  No:206 Kocasinan / KAYSERİ",
+      "ilce": "Kocasinan",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.728501,
+      "boylam": 35.451101,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.4,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4762",
+      "ad": "DAS3917 OTEL",
+      "operator": "tunçmatik",
+      "adres": "Hisarcık Erciyes Mahallesi  No:126  Kümeevler  Tekir Yaylası Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.531475,
+      "boylam": 35.528192,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8072",
+      "ad": "Mount Erciyes",
+      "operator": "tunçmatik",
+      "adres": "Hisarcık Erciyes Mahallesi Tekir Yaylası Kümevler Sokağı  No:87 Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.55438,
+      "boylam": 35.50475,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4767",
+      "ad": "DAS APRES OTEL",
+      "operator": "tunçmatik",
+      "adres": "Hisarcık Erciyes Mahallesi  No:452  Kümeevler  Tekir Yaylası Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.530174,
+      "boylam": 35.526063,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1577",
+      "ad": "Kayseri Hüma Hastanesi 1, Kayseri Hüma Hastanesi 2",
+      "operator": "beefull",
+      "adres": "Tacettin Veli Mahallesi  No:58 Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.713426,
+      "boylam": 35.495469,
+      "yesilEnerji": true,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4307",
+      "ad": "Arcona / Hisar Pastanesi",
+      "operator": "AARCONA",
+      "adres": "Bahçelievler Mahallesi Mevlana Caddesi  No:13/E Talas / KAYSERİ",
+      "ilce": "Talas",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.7033,
+      "boylam": 35.4806,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.95,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4576",
+      "ad": "Arcona / Şehzade Market Erciyes",
+      "operator": "AARCONA",
+      "adres": "Mevlana Mahallesi Turgut Özal Caddesi  No:No:37 Talas / KAYSERİ",
+      "ilce": "Talas",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.7014,
+      "boylam": 35.5671,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.95,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4577",
+      "ad": "Arcona / Şehzade Market Melikşah",
+      "operator": "AARCONA",
+      "adres": "Mevlana Mahallesi Akbülbül Sokağı  No:1/A Talas / KAYSERİ",
+      "ilce": "Talas",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.7078,
+      "boylam": 35.5671,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.95,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4578",
+      "ad": "Arcona / Şehzade Market 30 Ağustos",
+      "operator": "AARCONA",
+      "adres": "Erciyesevler Mahallesi  No:18/1 Kocasinan / KAYSERİ",
+      "ilce": "Kocasinan",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.7345,
+      "boylam": 35.5161,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.95,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4579",
+      "ad": "Arcona / Şehzade Market Tuna",
+      "operator": "AARCONA",
+      "adres": "Mimarsinan Mahallesi Billur Caddesi  No:105/A Kocasinan / KAYSERİ",
+      "ilce": "Kocasinan",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.7345,
+      "boylam": 35.5161,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.95,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3878",
+      "ad": "Arcona / Kayseri Tanzim İh.Mad. GERMİR",
+      "operator": "AARCONA",
+      "adres": "Germir Mahallesi  No:248 Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.7459,
+      "boylam": 35.546611,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.95,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3536",
+      "ad": "Arcona / LODOS YATIRIM ENERJİ İNŞAAT TAAHHÜT",
+      "operator": "AARCONA",
+      "adres": "Oruç Reis Mahallesi Mahallesi Karpuzatan Caddesi  No:3 Kocasinan / KAYSERİ",
+      "ilce": "Kocasinan",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.769687,
+      "boylam": 35.461053,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.95,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4306",
+      "ad": "Arcona / Nüzhet Otel",
+      "operator": "AARCONA",
+      "adres": "Sahabiye Mahallesi  No:128 Kocasinan / KAYSERİ",
+      "ilce": "Kocasinan",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.731,
+      "boylam": 35.485,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.95,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3873",
+      "ad": "Arcona / Kapris Balo Org. ve Kongre Mer. San.Tic ve LTŞ.",
+      "operator": "AARCONA",
+      "adres": "Becen Mahallesi  No:274 Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.673797,
+      "boylam": 35.499748,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.95,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3411",
+      "ad": "Arcona / SHELBY Hotel",
+      "operator": "AARCONA",
+      "adres": "Köşk Mahallesi  No:65/Z01 Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 38.699646,
+      "boylam": 35.545282,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.95,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/7457",
+      "ad": "Arcona / Burak At Çiftliği",
+      "operator": "AARCONA",
+      "adres": "Akçakaya Mahallesi Endürlük Caddesi  No:301  Ali Dağı Talas / KAYSERİ",
+      "ilce": "Talas",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.6509,
+      "boylam": 35.556,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.95,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3879",
+      "ad": "Arcona / City One Hotel",
+      "operator": "AARCONA",
+      "adres": "Sanayi Mahallesi 6002 Caddesi  No:11 Kocasinan / KAYSERİ",
+      "ilce": "Kocasinan",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.724039,
+      "boylam": 35.47745,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.95,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9673",
+      "ad": "Arcona / Serace Hotel",
+      "operator": "AARCONA",
+      "adres": "Osman Kavuncü Mah. Mahallesi Gazibey Geç. Sokağı  No:6/1 Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.726278,
+      "boylam": 35.45354,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.95,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4855",
+      "ad": "ALTAYLAR PETROL",
+      "operator": "MYCHARGE",
+      "adres": "İldem Cumhuriyet Mahallesi  No:18/A Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.78385,
+      "boylam": 35.6155,
+      "yesilEnerji": false,
+      "mekanTuru": "benzinlik",
+      "fiyat": {
+        "ac": 10.65,
+        "dc": 15,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5786",
+      "ad": "ENLİVA OTEL",
+      "operator": "MYCHARGE",
+      "adres": "Osman Kavuncu Mahallesi  No:183 Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.72775,
+      "boylam": 35.44991,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 10.65,
+        "dc": 15,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4854",
+      "ad": "NUBA HALISAHA SOSYAL TESİSLERİ",
+      "operator": "MYCHARGE",
+      "adres": "Gesi Fatih Mahallesi Güzide Sokağı  No:6/1 Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 38.78373,
+      "boylam": 35.6188,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.65,
+        "dc": 15,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4304",
+      "ad": "REAL HOUSE OTEL",
+      "operator": "MYCHARGE",
+      "adres": "Argıncık Mahallesi  No:315 Kocasinan / KAYSERİ",
+      "ilce": "Kocasinan",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.74371,
+      "boylam": 35.52404,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 10.65,
+        "dc": 15,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/15859",
+      "ad": "AC YEGAH KONAK",
+      "operator": "MYCHARGE",
+      "adres": "Yıldırım Beyazıt Mahallesi Kızılırmak Caddesi  No:158 Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.7307,
+      "boylam": 35.5301,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.65,
+        "dc": 15,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4131",
+      "ad": "ÜÇLER OTO BMW SERVİSİ",
+      "operator": "MYCHARGE",
+      "adres": "Şeker Mahallesi 6137 Sokağı  No:70 Kocasinan / KAYSERİ",
+      "ilce": "Kocasinan",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.74063,
+      "boylam": 35.426245,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.65,
+        "dc": 15,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/13218",
+      "ad": "AC ERCİYES ÜNİVERSİTESİ 1/2",
+      "operator": "MYCHARGE",
+      "adres": "Köşk Mahallesi Fakülte İçi Küme Evler Caddesi  No:11 Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.70508,
+      "boylam": 35.521328,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 10.65,
+        "dc": 15,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5519",
+      "ad": "THE KAYSERİ LOFT OTEL",
+      "operator": "MYCHARGE",
+      "adres": "Germir Mahallesi 1777 Sokağı  No:39/A Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.74266,
+      "boylam": 35.54466,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 10.65,
+        "dc": 15,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5656",
+      "ad": "FİNAL HALI SAHA VE SOSYAL TESİSLERİ",
+      "operator": "MYCHARGE",
+      "adres": "Erkilet Camikebir Mahallesi Mehmet Tarman Caddesi  No:5 Kocasinan / KAYSERİ",
+      "ilce": "Kocasinan",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.78092,
+      "boylam": 35.45553,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.65,
+        "dc": 15,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4128",
+      "ad": "NURİHAS HALISAHA",
+      "operator": "MYCHARGE",
+      "adres": "Esenyurt Mahallesi Goncagül Sokağı  No:1/1 Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.710162,
+      "boylam": 35.492161,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.65,
+        "dc": 15,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1953",
+      "ad": "EV KONSEPT MAĞAZA-1",
+      "operator": "Trugo",
+      "adres": "Osman Kavuncu Mahallesi Mensucat Caddesi Anı Sokağı  No:20  Demirciyazısı Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 38.72168,
+      "boylam": 35.451572,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.95,
+        "dc": 14.98,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4009",
+      "ad": "B-CHARGE - ÜÇLER OTOMOTİV BMW",
+      "operator": "B-CHARGE",
+      "adres": "Şeker Mahallesi 6137 Caddesi  No:1 Kocasinan / KAYSERİ",
+      "ilce": "Kocasinan",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.7406,
+      "boylam": 35.4265,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 11.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4144",
+      "ad": "B-CHARGE - BÜPA OTEL",
+      "operator": "B-CHARGE",
+      "adres": "Gülük Mahallesi Bağlar Caddesi  No:11/1 Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.7205,
+      "boylam": 35.477,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 11.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4145",
+      "ad": "B-CHARGE - ÖZALTIN OTOMOTİV",
+      "operator": "B-CHARGE",
+      "adres": "Örenşehir Mahallesi Bayrak Caddesi İncesu / KAYSERİ",
+      "ilce": "İncesu",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 3,
+      "enlem": 38.704,
+      "boylam": 35.2547,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 11.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5580",
+      "ad": "GEVHER HOTEL",
+      "operator": "EPSIS",
+      "adres": "Kayabaşı Mahallesi 6378 Sokağı  No:39 Kocasinan / KAYSERİ",
+      "ilce": "Kocasinan",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.7167,
+      "boylam": 35.4822,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 10.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11714",
+      "ad": "Best Elektrik Otomasyon",
+      "operator": "ROYAL",
+      "adres": "Osman Kavuncu Mahallesi Beyatlı Caddesi  No:41 Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.727694,
+      "boylam": 35.448602,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2694",
+      "ad": "Mix Kayseri Yaşam Merkezi",
+      "operator": "zes",
+      "adres": "Melikgazi Mahallesi  No:22 Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.723944,
+      "boylam": 35.526287,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/926",
+      "ad": "Gürpınar Bosch Araç Servisi Kayseri",
+      "operator": "zes",
+      "adres": "Hambar Mahallesi Ankara Yolu Caddesi  No:603 Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.755739,
+      "boylam": 35.37192,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/931",
+      "ad": "Radisson Blu Erciyes",
+      "operator": "zes",
+      "adres": "Hisarcık Mahallesi  No:163  Tekir Yayalası Küme Evleri Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.532088,
+      "boylam": 35.527017,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 16.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4151",
+      "ad": "RADİSSON BLU LAKE",
+      "operator": "efish",
+      "adres": "Hisarcık Mahallesi  No:NO:125  Tekir Yaylası Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.531883,
+      "boylam": 35.529023,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.49,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1861",
+      "ad": "CV Charging- Şehzade Gültepe",
+      "operator": "CHARGING VEHICLES CV",
+      "adres": "Gültepe Mahallesi Köşk Caddesi  No:30/A Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.71732,
+      "boylam": 35.50701,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1919",
+      "ad": "CV Charging-Şehzade Yenidoğan",
+      "operator": "CHARGING VEHICLES CV",
+      "adres": "Mevlana Mahallesi Zafer Bayburtluoğlu Caddesi  No:2/A Talas / KAYSERİ",
+      "ilce": "Talas",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.7024,
+      "boylam": 35.55244,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2165",
+      "ad": "CV Charging-Şehzade Dip Gross İldem",
+      "operator": "CHARGING VEHICLES CV",
+      "adres": "Gesi Fatih Mahallesi  No:36/B Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.782432,
+      "boylam": 35.609729,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/2166",
+      "ad": "CV Charging-Şehzade Mimsin",
+      "operator": "CHARGING VEHICLES CV",
+      "adres": "Şirintepe Mahallesi Şht Suat Hayri Dal Caddesi  No:28/A Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.73754,
+      "boylam": 35.577984,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1866",
+      "ad": "CV Charging-Şehzade Fatih",
+      "operator": "CHARGING VEHICLES CV",
+      "adres": "Altınoluk Mahallesi  No:22/A Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.699346,
+      "boylam": 35.442028,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1865",
+      "ad": "CV Charging- Şehzade Altınoluk",
+      "operator": "CHARGING VEHICLES CV",
+      "adres": "Yeniköy Mahallesi Zeren Caddesi  No:24/A Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.70805,
+      "boylam": 35.44593,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1868",
+      "ad": "Şehzade Genereal Emir",
+      "operator": "CHARGING VEHICLES CV",
+      "adres": "General Emir Mahallesi Fevzi Çakmak 2. Caddesi  No:1/B Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.807435,
+      "boylam": 35.450091,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1864",
+      "ad": "CV Charging-Şehzade Seher",
+      "operator": "CHARGING VEHICLES CV",
+      "adres": "Yeniköy Mahallesi  No:162/A Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.70918,
+      "boylam": 35.45473,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/1918",
+      "ad": "CV Charging-Şehzade Dip Gross Anayurt",
+      "operator": "CHARGING VEHICLES CV",
+      "adres": "Mevlana Mahallesi Sayer Caddesi  No:No:3/A Talas / KAYSERİ",
+      "ilce": "Talas",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.69826,
+      "boylam": 35.56109,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3035",
+      "ad": "CV Charging-Pastırmacı Hayrullah",
+      "operator": "CHARGING VEHICLES CV",
+      "adres": "Köşk Mahallesi Vezir Sokağı  No:7/B Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.719924,
+      "boylam": 35.522652,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/24225",
+      "ad": "Kilitbahir Konutları",
+      "operator": "solinved",
+      "adres": "Yıldırım Beyazıt Mahallesi Şehit Ömer Delibaş Sokağı  No:29 Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.7236,
+      "boylam": 35.5352,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 13.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20355",
+      "ad": "CNS SOLAR",
+      "operator": "CNS Solar ŞARJ",
+      "adres": "Anbar Mahallesi  No:519 Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 22,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.754,
+      "boylam": 35.3809,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9164",
+      "ad": "Deta Elektronik",
+      "operator": "TÜRKŞARJ",
+      "adres": "Hacı Saki Mahallesi 6002 Caddesi  No:24 Kocasinan / KAYSERİ",
+      "ilce": "Kocasinan",
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.7298,
+      "boylam": 35.4951,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 8.4,
+        "dc": 10.4,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/19656",
+      "ad": "BEDESTEN KATLI OTOPARK",
+      "operator": "K-ŞARJ",
+      "adres": "Gülük Mahallesi Yunus Emre Caddesi Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 6,
+      "enlem": 38.7187,
+      "boylam": 35.4834,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/17607",
+      "ad": "HUNAT KATLI OTOPARKI",
+      "operator": "K-ŞARJ",
+      "adres": "Hunat Mahallesi Uluğ Sokağı  No:24 Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.722039,
+      "boylam": 35.49364,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/11118",
+      "ad": "BİMEV MOBİLYA",
+      "operator": "enertürk rhg enerji",
+      "adres": "Cırgalan Mahallesi Cırgalan Caddesi  No:2/4 Kocasinan / KAYSERİ",
+      "ilce": "Kocasinan",
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.769315,
+      "boylam": 35.566153,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 14.49,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8364",
+      "ad": "Kerem ile Aslı Butik Otel",
+      "operator": "volti",
+      "adres": "Tacettin Veli Mahallesi Setenönü Caddesi  No:49/2 Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.7162,
+      "boylam": 35.4846,
+      "yesilEnerji": false,
+      "mekanTuru": "otel",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/5054",
+      "ad": "MELİKGAZİ HASTANESİ",
+      "operator": "volti",
+      "adres": "Alpaslan Mahallesi Gökçe Fidan Sokağı  No:6 Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 2,
+      "enlem": 38.72512,
+      "boylam": 35.514727,
+      "yesilEnerji": false,
+      "mekanTuru": "kamu",
+      "fiyat": {
+        "ac": 9.99,
+        "dc": 12.99,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/3997",
+      "ad": "B-CHARGE - ANADOLU LASTİK",
+      "operator": "B-CHARGE",
+      "adres": "Şeker Mahallesi 6136 Sokağı  No:2 Kocasinan / KAYSERİ",
+      "ilce": "Kocasinan",
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.73654,
+      "boylam": 35.43832,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.5,
+        "dc": 11.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20303",
+      "ad": "Tomarza TOKİ GK-6",
+      "operator": "ROYAL",
+      "adres": "Yeni Mahallesi 138 Sokağı  No:gk-6 /5 Tomarza / KAYSERİ",
+      "ilce": "Tomarza",
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.44374,
+      "boylam": 35.78852,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20306",
+      "ad": "Tomarza TOKİ GK-5",
+      "operator": "ROYAL",
+      "adres": "Yeni Mahallesi Durdu Turan Sokağı  No:gk-5 /9 Tomarza / KAYSERİ",
+      "ilce": "Tomarza",
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.44374,
+      "boylam": 35.78852,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20307",
+      "ad": "Tomarza TOKİ GB-1",
+      "operator": "ROYAL",
+      "adres": "Yeni Mahallesi 138 Sokağı  No:gb-1 /7 Tomarza / KAYSERİ",
+      "ilce": "Tomarza",
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.4435,
+      "boylam": 35.78822,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20308",
+      "ad": "Tomarza TOKİ GK-1",
+      "operator": "ROYAL",
+      "adres": "Yeni Mahallesi Durdu Turan Sokağı  No:gk-1 /1 Tomarza / KAYSERİ",
+      "ilce": "Tomarza",
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.44425,
+      "boylam": 35.7889,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20309",
+      "ad": "Tomarza TOKİ GK-7",
+      "operator": "ROYAL",
+      "adres": "Yeni Mahallesi 138 Sokağı  No:gk-7 /3 Tomarza / KAYSERİ",
+      "ilce": "Tomarza",
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.44288,
+      "boylam": 35.78923,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20311",
+      "ad": "Tomarza TOKİ GK-3",
+      "operator": "ROYAL",
+      "adres": "Yeni Mahallesi Durdu Turan Sokağı  No:gk-3 /5 Tomarza / KAYSERİ",
+      "ilce": "Tomarza",
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.44375,
+      "boylam": 35.78939,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20313",
+      "ad": "Tomarza TOKİ GK-2",
+      "operator": "ROYAL",
+      "adres": "Yeni Mahallesi Durdu Turan Sokağı  No:gk-2 /3 Tomarza / KAYSERİ",
+      "ilce": "Tomarza",
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.44407,
+      "boylam": 35.78926,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/20314",
+      "ad": "Tomarza TOKİ GB-2",
+      "operator": "ROYAL",
+      "adres": "Yeni Mahallesi 138 Sokağı  No:gk-7 /1 Tomarza / KAYSERİ",
+      "ilce": "Tomarza",
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.4428,
+      "boylam": 35.78944,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.5,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/22339",
+      "ad": "CNS NEFES PARK",
+      "operator": "CNS Solar ŞARJ",
+      "adres": "Köşk Mahallesi Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 11,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 8,
+      "enlem": 38.7057,
+      "boylam": 35.5126,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.15,
+        "dc": 11.65,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/8138",
+      "ad": "LİFOS CAFE RESTAURANT DAĞ EVİ",
+      "operator": "VOLTRUN",
+      "adres": "Hisarcık Mahallesi Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 7.4,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.5467,
+      "boylam": 35.5251,
+      "yesilEnerji": true,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 12.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/4520",
+      "ad": "Destan Sigorta",
+      "operator": "getacharge",
+      "adres": "Sanayi Mahallesi 6007. Sokağı  No:50 Melikgazi / KAYSERİ",
+      "ilce": "Melikgazi",
+      "gucKw": 7,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.726031,
+      "boylam": 35.472795,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 9.9,
+        "dc": 13.9,
+        "birim": "TL/kWh"
+      }
+    },
+    {
+      "epdkNo": "ŞRJ/9405",
+      "ad": "Reel Enerji",
+      "operator": "tunçmatik",
+      "adres": "Mevlana Mahallesi  No:93 / A Kocasinan / KAYSERİ",
+      "ilce": "Kocasinan",
+      "gucKw": 7,
+      "soketler": [
+        "Type2"
+      ],
+      "soketSayisi": 1,
+      "enlem": 38.737541,
+      "boylam": 35.491771,
+      "yesilEnerji": false,
+      "mekanTuru": "diger",
+      "fiyat": {
+        "ac": 10.99,
+        "dc": 15.99,
+        "birim": "TL/kWh"
+      }
+    }
+  ]
+}
